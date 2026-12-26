@@ -38,6 +38,12 @@ export const NAPOLEONIC_PENDING = [
   pending(['KZBOKEI'], ['Kanato kazajo'],
     'e-history.kz solo da el año en que Bokéi pasó a ser kan (1812) y fecha su muerte el 21 de mayo de 1815 sin indicar el calendario; en juliano sería el 2 de junio gregoriano.',
     'e-history.kz gives only the year Bokei became khan (1812) and dates his death to 21 May 1815 without stating the calendar; if Julian, it would be 2 June Gregorian.'),
+  pending(['FRIEDRICHAUGUSTUSINGEN'], ['Nassau'],
+    'MedLands y la ADB solo dan el año (1806) en que Nassau-Usingen entró en la Confederación del Rin y pasó a formar parte del ducado.',
+    'MedLands and the ADB give only the year (1806) when Nassau-Usingen joined the Confederation of the Rhine and became part of the duchy.'),
+  pending(['WILLIAM1NETHERLANDS'], ['Luxemburgo'],
+    'La Britannica solo dice que el congreso de Viena (1814–1815) le asignó el gran ducado, sin el día.',
+    'The Britannica says only that the Congress of Vienna (1814–1815) assigned the grand duchy to him, without the day.'),
 ];
 
 export const pendingReason = bound => NAPOLEONIC_PENDING.find(item => item.people.includes(bound.person) && item.territories.includes(bound.territorio));

@@ -29646,8 +29646,8 @@
     "es": "comunidad-de-schwyz-derechos-imperiales-y-habsburgicos",
     "en": "community-of-schwyz-imperial-and-habeas-rights",
     "name": "Community of Schwyz · imperial and habeas rights",
-    "summary": "Cartographic grouping of jurisdictions, communities or transition phases; it does not establish a single government. Community of the valley and coexisting seigneurial rights. Imperial privilege of 1240 and opposition of the Habsburgs--no community disappearance is invented during the gap before 1291.",
-    "notes": "Cartographic grouping of jurisdictions, communities or transition phases; it does not establish a single government. Community of the valley and coexisting seigneurial rights. Imperial privilege of 1240 and opposition of the Habsburgs--no community disappearance is invented during the gap before 1291.",
+    "summary": "Cartographic grouping of jurisdictions, communities or transition phases; it does not establish a single government. Community of the valley and coexisting seigneurial rights. Imperial privilege of 1240 and opposition of the Habsburgs. The gap before 1291 does not mean that the community disappeared.",
+    "notes": "Cartographic grouping of jurisdictions, communities or transition phases; it does not establish a single government. Community of the valley and coexisting seigneurial rights. Imperial privilege of 1240 and opposition of the Habsburgs. The gap before 1291 does not mean that the community disappeared.",
     "translatedSource": {
       "sourceFile": "comunidad-de-schwyz-derechos-imperiales-y-habsburgicos.json",
       "uniones": [],
@@ -29660,12 +29660,12 @@
       "clase": "government",
       "naturaleza": "group",
       "componentes": [],
-      "nota": "Cartographic grouping of jurisdictions, communities or transition phases; it does not establish a single government. Community of the valley and coexisting seigneurial rights. Imperial privilege of 1240 and opposition of the Habsburgs--no community disappearance is invented during the gap before 1291.",
-      "resumen": "Cartographic grouping of jurisdictions, communities or transition phases; it does not establish a single government. Community of the valley and coexisting seigneurial rights. Imperial privilege of 1240 and opposition of the Habsburgs--no community disappearance is invented during the gap before 1291.",
+      "nota": "Cartographic grouping of jurisdictions, communities or transition phases; it does not establish a single government. Community of the valley and coexisting seigneurial rights. Imperial privilege of 1240 and opposition of the Habsburgs. The gap before 1291 does not mean that the community disappeared.",
+      "resumen": "Cartographic grouping of jurisdictions, communities or transition phases; it does not establish a single government. Community of the valley and coexisting seigneurial rights. Imperial privilege of 1240 and opposition of the Habsburgs. The gap before 1291 does not mean that the community disappeared.",
       "evolucion": [
         {
           "anio": 1240,
-          "texto": "Community of the valley and coexisting seigneurial rights. Imperial privilege of 1240 and opposition of the Habsburgs--no community disappearance is invented during the gap before 1291."
+          "texto": "Community of the valley and coexisting seigneurial rights. Imperial privilege of 1240 and opposition of the Habsburgs. The gap before 1291 does not mean that the community disappeared."
         }
       ],
       "editorial": true,

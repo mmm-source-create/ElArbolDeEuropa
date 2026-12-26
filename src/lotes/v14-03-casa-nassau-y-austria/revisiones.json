@@ -1,0 +1,3402 @@
+{
+ "person:ADOLF1IDSTEIN:government:Nassau:1346:1370:Conde": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded in 1346 as Graf von Nassau in Wiesbaden und Idstein».",
+    "locatorEn": "MedLands: “He succeeded in 1346 as Graf von Nassau in Wiesbaden und Idstein”."
+   }
+  ]
+ },
+ "person:ADOLF1IDSTEIN:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «son of GERLACH [I] Graf von Nassau in Wiesbaden, Idstein and Weilburg & his first wife Agnes von Hessen».",
+    "locatorEn": "MedLands: “son of GERLACH [I] Graf von Nassau in Wiesbaden, Idstein and Weilburg & his first wife Agnes von Hessen”."
+   }
+  ]
+ },
+ "person:ADOLF1IDSTEIN:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(1307-Idstein 17 Jan 1370, bur Klarenthal)».",
+    "locatorEn": "MedLands: “(1307-Idstein 17 Jan 1370, bur Klarenthal)”."
+   }
+  ]
+ },
+ "person:ADOLF1IDSTEIN:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(1307-Idstein 17 Jan 1370, bur Klarenthal)».",
+    "locatorEn": "MedLands: “(1307-Idstein 17 Jan 1370, bur Klarenthal)”."
+   }
+  ]
+ },
+ "person:GERLACH2IDSTEIN:government:Nassau:1370:1386:Conde": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his father in 1370 as joint Graf von Nassau-Wiesbaden-Idstein, jointly with his brother Walram».",
+    "locatorEn": "MedLands: “He succeeded his father in 1370 as joint Graf von Nassau-Wiesbaden-Idstein, jointly with his brother Walram”."
+   }
+  ]
+ },
+ "person:GERLACH2IDSTEIN:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «GERLACH [II] ([1333]-after 1386)».",
+    "locatorEn": "MedLands: “GERLACH [II] ([1333]-after 1386)”."
+   }
+  ]
+ },
+ "person:GERLACH2IDSTEIN:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «GERLACH [II] ([1333]-after 1386)».",
+    "locatorEn": "MedLands: “GERLACH [II] ([1333]-after 1386)”."
+   }
+  ]
+ },
+ "person:WALRAMIDSTEIN:government:Nassau:1370:1393:Conde": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his father in 1370 as Joint Graf von Nassau-Wiesbaden-Idstein, jointly with his brother Gerlach».",
+    "locatorEn": "MedLands: “He succeeded his father in 1370 as Joint Graf von Nassau-Wiesbaden-Idstein, jointly with his brother Gerlach”."
+   }
+  ]
+ },
+ "person:WALRAMIDSTEIN:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «WALRAM [II] (1354-7 Nov 1393, bur Idstein)».",
+    "locatorEn": "MedLands: “WALRAM [II] (1354-7 Nov 1393, bur Idstein)”."
+   }
+  ]
+ },
+ "person:WALRAMIDSTEIN:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «WALRAM [II] (1354-7 Nov 1393, bur Idstein)».",
+    "locatorEn": "MedLands: “WALRAM [II] (1354-7 Nov 1393, bur Idstein)”."
+   }
+  ]
+ },
+ "person:WALRAMIDSTEIN:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «WALRAM [II] (1354-7 Nov 1393, bur Idstein)».",
+    "locatorEn": "MedLands: “WALRAM [II] (1354-7 Nov 1393, bur Idstein)”."
+   }
+  ]
+ },
+ "person:ADOLF2IDSTEIN:government:Nassau:1393:1426:Conde": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his father in 1393 as Graf von Nassau-Wiesbaden-Idstein. Statthalter in Hessen (for the Archbishopric-Electorate of Mainz)».",
+    "locatorEn": "MedLands: “He succeeded his father in 1393 as Graf von Nassau-Wiesbaden-Idstein. Statthalter in Hessen (for the Archbishopric-Electorate of Mainz)”."
+   }
+  ]
+ },
+ "person:ADOLF2IDSTEIN:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «son of WALRAM [II] Graf von Nassau-Wiesbaden-Idstein & his wife Bertha von Westerburg».",
+    "locatorEn": "MedLands: “son of WALRAM [II] Graf von Nassau-Wiesbaden-Idstein & his wife Bertha von Westerburg”."
+   }
+  ]
+ },
+ "person:ADOLF2IDSTEIN:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(1386-26 Jul 1426, bur Idstein)».",
+    "locatorEn": "MedLands: “(1386-26 Jul 1426, bur Idstein)”."
+   }
+  ]
+ },
+ "person:ADOLF2IDSTEIN:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(1386-26 Jul 1426, bur Idstein)».",
+    "locatorEn": "MedLands: “(1386-26 Jul 1426, bur Idstein)”."
+   }
+  ]
+ },
+ "person:JOHANNIDSTEIN:government:Nassau:1426:1480:Conde": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his father in 1426 as Graf von Nassau-Wiesbaden-Idstein».",
+    "locatorEn": "MedLands: “He succeeded his father in 1426 as Graf von Nassau-Wiesbaden-Idstein”."
+   }
+  ]
+ },
+ "person:JOHANNIDSTEIN:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «JOHANN (1419-9 May 1480)».",
+    "locatorEn": "MedLands: “JOHANN (1419-9 May 1480)”."
+   }
+  ]
+ },
+ "person:JOHANNIDSTEIN:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «JOHANN (1419-9 May 1480)».",
+    "locatorEn": "MedLands: “JOHANN (1419-9 May 1480)”."
+   }
+  ]
+ },
+ "person:JOHANNIDSTEIN:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «JOHANN (1419-9 May 1480)».",
+    "locatorEn": "MedLands: “JOHANN (1419-9 May 1480)”."
+   }
+  ]
+ },
+ "person:ADOLF3WIESBADEN:government:Nassau:1480:1511:Conde": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his father in 1480 as ADOLF III Graf von Nassau-Wiesbaden. Imperial Stadhouder in Geldern and Zütphen 1481/92».",
+    "locatorEn": "MedLands: “He succeeded his father in 1480 as ADOLF III Graf von Nassau-Wiesbaden. Imperial Stadhouder in Geldern and Zütphen 1481/92”."
+   }
+  ]
+ },
+ "person:ADOLF3WIESBADEN:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «ADOLF Graf von Nassau-Wiesbaden, son of JOHANN Graf von Nassau-Wiesbaden-Idstein & his wife Marie von Nassau-Dillenburg».",
+    "locatorEn": "MedLands: “ADOLF Graf von Nassau-Wiesbaden, son of JOHANN Graf von Nassau-Wiesbaden-Idstein & his wife Marie von Nassau-Dillenburg”."
+   }
+  ]
+ },
+ "person:ADOLF3WIESBADEN:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(10 Nov 1443-Wiesbaden 6 Jul 1511, bur Wiesbaden)».",
+    "locatorEn": "MedLands: “(10 Nov 1443-Wiesbaden 6 Jul 1511, bur Wiesbaden)”."
+   }
+  ]
+ },
+ "person:ADOLF3WIESBADEN:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(10 Nov 1443-Wiesbaden 6 Jul 1511, bur Wiesbaden)».",
+    "locatorEn": "MedLands: “(10 Nov 1443-Wiesbaden 6 Jul 1511, bur Wiesbaden)”."
+   }
+  ]
+ },
+ "person:PHILIPPIDSTEIN:government:Nassau:1480:1509:Conde": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his father in 1480 as Graf von Nassau-Idstein».",
+    "locatorEn": "MedLands: “He succeeded his father in 1480 as Graf von Nassau-Idstein”."
+   }
+  ]
+ },
+ "person:PHILIPPIDSTEIN:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «PHILIPP (1450-16 Jun 1509, bur Idstein)».",
+    "locatorEn": "MedLands: “PHILIPP (1450-16 Jun 1509, bur Idstein)”."
+   }
+  ]
+ },
+ "person:PHILIPPIDSTEIN:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «PHILIPP (1450-16 Jun 1509, bur Idstein)».",
+    "locatorEn": "MedLands: “PHILIPP (1450-16 Jun 1509, bur Idstein)”."
+   }
+  ]
+ },
+ "person:PHILIPPIDSTEIN:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «PHILIPP (1450-16 Jun 1509, bur Idstein)».",
+    "locatorEn": "MedLands: “PHILIPP (1450-16 Jun 1509, bur Idstein)”."
+   }
+  ]
+ },
+ "person:PHILIPP1IDSTEIN:government:Nassau:1511:1558:Conde": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his father in 1511 as PHILIPP I Graf von Nassau-Wiesbaden-Idstein».",
+    "locatorEn": "MedLands: “He succeeded his father in 1511 as PHILIPP I Graf von Nassau-Wiesbaden-Idstein”."
+   }
+  ]
+ },
+ "person:PHILIPP1IDSTEIN:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «PHILIPP (Köln 26 Apr 1492-Idstein 6 Jun 1558, bur Klarenthal)».",
+    "locatorEn": "MedLands: “PHILIPP (Köln 26 Apr 1492-Idstein 6 Jun 1558, bur Klarenthal)”."
+   }
+  ]
+ },
+ "person:PHILIPP1IDSTEIN:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «PHILIPP (Köln 26 Apr 1492-Idstein 6 Jun 1558, bur Klarenthal)».",
+    "locatorEn": "MedLands: “PHILIPP (Köln 26 Apr 1492-Idstein 6 Jun 1558, bur Klarenthal)”."
+   }
+  ]
+ },
+ "person:PHILIPP1IDSTEIN:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «PHILIPP (Köln 26 Apr 1492-Idstein 6 Jun 1558, bur Klarenthal)».",
+    "locatorEn": "MedLands: “PHILIPP (Köln 26 Apr 1492-Idstein 6 Jun 1558, bur Klarenthal)”."
+   }
+  ]
+ },
+ "person:PHILIPP2IDSTEIN:government:Nassau:1558:1566:Conde": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his father in 1558 as PHILIPP II Graf von Nassau-Idstein».",
+    "locatorEn": "MedLands: “He succeeded his father in 1558 as PHILIPP II Graf von Nassau-Idstein”."
+   }
+  ]
+ },
+ "person:PHILIPP2IDSTEIN:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «PHILIPP (1516-Sonnenberg 3 Jan 1566)».",
+    "locatorEn": "MedLands: “PHILIPP (1516-Sonnenberg 3 Jan 1566)”."
+   }
+  ]
+ },
+ "person:PHILIPP2IDSTEIN:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «PHILIPP (1516-Sonnenberg 3 Jan 1566)».",
+    "locatorEn": "MedLands: “PHILIPP (1516-Sonnenberg 3 Jan 1566)”."
+   }
+  ]
+ },
+ "person:PHILIPP2IDSTEIN:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «PHILIPP (1516-Sonnenberg 3 Jan 1566)».",
+    "locatorEn": "MedLands: “PHILIPP (1516-Sonnenberg 3 Jan 1566)”."
+   }
+  ]
+ },
+ "person:BALTHASARIDSTEIN:government:Nassau:1566:1568:Conde": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «Knight of the Teutonic Order 1535/64. Lutheran. He succeeded his brother in 1566 as BALTHASAR Graf von Nassau-Idstein».",
+    "locatorEn": "MedLands: “Knight of the Teutonic Order 1535/64. Lutheran. He succeeded his brother in 1566 as BALTHASAR Graf von Nassau-Idstein”."
+   }
+  ]
+ },
+ "person:BALTHASARIDSTEIN:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «BALTHASAR (1520-11 Jan 1568, bur Idstein)».",
+    "locatorEn": "MedLands: “BALTHASAR (1520-11 Jan 1568, bur Idstein)”."
+   }
+  ]
+ },
+ "person:BALTHASARIDSTEIN:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «BALTHASAR (1520-11 Jan 1568, bur Idstein)».",
+    "locatorEn": "MedLands: “BALTHASAR (1520-11 Jan 1568, bur Idstein)”."
+   }
+  ]
+ },
+ "person:BALTHASARIDSTEIN:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «BALTHASAR (1520-11 Jan 1568, bur Idstein)».",
+    "locatorEn": "MedLands: “BALTHASAR (1520-11 Jan 1568, bur Idstein)”."
+   }
+  ]
+ },
+ "person:JOHANNLUDWIG1IDSTEIN:government:Nassau:1568:1596:Conde": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his father in 1568 as JOHANN LUDWIG I Graf von Nassau-Wiesbaden und Idstein, minor until 1590».",
+    "locatorEn": "MedLands: “He succeeded his father in 1568 as JOHANN LUDWIG I Graf von Nassau-Wiesbaden und Idstein, minor until 1590”."
+   }
+  ]
+ },
+ "person:JOHANNLUDWIG1IDSTEIN:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «Balthasar & his wife had one child: 1. JOHANN LUDWIG Graf von Nassau-Wiesbaden-Idstein».",
+    "locatorEn": "MedLands: “Balthasar & his wife had one child: 1. JOHANN LUDWIG Graf von Nassau-Wiesbaden-Idstein”."
+   }
+  ]
+ },
+ "person:JOHANNLUDWIG1IDSTEIN:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(chr 12 May 1567-threw himself out of a window Schloß Idstein 20 Jun 1596, bur Idstein)».",
+    "locatorEn": "MedLands: “(chr 12 May 1567-threw himself out of a window Schloß Idstein 20 Jun 1596, bur Idstein)”."
+   }
+  ]
+ },
+ "person:JOHANNLUDWIG1IDSTEIN:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(chr 12 May 1567-threw himself out of a window Schloß Idstein 20 Jun 1596, bur Idstein)».",
+    "locatorEn": "MedLands: “(chr 12 May 1567-threw himself out of a window Schloß Idstein 20 Jun 1596, bur Idstein)”."
+   }
+  ]
+ },
+ "person:JOHANNPHILIPPIDSTEIN:government:Nassau:1596:1599:Conde": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his father in 1596 as JOHANN PHILIPP Graf von Nassau-Wiesbaden und Idstein, minor».",
+    "locatorEn": "MedLands: “He succeeded his father in 1596 as JOHANN PHILIPP Graf von Nassau-Wiesbaden und Idstein, minor”."
+   }
+  ]
+ },
+ "person:JOHANNPHILIPPIDSTEIN:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «JOHANN PHILIPP Graf von Nassau-Wiesbaden-Idstein»; entre los seis hijos de Juan Luis I y María de Nassau-Dillenburg.",
+    "locatorEn": "MedLands: “JOHANN PHILIPP Graf von Nassau-Wiesbaden-Idstein”; among the six children of John Louis I and Mary of Nassau-Dillenburg."
+   }
+  ]
+ },
+ "person:JOHANNPHILIPPIDSTEIN:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(26 Mar 1595-Idstein 29 Aug 1599, bur Idstein)».",
+    "locatorEn": "MedLands: “(26 Mar 1595-Idstein 29 Aug 1599, bur Idstein)”."
+   }
+  ]
+ },
+ "person:JOHANNPHILIPPIDSTEIN:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(26 Mar 1595-Idstein 29 Aug 1599, bur Idstein)».",
+    "locatorEn": "MedLands: “(26 Mar 1595-Idstein 29 Aug 1599, bur Idstein)”."
+   }
+  ]
+ },
+ "person:JOHANNLUDWIG2IDSTEIN:government:Nassau:1599:1605:Conde": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his brother in 1599 as JOHANN LUDWIG II Graf von Nassau-Wiesbaden und Idstein, minor».",
+    "locatorEn": "MedLands: “He succeeded his brother in 1599 as JOHANN LUDWIG II Graf von Nassau-Wiesbaden und Idstein, minor”."
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He inherited Wiesbaden and Idstein from his cousin Johann Ludwig in 1605, reuniting once more all the territories of the Walramian line»; sobre Luis II de Nassau-Weilburg.",
+    "locatorEn": "MedLands: “He inherited Wiesbaden and Idstein from his cousin Johann Ludwig in 1605, reuniting once more all the territories of the Walramian line”; on Louis II of Nassau-Weilburg."
+   }
+  ]
+ },
+ "person:JOHANNLUDWIG2IDSTEIN:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «JOHANN LUDWIG Graf von Nassau-Wiesbaden-Idstein (21 May 1596»; entre los seis hijos de Juan Luis I y María de Nassau-Dillenburg.",
+    "locatorEn": "MedLands: “JOHANN LUDWIG Graf von Nassau-Wiesbaden-Idstein (21 May 1596”; among the six children of John Louis I and Mary of Nassau-Dillenburg."
+   }
+  ]
+ },
+ "person:JOHANNLUDWIG2IDSTEIN:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(21 May 1596-Dillenburg from smallpox 9/19 Jun 1605, bur Dillenburg)».",
+    "locatorEn": "MedLands: “(21 May 1596-Dillenburg from smallpox 9/19 Jun 1605, bur Dillenburg)”."
+   }
+  ]
+ },
+ "person:JOHANNLUDWIG2IDSTEIN:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(21 May 1596-Dillenburg from smallpox 9/19 Jun 1605, bur Dillenburg)».",
+    "locatorEn": "MedLands: “(21 May 1596-Dillenburg from smallpox 9/19 Jun 1605, bur Dillenburg)”."
+   }
+  ]
+ },
+ "person:JOHANN2IDSTEIN:government:Nassau:1629:1677:Conde": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He and his brothers divided the territories in 1629, Johann taking Idstein. He was exiled to Strasbourg 1634-1646, during which time the Emperor divided his territories between the Elector of Mainz and Graf von Schwarzburg».",
+    "locatorEn": "MedLands: “He and his brothers divided the territories in 1629, Johann taking Idstein. He was exiled to Strasbourg 1634-1646, during which time the Emperor divided his territories between the Elector of Mainz and Graf von Schwarzburg”."
+   }
+  ]
+ },
+ "person:JOHANN2IDSTEIN:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «JOHANN Joint Graf von Nassau-Saarbrücken, jointly with his brothers»; entre los hijos de Luis II de Nassau-Weilburg y Ana María de Hesse-Kassel.",
+    "locatorEn": "MedLands: “JOHANN Joint Graf von Nassau-Saarbrücken, jointly with his brothers”; among the children of Louis II of Nassau-Weilburg and Anna Maria of Hesse-Kassel."
+   }
+  ]
+ },
+ "person:JOHANN2IDSTEIN:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «JOHANN (Saarbrücken 24 Nov 1603-Idstein 23 May/2 Jun 1677)».",
+    "locatorEn": "MedLands: “JOHANN (Saarbrücken 24 Nov 1603-Idstein 23 May/2 Jun 1677)”."
+   }
+  ]
+ },
+ "person:JOHANN2IDSTEIN:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «JOHANN (Saarbrücken 24 Nov 1603-Idstein 23 May/2 Jun 1677)».",
+    "locatorEn": "MedLands: “JOHANN (Saarbrücken 24 Nov 1603-Idstein 23 May/2 Jun 1677)”."
+   }
+  ]
+ },
+ "person:GEORGAUGUSTIDSTEIN:government:Nassau:1677:1688:Conde": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his father in 1677 as GEORG AUGUST SAMUEL Graf von Nassau-Saarbrücken in Idstein, minor».",
+    "locatorEn": "MedLands: “He succeeded his father in 1677 as GEORG AUGUST SAMUEL Graf von Nassau-Saarbrücken in Idstein, minor”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Georg August Samuel, Fürst von Nassau-Idstein",
+    "url": "https://www.deutsche-biographie.de/sfz20422.html#adbcontent",
+    "locator": "ADB: «erhielt er 1684 vom Kaiser die sogen. venia aetatis und übernahm die Regierung».",
+    "locatorEn": "ADB: “erhielt er 1684 vom Kaiser die sogen. venia aetatis und übernahm die Regierung”."
+   }
+  ]
+ },
+ "person:GEORGAUGUSTIDSTEIN:government:Nassau:1688:1721:Príncipe": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Georg August Samuel, Fürst von Nassau-Idstein",
+    "url": "https://www.deutsche-biographie.de/sfz20422.html#adbcontent",
+    "locator": "ADB: «erneuerte Kaiser Leopold I. am 4. August 1688 den nassauischen Grafen Walramischen Stammes, G. A. S. von Nassau-Idstein und Walrad von Nassau-Usingen, diese Würde».",
+    "locatorEn": "ADB: “erneuerte Kaiser Leopold I. am 4. August 1688 den nassauischen Grafen Walramischen Stammes, G. A. S. von Nassau-Idstein und Walrad von Nassau-Usingen, diese Würde”."
+   }
+  ]
+ },
+ "person:GEORGAUGUSTIDSTEIN:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Georg August Samuel, Fürst von Nassau-Idstein",
+    "url": "https://www.deutsche-biographie.de/sfz20422.html#adbcontent",
+    "locator": "ADB: «Sohn des Grafen Johann von Nassau-Idstein».",
+    "locatorEn": "ADB: “Sohn des Grafen Johann von Nassau-Idstein”."
+   }
+  ]
+ },
+ "person:GEORGAUGUSTIDSTEIN:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Idstein 26 Feb/8 Mar 1665-Biebrich 26 Oct 1721)».",
+    "locatorEn": "MedLands: “(Idstein 26 Feb/8 Mar 1665-Biebrich 26 Oct 1721)”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Georg August Samuel, Fürst von Nassau-Idstein",
+    "url": "https://www.deutsche-biographie.de/sfz20422.html#adbcontent",
+    "locator": "ADB: «geboren den 26. Februar 1665».",
+    "locatorEn": "ADB: “geboren den 26. Februar 1665”."
+   }
+  ]
+ },
+ "person:GEORGAUGUSTIDSTEIN:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Idstein 26 Feb/8 Mar 1665-Biebrich 26 Oct 1721)».",
+    "locatorEn": "MedLands: “(Idstein 26 Feb/8 Mar 1665-Biebrich 26 Oct 1721)”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Georg August Samuel, Fürst von Nassau-Idstein",
+    "url": "https://www.deutsche-biographie.de/sfz20422.html#adbcontent",
+    "locator": "ADB: «geboren den 26. Februar 1665».",
+    "locatorEn": "ADB: “geboren den 26. Februar 1665”."
+   }
+  ]
+ },
+ "person:JOHANN2SAARBR:government:Nassau:1442:1472:Conde": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded in 1442 as JOHANN II Graf von Nassau-Saarbrücken».",
+    "locatorEn": "MedLands: “He succeeded in 1442 as JOHANN II Graf von Nassau-Saarbrücken”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Johann II. von Nassau-Saarbrücken",
+    "url": "https://www.deutsche-biographie.de/sfz67971.html#adbcontent",
+    "locator": "ADB: «stand er bis 1442 unter Vormundschaft seiner Mutter Elisabeth».",
+    "locatorEn": "ADB: “stand er bis 1442 unter Vormundschaft seiner Mutter Elisabeth”."
+   }
+  ]
+ },
+ "person:JOHANN2SAARBR:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «JOHANN Graf von Nassau-Weilburg, son of PHILIPP I Graf von Nassau-Weilburg & his second wife Isabelle de Lorraine».",
+    "locatorEn": "MedLands: “JOHANN Graf von Nassau-Weilburg, son of PHILIPP I Graf von Nassau-Weilburg & his second wife Isabelle de Lorraine”."
+   }
+  ]
+ },
+ "person:JOHANN2SAARBR:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(4 Apr 1423-Vehingen, Württemberg 25 Jul 1472, bur St Arnoul)».",
+    "locatorEn": "MedLands: “(4 Apr 1423-Vehingen, Württemberg 25 Jul 1472, bur St Arnoul)”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Johann II. von Nassau-Saarbrücken",
+    "url": "https://www.deutsche-biographie.de/sfz67971.html#adbcontent",
+    "locator": "ADB: «am 25. Juli 1472 ereilte ihn der Tod».",
+    "locatorEn": "ADB: “am 25. Juli 1472 ereilte ihn der Tod”."
+   }
+  ]
+ },
+ "person:JOHANN2SAARBR:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(4 Apr 1423-Vehingen, Württemberg 25 Jul 1472, bur St Arnoul)».",
+    "locatorEn": "MedLands: “(4 Apr 1423-Vehingen, Württemberg 25 Jul 1472, bur St Arnoul)”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Johann II. von Nassau-Saarbrücken",
+    "url": "https://www.deutsche-biographie.de/sfz67971.html#adbcontent",
+    "locator": "ADB: «am 25. Juli 1472 ereilte ihn der Tod».",
+    "locatorEn": "ADB: “am 25. Juli 1472 ereilte ihn der Tod”."
+   }
+  ]
+ },
+ "person:JOHANNLUDWIG1SAARBR:government:Nassau:1472:1545:Conde": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded at birth as JOHANN LUDWIG I Graf von Nassau-Saarbrücken».",
+    "locatorEn": "MedLands: “He succeeded at birth as JOHANN LUDWIG I Graf von Nassau-Saarbrücken”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Johann Ludwig von Nassau-Saarbrücken",
+    "url": "https://www.deutsche-biographie.de/sfz67974.html#adbcontent",
+    "locator": "ADB: «1544 theilte er seine Lande unter seine drei Söhne zweiter Ehe, Philipp, Johann und Adolf».",
+    "locatorEn": "ADB: “1544 theilte er seine Lande unter seine drei Söhne zweiter Ehe, Philipp, Johann und Adolf”."
+   }
+  ]
+ },
+ "person:JOHANNLUDWIG1SAARBR:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «Johann II & his second wife had one child: 3. JOHANN LUDWIG».",
+    "locatorEn": "MedLands: “Johann II & his second wife had one child: 3. JOHANN LUDWIG”."
+   }
+  ]
+ },
+ "person:JOHANNLUDWIG1SAARBR:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(posthumously Saarbrücken 20 Oct 1472-Saarbrücken 4 Jun 1545)».",
+    "locatorEn": "MedLands: “(posthumously Saarbrücken 20 Oct 1472-Saarbrücken 4 Jun 1545)”."
+   }
+  ]
+ },
+ "person:JOHANNLUDWIG1SAARBR:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(posthumously Saarbrücken 20 Oct 1472-Saarbrücken 4 Jun 1545)».",
+    "locatorEn": "MedLands: “(posthumously Saarbrücken 20 Oct 1472-Saarbrücken 4 Jun 1545)”."
+   }
+  ]
+ },
+ "person:PHILIPP2SAARBR:government:Nassau:1545:1554:Conde": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his father in 1545 as PHILIPP II Graf von Nassau-Saarbrücken».",
+    "locatorEn": "MedLands: “He succeeded his father in 1545 as PHILIPP II Graf von Nassau-Saarbrücken”."
+   }
+  ]
+ },
+ "person:PHILIPP2SAARBR:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «PHILIPP (25 Jul 1509-Strasbourg 19 Jun 1554, bur St Arnoul)».",
+    "locatorEn": "MedLands: “PHILIPP (25 Jul 1509-Strasbourg 19 Jun 1554, bur St Arnoul)”."
+   }
+  ]
+ },
+ "person:PHILIPP2SAARBR:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «PHILIPP (25 Jul 1509-Strasbourg 19 Jun 1554, bur St Arnoul)».",
+    "locatorEn": "MedLands: “PHILIPP (25 Jul 1509-Strasbourg 19 Jun 1554, bur St Arnoul)”."
+   }
+  ]
+ },
+ "person:PHILIPP2SAARBR:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «PHILIPP (25 Jul 1509-Strasbourg 19 Jun 1554, bur St Arnoul)».",
+    "locatorEn": "MedLands: “PHILIPP (25 Jul 1509-Strasbourg 19 Jun 1554, bur St Arnoul)”."
+   }
+  ]
+ },
+ "person:JOHANN3SAARBR:government:Nassau:1547:1574:Conde": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded in 1547 as JOHANN III Graf von Nassau in Ottweiler und Homburg».",
+    "locatorEn": "MedLands: “He succeeded in 1547 as JOHANN III Graf von Nassau in Ottweiler und Homburg”."
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «GRAFEN von NASSAU-SAARBRÜCKEN 1442-1574»; título de la línea, que termina con él.",
+    "locatorEn": "MedLands: “GRAFEN von NASSAU-SAARBRÜCKEN 1442-1574”; heading of the line, which ends with him."
+   }
+  ]
+ },
+ "person:JOHANN3SAARBR:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «JOHANN (5 Apr 1511-Saarbrücken 23 Nov 1574, bur St Arnoul)».",
+    "locatorEn": "MedLands: “JOHANN (5 Apr 1511-Saarbrücken 23 Nov 1574, bur St Arnoul)”."
+   }
+  ]
+ },
+ "person:JOHANN3SAARBR:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «JOHANN (5 Apr 1511-Saarbrücken 23 Nov 1574, bur St Arnoul)».",
+    "locatorEn": "MedLands: “JOHANN (5 Apr 1511-Saarbrücken 23 Nov 1574, bur St Arnoul)”."
+   }
+  ]
+ },
+ "person:JOHANN3SAARBR:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «JOHANN (5 Apr 1511-Saarbrücken 23 Nov 1574, bur St Arnoul)».",
+    "locatorEn": "MedLands: “JOHANN (5 Apr 1511-Saarbrücken 23 Nov 1574, bur St Arnoul)”."
+   }
+  ]
+ },
+ "person:PHILIPP4SAARBR:government:Nassau:1559:1574:Conde": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «PHILIPP (Weilnau 20 Sep 1504-Weilburg 4 Oct 1559»; muerte de su padre, Felipe III, en la que empieza el gobierno compartido.",
+    "locatorEn": "MedLands: “PHILIPP (Weilnau 20 Sep 1504-Weilburg 4 Oct 1559”; death of his father, Philip III, when the shared rule begins."
+   }
+  ]
+ },
+ "person:PHILIPP4SAARBR:government:Nassau:1574:1602:Conde": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded in 1574 as PHILIPP IV Graf von Nassau-Weilburg in Saarbrücken und Saarwerden».",
+    "locatorEn": "MedLands: “He succeeded in 1574 as PHILIPP IV Graf von Nassau-Weilburg in Saarbrücken und Saarwerden”."
+   }
+  ]
+ },
+ "person:PHILIPP4SAARBR:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «Philipp III & his third wife had three children: 6. PHILIPP».",
+    "locatorEn": "MedLands: “Philipp III & his third wife had three children: 6. PHILIPP”."
+   }
+  ]
+ },
+ "person:PHILIPP4SAARBR:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «PHILIPP (14 Apr 1542-Saarbrücken 12 Mar 1602, bur St Arnoul)».",
+    "locatorEn": "MedLands: “PHILIPP (14 Apr 1542-Saarbrücken 12 Mar 1602, bur St Arnoul)”."
+   }
+  ]
+ },
+ "person:PHILIPP4SAARBR:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «PHILIPP (14 Apr 1542-Saarbrücken 12 Mar 1602, bur St Arnoul)».",
+    "locatorEn": "MedLands: “PHILIPP (14 Apr 1542-Saarbrücken 12 Mar 1602, bur St Arnoul)”."
+   }
+  ]
+ },
+ "person:WILHELMLUDWIGSAARBR:government:Nassau:1627:1640:Conde": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his father in 1627 as WILHELM LUDWIG Joint Graf von Nassau-Saarbrücken, jointly with his brothers».",
+    "locatorEn": "MedLands: “He succeeded his father in 1627 as WILHELM LUDWIG Joint Graf von Nassau-Saarbrücken, jointly with his brothers”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Walrad, Fürst zu Nassau-Usingen",
+    "url": "https://www.deutsche-biographie.de/sfz84394.html#adbcontent",
+    "locator": "ADB: «zwang die gräfliche Familie, ihr Land zu verlassen und eine Zufluchtsstätte in Metz zu suchen».",
+    "locatorEn": "ADB: “zwang die gräfliche Familie, ihr Land zu verlassen und eine Zufluchtsstätte in Metz zu suchen”."
+   }
+  ]
+ },
+ "person:WILHELMLUDWIGSAARBR:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «WILHELM LUDWIG Graf von Nassau-Saarbrücken, son of LUDWIG II Graf von Nassau-Saarbrücken & his wife Anna Maria Landgräfin von Hessen-Kassel».",
+    "locatorEn": "MedLands: “WILHELM LUDWIG Graf von Nassau-Saarbrücken, son of LUDWIG II Graf von Nassau-Saarbrücken & his wife Anna Maria Landgräfin von Hessen-Kassel”."
+   }
+  ]
+ },
+ "person:WILHELMLUDWIGSAARBR:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Ottweiler 18 Dec 1590-Metz 22 Aug 1640)».",
+    "locatorEn": "MedLands: “(Ottweiler 18 Dec 1590-Metz 22 Aug 1640)”."
+   }
+  ]
+ },
+ "person:WILHELMLUDWIGSAARBR:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Ottweiler 18 Dec 1590-Metz 22 Aug 1640)».",
+    "locatorEn": "MedLands: “(Ottweiler 18 Dec 1590-Metz 22 Aug 1640)”."
+   }
+  ]
+ },
+ "person:JOHANNLUDWIGOTTWEILER:government:Nassau:1659:1680:Conde": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «1659, he agreed a further partition with his brothers, under which Johann Ludwig became Graf von Nassau-Saarbrücken in Ottweiler. He abdicated in favour of his son in 1680».",
+    "locatorEn": "MedLands: “1659, he agreed a further partition with his brothers, under which Johann Ludwig became Graf von Nassau-Saarbrücken in Ottweiler. He abdicated in favour of his son in 1680”."
+   }
+  ]
+ },
+ "person:JOHANNLUDWIGOTTWEILER:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «JOHANN LUDWIG Graf von Nassau-Saarbrücken»; entre los hijos de Guillermo Luis y Ana Amalia de Baden-Durlach.",
+    "locatorEn": "MedLands: “JOHANN LUDWIG Graf von Nassau-Saarbrücken”; among the children of William Louis and Anna Amalia of Baden-Durlach."
+   }
+  ]
+ },
+ "person:JOHANNLUDWIGOTTWEILER:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Saarbrücken 24 May 1625-Reichelsheim 9 Feb 1690, bur Reichelsheim)».",
+    "locatorEn": "MedLands: “(Saarbrücken 24 May 1625-Reichelsheim 9 Feb 1690, bur Reichelsheim)”."
+   }
+  ]
+ },
+ "person:JOHANNLUDWIGOTTWEILER:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Saarbrücken 24 May 1625-Reichelsheim 9 Feb 1690, bur Reichelsheim)».",
+    "locatorEn": "MedLands: “(Saarbrücken 24 May 1625-Reichelsheim 9 Feb 1690, bur Reichelsheim)”."
+   }
+  ]
+ },
+ "person:GUSTAVADOLFSAARBR:government:Nassau:1659:1677:Conde": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «In 1659, he agreed a further partition with his brothers, under which Gustav Adolf received Saarbrücken».",
+    "locatorEn": "MedLands: “In 1659, he agreed a further partition with his brothers, under which Gustav Adolf received Saarbrücken”."
+   }
+  ]
+ },
+ "person:GUSTAVADOLFSAARBR:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «GUSTAV ADOLF Graf von Nassau-Saarbrücken»; entre los hijos de Guillermo Luis y Ana Amalia de Baden-Durlach.",
+    "locatorEn": "MedLands: “GUSTAV ADOLF Graf von Nassau-Saarbrücken”; among the children of William Louis and Anna Amalia of Baden-Durlach."
+   }
+  ]
+ },
+ "person:GUSTAVADOLFSAARBR:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Saarbrücken 27 Mar 1632-Strasbourg after an engagement on Kochersberg 9 Oct 1677)».",
+    "locatorEn": "MedLands: “(Saarbrücken 27 Mar 1632-Strasbourg after an engagement on Kochersberg 9 Oct 1677)”."
+   }
+  ]
+ },
+ "person:GUSTAVADOLFSAARBR:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Saarbrücken 27 Mar 1632-Strasbourg after an engagement on Kochersberg 9 Oct 1677)».",
+    "locatorEn": "MedLands: “(Saarbrücken 27 Mar 1632-Strasbourg after an engagement on Kochersberg 9 Oct 1677)”."
+   }
+  ]
+ },
+ "person:LUDWIGKRAFTSAARBR:government:Nassau:1677:1713:Conde": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his father in 1677 as LUDWIG KRAFT Graf von Nassau-Saarbrücken».",
+    "locatorEn": "MedLands: “He succeeded his father in 1677 as LUDWIG KRAFT Graf von Nassau-Saarbrücken”."
+   }
+  ]
+ },
+ "person:LUDWIGKRAFTSAARBR:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «Gustav Adolf & his wife had eight children: a) LUDWIG KRAFT Erbgraf von Nassau-Saarbrücken».",
+    "locatorEn": "MedLands: “Gustav Adolf & his wife had eight children: a) LUDWIG KRAFT Erbgraf von Nassau-Saarbrücken”."
+   }
+  ]
+ },
+ "person:LUDWIGKRAFTSAARBR:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Saarbrücken 28 Mar/7 Apr 1663-Saarbrücken 14 Feb 1713)».",
+    "locatorEn": "MedLands: “(Saarbrücken 28 Mar/7 Apr 1663-Saarbrücken 14 Feb 1713)”."
+   }
+  ]
+ },
+ "person:LUDWIGKRAFTSAARBR:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Saarbrücken 28 Mar/7 Apr 1663-Saarbrücken 14 Feb 1713)».",
+    "locatorEn": "MedLands: “(Saarbrücken 28 Mar/7 Apr 1663-Saarbrücken 14 Feb 1713)”."
+   }
+  ]
+ },
+ "person:KARLLUDWIGSAARBR:government:Nassau:1713:1723:Conde": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his brother in 1713 as KARL LUDWIG Graf von Nassau-Saarbrücken. He inherited Wiesbaden and Idstein in 1721 from his cousin Georg August Samuel Fürst zu Nassau-Saarbrücken, jointly with his cousin Friedrich Ludwig».",
+    "locatorEn": "MedLands: “He succeeded his brother in 1713 as KARL LUDWIG Graf von Nassau-Saarbrücken. He inherited Wiesbaden and Idstein in 1721 from his cousin Georg August Samuel Fürst zu Nassau-Saarbrücken, jointly with his cousin Friedrich Ludwig”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Georg August Samuel, Fürst von Nassau-Idstein",
+    "url": "https://www.deutsche-biographie.de/sfz20422.html#adbcontent",
+    "locator": "ADB: «Friedrich Ludwig von Nassau-Ottweiler (Idstein) und Karl Ludwig von Nassau-Saarbrücken (Wiesbaden)».",
+    "locatorEn": "ADB: “Friedrich Ludwig von Nassau-Ottweiler (Idstein) und Karl Ludwig von Nassau-Saarbrücken (Wiesbaden)”."
+   }
+  ]
+ },
+ "person:KARLLUDWIGSAARBR:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «Gustav Adolf & his wife had eight children»; Carlos Luis es el tercero de la lista.",
+    "locatorEn": "MedLands: “Gustav Adolf & his wife had eight children”; Charles Louis is the third on the list."
+   }
+  ]
+ },
+ "person:KARLLUDWIGSAARBR:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Saarbrücken Jan 1665-Idstein 6 Dec 1723)».",
+    "locatorEn": "MedLands: “(Saarbrücken Jan 1665-Idstein 6 Dec 1723)”."
+   }
+  ]
+ },
+ "person:KARLLUDWIGSAARBR:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Saarbrücken Jan 1665-Idstein 6 Dec 1723)».",
+    "locatorEn": "MedLands: “(Saarbrücken Jan 1665-Idstein 6 Dec 1723)”."
+   }
+  ]
+ },
+ "person:FRIEDRICHLUDWIGOTTWEILER:government:Nassau:1680:1728:Conde": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his father in 1680 as FRIEDRICH LUDWIG Graf von Nassau-Saarbrücken in Ottweiler».",
+    "locatorEn": "MedLands: “He succeeded his father in 1680 as FRIEDRICH LUDWIG Graf von Nassau-Saarbrücken in Ottweiler”."
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He inherited Saarbrücken in 1723 from his cousin Karl Ludwig Graf von Nassau-Saarbrücken».",
+    "locatorEn": "MedLands: “He inherited Saarbrücken in 1723 from his cousin Karl Ludwig Graf von Nassau-Saarbrücken”."
+   }
+  ]
+ },
+ "person:FRIEDRICHLUDWIGOTTWEILER:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He abdicated in favour of his son in 1680»; sobre Juan Luis de Nassau-Ottweiler.",
+    "locatorEn": "MedLands: “He abdicated in favour of his son in 1680”; on John Louis of Nassau-Ottweiler."
+   }
+  ]
+ },
+ "person:FRIEDRICHLUDWIGOTTWEILER:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Ottweiler 3/13 Nov 1651-Saarbrücken 25 May 1728)».",
+    "locatorEn": "MedLands: “(Ottweiler 3/13 Nov 1651-Saarbrücken 25 May 1728)”."
+   }
+  ]
+ },
+ "person:FRIEDRICHLUDWIGOTTWEILER:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Ottweiler 3/13 Nov 1651-Saarbrücken 25 May 1728)».",
+    "locatorEn": "MedLands: “(Ottweiler 3/13 Nov 1651-Saarbrücken 25 May 1728)”."
+   }
+  ]
+ },
+ "person:WILHELMHEINRICHSAARBR:government:Nassau:1735:1768:Príncipe": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He agreed a division of territories in 1735 with his brother, keeping Saarbrücken and Ottweiler».",
+    "locatorEn": "MedLands: “He agreed a division of territories in 1735 with his brother, keeping Saarbrücken and Ottweiler”."
+   }
+  ]
+ },
+ "person:WILHELMHEINRICHSAARBR:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «William Heinrich & his wife had ten children».",
+    "locatorEn": "MedLands: “William Heinrich & his wife had ten children”."
+   }
+  ]
+ },
+ "person:WILHELMHEINRICHSAARBR:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «WILHELM HEINRICH Prinz von Nassau-Usingen (Usingen 6 Mar 1718-Saarbrücken 24 Jul 1768)».",
+    "locatorEn": "MedLands: “WILHELM HEINRICH Prinz von Nassau-Usingen (Usingen 6 Mar 1718-Saarbrücken 24 Jul 1768)”."
+   }
+  ]
+ },
+ "person:WILHELMHEINRICHSAARBR:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «WILHELM HEINRICH Prinz von Nassau-Usingen (Usingen 6 Mar 1718-Saarbrücken 24 Jul 1768)».",
+    "locatorEn": "MedLands: “WILHELM HEINRICH Prinz von Nassau-Usingen (Usingen 6 Mar 1718-Saarbrücken 24 Jul 1768)”."
+   }
+  ]
+ },
+ "person:LUDWIGSAARBR:government:Nassau:1768:1794:Príncipe": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his father in 1768 as LUDWIG Fürst von Nassau-Saarbrücken».",
+    "locatorEn": "MedLands: “He succeeded his father in 1768 as LUDWIG Fürst von Nassau-Saarbrücken”."
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Saarbrücken 3 Jan 1745-Aschaffenburg 2 Mar 1794)».",
+    "locatorEn": "MedLands: “(Saarbrücken 3 Jan 1745-Aschaffenburg 2 Mar 1794)”."
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He fled his country, which was occupied by French troops in [1792/93], so never reigned after the death of his father»; sobre su hijo Enrique Luis.",
+    "locatorEn": "MedLands: “He fled his country, which was occupied by French troops in [1792/93], so never reigned after the death of his father”; on his son Henry Louis."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+     "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+     "locator": "MedLands: «He succeeded his father in 1768 as LUDWIG Fürst von Nassau-Saarbrücken».",
+     "locatorEn": "MedLands: “He succeeded his father in 1768 as LUDWIG Fürst von Nassau-Saarbrücken”."
+    },
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+     "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+     "locator": "MedLands: «(Saarbrücken 3 Jan 1745-Aschaffenburg 2 Mar 1794)».",
+     "locatorEn": "MedLands: “(Saarbrücken 3 Jan 1745-Aschaffenburg 2 Mar 1794)”."
+    },
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+     "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+     "locator": "MedLands: «He fled his country, which was occupied by French troops in [1792/93], so never reigned after the death of his father»; sobre su hijo Enrique Luis.",
+     "locatorEn": "MedLands: “He fled his country, which was occupied by French troops in [1792/93], so never reigned after the death of his father”; on his son Henry Louis."
+    }
+   ]
+  }
+ },
+ "person:LUDWIGSAARBR:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «LUDWIG Erbprinz von Nassau-Saarbrücken»; entre los cinco hijos de Guillermo Enrique y Sofía de Erbach.",
+    "locatorEn": "MedLands: “LUDWIG Erbprinz von Nassau-Saarbrücken”; among the five children of William Henry and Sophie of Erbach."
+   }
+  ]
+ },
+ "person:LUDWIGSAARBR:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Saarbrücken 3 Jan 1745-Aschaffenburg 2 Mar 1794)».",
+    "locatorEn": "MedLands: “(Saarbrücken 3 Jan 1745-Aschaffenburg 2 Mar 1794)”."
+   }
+  ]
+ },
+ "person:LUDWIGSAARBR:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Saarbrücken 3 Jan 1745-Aschaffenburg 2 Mar 1794)».",
+    "locatorEn": "MedLands: “(Saarbrücken 3 Jan 1745-Aschaffenburg 2 Mar 1794)”."
+   }
+  ]
+ },
+ "person:WALRADUSINGEN:government:Nassau:1659:1688:Conde": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Walrad, Fürst zu Nassau-Usingen",
+    "url": "https://www.deutsche-biographie.de/sfz84394.html#adbcontent",
+    "locator": "ADB: «Erst die weitere Theilung dieser Brüder vom 31. März 1659».",
+    "locatorEn": "ADB: “Erst die weitere Theilung dieser Brüder vom 31. März 1659”."
+   }
+  ]
+ },
+ "person:WALRADUSINGEN:government:Nassau:1688:1702:Príncipe": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Walrad, Fürst zu Nassau-Usingen",
+    "url": "https://www.deutsche-biographie.de/sfz84394.html#adbcontent",
+    "locator": "ADB: «Unter dem 24. August 1688 wurde für ihn, die Grafen Georg August zu Idstein und Johann Ernst zu Weilburg vom Kaiser das Fürstendiplom ausgefertigt».",
+    "locatorEn": "ADB: “Unter dem 24. August 1688 wurde für ihn, die Grafen Georg August zu Idstein und Johann Ernst zu Weilburg vom Kaiser das Fürstendiplom ausgefertigt”."
+   }
+  ]
+ },
+ "person:WALRADUSINGEN:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Walrad, Fürst zu Nassau-Usingen",
+    "url": "https://www.deutsche-biographie.de/sfz84394.html#adbcontent",
+    "locator": "ADB: «jüngster Sohn des Grafen Wilhelm Ludwig».",
+    "locatorEn": "ADB: “jüngster Sohn des Grafen Wilhelm Ludwig”."
+   }
+  ]
+ },
+ "person:WALRADUSINGEN:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Metz 24 Feb 1635-killed in battle Hellenrod, near Ruremonde 17 Oct 1702)».",
+    "locatorEn": "MedLands: “(Metz 24 Feb 1635-killed in battle Hellenrod, near Ruremonde 17 Oct 1702)”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Walrad, Fürst zu Nassau-Usingen",
+    "url": "https://www.deutsche-biographie.de/sfz84394.html#adbcontent",
+    "locator": "ADB: «Hier erkrankte er und starb am 17. October 1702»; la ADB atribuye la muerte a una enfermedad, no al combate.",
+    "locatorEn": "ADB: “Hier erkrankte er und starb am 17. October 1702”; the ADB attributes his death to illness, not to battle."
+   }
+  ]
+ },
+ "person:WALRADUSINGEN:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Metz 24 Feb 1635-killed in battle Hellenrod, near Ruremonde 17 Oct 1702)».",
+    "locatorEn": "MedLands: “(Metz 24 Feb 1635-killed in battle Hellenrod, near Ruremonde 17 Oct 1702)”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Walrad, Fürst zu Nassau-Usingen",
+    "url": "https://www.deutsche-biographie.de/sfz84394.html#adbcontent",
+    "locator": "ADB: «Hier erkrankte er und starb am 17. October 1702»; la ADB atribuye la muerte a una enfermedad, no al combate.",
+    "locatorEn": "ADB: “Hier erkrankte er und starb am 17. October 1702”; the ADB attributes his death to illness, not to battle."
+   }
+  ]
+ },
+ "person:WILHELMHEINRICHUSINGEN:government:Nassau:1702:1718:Príncipe": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his father in 1702 as WILHELM HEINRICH Fürst von Nassau-Usingen».",
+    "locatorEn": "MedLands: “He succeeded his father in 1702 as WILHELM HEINRICH Fürst von Nassau-Usingen”."
+   }
+  ]
+ },
+ "person:WILHELMHEINRICHUSINGEN:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «son of WALRAD Graf von Nassau-Saarbrücken [later Fürst zu Nassau-Usingen] and his first wife Catherine Françoise Ctss de Croÿ».",
+    "locatorEn": "MedLands: “son of WALRAD Graf von Nassau-Saarbrücken [later Fürst zu Nassau-Usingen] and his first wife Catherine Françoise Ctss de Croÿ”."
+   }
+  ]
+ },
+ "person:WILHELMHEINRICHUSINGEN:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «2/12 May 1684-Usingen 14 Feb 1718)».",
+    "locatorEn": "MedLands: “2/12 May 1684-Usingen 14 Feb 1718)”."
+   }
+  ]
+ },
+ "person:WILHELMHEINRICHUSINGEN:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «2/12 May 1684-Usingen 14 Feb 1718)».",
+    "locatorEn": "MedLands: “2/12 May 1684-Usingen 14 Feb 1718)”."
+   }
+  ]
+ },
+ "person:KARLUSINGEN:government:Nassau:1718:1775:Príncipe": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He agreed a division of territories in 1735 with his brother, keeping Usingen and Idstein».",
+    "locatorEn": "MedLands: “He agreed a division of territories in 1735 with his brother, keeping Usingen and Idstein”."
+   }
+  ]
+ },
+ "person:KARLUSINGEN:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «KARL Erbprinz von Nassau-Usingen, son of WILHELM HEINRICH Fürst von Nassau-Usingen & his wife Charlotte Amalie Gräfin von Nassau-Dillenburg».",
+    "locatorEn": "MedLands: “KARL Erbprinz von Nassau-Usingen, son of WILHELM HEINRICH Fürst von Nassau-Usingen & his wife Charlotte Amalie Gräfin von Nassau-Dillenburg”."
+   }
+  ]
+ },
+ "person:KARLUSINGEN:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Usingen 1 Jan 1712-Biebrich 21 Jun 1775)».",
+    "locatorEn": "MedLands: “(Usingen 1 Jan 1712-Biebrich 21 Jun 1775)”."
+   }
+  ]
+ },
+ "person:KARLUSINGEN:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Usingen 1 Jan 1712-Biebrich 21 Jun 1775)».",
+    "locatorEn": "MedLands: “(Usingen 1 Jan 1712-Biebrich 21 Jun 1775)”."
+   }
+  ]
+ },
+ "person:KARLWILHELMUSINGEN:government:Nassau:1775:1803:Príncipe": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his father in 1775 as KARL WILHELM Fürst von Nassau-Usingen».",
+    "locatorEn": "MedLands: “He succeeded his father in 1775 as KARL WILHELM Fürst von Nassau-Usingen”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Karl Wilhelm von Nassau-Usingen",
+    "url": "https://www.deutsche-biographie.de/sfz39944.html#adbcontent",
+    "locator": "ADB: «1775 folgte er seinem Vater in der Regierung».",
+    "locatorEn": "ADB: “1775 folgte er seinem Vater in der Regierung”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Karl Wilhelm von Nassau-Usingen",
+    "url": "https://www.deutsche-biographie.de/sfz39944.html#adbcontent",
+    "locator": "ADB: «† am 17. Mai 1803».",
+    "locatorEn": "ADB: “† am 17. Mai 1803”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+     "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+     "locator": "MedLands: «He succeeded his father in 1775 as KARL WILHELM Fürst von Nassau-Usingen».",
+     "locatorEn": "MedLands: “He succeeded his father in 1775 as KARL WILHELM Fürst von Nassau-Usingen”."
+    },
+    {
+     "title": "Allgemeine Deutsche Biographie · Karl Wilhelm von Nassau-Usingen",
+     "url": "https://www.deutsche-biographie.de/sfz39944.html#adbcontent",
+     "locator": "ADB: «1775 folgte er seinem Vater in der Regierung».",
+     "locatorEn": "ADB: “1775 folgte er seinem Vater in der Regierung”."
+    },
+    {
+     "title": "Allgemeine Deutsche Biographie · Karl Wilhelm von Nassau-Usingen",
+     "url": "https://www.deutsche-biographie.de/sfz39944.html#adbcontent",
+     "locator": "ADB: «† am 17. Mai 1803».",
+     "locatorEn": "ADB: “† am 17. Mai 1803”."
+    }
+   ]
+  }
+ },
+ "person:KARLWILHELMUSINGEN:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Karl Wilhelm von Nassau-Usingen",
+    "url": "https://www.deutsche-biographie.de/sfz39944.html#adbcontent",
+    "locator": "ADB: «ältester Sohn des Fürsten Karl und der Christiane Wilhelmine von Sachsen-Eisenach».",
+    "locatorEn": "ADB: “ältester Sohn des Fürsten Karl und der Christiane Wilhelmine von Sachsen-Eisenach”."
+   }
+  ]
+ },
+ "person:KARLWILHELMUSINGEN:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Usingen 9 Nov 1735-Biebrich 17 May 1803)».",
+    "locatorEn": "MedLands: “(Usingen 9 Nov 1735-Biebrich 17 May 1803)”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Karl Wilhelm von Nassau-Usingen",
+    "url": "https://www.deutsche-biographie.de/sfz39944.html#adbcontent",
+    "locator": "ADB: «geb. am 9. Novbr. 1735, † am 17. Mai 1803».",
+    "locatorEn": "ADB: “geb. am 9. Novbr. 1735, † am 17. Mai 1803”."
+   }
+  ]
+ },
+ "person:KARLWILHELMUSINGEN:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Usingen 9 Nov 1735-Biebrich 17 May 1803)».",
+    "locatorEn": "MedLands: “(Usingen 9 Nov 1735-Biebrich 17 May 1803)”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Karl Wilhelm von Nassau-Usingen",
+    "url": "https://www.deutsche-biographie.de/sfz39944.html#adbcontent",
+    "locator": "ADB: «geb. am 9. Novbr. 1735, † am 17. Mai 1803».",
+    "locatorEn": "ADB: “geb. am 9. Novbr. 1735, † am 17. Mai 1803”."
+   }
+  ]
+ },
+ "person:FRIEDRICHAUGUSTUSINGEN:government:Nassau:1803:1806:Príncipe": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his brother in 1803 as FRIEDRICH AUGUST Fürst von Nassau-Usingen».",
+    "locatorEn": "MedLands: “He succeeded his brother in 1803 as FRIEDRICH AUGUST Fürst von Nassau-Usingen”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Karl Wilhelm von Nassau-Usingen",
+    "url": "https://www.deutsche-biographie.de/sfz39944.html#adbcontent",
+    "locator": "ADB: «† am 17. Mai 1803»; muerte del hermano al que sucede.",
+    "locatorEn": "ADB: “† am 17. Mai 1803”; death of the brother he succeeds."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+     "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+     "locator": "MedLands: «He succeeded his brother in 1803 as FRIEDRICH AUGUST Fürst von Nassau-Usingen».",
+     "locatorEn": "MedLands: “He succeeded his brother in 1803 as FRIEDRICH AUGUST Fürst von Nassau-Usingen”."
+    },
+    {
+     "title": "Allgemeine Deutsche Biographie · Karl Wilhelm von Nassau-Usingen",
+     "url": "https://www.deutsche-biographie.de/sfz39944.html#adbcontent",
+     "locator": "ADB: «† am 17. Mai 1803»; muerte del hermano al que sucede.",
+     "locatorEn": "ADB: “† am 17. Mai 1803”; death of the brother he succeeds."
+    }
+   ]
+  }
+ },
+ "person:FRIEDRICHAUGUSTUSINGEN:government:Nassau:1806:1816:Duque": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «Nassau-Usingen joined the Confederation of the Rhine in 1806 and together with Nassau-Weilburg became the duchy of Nassau. Friedrich August assumed the title sovereign Herzog von Nassau».",
+    "locatorEn": "MedLands: “Nassau-Usingen joined the Confederation of the Rhine in 1806 and together with Nassau-Weilburg became the duchy of Nassau. Friedrich August assumed the title sovereign Herzog von Nassau”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Friedrich August, Herzog von Nassau",
+    "url": "https://www.deutsche-biographie.de/sfz17410.html#adbcontent",
+    "locator": "ADB: «starb am 24. März 1816».",
+    "locatorEn": "ADB: “starb am 24. März 1816”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+     "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+     "locator": "MedLands: «Nassau-Usingen joined the Confederation of the Rhine in 1806 and together with Nassau-Weilburg became the duchy of Nassau. Friedrich August assumed the title sovereign Herzog von Nassau».",
+     "locatorEn": "MedLands: “Nassau-Usingen joined the Confederation of the Rhine in 1806 and together with Nassau-Weilburg became the duchy of Nassau. Friedrich August assumed the title sovereign Herzog von Nassau”."
+    },
+    {
+     "title": "Allgemeine Deutsche Biographie · Friedrich August, Herzog von Nassau",
+     "url": "https://www.deutsche-biographie.de/sfz17410.html#adbcontent",
+     "locator": "ADB: «starb am 24. März 1816».",
+     "locatorEn": "ADB: “starb am 24. März 1816”."
+    }
+   ]
+  }
+ },
+ "person:FRIEDRICHAUGUSTUSINGEN:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Allgemeine Deutsche Biographie · Friedrich August, Herzog von Nassau",
+    "url": "https://www.deutsche-biographie.de/sfz17410.html#adbcontent",
+    "locator": "ADB: «Sohn des Fürsten Karl von Nassau-Usingen und der Prinzessin Christine Wilhelmine zu Sachsen-Eisenach».",
+    "locatorEn": "ADB: “Sohn des Fürsten Karl von Nassau-Usingen und der Prinzessin Christine Wilhelmine zu Sachsen-Eisenach”."
+   }
+  ]
+ },
+ "person:FRIEDRICHAUGUSTUSINGEN:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Usingen 23 Apr 1738-Biebrich 24 Mar 1816)».",
+    "locatorEn": "MedLands: “(Usingen 23 Apr 1738-Biebrich 24 Mar 1816)”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Friedrich August, Herzog von Nassau",
+    "url": "https://www.deutsche-biographie.de/sfz17410.html#adbcontent",
+    "locator": "ADB: «war geb. am 23. April 1738 und starb am 24. März 1816 als letzter Sproß seiner Linie».",
+    "locatorEn": "ADB: “war geb. am 23. April 1738 und starb am 24. März 1816 als letzter Sproß seiner Linie”."
+   }
+  ]
+ },
+ "person:FRIEDRICHAUGUSTUSINGEN:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Usingen 23 Apr 1738-Biebrich 24 Mar 1816)».",
+    "locatorEn": "MedLands: “(Usingen 23 Apr 1738-Biebrich 24 Mar 1816)”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Friedrich August, Herzog von Nassau",
+    "url": "https://www.deutsche-biographie.de/sfz17410.html#adbcontent",
+    "locator": "ADB: «war geb. am 23. April 1738 und starb am 24. März 1816 als letzter Sproß seiner Linie».",
+    "locatorEn": "ADB: “war geb. am 23. April 1738 und starb am 24. März 1816 als letzter Sproß seiner Linie”."
+   }
+  ]
+ },
+ "person:HEINRICH1BEILSTEIN:government:Nassau:1343:1380:Señor": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He resigned his ecclesiastical appointments. HEINRICH I Herr von Nassau-Beilstein 1343, when he acquired Beilstein, Mengerskirchen, Eigenberg und dem Westerwald».",
+    "locatorEn": "MedLands: “He resigned his ecclesiastical appointments. HEINRICH I Herr von Nassau-Beilstein 1343, when he acquired Beilstein, Mengerskirchen, Eigenberg und dem Westerwald”."
+   }
+  ]
+ },
+ "person:HEINRICH1BEILSTEIN:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «HEINRICH von Nassau, son of HEINRICH Graf von Nassau in Siegen & his wife Adelheid von Heinsberg».",
+    "locatorEn": "MedLands: “HEINRICH von Nassau, son of HEINRICH Graf von Nassau in Siegen & his wife Adelheid von Heinsberg”."
+   }
+  ]
+ },
+ "person:HEINRICH1BEILSTEIN:mother": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «HEINRICH von Nassau, son of HEINRICH Graf von Nassau in Siegen & his wife Adelheid von Heinsberg».",
+    "locatorEn": "MedLands: “HEINRICH von Nassau, son of HEINRICH Graf von Nassau in Siegen & his wife Adelheid von Heinsberg”."
+   }
+  ]
+ },
+ "person:HEINRICH2BEILSTEIN:government:Nassau:1380:1412:Señor": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his father as HEINRICH [II] Herr von Nassau-Beilstein».",
+    "locatorEn": "MedLands: “He succeeded his father as HEINRICH [II] Herr von Nassau-Beilstein”."
+   }
+  ]
+ },
+ "person:HEINRICH2BEILSTEIN:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «HEINRICH [II] von Nassau-Beilstein (-1412, bur Mainz Cathedral)».",
+    "locatorEn": "MedLands: “HEINRICH [II] von Nassau-Beilstein (-1412, bur Mainz Cathedral)”."
+   }
+  ]
+ },
+ "person:HEINRICH2BEILSTEIN:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «HEINRICH [II] von Nassau-Beilstein (-1412, bur Mainz Cathedral)».",
+    "locatorEn": "MedLands: “HEINRICH [II] von Nassau-Beilstein (-1412, bur Mainz Cathedral)”."
+   }
+  ]
+ },
+ "person:JOHANN1BEILSTEIN:government:Nassau:1412:1473:Señor": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his father in 1412 as JOHANN Herr von Nassau-Beilstein, in Beilstein und Mengerskirchen 1425».",
+    "locatorEn": "MedLands: “He succeeded his father in 1412 as JOHANN Herr von Nassau-Beilstein, in Beilstein und Mengerskirchen 1425”."
+   }
+  ]
+ },
+ "person:JOHANN1BEILSTEIN:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «JOHANN von Nassau (-Jul 1473)».",
+    "locatorEn": "MedLands: “JOHANN von Nassau (-Jul 1473)”."
+   }
+  ]
+ },
+ "person:JOHANN1BEILSTEIN:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «JOHANN von Nassau (-Jul 1473)».",
+    "locatorEn": "MedLands: “JOHANN von Nassau (-Jul 1473)”."
+   }
+  ]
+ },
+ "person:HEINRICH4BEILSTEIN:government:Nassau:1473:1499:Señor": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his father in 1473 as HEINRICH IV Herr von Nassau-Beilstein».",
+    "locatorEn": "MedLands: “He succeeded his father in 1473 as HEINRICH IV Herr von Nassau-Beilstein”."
+   }
+  ]
+ },
+ "person:HEINRICH4BEILSTEIN:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «son of JOHANN I Graf von Nassau-Beilstein & his second wife Johanna von Gemen».",
+    "locatorEn": "MedLands: “son of JOHANN I Graf von Nassau-Beilstein & his second wife Johanna von Gemen”."
+   }
+  ]
+ },
+ "person:HEINRICH4BEILSTEIN:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(1449-26 May 1499)».",
+    "locatorEn": "MedLands: “(1449-26 May 1499)”."
+   }
+  ]
+ },
+ "person:HEINRICH4BEILSTEIN:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(1449-26 May 1499)».",
+    "locatorEn": "MedLands: “(1449-26 May 1499)”."
+   }
+  ]
+ },
+ "person:JOHANN2BEILSTEIN:government:Nassau:1499:1513:Señor": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his father in 1499 as JOHANN II Herr von Nassau-Beilstein».",
+    "locatorEn": "MedLands: “He succeeded his father in 1499 as JOHANN II Herr von Nassau-Beilstein”."
+   }
+  ]
+ },
+ "person:JOHANN2BEILSTEIN:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «JOHANN von Nassau-Beilstein (-18 Aug 1513)».",
+    "locatorEn": "MedLands: “JOHANN von Nassau-Beilstein (-18 Aug 1513)”."
+   }
+  ]
+ },
+ "person:JOHANN2BEILSTEIN:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «JOHANN von Nassau-Beilstein (-18 Aug 1513)».",
+    "locatorEn": "MedLands: “JOHANN von Nassau-Beilstein (-18 Aug 1513)”."
+   }
+  ]
+ },
+ "person:JOHANN3BEILSTEIN:government:Nassau:1513:1561:Señor": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his father in 1513 as JOHANN III Herr von Nassau-Beilstein. After his death, the Herrschaft Beilstein was inherited by the Grafen von Nassau-Dillenburg».",
+    "locatorEn": "MedLands: “He succeeded his father in 1513 as JOHANN III Herr von Nassau-Beilstein. After his death, the Herrschaft Beilstein was inherited by the Grafen von Nassau-Dillenburg”."
+   }
+  ]
+ },
+ "person:JOHANN3BEILSTEIN:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «Johann II & his first wife had four children: a) JOHANN von Nassau-Beilstein».",
+    "locatorEn": "MedLands: “Johann II & his first wife had four children: a) JOHANN von Nassau-Beilstein”."
+   }
+  ]
+ },
+ "person:JOHANN3BEILSTEIN:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(17 Nov 1495-13 Dec 1561)».",
+    "locatorEn": "MedLands: “(17 Nov 1495-13 Dec 1561)”."
+   }
+  ]
+ },
+ "person:JOHANN3BEILSTEIN:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(17 Nov 1495-13 Dec 1561)».",
+    "locatorEn": "MedLands: “(17 Nov 1495-13 Dec 1561)”."
+   }
+  ]
+ },
+ "person:WILHELMNASSAU:government:Nassau:1816:1839:Duque": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his distant cousin Friedrich August [Fürst von Nassau-Usingen] sovereign Herzog von Nassau on the latter’s death 24 Mar 1816 as WILHELM sovereign Herzog von Nassau».",
+    "locatorEn": "MedLands: “He succeeded his distant cousin Friedrich August [Fürst von Nassau-Usingen] sovereign Herzog von Nassau on the latter’s death 24 Mar 1816 as WILHELM sovereign Herzog von Nassau”."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+     "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+     "locator": "MedLands: «He succeeded his distant cousin Friedrich August [Fürst von Nassau-Usingen] sovereign Herzog von Nassau on the latter’s death 24 Mar 1816 as WILHELM sovereign Herzog von Nassau».",
+     "locatorEn": "MedLands: “He succeeded his distant cousin Friedrich August [Fürst von Nassau-Usingen] sovereign Herzog von Nassau on the latter’s death 24 Mar 1816 as WILHELM sovereign Herzog von Nassau”."
+    }
+   ]
+  }
+ },
+ "person:WILHELMNASSAU:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «WILHELM Erbprinz von Nassau-Weilburg, son of FRIEDRICH WILHELM Fürst von Nassau [Weilburg] & his wife Luise Burggräfi von Kirchberg».",
+    "locatorEn": "MedLands: “WILHELM Erbprinz von Nassau-Weilburg, son of FRIEDRICH WILHELM Fürst von Nassau [Weilburg] & his wife Luise Burggräfi von Kirchberg”."
+   }
+  ]
+ },
+ "person:WILHELMNASSAU:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Kirchheimbolanden 14 Jun 1792-Kissingen 30 Aug 1839, bur Weilburg)».",
+    "locatorEn": "MedLands: “(Kirchheimbolanden 14 Jun 1792-Kissingen 30 Aug 1839, bur Weilburg)”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Wilhelm, Herzog von Nassau",
+    "url": "https://www.deutsche-biographie.de/sfz18990.html#adbcontent",
+    "locator": "ADB: «am 20. August 1839 machte ein Schlaganfall im Bade Kissingen»; las dos fuentes difieren en el día, y aquí se guarda solo el año.",
+    "locatorEn": "ADB: “am 20. August 1839 machte ein Schlaganfall im Bade Kissingen”; the two sources differ on the day, and only the year is kept here."
+   }
+  ]
+ },
+ "person:WILHELMNASSAU:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Kirchheimbolanden 14 Jun 1792-Kissingen 30 Aug 1839, bur Weilburg)».",
+    "locatorEn": "MedLands: “(Kirchheimbolanden 14 Jun 1792-Kissingen 30 Aug 1839, bur Weilburg)”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Wilhelm, Herzog von Nassau",
+    "url": "https://www.deutsche-biographie.de/sfz18990.html#adbcontent",
+    "locator": "ADB: «am 20. August 1839 machte ein Schlaganfall im Bade Kissingen»; las dos fuentes difieren en el día, y aquí se guarda solo el año.",
+    "locatorEn": "ADB: “am 20. August 1839 machte ein Schlaganfall im Bade Kissingen”; the two sources differ on the day, and only the year is kept here."
+   }
+  ]
+ },
+ "person:ADOLFLUXEMBURGO:government:Nassau:1839:1866:Duque": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his father in 1839 as ADOLF Herzog von Nassau».",
+    "locatorEn": "MedLands: “He succeeded his father in 1839 as ADOLF Herzog von Nassau”."
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He lost his throne 20 Sep 1866 when Nassau was annexed by Prussia».",
+    "locatorEn": "MedLands: “He lost his throne 20 Sep 1866 when Nassau was annexed by Prussia”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+     "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+     "locator": "MedLands: «He succeeded his father in 1839 as ADOLF Herzog von Nassau».",
+     "locatorEn": "MedLands: “He succeeded his father in 1839 as ADOLF Herzog von Nassau”."
+    },
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+     "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+     "locator": "MedLands: «He lost his throne 20 Sep 1866 when Nassau was annexed by Prussia».",
+     "locatorEn": "MedLands: “He lost his throne 20 Sep 1866 when Nassau was annexed by Prussia”."
+    }
+   ]
+  }
+ },
+ "person:ADOLFLUXEMBURGO:government:Luxemburgo:1890:1905:Gran duque": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded Willem III King of the Netherlands on the latter’s death without surviving male issue 23 Nov 1890 as ADOLPHE Grand Duke of Luxembourg».",
+    "locatorEn": "MedLands: “He succeeded Willem III King of the Netherlands on the latter’s death without surviving male issue 23 Nov 1890 as ADOLPHE Grand Duke of Luxembourg”."
+   },
+   {
+    "title": "Neue Deutsche Biographie · Adolf, Herzog von Nassau",
+    "url": "https://www.deutsche-biographie.de/sfz56518.html#ndbcontent",
+    "locator": "NDB: «Großherzog von Luxemburg (1890–1905), * 24.7.1817 Weilburg/Lahn, † 17.11.1905».",
+    "locatorEn": "NDB: “Großherzog von Luxemburg (1890–1905), * 24.7.1817 Weilburg/Lahn, † 17.11.1905”."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+     "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+     "locator": "MedLands: «He succeeded Willem III King of the Netherlands on the latter’s death without surviving male issue 23 Nov 1890 as ADOLPHE Grand Duke of Luxembourg».",
+     "locatorEn": "MedLands: “He succeeded Willem III King of the Netherlands on the latter’s death without surviving male issue 23 Nov 1890 as ADOLPHE Grand Duke of Luxembourg”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Adolf, Herzog von Nassau",
+     "url": "https://www.deutsche-biographie.de/sfz56518.html#ndbcontent",
+     "locator": "NDB: «Großherzog von Luxemburg (1890–1905), * 24.7.1817 Weilburg/Lahn, † 17.11.1905».",
+     "locatorEn": "NDB: “Großherzog von Luxemburg (1890–1905), * 24.7.1817 Weilburg/Lahn, † 17.11.1905”."
+    }
+   ],
+   "hastaFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+     "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+     "locator": "MedLands: «He succeeded Willem III King of the Netherlands on the latter’s death without surviving male issue 23 Nov 1890 as ADOLPHE Grand Duke of Luxembourg».",
+     "locatorEn": "MedLands: “He succeeded Willem III King of the Netherlands on the latter’s death without surviving male issue 23 Nov 1890 as ADOLPHE Grand Duke of Luxembourg”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Adolf, Herzog von Nassau",
+     "url": "https://www.deutsche-biographie.de/sfz56518.html#ndbcontent",
+     "locator": "NDB: «Großherzog von Luxemburg (1890–1905), * 24.7.1817 Weilburg/Lahn, † 17.11.1905».",
+     "locatorEn": "NDB: “Großherzog von Luxemburg (1890–1905), * 24.7.1817 Weilburg/Lahn, † 17.11.1905”."
+    }
+   ]
+  }
+ },
+ "person:ADOLFLUXEMBURGO:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Adolf, Herzog von Nassau",
+    "url": "https://www.deutsche-biographie.de/sfz56518.html#ndbcontent",
+    "locator": "NDB: «V Wilhelm, Herzog von Nassau».",
+    "locatorEn": "NDB: “V Wilhelm, Herzog von Nassau”."
+   }
+  ]
+ },
+ "person:ADOLFLUXEMBURGO:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Adolf, Herzog von Nassau",
+    "url": "https://www.deutsche-biographie.de/sfz56518.html#ndbcontent",
+    "locator": "NDB: «* 24.7.1817 Weilburg/Lahn, † 17.11.1905 Hohenburg (Kreis Tölz)».",
+    "locatorEn": "NDB: “* 24.7.1817 Weilburg/Lahn, † 17.11.1905 Hohenburg (Kreis Tölz)”."
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Biebrich 24 Jul 1817-Schloß Hohenburg».",
+    "locatorEn": "MedLands: “(Biebrich 24 Jul 1817-Schloß Hohenburg”."
+   }
+  ]
+ },
+ "person:ADOLFLUXEMBURGO:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Adolf, Herzog von Nassau",
+    "url": "https://www.deutsche-biographie.de/sfz56518.html#ndbcontent",
+    "locator": "NDB: «* 24.7.1817 Weilburg/Lahn, † 17.11.1905 Hohenburg (Kreis Tölz)».",
+    "locatorEn": "NDB: “* 24.7.1817 Weilburg/Lahn, † 17.11.1905 Hohenburg (Kreis Tölz)”."
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Biebrich 24 Jul 1817-Schloß Hohenburg».",
+    "locatorEn": "MedLands: “(Biebrich 24 Jul 1817-Schloß Hohenburg”."
+   }
+  ]
+ },
+ "person:WILLIAM2NETHERLANDS:government:Países Bajos:1840:1849:Rey": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 28",
+    "url": "https://archive.org/details/encyclopaediabri28chisrich",
+    "locator": "Britannica 1911: «In 1840, on the abdication of his father, he ascended the throne as William II».",
+    "locatorEn": "Britannica 1911: “In 1840, on the abdication of his father, he ascended the throne as William II”."
+   },
+   {
+    "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 28",
+    "url": "https://archive.org/details/encyclopaediabri28chisrich",
+    "locator": "Britannica 1911: «William died suddenly on the 17th of March 1849».",
+    "locatorEn": "Britannica 1911: “William died suddenly on the 17th of March 1849”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 28",
+     "url": "https://archive.org/details/encyclopaediabri28chisrich",
+     "locator": "Britannica 1911: «In 1840, on the abdication of his father, he ascended the throne as William II».",
+     "locatorEn": "Britannica 1911: “In 1840, on the abdication of his father, he ascended the throne as William II”."
+    },
+    {
+     "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 28",
+     "url": "https://archive.org/details/encyclopaediabri28chisrich",
+     "locator": "Britannica 1911: «William died suddenly on the 17th of March 1849».",
+     "locatorEn": "Britannica 1911: “William died suddenly on the 17th of March 1849”."
+    }
+   ]
+  }
+ },
+ "person:WILLIAM2NETHERLANDS:government:Luxemburgo:1840:1849:Gran duque": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 17",
+    "url": "https://archive.org/details/encyclopaediabri17chisrich",
+    "locator": "Britannica 1911: «was ruled by the kings of Holland until the death of William III. in 1890».",
+    "locatorEn": "Britannica 1911: “was ruled by the kings of Holland until the death of William III. in 1890”."
+   },
+   {
+    "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 28",
+    "url": "https://archive.org/details/encyclopaediabri28chisrich",
+    "locator": "Britannica 1911: «William died suddenly on the 17th of March 1849».",
+    "locatorEn": "Britannica 1911: “William died suddenly on the 17th of March 1849”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 17",
+     "url": "https://archive.org/details/encyclopaediabri17chisrich",
+     "locator": "Britannica 1911: «was ruled by the kings of Holland until the death of William III. in 1890».",
+     "locatorEn": "Britannica 1911: “was ruled by the kings of Holland until the death of William III. in 1890”."
+    },
+    {
+     "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 28",
+     "url": "https://archive.org/details/encyclopaediabri28chisrich",
+     "locator": "Britannica 1911: «William died suddenly on the 17th of March 1849».",
+     "locatorEn": "Britannica 1911: “William died suddenly on the 17th of March 1849”."
+    }
+   ]
+  }
+ },
+ "person:WILLIAM2NETHERLANDS:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 28",
+    "url": "https://archive.org/details/encyclopaediabri28chisrich",
+    "locator": "Britannica 1911: «king of the Netherlands, son of William I.».",
+    "locatorEn": "Britannica 1911: “king of the Netherlands, son of William I.”."
+   }
+  ]
+ },
+ "person:WILLIAM2NETHERLANDS:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 28",
+    "url": "https://archive.org/details/encyclopaediabri28chisrich",
+    "locator": "Britannica 1911: «was born at the Hague on the 6th of December 1792».",
+    "locatorEn": "Britannica 1911: “was born at the Hague on the 6th of December 1792”."
+   },
+   {
+    "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 28",
+    "url": "https://archive.org/details/encyclopaediabri28chisrich",
+    "locator": "Britannica 1911: «William died suddenly on the 17th of March 1849».",
+    "locatorEn": "Britannica 1911: “William died suddenly on the 17th of March 1849”."
+   }
+  ]
+ },
+ "person:WILLIAM2NETHERLANDS:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 28",
+    "url": "https://archive.org/details/encyclopaediabri28chisrich",
+    "locator": "Britannica 1911: «was born at the Hague on the 6th of December 1792».",
+    "locatorEn": "Britannica 1911: “was born at the Hague on the 6th of December 1792”."
+   },
+   {
+    "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 28",
+    "url": "https://archive.org/details/encyclopaediabri28chisrich",
+    "locator": "Britannica 1911: «William died suddenly on the 17th of March 1849».",
+    "locatorEn": "Britannica 1911: “William died suddenly on the 17th of March 1849”."
+   }
+  ]
+ },
+ "person:WILLIAM3NETHERLANDS:government:Países Bajos:1849:1890:Rey": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 28",
+    "url": "https://archive.org/details/encyclopaediabri28chisrich",
+    "locator": "Britannica 1911: «William died suddenly on the 17th of March 1849»; muerte de Guillermo II, su padre.",
+    "locatorEn": "Britannica 1911: “William died suddenly on the 17th of March 1849”; death of William II, his father."
+   },
+   {
+    "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 28",
+    "url": "https://archive.org/details/encyclopaediabri28chisrich",
+    "locator": "Britannica 1911: «23rd of November 1890».",
+    "locatorEn": "Britannica 1911: “23rd of November 1890”."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 28",
+     "url": "https://archive.org/details/encyclopaediabri28chisrich",
+     "locator": "Britannica 1911: «William died suddenly on the 17th of March 1849»; muerte de Guillermo II, su padre.",
+     "locatorEn": "Britannica 1911: “William died suddenly on the 17th of March 1849”; death of William II, his father."
+    },
+    {
+     "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 28",
+     "url": "https://archive.org/details/encyclopaediabri28chisrich",
+     "locator": "Britannica 1911: «23rd of November 1890».",
+     "locatorEn": "Britannica 1911: “23rd of November 1890”."
+    }
+   ],
+   "hastaFecha": [
+    {
+     "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 28",
+     "url": "https://archive.org/details/encyclopaediabri28chisrich",
+     "locator": "Britannica 1911: «William died suddenly on the 17th of March 1849»; muerte de Guillermo II, su padre.",
+     "locatorEn": "Britannica 1911: “William died suddenly on the 17th of March 1849”; death of William II, his father."
+    },
+    {
+     "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 28",
+     "url": "https://archive.org/details/encyclopaediabri28chisrich",
+     "locator": "Britannica 1911: «23rd of November 1890».",
+     "locatorEn": "Britannica 1911: “23rd of November 1890”."
+    }
+   ]
+  }
+ },
+ "person:WILLIAM3NETHERLANDS:government:Luxemburgo:1849:1890:Gran duque": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 28",
+    "url": "https://archive.org/details/encyclopaediabri28chisrich",
+    "locator": "Britannica 1911: «William was grand duke of Luxemburg by a personal title, and his death severed the dynastic relation between the kingdom of the Netherlands and the grand duchy».",
+    "locatorEn": "Britannica 1911: “William was grand duke of Luxemburg by a personal title, and his death severed the dynastic relation between the kingdom of the Netherlands and the grand duchy”."
+   },
+   {
+    "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 28",
+    "url": "https://archive.org/details/encyclopaediabri28chisrich",
+    "locator": "Britannica 1911: «23rd of November 1890».",
+    "locatorEn": "Britannica 1911: “23rd of November 1890”."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 28",
+     "url": "https://archive.org/details/encyclopaediabri28chisrich",
+     "locator": "Britannica 1911: «William was grand duke of Luxemburg by a personal title, and his death severed the dynastic relation between the kingdom of the Netherlands and the grand duchy».",
+     "locatorEn": "Britannica 1911: “William was grand duke of Luxemburg by a personal title, and his death severed the dynastic relation between the kingdom of the Netherlands and the grand duchy”."
+    },
+    {
+     "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 28",
+     "url": "https://archive.org/details/encyclopaediabri28chisrich",
+     "locator": "Britannica 1911: «23rd of November 1890».",
+     "locatorEn": "Britannica 1911: “23rd of November 1890”."
+    }
+   ],
+   "hastaFecha": [
+    {
+     "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 28",
+     "url": "https://archive.org/details/encyclopaediabri28chisrich",
+     "locator": "Britannica 1911: «William was grand duke of Luxemburg by a personal title, and his death severed the dynastic relation between the kingdom of the Netherlands and the grand duchy».",
+     "locatorEn": "Britannica 1911: “William was grand duke of Luxemburg by a personal title, and his death severed the dynastic relation between the kingdom of the Netherlands and the grand duchy”."
+    },
+    {
+     "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 28",
+     "url": "https://archive.org/details/encyclopaediabri28chisrich",
+     "locator": "Britannica 1911: «23rd of November 1890».",
+     "locatorEn": "Britannica 1911: “23rd of November 1890”."
+    }
+   ]
+  }
+ },
+ "person:WILLIAM3NETHERLANDS:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 28",
+    "url": "https://archive.org/details/encyclopaediabri28chisrich",
+    "locator": "Britannica 1911: «king of the Netherlands, son of William II.».",
+    "locatorEn": "Britannica 1911: “king of the Netherlands, son of William II.”."
+   }
+  ]
+ },
+ "person:WILLIAM3NETHERLANDS:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 28",
+    "url": "https://archive.org/details/encyclopaediabri28chisrich",
+    "locator": "Britannica 1911: «was born at Brussels on the 19th of February 1817».",
+    "locatorEn": "Britannica 1911: “was born at Brussels on the 19th of February 1817”."
+   },
+   {
+    "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 28",
+    "url": "https://archive.org/details/encyclopaediabri28chisrich",
+    "locator": "Britannica 1911: «23rd of November 1890».",
+    "locatorEn": "Britannica 1911: “23rd of November 1890”."
+   }
+  ]
+ },
+ "person:WILLIAM3NETHERLANDS:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 28",
+    "url": "https://archive.org/details/encyclopaediabri28chisrich",
+    "locator": "Britannica 1911: «was born at Brussels on the 19th of February 1817».",
+    "locatorEn": "Britannica 1911: “was born at Brussels on the 19th of February 1817”."
+   },
+   {
+    "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 28",
+    "url": "https://archive.org/details/encyclopaediabri28chisrich",
+    "locator": "Britannica 1911: «23rd of November 1890».",
+    "locatorEn": "Britannica 1911: “23rd of November 1890”."
+   }
+  ]
+ },
+ "person:FERDINAND1AUSTRIA:government:Imperio austríaco:1835:1848:Emperador": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 10",
+    "url": "https://archive.org/details/encyclopaediabri10chisrich",
+    "locator": "Britannica 1911: «When Francis I. died on the 2nd of March 1835, Ferdinand was recognized as his successor».",
+    "locatorEn": "Britannica 1911: “When Francis I. died on the 2nd of March 1835, Ferdinand was recognized as his successor”."
+   },
+   {
+    "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 10",
+    "url": "https://archive.org/details/encyclopaediabri10chisrich",
+    "locator": "Britannica 1911: «On the 2nd of December he abdicated at Olmütz in favour of his nephew, Francis Joseph».",
+    "locatorEn": "Britannica 1911: “On the 2nd of December he abdicated at Olmütz in favour of his nephew, Francis Joseph”."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 10",
+     "url": "https://archive.org/details/encyclopaediabri10chisrich",
+     "locator": "Britannica 1911: «When Francis I. died on the 2nd of March 1835, Ferdinand was recognized as his successor».",
+     "locatorEn": "Britannica 1911: “When Francis I. died on the 2nd of March 1835, Ferdinand was recognized as his successor”."
+    },
+    {
+     "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 10",
+     "url": "https://archive.org/details/encyclopaediabri10chisrich",
+     "locator": "Britannica 1911: «On the 2nd of December he abdicated at Olmütz in favour of his nephew, Francis Joseph».",
+     "locatorEn": "Britannica 1911: “On the 2nd of December he abdicated at Olmütz in favour of his nephew, Francis Joseph”."
+    }
+   ],
+   "hastaFecha": [
+    {
+     "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 10",
+     "url": "https://archive.org/details/encyclopaediabri10chisrich",
+     "locator": "Britannica 1911: «When Francis I. died on the 2nd of March 1835, Ferdinand was recognized as his successor».",
+     "locatorEn": "Britannica 1911: “When Francis I. died on the 2nd of March 1835, Ferdinand was recognized as his successor”."
+    },
+    {
+     "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 10",
+     "url": "https://archive.org/details/encyclopaediabri10chisrich",
+     "locator": "Britannica 1911: «On the 2nd of December he abdicated at Olmütz in favour of his nephew, Francis Joseph».",
+     "locatorEn": "Britannica 1911: “On the 2nd of December he abdicated at Olmütz in favour of his nephew, Francis Joseph”."
+    }
+   ]
+  }
+ },
+ "person:FERDINAND1AUSTRIA:government:Hungría:1835:1848:Rey": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 10",
+    "url": "https://archive.org/details/encyclopaediabri10chisrich",
+    "locator": "Britannica 1911: «When Francis I. died on the 2nd of March 1835, Ferdinand was recognized as his successor».",
+    "locatorEn": "Britannica 1911: “When Francis I. died on the 2nd of March 1835, Ferdinand was recognized as his successor”."
+   },
+   {
+    "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 10",
+    "url": "https://archive.org/details/encyclopaediabri10chisrich",
+    "locator": "Britannica 1911: «On the 2nd of December he abdicated at Olmütz in favour of his nephew, Francis Joseph».",
+    "locatorEn": "Britannica 1911: “On the 2nd of December he abdicated at Olmütz in favour of his nephew, Francis Joseph”."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 10",
+     "url": "https://archive.org/details/encyclopaediabri10chisrich",
+     "locator": "Britannica 1911: «When Francis I. died on the 2nd of March 1835, Ferdinand was recognized as his successor».",
+     "locatorEn": "Britannica 1911: “When Francis I. died on the 2nd of March 1835, Ferdinand was recognized as his successor”."
+    },
+    {
+     "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 10",
+     "url": "https://archive.org/details/encyclopaediabri10chisrich",
+     "locator": "Britannica 1911: «On the 2nd of December he abdicated at Olmütz in favour of his nephew, Francis Joseph».",
+     "locatorEn": "Britannica 1911: “On the 2nd of December he abdicated at Olmütz in favour of his nephew, Francis Joseph”."
+    }
+   ],
+   "hastaFecha": [
+    {
+     "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 10",
+     "url": "https://archive.org/details/encyclopaediabri10chisrich",
+     "locator": "Britannica 1911: «When Francis I. died on the 2nd of March 1835, Ferdinand was recognized as his successor».",
+     "locatorEn": "Britannica 1911: “When Francis I. died on the 2nd of March 1835, Ferdinand was recognized as his successor”."
+    },
+    {
+     "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 10",
+     "url": "https://archive.org/details/encyclopaediabri10chisrich",
+     "locator": "Britannica 1911: «On the 2nd of December he abdicated at Olmütz in favour of his nephew, Francis Joseph».",
+     "locatorEn": "Britannica 1911: “On the 2nd of December he abdicated at Olmütz in favour of his nephew, Francis Joseph”."
+    }
+   ]
+  }
+ },
+ "person:FERDINAND1AUSTRIA:government:Bohemia:1835:1848:Rey": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 10",
+    "url": "https://archive.org/details/encyclopaediabri10chisrich",
+    "locator": "Britannica 1911: «When Francis I. died on the 2nd of March 1835, Ferdinand was recognized as his successor».",
+    "locatorEn": "Britannica 1911: “When Francis I. died on the 2nd of March 1835, Ferdinand was recognized as his successor”."
+   },
+   {
+    "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 10",
+    "url": "https://archive.org/details/encyclopaediabri10chisrich",
+    "locator": "Britannica 1911: «On the 2nd of December he abdicated at Olmütz in favour of his nephew, Francis Joseph».",
+    "locatorEn": "Britannica 1911: “On the 2nd of December he abdicated at Olmütz in favour of his nephew, Francis Joseph”."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 10",
+     "url": "https://archive.org/details/encyclopaediabri10chisrich",
+     "locator": "Britannica 1911: «When Francis I. died on the 2nd of March 1835, Ferdinand was recognized as his successor».",
+     "locatorEn": "Britannica 1911: “When Francis I. died on the 2nd of March 1835, Ferdinand was recognized as his successor”."
+    },
+    {
+     "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 10",
+     "url": "https://archive.org/details/encyclopaediabri10chisrich",
+     "locator": "Britannica 1911: «On the 2nd of December he abdicated at Olmütz in favour of his nephew, Francis Joseph».",
+     "locatorEn": "Britannica 1911: “On the 2nd of December he abdicated at Olmütz in favour of his nephew, Francis Joseph”."
+    }
+   ],
+   "hastaFecha": [
+    {
+     "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 10",
+     "url": "https://archive.org/details/encyclopaediabri10chisrich",
+     "locator": "Britannica 1911: «When Francis I. died on the 2nd of March 1835, Ferdinand was recognized as his successor».",
+     "locatorEn": "Britannica 1911: “When Francis I. died on the 2nd of March 1835, Ferdinand was recognized as his successor”."
+    },
+    {
+     "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 10",
+     "url": "https://archive.org/details/encyclopaediabri10chisrich",
+     "locator": "Britannica 1911: «On the 2nd of December he abdicated at Olmütz in favour of his nephew, Francis Joseph».",
+     "locatorEn": "Britannica 1911: “On the 2nd of December he abdicated at Olmütz in favour of his nephew, Francis Joseph”."
+    }
+   ]
+  }
+ },
+ "person:FERDINAND1AUSTRIA:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 10",
+    "url": "https://archive.org/details/encyclopaediabri10chisrich",
+    "locator": "Britannica 1911: «emperor of Austria, eldest son of Francis I. and of Maria Theresa of Naples».",
+    "locatorEn": "Britannica 1911: “emperor of Austria, eldest son of Francis I. and of Maria Theresa of Naples”."
+   }
+  ]
+ },
+ "person:FERDINAND1AUSTRIA:mother": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 10",
+    "url": "https://archive.org/details/encyclopaediabri10chisrich",
+    "locator": "Britannica 1911: «emperor of Austria, eldest son of Francis I. and of Maria Theresa of Naples».",
+    "locatorEn": "Britannica 1911: “emperor of Austria, eldest son of Francis I. and of Maria Theresa of Naples”."
+   }
+  ]
+ },
+ "person:FERDINAND1AUSTRIA:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 10",
+    "url": "https://archive.org/details/encyclopaediabri10chisrich",
+    "locator": "Britannica 1911: «was born at Vienna on the 19th of April 1793».",
+    "locatorEn": "Britannica 1911: “was born at Vienna on the 19th of April 1793”."
+   },
+   {
+    "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 10",
+    "url": "https://archive.org/details/encyclopaediabri10chisrich",
+    "locator": "Britannica 1911: «till his death on the 29th of June 1875».",
+    "locatorEn": "Britannica 1911: “till his death on the 29th of June 1875”."
+   }
+  ]
+ },
+ "person:FERDINAND1AUSTRIA:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 10",
+    "url": "https://archive.org/details/encyclopaediabri10chisrich",
+    "locator": "Britannica 1911: «was born at Vienna on the 19th of April 1793».",
+    "locatorEn": "Britannica 1911: “was born at Vienna on the 19th of April 1793”."
+   },
+   {
+    "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 10",
+    "url": "https://archive.org/details/encyclopaediabri10chisrich",
+    "locator": "Britannica 1911: «till his death on the 29th of June 1875».",
+    "locatorEn": "Britannica 1911: “till his death on the 29th of June 1875”."
+   }
+  ]
+ },
+ "person:FRANZJOSEPH1AUSTRIA:government:Imperio austríaco:1848:1916:Emperador": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Franz Joseph, Kaiser von Österreich",
+    "url": "https://www.deutsche-biographie.de/sfz56938.html#ndbcontent",
+    "locator": "NDB: «als dieser am 2.12.1848 zu Olmütz abdiziert hatte».",
+    "locatorEn": "NDB: “als dieser am 2.12.1848 zu Olmütz abdiziert hatte”."
+   },
+   {
+    "title": "Neue Deutsche Biographie · Franz Joseph, Kaiser von Österreich",
+    "url": "https://www.deutsche-biographie.de/sfz56938.html#ndbcontent",
+    "locator": "NDB: «Kaiser von Österreich und König von Ungarn».",
+    "locatorEn": "NDB: “Kaiser von Österreich und König von Ungarn”."
+   },
+   {
+    "title": "Neue Deutsche Biographie · Franz Joseph, Kaiser von Österreich",
+    "url": "https://www.deutsche-biographie.de/sfz56938.html#ndbcontent",
+    "locator": "NDB: «Von 1867 an regierte F. als konstitutioneller Monarch».",
+    "locatorEn": "NDB: “Von 1867 an regierte F. als konstitutioneller Monarch”."
+   },
+   {
+    "title": "Neue Deutsche Biographie · Franz Joseph, Kaiser von Österreich",
+    "url": "https://www.deutsche-biographie.de/sfz56938.html#ndbcontent",
+    "locator": "NDB: «† 21.11.1916 Schönbrunn bei Wien».",
+    "locatorEn": "NDB: “† 21.11.1916 Schönbrunn bei Wien”."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Franz Joseph, Kaiser von Österreich",
+     "url": "https://www.deutsche-biographie.de/sfz56938.html#ndbcontent",
+     "locator": "NDB: «als dieser am 2.12.1848 zu Olmütz abdiziert hatte».",
+     "locatorEn": "NDB: “als dieser am 2.12.1848 zu Olmütz abdiziert hatte”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Franz Joseph, Kaiser von Österreich",
+     "url": "https://www.deutsche-biographie.de/sfz56938.html#ndbcontent",
+     "locator": "NDB: «Kaiser von Österreich und König von Ungarn».",
+     "locatorEn": "NDB: “Kaiser von Österreich und König von Ungarn”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Franz Joseph, Kaiser von Österreich",
+     "url": "https://www.deutsche-biographie.de/sfz56938.html#ndbcontent",
+     "locator": "NDB: «Von 1867 an regierte F. als konstitutioneller Monarch».",
+     "locatorEn": "NDB: “Von 1867 an regierte F. als konstitutioneller Monarch”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Franz Joseph, Kaiser von Österreich",
+     "url": "https://www.deutsche-biographie.de/sfz56938.html#ndbcontent",
+     "locator": "NDB: «† 21.11.1916 Schönbrunn bei Wien».",
+     "locatorEn": "NDB: “† 21.11.1916 Schönbrunn bei Wien”."
+    }
+   ],
+   "hastaFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Franz Joseph, Kaiser von Österreich",
+     "url": "https://www.deutsche-biographie.de/sfz56938.html#ndbcontent",
+     "locator": "NDB: «als dieser am 2.12.1848 zu Olmütz abdiziert hatte».",
+     "locatorEn": "NDB: “als dieser am 2.12.1848 zu Olmütz abdiziert hatte”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Franz Joseph, Kaiser von Österreich",
+     "url": "https://www.deutsche-biographie.de/sfz56938.html#ndbcontent",
+     "locator": "NDB: «Kaiser von Österreich und König von Ungarn».",
+     "locatorEn": "NDB: “Kaiser von Österreich und König von Ungarn”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Franz Joseph, Kaiser von Österreich",
+     "url": "https://www.deutsche-biographie.de/sfz56938.html#ndbcontent",
+     "locator": "NDB: «Von 1867 an regierte F. als konstitutioneller Monarch».",
+     "locatorEn": "NDB: “Von 1867 an regierte F. als konstitutioneller Monarch”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Franz Joseph, Kaiser von Österreich",
+     "url": "https://www.deutsche-biographie.de/sfz56938.html#ndbcontent",
+     "locator": "NDB: «† 21.11.1916 Schönbrunn bei Wien».",
+     "locatorEn": "NDB: “† 21.11.1916 Schönbrunn bei Wien”."
+    }
+   ]
+  }
+ },
+ "person:FRANZJOSEPH1AUSTRIA:government:Hungría:1848:1916:Rey": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Franz Joseph, Kaiser von Österreich",
+    "url": "https://www.deutsche-biographie.de/sfz56938.html#ndbcontent",
+    "locator": "NDB: «als dieser am 2.12.1848 zu Olmütz abdiziert hatte».",
+    "locatorEn": "NDB: “als dieser am 2.12.1848 zu Olmütz abdiziert hatte”."
+   },
+   {
+    "title": "Neue Deutsche Biographie · Franz Joseph, Kaiser von Österreich",
+    "url": "https://www.deutsche-biographie.de/sfz56938.html#ndbcontent",
+    "locator": "NDB: «Kaiser von Österreich und König von Ungarn».",
+    "locatorEn": "NDB: “Kaiser von Österreich und König von Ungarn”."
+   },
+   {
+    "title": "Neue Deutsche Biographie · Franz Joseph, Kaiser von Österreich",
+    "url": "https://www.deutsche-biographie.de/sfz56938.html#ndbcontent",
+    "locator": "NDB: «Von 1867 an regierte F. als konstitutioneller Monarch».",
+    "locatorEn": "NDB: “Von 1867 an regierte F. als konstitutioneller Monarch”."
+   },
+   {
+    "title": "Neue Deutsche Biographie · Franz Joseph, Kaiser von Österreich",
+    "url": "https://www.deutsche-biographie.de/sfz56938.html#ndbcontent",
+    "locator": "NDB: «† 21.11.1916 Schönbrunn bei Wien».",
+    "locatorEn": "NDB: “† 21.11.1916 Schönbrunn bei Wien”."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Franz Joseph, Kaiser von Österreich",
+     "url": "https://www.deutsche-biographie.de/sfz56938.html#ndbcontent",
+     "locator": "NDB: «als dieser am 2.12.1848 zu Olmütz abdiziert hatte».",
+     "locatorEn": "NDB: “als dieser am 2.12.1848 zu Olmütz abdiziert hatte”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Franz Joseph, Kaiser von Österreich",
+     "url": "https://www.deutsche-biographie.de/sfz56938.html#ndbcontent",
+     "locator": "NDB: «Kaiser von Österreich und König von Ungarn».",
+     "locatorEn": "NDB: “Kaiser von Österreich und König von Ungarn”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Franz Joseph, Kaiser von Österreich",
+     "url": "https://www.deutsche-biographie.de/sfz56938.html#ndbcontent",
+     "locator": "NDB: «Von 1867 an regierte F. als konstitutioneller Monarch».",
+     "locatorEn": "NDB: “Von 1867 an regierte F. als konstitutioneller Monarch”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Franz Joseph, Kaiser von Österreich",
+     "url": "https://www.deutsche-biographie.de/sfz56938.html#ndbcontent",
+     "locator": "NDB: «† 21.11.1916 Schönbrunn bei Wien».",
+     "locatorEn": "NDB: “† 21.11.1916 Schönbrunn bei Wien”."
+    }
+   ],
+   "hastaFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Franz Joseph, Kaiser von Österreich",
+     "url": "https://www.deutsche-biographie.de/sfz56938.html#ndbcontent",
+     "locator": "NDB: «als dieser am 2.12.1848 zu Olmütz abdiziert hatte».",
+     "locatorEn": "NDB: “als dieser am 2.12.1848 zu Olmütz abdiziert hatte”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Franz Joseph, Kaiser von Österreich",
+     "url": "https://www.deutsche-biographie.de/sfz56938.html#ndbcontent",
+     "locator": "NDB: «Kaiser von Österreich und König von Ungarn».",
+     "locatorEn": "NDB: “Kaiser von Österreich und König von Ungarn”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Franz Joseph, Kaiser von Österreich",
+     "url": "https://www.deutsche-biographie.de/sfz56938.html#ndbcontent",
+     "locator": "NDB: «Von 1867 an regierte F. als konstitutioneller Monarch».",
+     "locatorEn": "NDB: “Von 1867 an regierte F. als konstitutioneller Monarch”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Franz Joseph, Kaiser von Österreich",
+     "url": "https://www.deutsche-biographie.de/sfz56938.html#ndbcontent",
+     "locator": "NDB: «† 21.11.1916 Schönbrunn bei Wien».",
+     "locatorEn": "NDB: “† 21.11.1916 Schönbrunn bei Wien”."
+    }
+   ]
+  }
+ },
+ "person:FRANZJOSEPH1AUSTRIA:government:Bohemia:1848:1916:Rey": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Franz Joseph, Kaiser von Österreich",
+    "url": "https://www.deutsche-biographie.de/sfz56938.html#ndbcontent",
+    "locator": "NDB: «als dieser am 2.12.1848 zu Olmütz abdiziert hatte».",
+    "locatorEn": "NDB: “als dieser am 2.12.1848 zu Olmütz abdiziert hatte”."
+   },
+   {
+    "title": "Neue Deutsche Biographie · Franz Joseph, Kaiser von Österreich",
+    "url": "https://www.deutsche-biographie.de/sfz56938.html#ndbcontent",
+    "locator": "NDB: «Kaiser von Österreich und König von Ungarn».",
+    "locatorEn": "NDB: “Kaiser von Österreich und König von Ungarn”."
+   },
+   {
+    "title": "Neue Deutsche Biographie · Franz Joseph, Kaiser von Österreich",
+    "url": "https://www.deutsche-biographie.de/sfz56938.html#ndbcontent",
+    "locator": "NDB: «Von 1867 an regierte F. als konstitutioneller Monarch».",
+    "locatorEn": "NDB: “Von 1867 an regierte F. als konstitutioneller Monarch”."
+   },
+   {
+    "title": "Neue Deutsche Biographie · Franz Joseph, Kaiser von Österreich",
+    "url": "https://www.deutsche-biographie.de/sfz56938.html#ndbcontent",
+    "locator": "NDB: «† 21.11.1916 Schönbrunn bei Wien».",
+    "locatorEn": "NDB: “† 21.11.1916 Schönbrunn bei Wien”."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Franz Joseph, Kaiser von Österreich",
+     "url": "https://www.deutsche-biographie.de/sfz56938.html#ndbcontent",
+     "locator": "NDB: «als dieser am 2.12.1848 zu Olmütz abdiziert hatte».",
+     "locatorEn": "NDB: “als dieser am 2.12.1848 zu Olmütz abdiziert hatte”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Franz Joseph, Kaiser von Österreich",
+     "url": "https://www.deutsche-biographie.de/sfz56938.html#ndbcontent",
+     "locator": "NDB: «Kaiser von Österreich und König von Ungarn».",
+     "locatorEn": "NDB: “Kaiser von Österreich und König von Ungarn”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Franz Joseph, Kaiser von Österreich",
+     "url": "https://www.deutsche-biographie.de/sfz56938.html#ndbcontent",
+     "locator": "NDB: «Von 1867 an regierte F. als konstitutioneller Monarch».",
+     "locatorEn": "NDB: “Von 1867 an regierte F. als konstitutioneller Monarch”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Franz Joseph, Kaiser von Österreich",
+     "url": "https://www.deutsche-biographie.de/sfz56938.html#ndbcontent",
+     "locator": "NDB: «† 21.11.1916 Schönbrunn bei Wien».",
+     "locatorEn": "NDB: “† 21.11.1916 Schönbrunn bei Wien”."
+    }
+   ],
+   "hastaFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Franz Joseph, Kaiser von Österreich",
+     "url": "https://www.deutsche-biographie.de/sfz56938.html#ndbcontent",
+     "locator": "NDB: «als dieser am 2.12.1848 zu Olmütz abdiziert hatte».",
+     "locatorEn": "NDB: “als dieser am 2.12.1848 zu Olmütz abdiziert hatte”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Franz Joseph, Kaiser von Österreich",
+     "url": "https://www.deutsche-biographie.de/sfz56938.html#ndbcontent",
+     "locator": "NDB: «Kaiser von Österreich und König von Ungarn».",
+     "locatorEn": "NDB: “Kaiser von Österreich und König von Ungarn”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Franz Joseph, Kaiser von Österreich",
+     "url": "https://www.deutsche-biographie.de/sfz56938.html#ndbcontent",
+     "locator": "NDB: «Von 1867 an regierte F. als konstitutioneller Monarch».",
+     "locatorEn": "NDB: “Von 1867 an regierte F. als konstitutioneller Monarch”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Franz Joseph, Kaiser von Österreich",
+     "url": "https://www.deutsche-biographie.de/sfz56938.html#ndbcontent",
+     "locator": "NDB: «† 21.11.1916 Schönbrunn bei Wien».",
+     "locatorEn": "NDB: “† 21.11.1916 Schönbrunn bei Wien”."
+    }
+   ]
+  }
+ },
+ "person:FRANZJOSEPH1AUSTRIA:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Franz Joseph, Kaiser von Österreich",
+    "url": "https://www.deutsche-biographie.de/sfz56938.html#ndbcontent",
+    "locator": "NDB: «Kaiser von Österreich, * 18.8.1830 Schönbrunn bei Wien, † 21.11.1916 Schönbrunn bei Wien».",
+    "locatorEn": "NDB: “Kaiser von Österreich, * 18.8.1830 Schönbrunn bei Wien, † 21.11.1916 Schönbrunn bei Wien”."
+   }
+  ]
+ },
+ "person:FRANZJOSEPH1AUSTRIA:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Franz Joseph, Kaiser von Österreich",
+    "url": "https://www.deutsche-biographie.de/sfz56938.html#ndbcontent",
+    "locator": "NDB: «Kaiser von Österreich, * 18.8.1830 Schönbrunn bei Wien, † 21.11.1916 Schönbrunn bei Wien».",
+    "locatorEn": "NDB: “Kaiser von Österreich, * 18.8.1830 Schönbrunn bei Wien, † 21.11.1916 Schönbrunn bei Wien”."
+   }
+  ]
+ },
+ "person:KARL1AUSTRIA:government:Imperio austríaco:1916:1918:Emperador": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Karl, Kaiser von Österreich",
+    "url": "https://www.deutsche-biographie.de/sfz57320.html#ndbcontent",
+    "locator": "NDB: «wurde K. am 21.11.1916 Kaiser von Österreich und König von Ungarn».",
+    "locatorEn": "NDB: “wurde K. am 21.11.1916 Kaiser von Österreich und König von Ungarn”."
+   },
+   {
+    "title": "Neue Deutsche Biographie · Karl, Kaiser von Österreich",
+    "url": "https://www.deutsche-biographie.de/sfz57320.html#ndbcontent",
+    "locator": "NDB: «am 11.11.1918 unterzeichnete K. ein Dokument über den Verzicht auf die Ausübung der Regierungsgeschäfte».",
+    "locatorEn": "NDB: “am 11.11.1918 unterzeichnete K. ein Dokument über den Verzicht auf die Ausübung der Regierungsgeschäfte”."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Karl, Kaiser von Österreich",
+     "url": "https://www.deutsche-biographie.de/sfz57320.html#ndbcontent",
+     "locator": "NDB: «wurde K. am 21.11.1916 Kaiser von Österreich und König von Ungarn».",
+     "locatorEn": "NDB: “wurde K. am 21.11.1916 Kaiser von Österreich und König von Ungarn”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Karl, Kaiser von Österreich",
+     "url": "https://www.deutsche-biographie.de/sfz57320.html#ndbcontent",
+     "locator": "NDB: «am 11.11.1918 unterzeichnete K. ein Dokument über den Verzicht auf die Ausübung der Regierungsgeschäfte».",
+     "locatorEn": "NDB: “am 11.11.1918 unterzeichnete K. ein Dokument über den Verzicht auf die Ausübung der Regierungsgeschäfte”."
+    }
+   ]
+  }
+ },
+ "person:KARL1AUSTRIA:government:Hungría:1916:1918:Rey": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Karl, Kaiser von Österreich",
+    "url": "https://www.deutsche-biographie.de/sfz57320.html#ndbcontent",
+    "locator": "NDB: «wurde K. am 21.11.1916 Kaiser von Österreich und König von Ungarn».",
+    "locatorEn": "NDB: “wurde K. am 21.11.1916 Kaiser von Österreich und König von Ungarn”."
+   },
+   {
+    "title": "Neue Deutsche Biographie · Karl, Kaiser von Österreich",
+    "url": "https://www.deutsche-biographie.de/sfz57320.html#ndbcontent",
+    "locator": "NDB: «am 11.11.1918 unterzeichnete K. ein Dokument über den Verzicht auf die Ausübung der Regierungsgeschäfte».",
+    "locatorEn": "NDB: “am 11.11.1918 unterzeichnete K. ein Dokument über den Verzicht auf die Ausübung der Regierungsgeschäfte”."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Karl, Kaiser von Österreich",
+     "url": "https://www.deutsche-biographie.de/sfz57320.html#ndbcontent",
+     "locator": "NDB: «wurde K. am 21.11.1916 Kaiser von Österreich und König von Ungarn».",
+     "locatorEn": "NDB: “wurde K. am 21.11.1916 Kaiser von Österreich und König von Ungarn”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Karl, Kaiser von Österreich",
+     "url": "https://www.deutsche-biographie.de/sfz57320.html#ndbcontent",
+     "locator": "NDB: «am 11.11.1918 unterzeichnete K. ein Dokument über den Verzicht auf die Ausübung der Regierungsgeschäfte».",
+     "locatorEn": "NDB: “am 11.11.1918 unterzeichnete K. ein Dokument über den Verzicht auf die Ausübung der Regierungsgeschäfte”."
+    }
+   ]
+  }
+ },
+ "person:KARL1AUSTRIA:government:Bohemia:1916:1918:Rey": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Karl, Kaiser von Österreich",
+    "url": "https://www.deutsche-biographie.de/sfz57320.html#ndbcontent",
+    "locator": "NDB: «wurde K. am 21.11.1916 Kaiser von Österreich und König von Ungarn».",
+    "locatorEn": "NDB: “wurde K. am 21.11.1916 Kaiser von Österreich und König von Ungarn”."
+   },
+   {
+    "title": "Neue Deutsche Biographie · Karl, Kaiser von Österreich",
+    "url": "https://www.deutsche-biographie.de/sfz57320.html#ndbcontent",
+    "locator": "NDB: «am 11.11.1918 unterzeichnete K. ein Dokument über den Verzicht auf die Ausübung der Regierungsgeschäfte».",
+    "locatorEn": "NDB: “am 11.11.1918 unterzeichnete K. ein Dokument über den Verzicht auf die Ausübung der Regierungsgeschäfte”."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Karl, Kaiser von Österreich",
+     "url": "https://www.deutsche-biographie.de/sfz57320.html#ndbcontent",
+     "locator": "NDB: «wurde K. am 21.11.1916 Kaiser von Österreich und König von Ungarn».",
+     "locatorEn": "NDB: “wurde K. am 21.11.1916 Kaiser von Österreich und König von Ungarn”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Karl, Kaiser von Österreich",
+     "url": "https://www.deutsche-biographie.de/sfz57320.html#ndbcontent",
+     "locator": "NDB: «am 11.11.1918 unterzeichnete K. ein Dokument über den Verzicht auf die Ausübung der Regierungsgeschäfte».",
+     "locatorEn": "NDB: “am 11.11.1918 unterzeichnete K. ein Dokument über den Verzicht auf die Ausübung der Regierungsgeschäfte”."
+    }
+   ]
+  }
+ },
+ "person:KARL1AUSTRIA:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Karl, Kaiser von Österreich",
+    "url": "https://www.deutsche-biographie.de/sfz57320.html#ndbcontent",
+    "locator": "NDB: «König von Ungarn, * 17.8.1887 Persenbeug (Niederösterreich), † 1.4.1922 Quinta do Monte (Madeira)».",
+    "locatorEn": "NDB: “König von Ungarn, * 17.8.1887 Persenbeug (Niederösterreich), † 1.4.1922 Quinta do Monte (Madeira)”."
+   }
+  ]
+ },
+ "person:KARL1AUSTRIA:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Karl, Kaiser von Österreich",
+    "url": "https://www.deutsche-biographie.de/sfz57320.html#ndbcontent",
+    "locator": "NDB: «König von Ungarn, * 17.8.1887 Persenbeug (Niederösterreich), † 1.4.1922 Quinta do Monte (Madeira)».",
+    "locatorEn": "NDB: “König von Ungarn, * 17.8.1887 Persenbeug (Niederösterreich), † 1.4.1922 Quinta do Monte (Madeira)”."
+   }
+  ]
+ },
+ "person:WILLIAM3ORANGE:government:Orange:1650:1702:Príncipe": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dictionary of National Biography, vol. 61 (1900): William III",
+    "url": "https://archive.org/details/dictionaryofnati61stepuoft",
+    "locator": "DNB: «during the course of his life he only intermittently held possession of Orange, and never set foot there».",
+    "locatorEn": "DNB: “during the course of his life he only intermittently held possession of Orange, and never set foot there”."
+   },
+   {
+    "title": "Dictionary of National Biography, vol. 61 (1900): William III",
+    "url": "https://archive.org/details/dictionaryofnati61stepuoft",
+    "locator": "DNB: «the French occupation of the principality of Orange in 1682».",
+    "locatorEn": "DNB: “the French occupation of the principality of Orange in 1682”."
+   },
+   {
+    "title": "E. Arnaud, Histoire des protestants de Provence, du Comtat Venaissin et de la principauté d’Orange, vol. 2 (1884)",
+    "url": "https://archive.org/details/histoiredespro02arna",
+    "locator": "Arnaud: «l’ordre d’évacuation ne fut donné au gouverneur De Gaoust que le 21 mars 1665».",
+    "locatorEn": "Arnaud: “l’ordre d’évacuation ne fut donné au gouverneur De Gaoust que le 21 mars 1665”."
+   },
+   {
+    "title": "E. Arnaud, Histoire des protestants de Provence, du Comtat Venaissin et de la principauté d’Orange, vol. 2 (1884)",
+    "url": "https://archive.org/details/histoiredespro02arna",
+    "locator": "Arnaud: «Le traité de Ryswick, signé le 20 septembre 1697, rendit la principauté d’Orange à Guillaume III (14 novembre)».",
+    "locatorEn": "Arnaud: “Le traité de Ryswick, signé le 20 septembre 1697, rendit la principauté d’Orange à Guillaume III (14 novembre)”."
+   }
+  ]
+ },
+ "person:WILLIAM1NETHERLANDS:government:Luxemburgo:1815:1840:Gran duque": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 17",
+    "url": "https://archive.org/details/encyclopaediabri17chisrich",
+    "locator": "Britannica 1911: «The congress of Vienna (1814-1815) erected Luxemburg into a grand-duchy, added part of the duchy of Bouillon to it, and assigned it to William I., king of the Netherlands, in return for the German territories of the house of Orange-Nassau».",
+    "locatorEn": "Britannica 1911: “The congress of Vienna (1814-1815) erected Luxemburg into a grand-duchy, added part of the duchy of Bouillon to it, and assigned it to William I., king of the Netherlands, in return for the German territories of the house of Orange-Nassau”."
+   },
+   {
+    "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 28",
+    "url": "https://archive.org/details/encyclopaediabri28chisrich",
+    "locator": "Britannica 1911: «In 1840, on the abdication of his father, he ascended the throne as William II»; final del reinado de Guillermo I.",
+    "locatorEn": "Britannica 1911: “In 1840, on the abdication of his father, he ascended the throne as William II”; end of the reign of William I."
+   }
+  ]
+ },
+ "person:ADOLFO2MAGUNCIA:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «ADOLF ([1423]-Eltville 6 Sep 1475, bur Eberbach)»; entre los hijos de Adolfo II de Nassau-Wiesbaden-Idstein y Margarita de Baden.",
+    "locatorEn": "MedLands: “ADOLF ([1423]-Eltville 6 Sep 1475, bur Eberbach)”; among the children of Adolf II of Nassau-Wiesbaden-Idstein and Margaret of Baden."
+   }
+  ]
+ }
+}

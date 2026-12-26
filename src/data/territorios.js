@@ -1225,6 +1225,10 @@ const TERRITORIOS_BASE = Object.freeze({
       {
         "desde": 1354,
         "clase": "ducado"
+      },
+      {
+        "desde": 1815,
+        "clase": "gran_ducado"
       }
     ]
   },

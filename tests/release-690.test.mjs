@@ -106,7 +106,7 @@ test('6.9.0: the 1789–1815 audit stays strict with the new rulers', () => {
   assert.ok(report.total >= 414, String(report.total)); // 9.0.0: a floor.
   assert.ok(report.dia >= 373, String(report.dia)); // 9.0.0: a floor.
   assert.equal(report.mes, 25);
-  assert.ok(report.ano <= 19, String(report.ano)); // 9.0.0: bounds known only by year may only go down. V11.5: +2 for Bokei Khan (1812–1815), new and listed with their reason in NAPOLEONIC_PENDING. V13: +1 for the last Elector of Trier (1794).
+  assert.ok(report.ano <= 22, String(report.ano)); // 9.0.0: bounds known only by year may only go down. V11.5: +2 for Bokei Khan (1812–1815), new and listed with their reason in NAPOLEONIC_PENDING. V13: +1 for the last Elector of Trier (1794). V14: +3 for the duchy of Nassau (1806, both reigns) and Luxembourg (1815).
   assert.deepEqual(report.unexplained, []);
   assert.deepEqual(report.stale, []);
 });
