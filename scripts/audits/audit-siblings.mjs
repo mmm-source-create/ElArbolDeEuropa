@@ -6,6 +6,7 @@ import {PERSONAS} from '../../src/data/personas.js';
 /** Ausencias investigadas en las que el dato no puede registrarse con una fuente. */
 export const EXPLAINED_GAPS = {
   NICOLAS1OPAVA: 'Hijo ilegítimo de Otakar II; la madre no está en el árbol.',
+  SVIATOSLAVTVER: 'Hijo de la primera esposa de Yaroslav III, cuyo nombre MedLands da entre corchetes («[Natalia]»); no está en el árbol.',
   DAVIDBORGUTR: 'Hijo ilegítimo de Felipe el Bueno; la madre no está en el árbol.',
   PHILIPPBORGUTR: 'Hijo ilegítimo de Felipe el Bueno; la madre no está en el árbol.',
   ALFONSOFADRIQUE: 'Hijo ilegítimo de Federico II de Sicilia, anterior a su matrimonio.',

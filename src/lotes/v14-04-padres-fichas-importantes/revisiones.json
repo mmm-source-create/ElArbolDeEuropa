@@ -1,0 +1,392 @@
+{
+ "person:MARIAOSETIA:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Russia, Rurik",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «MARIA of Ossetia , daughter of --- (-19 Mar 1206).» … «Vsevolod & his first wife had twelve children»",
+    "locatorEn": "MedLands: “MARIA of Ossetia , daughter of --- (-19 Mar 1206).” … “Vsevolod & his first wife had twelve children”"
+   }
+  ]
+ },
+ "person:MARIAOSETIA:spouse:VSEVOLOD3VLAD": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Russia, Rurik",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «MARIA of Ossetia , daughter of --- (-19 Mar 1206).» … «Vsevolod & his first wife had twelve children»",
+    "locatorEn": "MedLands: “MARIA of Ossetia , daughter of --- (-19 Mar 1206).” … “Vsevolod & his first wife had twelve children”"
+   }
+  ]
+ },
+ "person:XENIATVER:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Russia, Rurik",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «m secondly (1263) XENIA Iurievna , daughter of IURII Mikhailovich, a boyar in Novgorod (-after 1286»",
+    "locatorEn": "MedLands: “m secondly (1263) XENIA Iurievna , daughter of IURII Mikhailovich, a boyar in Novgorod (-after 1286”"
+   }
+  ]
+ },
+ "person:XENIATVER:spouse:YAROSLAV3VLAD": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Russia, Rurik",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «m secondly (1263) XENIA Iurievna , daughter of IURII Mikhailovich, a boyar in Novgorod (-after 1286»",
+    "locatorEn": "MedLands: “m secondly (1263) XENIA Iurievna , daughter of IURII Mikhailovich, a boyar in Novgorod (-after 1286”"
+   }
+  ]
+ },
+ "person:ANNAKASHIN:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Russia, Rurik",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «m (8 Nov 1294) ANNA Dmitrievna of Rostov , daughter of DMITRY Borisovich Prince of Rostov & his wife --- (-3 Oct 1368). She became a nun as SOFIA . She was canonised as St Anne of Kashin 21 Jul 1650, although her cult was prohibited from 1677 until 7 Nov 1908» … «Mikhail & his wife had five children: a) DMITRY Mikhailovich \"Groznye Otchi/Menacing Ees\" (15 Oct 1299-executed [Sarai] 15 Sep 1325)»",
+    "locatorEn": "MedLands: “m (8 Nov 1294) ANNA Dmitrievna of Rostov , daughter of DMITRY Borisovich Prince of Rostov & his wife --- (-3 Oct 1368). She became a nun as SOFIA . She was canonised as St Anne of Kashin 21 Jul 1650, although her cult was prohibited from 1677 until 7 Nov 1908” … “Mikhail & his wife had five children: a) DMITRY Mikhailovich \"Groznye Otchi/Menacing Ees\" (15 Oct 1299-executed [Sarai] 15 Sep 1325)”"
+   }
+  ]
+ },
+ "person:ANNAKASHIN:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Russia, Rurik",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «m (8 Nov 1294) ANNA Dmitrievna of Rostov , daughter of DMITRY Borisovich Prince of Rostov & his wife --- (-3 Oct 1368). She became a nun as SOFIA . She was canonised as St Anne of Kashin 21 Jul 1650, although her cult was prohibited from 1677 until 7 Nov 1908» … «Mikhail & his wife had five children: a) DMITRY Mikhailovich \"Groznye Otchi/Menacing Ees\" (15 Oct 1299-executed [Sarai] 15 Sep 1325)»",
+    "locatorEn": "MedLands: “m (8 Nov 1294) ANNA Dmitrievna of Rostov , daughter of DMITRY Borisovich Prince of Rostov & his wife --- (-3 Oct 1368). She became a nun as SOFIA . She was canonised as St Anne of Kashin 21 Jul 1650, although her cult was prohibited from 1677 until 7 Nov 1908” … “Mikhail & his wife had five children: a) DMITRY Mikhailovich \"Groznye Otchi/Menacing Ees\" (15 Oct 1299-executed [Sarai] 15 Sep 1325)”"
+   }
+  ]
+ },
+ "person:ANNAKASHIN:spouse:MIJAILTVER": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Russia, Rurik",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «m (8 Nov 1294) ANNA Dmitrievna of Rostov , daughter of DMITRY Borisovich Prince of Rostov & his wife --- (-3 Oct 1368). She became a nun as SOFIA . She was canonised as St Anne of Kashin 21 Jul 1650, although her cult was prohibited from 1677 until 7 Nov 1908» … «Mikhail & his wife had five children: a) DMITRY Mikhailovich \"Groznye Otchi/Menacing Ees\" (15 Oct 1299-executed [Sarai] 15 Sep 1325)»",
+    "locatorEn": "MedLands: “m (8 Nov 1294) ANNA Dmitrievna of Rostov , daughter of DMITRY Borisovich Prince of Rostov & his wife --- (-3 Oct 1368). She became a nun as SOFIA . She was canonised as St Anne of Kashin 21 Jul 1650, although her cult was prohibited from 1677 until 7 Nov 1908” … “Mikhail & his wife had five children: a) DMITRY Mikhailovich \"Groznye Otchi/Menacing Ees\" (15 Oct 1299-executed [Sarai] 15 Sep 1325)”"
+   }
+  ]
+ },
+ "person:MARIACHERNIGOV:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Russia, Rurik",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «m (10 Feb 1227) MARIA Mikhailovna of Chernigov , daughter of MIKHAIL Vsevolodich Grand Prince of Kiev & his wife Maria Romanovna of Galich (-7 or 9 Dec 1271). Vasilko & his wife had two children: 1. BORIS Vasilkovich (24 Jul 1231-16 Sep 1277)»",
+    "locatorEn": "MedLands: “m (10 Feb 1227) MARIA Mikhailovna of Chernigov , daughter of MIKHAIL Vsevolodich Grand Prince of Kiev & his wife Maria Romanovna of Galich (-7 or 9 Dec 1271). Vasilko & his wife had two children: 1. BORIS Vasilkovich (24 Jul 1231-16 Sep 1277)”"
+   }
+  ]
+ },
+ "person:MARIACHERNIGOV:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Russia, Rurik",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «m (10 Feb 1227) MARIA Mikhailovna of Chernigov , daughter of MIKHAIL Vsevolodich Grand Prince of Kiev & his wife Maria Romanovna of Galich (-7 or 9 Dec 1271). Vasilko & his wife had two children: 1. BORIS Vasilkovich (24 Jul 1231-16 Sep 1277)»",
+    "locatorEn": "MedLands: “m (10 Feb 1227) MARIA Mikhailovna of Chernigov , daughter of MIKHAIL Vsevolodich Grand Prince of Kiev & his wife Maria Romanovna of Galich (-7 or 9 Dec 1271). Vasilko & his wife had two children: 1. BORIS Vasilkovich (24 Jul 1231-16 Sep 1277)”"
+   }
+  ]
+ },
+ "person:MARIACHERNIGOV:spouse:VASILKOROSTOV": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Russia, Rurik",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «m (10 Feb 1227) MARIA Mikhailovna of Chernigov , daughter of MIKHAIL Vsevolodich Grand Prince of Kiev & his wife Maria Romanovna of Galich (-7 or 9 Dec 1271). Vasilko & his wife had two children: 1. BORIS Vasilkovich (24 Jul 1231-16 Sep 1277)»",
+    "locatorEn": "MedLands: “m (10 Feb 1227) MARIA Mikhailovna of Chernigov , daughter of MIKHAIL Vsevolodich Grand Prince of Kiev & his wife Maria Romanovna of Galich (-7 or 9 Dec 1271). Vasilko & his wife had two children: 1. BORIS Vasilkovich (24 Jul 1231-16 Sep 1277)”"
+   }
+  ]
+ },
+ "person:MARIAMUROM:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Russia, Rurik",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «m (1248) MARIA Iaroslavna of Murom , daughter of IAROSLAV Iurievich Prince of Murom & his wife --- (-1297). Boris & his wife had three children: a) DMITRY Borisovich (11 Sep 1253-[1293/94]).» … «Strongly anti-Mongol, he clashed with his brother Konstantin, who sought support from the Mongols, the dispute lasting fourteen years»",
+    "locatorEn": "MedLands: “m (1248) MARIA Iaroslavna of Murom , daughter of IAROSLAV Iurievich Prince of Murom & his wife --- (-1297). Boris & his wife had three children: a) DMITRY Borisovich (11 Sep 1253-[1293/94]).” … “Strongly anti-Mongol, he clashed with his brother Konstantin, who sought support from the Mongols, the dispute lasting fourteen years”"
+   }
+  ]
+ },
+ "person:MARIAMUROM:spouse:BORISROSTOV": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Russia, Rurik",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «m (1248) MARIA Iaroslavna of Murom , daughter of IAROSLAV Iurievich Prince of Murom & his wife --- (-1297). Boris & his wife had three children: a) DMITRY Borisovich (11 Sep 1253-[1293/94]).» … «Strongly anti-Mongol, he clashed with his brother Konstantin, who sought support from the Mongols, the dispute lasting fourteen years»",
+    "locatorEn": "MedLands: “m (1248) MARIA Iaroslavna of Murom , daughter of IAROSLAV Iurievich Prince of Murom & his wife --- (-1297). Boris & his wife had three children: a) DMITRY Borisovich (11 Sep 1253-[1293/94]).” … “Strongly anti-Mongol, he clashed with his brother Konstantin, who sought support from the Mongols, the dispute lasting fourteen years”"
+   }
+  ]
+ },
+ "person:VSEVOLOD3VLAD:spouse:MARIAOSETIA": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Russia, Rurik",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «MARIA of Ossetia , daughter of --- (-19 Mar 1206).» … «Vsevolod & his first wife had twelve children»",
+    "locatorEn": "MedLands: “MARIA of Ossetia , daughter of --- (-19 Mar 1206).” … “Vsevolod & his first wife had twelve children”"
+   }
+  ]
+ },
+ "person:KONSTANTINROSTOV:mother": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Russia, Rurik",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «KONSTANTIN Vsevolodich Grand Prince of Vladimir , son of VSEVOLOD Iurievich \"Balshoe Gniezdo/Big Nest\" Prince of Vladimir & his first wife Maria of Ossetia (-2 Feb 1218)»",
+    "locatorEn": "MedLands: “KONSTANTIN Vsevolodich Grand Prince of Vladimir , son of VSEVOLOD Iurievich \"Balshoe Gniezdo/Big Nest\" Prince of Vladimir & his first wife Maria of Ossetia (-2 Feb 1218)”"
+   }
+  ]
+ },
+ "person:YURI2VLAD:mother": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Russia, Rurik",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «IURII Vsevolodich Prince of Vladimir , son of VSEVOLOD Iurievich \"Balshoe Gniezdo/Big Nest\" Prince of Vladimir & his first wife Maria of Ossetia (1188-1238)»",
+    "locatorEn": "MedLands: “IURII Vsevolodich Prince of Vladimir , son of VSEVOLOD Iurievich \"Balshoe Gniezdo/Big Nest\" Prince of Vladimir & his first wife Maria of Ossetia (1188-1238)”"
+   }
+  ]
+ },
+ "person:YAROSLAV2VLAD:mother": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Russia, Rurik",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «Vsevolod & his first wife had twelve children» … «8. IAROSLAV FEDOR Vsevolodich (8 Feb 1191-30 Sep 1246)»",
+    "locatorEn": "MedLands: “Vsevolod & his first wife had twelve children” … “8. IAROSLAV FEDOR Vsevolodich (8 Feb 1191-30 Sep 1246)”"
+   }
+  ]
+ },
+ "person:SVIATOSLAV3VLAD:mother": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Russia, Rurik",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «Vsevolod & his first wife had twelve children» … «11. SVIATOSLAV GABRIEL Vsevolodich (27 Mar 1196-3 Feb 1252)»",
+    "locatorEn": "MedLands: “Vsevolod & his first wife had twelve children” … “11. SVIATOSLAV GABRIEL Vsevolodich (27 Mar 1196-3 Feb 1252)”"
+   }
+  ]
+ },
+ "person:YAROSLAV3VLAD:spouse:XENIATVER": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Russia, Rurik",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «m secondly (1263) XENIA Iurievna , daughter of IURII Mikhailovich, a boyar in Novgorod (-after 1286»",
+    "locatorEn": "MedLands: “m secondly (1263) XENIA Iurievna , daughter of IURII Mikhailovich, a boyar in Novgorod (-after 1286”"
+   }
+  ]
+ },
+ "person:MIJAILTVER:mother": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Russia, Rurik",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «MIKHAIL Iaroslavich Grand Prince of Tver , son of IAROSLAV III Iaroslavich Prince of Tver, Grand Prince of Vladimir & his second wife Xenia Iurievna (-murdered 22 Nov 1318)»",
+    "locatorEn": "MedLands: “MIKHAIL Iaroslavich Grand Prince of Tver , son of IAROSLAV III Iaroslavich Prince of Tver, Grand Prince of Vladimir & his second wife Xenia Iurievna (-murdered 22 Nov 1318)”"
+   }
+  ]
+ },
+ "person:MIJAILTVER:spouse:ANNAKASHIN": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Russia, Rurik",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «m (8 Nov 1294) ANNA Dmitrievna of Rostov , daughter of DMITRY Borisovich Prince of Rostov & his wife --- (-3 Oct 1368). She became a nun as SOFIA . She was canonised as St Anne of Kashin 21 Jul 1650, although her cult was prohibited from 1677 until 7 Nov 1908» … «Mikhail & his wife had five children: a) DMITRY Mikhailovich \"Groznye Otchi/Menacing Ees\" (15 Oct 1299-executed [Sarai] 15 Sep 1325)»",
+    "locatorEn": "MedLands: “m (8 Nov 1294) ANNA Dmitrievna of Rostov , daughter of DMITRY Borisovich Prince of Rostov & his wife --- (-3 Oct 1368). She became a nun as SOFIA . She was canonised as St Anne of Kashin 21 Jul 1650, although her cult was prohibited from 1677 until 7 Nov 1908” … “Mikhail & his wife had five children: a) DMITRY Mikhailovich \"Groznye Otchi/Menacing Ees\" (15 Oct 1299-executed [Sarai] 15 Sep 1325)”"
+   }
+  ]
+ },
+ "person:DMITRITVER:mother": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Russia, Rurik",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «m (8 Nov 1294) ANNA Dmitrievna of Rostov , daughter of DMITRY Borisovich Prince of Rostov & his wife --- (-3 Oct 1368). She became a nun as SOFIA . She was canonised as St Anne of Kashin 21 Jul 1650, although her cult was prohibited from 1677 until 7 Nov 1908» … «Mikhail & his wife had five children: a) DMITRY Mikhailovich \"Groznye Otchi/Menacing Ees\" (15 Oct 1299-executed [Sarai] 15 Sep 1325)»",
+    "locatorEn": "MedLands: “m (8 Nov 1294) ANNA Dmitrievna of Rostov , daughter of DMITRY Borisovich Prince of Rostov & his wife --- (-3 Oct 1368). She became a nun as SOFIA . She was canonised as St Anne of Kashin 21 Jul 1650, although her cult was prohibited from 1677 until 7 Nov 1908” … “Mikhail & his wife had five children: a) DMITRY Mikhailovich \"Groznye Otchi/Menacing Ees\" (15 Oct 1299-executed [Sarai] 15 Sep 1325)”"
+   }
+  ]
+ },
+ "person:ALEKSANDRTVER:mother": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Russia, Rurik",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «ALEKSANDR Mikhailovich of Tver , son of MIKHAIL Iaroslavich Grand Prince of Vladimir & his wife Anna Dmitrievna of Rostov (7 Oct 1301-executed 22 Oct 1339)»",
+    "locatorEn": "MedLands: “ALEKSANDR Mikhailovich of Tver , son of MIKHAIL Iaroslavich Grand Prince of Vladimir & his wife Anna Dmitrievna of Rostov (7 Oct 1301-executed 22 Oct 1339)”"
+   }
+  ]
+ },
+ "person:KONSTANTINTVER:mother": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Russia, Rurik",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «KONSTANTIN Mikhailovich of Tver , son of MIKHAIL Iaroslavich Grand Prince of Vladimir & his wife Anna Dmitrievna of Rostov ([1304]-1345)»",
+    "locatorEn": "MedLands: “KONSTANTIN Mikhailovich of Tver , son of MIKHAIL Iaroslavich Grand Prince of Vladimir & his wife Anna Dmitrievna of Rostov ([1304]-1345)”"
+   }
+  ]
+ },
+ "person:VASILIKASHIN:mother": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Russia, Rurik",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «Mikhail & his wife had five children» … «e) VASILY Mikhailovich (-1368)»",
+    "locatorEn": "MedLands: “Mikhail & his wife had five children” … “e) VASILY Mikhailovich (-1368)”"
+   }
+  ]
+ },
+ "person:VASILKOROSTOV:spouse:MARIACHERNIGOV": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Russia, Rurik",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «m (10 Feb 1227) MARIA Mikhailovna of Chernigov , daughter of MIKHAIL Vsevolodich Grand Prince of Kiev & his wife Maria Romanovna of Galich (-7 or 9 Dec 1271). Vasilko & his wife had two children: 1. BORIS Vasilkovich (24 Jul 1231-16 Sep 1277)»",
+    "locatorEn": "MedLands: “m (10 Feb 1227) MARIA Mikhailovna of Chernigov , daughter of MIKHAIL Vsevolodich Grand Prince of Kiev & his wife Maria Romanovna of Galich (-7 or 9 Dec 1271). Vasilko & his wife had two children: 1. BORIS Vasilkovich (24 Jul 1231-16 Sep 1277)”"
+   }
+  ]
+ },
+ "person:BORISROSTOV:mother": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Russia, Rurik",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «m (10 Feb 1227) MARIA Mikhailovna of Chernigov , daughter of MIKHAIL Vsevolodich Grand Prince of Kiev & his wife Maria Romanovna of Galich (-7 or 9 Dec 1271). Vasilko & his wife had two children: 1. BORIS Vasilkovich (24 Jul 1231-16 Sep 1277)»",
+    "locatorEn": "MedLands: “m (10 Feb 1227) MARIA Mikhailovna of Chernigov , daughter of MIKHAIL Vsevolodich Grand Prince of Kiev & his wife Maria Romanovna of Galich (-7 or 9 Dec 1271). Vasilko & his wife had two children: 1. BORIS Vasilkovich (24 Jul 1231-16 Sep 1277)”"
+   }
+  ]
+ },
+ "person:BORISROSTOV:spouse:MARIAMUROM": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Russia, Rurik",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «m (1248) MARIA Iaroslavna of Murom , daughter of IAROSLAV Iurievich Prince of Murom & his wife --- (-1297). Boris & his wife had three children: a) DMITRY Borisovich (11 Sep 1253-[1293/94]).» … «Strongly anti-Mongol, he clashed with his brother Konstantin, who sought support from the Mongols, the dispute lasting fourteen years»",
+    "locatorEn": "MedLands: “m (1248) MARIA Iaroslavna of Murom , daughter of IAROSLAV Iurievich Prince of Murom & his wife --- (-1297). Boris & his wife had three children: a) DMITRY Borisovich (11 Sep 1253-[1293/94]).” … “Strongly anti-Mongol, he clashed with his brother Konstantin, who sought support from the Mongols, the dispute lasting fourteen years”"
+   }
+  ]
+ },
+ "person:GLEBBELOOZERO:mother": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Russia, Rurik",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «GLEB Vasilkovich , son of VASILKO Konstantinovich Prince of Rostov & his wife Maria Mikhailovna of Chernigov (1237-13 Dec 1278)»",
+    "locatorEn": "MedLands: “GLEB Vasilkovich , son of VASILKO Konstantinovich Prince of Rostov & his wife Maria Mikhailovna of Chernigov (1237-13 Dec 1278)”"
+   }
+  ]
+ },
+ "person:DMITRIROSTOV:mother": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Russia, Rurik",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «m (1248) MARIA Iaroslavna of Murom , daughter of IAROSLAV Iurievich Prince of Murom & his wife --- (-1297). Boris & his wife had three children: a) DMITRY Borisovich (11 Sep 1253-[1293/94]).» … «Strongly anti-Mongol, he clashed with his brother Konstantin, who sought support from the Mongols, the dispute lasting fourteen years»",
+    "locatorEn": "MedLands: “m (1248) MARIA Iaroslavna of Murom , daughter of IAROSLAV Iurievich Prince of Murom & his wife --- (-1297). Boris & his wife had three children: a) DMITRY Borisovich (11 Sep 1253-[1293/94]).” … “Strongly anti-Mongol, he clashed with his brother Konstantin, who sought support from the Mongols, the dispute lasting fourteen years”"
+   }
+  ]
+ },
+ "person:KONSTANTINBORISOVICH:mother": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Russia, Rurik",
+    "url": "https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm",
+    "locator": "MedLands: «KONSTANTIN Borisovich , son of BORIS Vasilkovich Prince of Rostov & his wife Maria Iaroslavna of Murom (30 Jul 1255-1307)»",
+    "locatorEn": "MedLands: “KONSTANTIN Borisovich , son of BORIS Vasilkovich Prince of Rostov & his wife Maria Iaroslavna of Murom (30 Jul 1255-1307)”"
+   }
+  ]
+ }
+}
