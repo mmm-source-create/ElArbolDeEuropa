@@ -4,7 +4,7 @@
 .atlas-toolbar-menu > summary:focus-visible, .atlas-toolbar-menu-panel > button:focus-visible, .atlas-guide button:focus-visible, .tree-scroll:focus-visible { outline: 3px solid var(--eade-gold); outline-offset: 2px; }
 .atlas-toolbar-menu-panel { position: absolute; z-index: 70; top: calc(100% + 6px); left: 0; display: grid; gap: 2px; width: max-content; min-width: 178px; max-width: min(300px, calc(100vw - 20px)); padding: 7px; border: 1px solid var(--eade-border); border-radius: var(--r-sm, 6px); background: var(--eade-paper-bright); box-shadow: var(--eade-shadow-card); }
 .atlas-tools-menu .atlas-toolbar-menu-panel { left: auto; right: 0; }
-.atlas-toolbar-menu-panel strong { padding: 9px 7px 3px; color: var(--eade-muted); font-size: var(--fs-2xs, 10px); text-transform: uppercase; letter-spacing: .08em; }
+.atlas-toolbar-menu-panel strong { padding: 9px 7px 3px; color: var(--eade-muted); font-size: var(--fs-2xs, 10px); }
 .atlas-toolbar-menu-panel > button { display: flex; align-items: center; justify-content: flex-start; gap: 7px; width: 100%; box-sizing: border-box; min-height: 32px; padding: 5px 8px; border: 0; border-radius: var(--r-sm, 6px); background: transparent; color: var(--eade-ink); font: inherit; font-size: var(--fs-xs, 11px); text-align: left; cursor: pointer; }
 .atlas-toolbar-menu-panel > button:hover, .atlas-toolbar-menu-panel > button[aria-pressed="true"] { background: var(--eade-paper-soft); }
 .atlas-toolbar-menu-panel > button:disabled { opacity: .55; cursor: not-allowed; }

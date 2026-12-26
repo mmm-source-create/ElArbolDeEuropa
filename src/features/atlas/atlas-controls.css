@@ -6,7 +6,7 @@
 .atlas-search-results { position: absolute; top: calc(100% + 5px); left: 0; width: min(440px, 90vw); max-height: min(70vh, 620px); overflow: auto; padding: 12px; background: var(--eade-paper-bright); color: var(--eade-ink); border: 1px solid var(--eade-border); border-radius: var(--r-md, 10px); box-shadow: 0 14px 32px rgba(0,0,0,.23); }
 .atlas-search-results > span { display: block; margin-bottom: 8px; color: var(--eade-muted); font: var(--fs-sm, 12px) var(--eade-sans); }
 .atlas-search-results section { padding: 7px 0; border-top: 1px solid var(--eade-border); }
-.atlas-search-results section > strong { display: block; margin: 2px 0 5px; color: var(--eade-muted); font: 700 var(--fs-2xs, 10px) var(--eade-sans); text-transform: uppercase; letter-spacing: .07em; }
+.atlas-search-results section > strong { display: block; margin: 2px 0 5px; color: var(--eade-muted); font: 700 var(--fs-2xs, 10px) var(--eade-sans); }
 .atlas-search-results :is(a, button) { display: flex; justify-content: space-between; gap: 10px; align-items: center; width: 100%; min-height: 40px; padding: 6px 8px; background: transparent; border: 0; border-radius: var(--r-sm, 6px); color: var(--eade-ink); text-align: left; text-decoration: none; cursor: pointer; font: var(--fs-md, 13px) var(--eade-sans); }
 .atlas-search-results :is(a, button):is(:hover,:focus-visible) { background: var(--eade-paper-soft); outline: 2px solid var(--eade-gold); }
 .atlas-search-results small { color: var(--eade-muted); white-space: nowrap; }
@@ -24,7 +24,7 @@ html[data-eade-theme="dark"] .wrap .search-box svg { color: var(--eade-muted); }
 .bio-scroll-section:focus-visible { outline: 2px solid var(--eade-gold); outline-offset: 3px; }
 .bio-section-heading { margin: 0 0 12px; color: var(--eade-ink); font: 700 var(--fs-md, 13px) var(--eade-sans); }
 .bio-family-actions { display: grid; gap: 7px; padding: 8px 0 14px; }
-.bio-family-actions > span { color: var(--eade-muted); font: 700 var(--fs-2xs, 10px) var(--eade-sans); text-transform: uppercase; }
+.bio-family-actions > span { color: var(--eade-muted); font: 700 var(--fs-2xs, 10px) var(--eade-sans); }
 .bio-family-actions > div { display: flex; flex-wrap: wrap; gap: 5px; }
 .bio-family-actions button { min-height: 36px; padding: 7px 9px; border: 1px solid var(--eade-border); border-radius: var(--r-sm, 6px); background: var(--eade-paper-bright); color: var(--eade-ink); cursor: pointer; font: var(--fs-xs, 11px) var(--eade-sans); }
 .bio-family-actions button:is(:hover,:focus-visible) { border-color: var(--eade-wine); }

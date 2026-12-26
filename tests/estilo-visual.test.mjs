@@ -26,3 +26,9 @@ test('la letra de títulos no baja de 28 px', () => {
     assert.ok(!/--fs-(?:2xs|xs|sm|md|lg|xl|2xl|title)\b/.test(size) && !(parseFloat(size) < 28 && size.endsWith('px')), `${file}: ${rule}`);
   }
 });
+
+test('ningún rótulo grita: los estilos no ponen texto en mayúsculas', () => {
+  // The Moving Polygons lab keeps its own labels.
+  for (const file of files.filter(file => !file.includes(`${path.sep}labs${path.sep}`)))
+    assert.doesNotMatch(read(file), /text-transform:\s*uppercase/, file);
+});

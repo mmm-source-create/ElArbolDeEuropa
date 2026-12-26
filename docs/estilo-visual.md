@@ -3,19 +3,36 @@
 Regla para toda la web, Atlas incluido, en los dos idiomas y en los dos temas.
 Una página nueva usa estas variables y no declara letras ni colores propios.
 
+## Logotipo
+
+El cuadrado con la corona, el nombre y el subtítulo son una sola pieza, en los dos idiomas:
+
+- El nombre y el subtítulo tienen el mismo ancho y juntos ocupan el alto del cuadrado, desde las letras
+  altas del nombre hasta la parte más baja de la «g». Solo la tilde de «Árbol» sale por arriba, para que
+  el logotipo mida casi lo mismo en los dos idiomas.
+- Las letras son DM Sans convertida en trazos: 700 el nombre y 400 el subtítulo. No se escribe el
+  logotipo con texto ni se cambian por separado el tamaño, el color o la separación de sus partes.
+- En la web se usa `SiteLogo.jsx`. Fuera de ella, los archivos de `public/brand/`:
+  `lockup-<idioma>-claro.svg` sobre crema y `-oscuro.svg` sobre fondo oscuro.
+- Alto: 36 px en ordenador, 30 px en móvil y 26 px en los móviles estrechos. Por debajo de 340 px de
+  pantalla, y en los iconos, queda solo el cuadrado con la corona.
+- Los dibuja `scripts/assets/brand_lockup.py`.
+
 ## Letra
 
 | Oficio | Letra | Variable | Dónde |
 | --- | --- | --- | --- |
 | Títulos grandes | Cormorant Garamond 600 | `--eade-display` | Títulos y cifras destacadas de 28 px o más |
-| Títulos pequeños | DM Sans 600–700 | `--eade-title` | Nombre del sitio, tarjetas, apartados y cualquier título por debajo de 28 px |
+| Títulos pequeños | DM Sans 600–700 | `--eade-title` | Tarjetas, apartados y cualquier título por debajo de 28 px |
 | Lectura | Iowan Old Style, Palatino o Georgia | `--eade-serif` | Párrafos de biografías, historias y relatos |
 | Controles | DM Sans | `--eade-sans` | Menús, botones, filtros, fechas, datos, árbol y mapa |
 
 - Cormorant no se usa por debajo de 28 px ni en párrafos: sus trazos finos casi
   desaparecen y sus minúsculas son bajas. Los títulos medianos usan `--fs-display-md`
   (32 px) y los pequeños `--fs-title` (19 px) con `--eade-title`.
-- Sin rótulos en mayúsculas espaciadas ni en dorado sobre los títulos.
+- Los rótulos van en minúscula con mayúscula inicial y en gris, sin mayúsculas sostenidas, letras espaciadas
+  ni dorado: Manuel lo confirmó el 26 de diciembre de 2026 («antes era como que te gritaba el texto»).
+  El laboratorio de Moving Polygons conserva los suyos.
 - Los años y las cifras van alineados con las mayúsculas. Los dos archivos latinos
   de Cormorant ya llevan ese juego de cifras: si se cambian, hay que repetirlo.
 - Las letras se sirven desde la propia web. Las de sustitución tienen las mismas

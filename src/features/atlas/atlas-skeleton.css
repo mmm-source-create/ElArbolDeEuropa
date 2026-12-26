@@ -1,7 +1,6 @@
 /* Overlay real boxes; row borders stay on their real parent. */
 .atlas-loading{--sk-fill:var(--eade-border,var(--eade-border));--sk-highlight:var(--eade-paper-bright,#fff9ec)}
 .atlas-loading .sk{position:relative}
-.atlas-logo-holder{display:inline-flex;width:28px;height:28px;flex-shrink:0}
 .atlas-loading .sk::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;background:linear-gradient(105deg,var(--sk-fill) 32%,var(--sk-highlight) 50%,var(--sk-fill) 68%);background-size:280% 100%}
 .atlas-loading.loading .sk{color:transparent!important;text-shadow:none!important}
 .atlas-loading.loading .sk>*{opacity:0}
