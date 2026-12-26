@@ -10,9 +10,9 @@ import {describeChange} from '../EuropeDateBar.jsx';
 import {translatedEquivalent} from '../../english/routes.js';
 import {englishLabel} from '../../english/v6/englishRuntime.js';
 
-// Barra de trabajo: búsqueda, año, filtros activos y modos.
-export default function AtlasTopbar({vm, searchOpen, searchResults, setSearchOpen}) {
-  const {actualizarAnioDesdeRango, alternarReproduccionHistoria, anioGlobal, cambiarFechaAtlas, fechaMes, anioInput, atlasScene, confirmarAnioEscrito, currentSearchIndex, gobernantesActivosEnAnio, irACoincidencia, locale, modoTrabajo, personasVivasEnAnio, positions, query, queryTrim, reproduciendoHistoria, restablecerAnio, searchMatchIds, seleccionarEvento, seleccionarPersonaPorId, setAnioInput, setQuery, setReproduciendoHistoria} = vm;
+// Barra del año: se queda al pie de la pantalla, bajo el árbol y el mapa.
+export function AtlasYearBar({vm}) {
+  const {actualizarAnioDesdeRango, alternarReproduccionHistoria, anioGlobal, cambiarFechaAtlas, fechaMes, anioInput, atlasScene, confirmarAnioEscrito, gobernantesActivosEnAnio, locale, personasVivasEnAnio, reproduciendoHistoria, restablecerAnio, setAnioInput, setReproduciendoHistoria} = vm;
   const en=locale==='en';
   // 7.0.4 · «Siguiente cambio» lives next to the player: the next recorded day after the date shown, up to 1815.
   const changeIndex=useMemo(()=>atlasChangeIndex(PERSONAS),[]);
@@ -35,57 +35,9 @@ export default function AtlasTopbar({vm, searchOpen, searchResults, setSearchOpe
   const nextChange=nextFound&&nextFound.year<=TL_MAX?nextFound:null;
   const nextText=nextChange?`${formatAtlasDate(nextChange.date,locale)} · ${describeChange(nextChange.changes[0],locale)}`:(en?'No later change up to 1815':'No hay más cambios hasta 1815');
   const goNextChange=()=>nextChange&&cambiarFechaAtlas({year:nextChange.year,month:isMonthlyYear(nextChange.year)?nextChange.date.slice(0,7):null});
-  const label=value=>en?englishLabel(value):value;
-  const entityHref=(kind,name)=>{const esKind={dinastia:'dinastia',territorio:'territorio',historia:'historia'}[kind],path=`/es/${esKind}/${slugPublico(name)}`;return en?(translatedEquivalent(path,'en')||path):path;};
   return (
-    <div className={`workspace-topbar${modoTrabajo ? " is-work-mode" : ""}`}>
-        <section className="workspace-topbar-section workspace-toolbar-search" onBlur={e=>{if(!e.currentTarget.contains(e.relatedTarget))setSearchOpen(false);}}>
-          <div className="toolbar-label sk" style={{"--sk-index":0}}>{en?'Search':'Búsqueda'}</div>
-          {/* 6.2.1: the whole box is the field; a press anywhere but on a control focuses it. */}
-          <div className="search-box toolbar-search-box sk" style={{"--sk-index":1}} onMouseDown={e=>{if(e.target.closest('button,input'))return;e.preventDefault();e.currentTarget.querySelector('input')?.focus();}}>
-            <Search size={13} aria-hidden="true" />
-            <input
-              id="atlas-person-search"
-              placeholder={en?'Search people, houses, places, stories…':'Buscar personas, casas, lugares, historias…'}
-              aria-label={en?'Search the entire Atlas':'Buscar en todo el Atlas'}
-              aria-expanded={searchOpen && Boolean(queryTrim)}
-              aria-controls="atlas-search-results"
-              value={query}
-              onFocus={()=>setSearchOpen(true)}
-              onChange={(event) => {setQuery(event.target.value);setSearchOpen(true);}}
-              onKeyDown={(event) => {
-                if (event.key === "Escape") setSearchOpen(false);
-                if (event.key === "Enter" && searchResults.people.length) {
-                  event.preventDefault();
-                  vm.growth.onSelect(searchResults.people[0].id);
-                  setSearchOpen(false);
-                }
-              }}
-            />
-              <div className="toolbar-search-nav" hidden={!queryTrim}>
-                <span className="toolbar-search-count" aria-label={searchMatchIds.length?`${Math.max(1,currentSearchIndex+1)} / ${searchMatchIds.length} ${en?'people':'personas'}`:`0 ${en?'people':'personas'}`}>
-                  {searchMatchIds.length ? `${Math.max(1, currentSearchIndex + 1)} / ${searchMatchIds.length}` : '0'}
-                </span>
-                <button type="button" className="nav-btn search-nav-btn" aria-label={en?'Previous person in search':'Persona anterior de la búsqueda'} disabled={!searchMatchIds.length} onClick={() => irACoincidencia(-1)}>
-                  <ChevronRight size={10} style={{ transform: "rotate(180deg)" }} />
-                </button>
-                <button type="button" className="nav-btn search-nav-btn" aria-label={en?'Next person in search':'Persona siguiente de la búsqueda'} disabled={!searchMatchIds.length} onClick={() => irACoincidencia(1)}>
-                  <ChevronRight size={10} />
-                </button>
-                <button type="button" className="nav-btn search-nav-btn" aria-label={en?'Clear search':'Borrar búsqueda'} title={en?'Clear search':'Borrar búsqueda'} onClick={() => { setQuery(''); setSearchOpen(false); }}><X size={12}/></button>
-              </div>
-          </div>
-          {searchOpen && queryTrim && <div id="atlas-search-results" className="atlas-search-results" aria-label={en?'Results from the entire database':'Resultados de toda la base'}>
-            <span role="status">{searchResults.total ? `${searchResults.total} ${en?'matches in the Atlas':'coincidencias en el Atlas'}` : en?'No matches':'No hay coincidencias'}</span>
-            {searchResults.people.length > 0 && <section aria-label={en?'People':'Personas'}><strong>{en?'People':'Personas'}</strong>{searchResults.people.map(p=><button type="button" key={p.id} onClick={()=>{if(atlasScene === "europa")seleccionarPersonaPorId(p.id,{abrirAtlas:true});vm.growth.onSelect(p.id);setSearchOpen(false);}}><span>{p.nombre}</span><small>{positions[p.id]?(en?'View in tree':'Ver en el árbol'):(en?'View record and family':'Ver ficha y familia')}</small></button>)}</section>}
-            {searchResults.dynasties.length > 0 && <section aria-label={en?'Dynasties':'Dinastías'}><strong>{en?'Dynasties':'Dinastías'}</strong>{searchResults.dynasties.map(name=><a key={name} href={entityHref('dinastia',name)}><span>{label(name)}</span><small>{en?'Open house':'Abrir casa'}</small></a>)}</section>}
-            {searchResults.territories.length > 0 && <section aria-label={en?'Territories':'Territorios'}><strong>{en?'Territories':'Territorios'}</strong>{searchResults.territories.map(name=><a key={name} href={entityHref('territorio',name)}><span>{label(name)}</span><small>{en?'Open territory':'Abrir territorio'}</small></a>)}</section>}
-            {searchResults.stories.length > 0 && <section aria-label={en?'Stories':'Historias'}><strong>{en?'Stories':'Historias'}</strong>{searchResults.stories.map(story=><a key={story.id} href={entityHref('historia',story.titulo)}><span>{label(story.titulo)}</span><small>{en?'Read story':'Leer historia'}</small></a>)}</section>}
-            {searchResults.events.length > 0 && <section aria-label={en?'Events':'Acontecimientos'}><strong>{en?'Events':'Acontecimientos'}</strong>{searchResults.events.map(event=><button type="button" key={event.id} onClick={()=>{seleccionarEvento(event);setSearchOpen(false);}}><span>{label(event.titulo)}</span><small>{en?'Go to year':'Ir al año'} {event.anio ?? event.desde}</small></button>)}</section>}
-          </div>}
-        </section>
-
-        <section className="workspace-topbar-section workspace-toolbar-year">
+    <div className="atlas-year-dock">
+        <section className="workspace-toolbar-year">
           <div className="global-year-heading-row">
             <div className="toolbar-label sk" style={{"--sk-index":0}}>{en?'Global year':'Año global'}</div>
 
@@ -186,5 +138,60 @@ export default function AtlasTopbar({vm, searchOpen, searchResults, setSearchOpe
         </section>
 
       </div>
+  );
+}
+
+// Búsqueda del Atlas, en la barra superior.
+export default function AtlasSearch({vm, searchOpen, searchResults, setSearchOpen}) {
+  const {atlasScene, currentSearchIndex, irACoincidencia, locale, positions, query, queryTrim, searchMatchIds, seleccionarEvento, seleccionarPersonaPorId, setQuery} = vm;
+  const en=locale==='en';
+  const label=value=>en?englishLabel(value):value;
+  const entityHref=(kind,name)=>{const esKind={dinastia:'dinastia',territorio:'territorio',historia:'historia'}[kind],path=`/es/${esKind}/${slugPublico(name)}`;return en?(translatedEquivalent(path,'en')||path):path;};
+  return (
+        <section className="workspace-toolbar-search" onBlur={e=>{if(!e.currentTarget.contains(e.relatedTarget))setSearchOpen(false);}}>
+          <div className="toolbar-label sk" style={{"--sk-index":0}}>{en?'Search':'Búsqueda'}</div>
+          {/* 6.2.1: the whole box is the field; a press anywhere but on a control focuses it. */}
+          <div className="search-box toolbar-search-box sk" style={{"--sk-index":1}} onMouseDown={e=>{if(e.target.closest('button,input'))return;e.preventDefault();e.currentTarget.querySelector('input')?.focus();}}>
+            <Search size={13} aria-hidden="true" />
+            <input
+              id="atlas-person-search"
+              placeholder={en?'Search people, houses, places, stories…':'Buscar personas, casas, lugares, historias…'}
+              aria-label={en?'Search the entire Atlas':'Buscar en todo el Atlas'}
+              aria-expanded={searchOpen && Boolean(queryTrim)}
+              aria-controls="atlas-search-results"
+              value={query}
+              onFocus={()=>setSearchOpen(true)}
+              onChange={(event) => {setQuery(event.target.value);setSearchOpen(true);}}
+              onKeyDown={(event) => {
+                if (event.key === "Escape") setSearchOpen(false);
+                if (event.key === "Enter" && searchResults.people.length) {
+                  event.preventDefault();
+                  vm.growth.onSelect(searchResults.people[0].id);
+                  setSearchOpen(false);
+                }
+              }}
+            />
+              <div className="toolbar-search-nav" hidden={!queryTrim}>
+                <span className="toolbar-search-count" aria-label={searchMatchIds.length?`${Math.max(1,currentSearchIndex+1)} / ${searchMatchIds.length} ${en?'people':'personas'}`:`0 ${en?'people':'personas'}`}>
+                  {searchMatchIds.length ? `${Math.max(1, currentSearchIndex + 1)} / ${searchMatchIds.length}` : '0'}
+                </span>
+                <button type="button" className="nav-btn search-nav-btn" aria-label={en?'Previous person in search':'Persona anterior de la búsqueda'} disabled={!searchMatchIds.length} onClick={() => irACoincidencia(-1)}>
+                  <ChevronRight size={10} style={{ transform: "rotate(180deg)" }} />
+                </button>
+                <button type="button" className="nav-btn search-nav-btn" aria-label={en?'Next person in search':'Persona siguiente de la búsqueda'} disabled={!searchMatchIds.length} onClick={() => irACoincidencia(1)}>
+                  <ChevronRight size={10} />
+                </button>
+                <button type="button" className="nav-btn search-nav-btn" aria-label={en?'Clear search':'Borrar búsqueda'} title={en?'Clear search':'Borrar búsqueda'} onClick={() => { setQuery(''); setSearchOpen(false); }}><X size={12}/></button>
+              </div>
+          </div>
+          {searchOpen && queryTrim && <div id="atlas-search-results" className="atlas-search-results" aria-label={en?'Results from the entire database':'Resultados de toda la base'}>
+            <span role="status">{searchResults.total ? `${searchResults.total} ${en?'matches in the Atlas':'coincidencias en el Atlas'}` : en?'No matches':'No hay coincidencias'}</span>
+            {searchResults.people.length > 0 && <section aria-label={en?'People':'Personas'}><strong>{en?'People':'Personas'}</strong>{searchResults.people.map(p=><button type="button" key={p.id} onClick={()=>{if(atlasScene === "europa")seleccionarPersonaPorId(p.id,{abrirAtlas:true});vm.growth.onSelect(p.id);setSearchOpen(false);}}><span>{p.nombre}</span><small>{positions[p.id]?(en?'View in tree':'Ver en el árbol'):(en?'View record and family':'Ver ficha y familia')}</small></button>)}</section>}
+            {searchResults.dynasties.length > 0 && <section aria-label={en?'Dynasties':'Dinastías'}><strong>{en?'Dynasties':'Dinastías'}</strong>{searchResults.dynasties.map(name=><a key={name} href={entityHref('dinastia',name)}><span>{label(name)}</span><small>{en?'Open house':'Abrir casa'}</small></a>)}</section>}
+            {searchResults.territories.length > 0 && <section aria-label={en?'Territories':'Territorios'}><strong>{en?'Territories':'Territorios'}</strong>{searchResults.territories.map(name=><a key={name} href={entityHref('territorio',name)}><span>{label(name)}</span><small>{en?'Open territory':'Abrir territorio'}</small></a>)}</section>}
+            {searchResults.stories.length > 0 && <section aria-label={en?'Stories':'Historias'}><strong>{en?'Stories':'Historias'}</strong>{searchResults.stories.map(story=><a key={story.id} href={entityHref('historia',story.titulo)}><span>{label(story.titulo)}</span><small>{en?'Read story':'Leer historia'}</small></a>)}</section>}
+            {searchResults.events.length > 0 && <section aria-label={en?'Events':'Acontecimientos'}><strong>{en?'Events':'Acontecimientos'}</strong>{searchResults.events.map(event=><button type="button" key={event.id} onClick={()=>{seleccionarEvento(event);setSearchOpen(false);}}><span>{label(event.titulo)}</span><small>{en?'Go to year':'Ir al año'} {event.anio ?? event.desde}</small></button>)}</section>}
+          </div>}
+        </section>
   );
 }

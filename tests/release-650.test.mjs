@@ -39,12 +39,13 @@ test('650: clearing favourites in Settings also clears saved views',()=>{
  const storage=memory();storage.setItem(SAVED_VIEWS_KEY,'[]');storage.setItem('arbol-europa-favoritos-v1','[]');
  clearLocalData(storage,'favorites');assert.equal(storage.map.size,0);
 });
-test('650: the Atlas toolbar offers saved views and the year bar stays under the sticky header',()=>{
+test('650: the Atlas toolbar offers saved views and the year bar stays in view',()=>{
  assert.match(fs.readFileSync('src/features/atlas/view/AtlasToolbar.jsx','utf8'),/<SavedViewsMenu vm=\{vm\}/);
- const css=fs.readFileSync('src/features/atlas/atlas-refinements.css','utf8');
- assert.match(css,/\.workspace-topbar\{position:sticky;top:calc\(var\(--atlas-header-offset,0px\) \+ var\(--atlas-toolbar-height,0px\) - var\(--atlas-topbar-tuck,0px\)\)/);
+ const css=fs.readFileSync('src/features/atlas/view/atlas-workspace.css','utf8');
+ assert.match(css,/\.atlas-toolbar\{position:sticky;top:var\(--atlas-header-offset,0px\)/);
+ assert.match(css,/\.atlas-year-dock\{position:sticky;bottom:0/);
  const view=fs.readFileSync('src/features/atlas/ExplorerView.jsx','utf8');
- for(const name of ['--atlas-toolbar-height','--atlas-topbar-tuck'])assert(view.includes(`'${name}'`),name);
+ for(const name of ['--atlas-toolbar-height','--atlas-dock-height'])assert(view.includes(`'${name}'`),name);
  assert(fs.existsSync('docs/reviews/6.5.0-atlas-discoverability.md'));
 });
 test('650: saved views never read window.localStorage outside a guard',()=>{

@@ -1,5 +1,5 @@
 import {groupByRegion, territoryOrder, territoryRegion} from '../../../domain/filters/atlasFilters.js';
-import {ChevronDown, ChevronRight} from 'lucide-react';
+import {ChevronDown, ChevronRight, X} from 'lucide-react';
 import {REINO_COLOR, REINO_COLOR_DEFAULT} from '../../../cartography/kingdomMaps.js';
 import {PERSONAS} from '../../../data/personas.js';
 import {ACCENTS, SIN_FECHA} from '../atlasModel.js';
@@ -58,7 +58,7 @@ function DynastyFilterNode({name,options,selected,expanded,onToggle,onExpand,fol
 
 // Panel lateral de filtros.
 export default function AtlasFiltersPanel({vm, filterCount, filtrosCompactosRestantes, filtrosCompactosVisibles, regionesDinasticas}) {
-  const {alternarSeccionFiltro, anioGlobal, dinastias, dinastiasExpandidas, filterSectionsOpen, filtrosActivosCompactos, historiaActiva, limpiarSoloFiltros, locale, opciones, relaciones, setDinastias, setDinastiasExpandidas, setRelaciones, setSiglos, setSoloDocumentados, setTerritorialFilterMode, setTerritorios, setTerritoriosExpandidos, setTitulos, siglos, soloDocumentados, territorialFilterMode, territorios, territoriosExpandidos, titulos, toggle, visiblePeople} = vm;
+  const {alternarPanelAuxiliar, alternarSeccionFiltro, anioGlobal, dinastias, dinastiasExpandidas, filterSectionsOpen, filtrosActivosCompactos, historiaActiva, limpiarSoloFiltros, locale, opciones, relaciones, setDinastias, setDinastiasExpandidas, setRelaciones, setSiglos, setSoloDocumentados, setTerritorialFilterMode, setTerritorios, setTerritoriosExpandidos, setTitulos, siglos, soloDocumentados, territorialFilterMode, territorios, territoriosExpandidos, titulos, toggle, visiblePeople} = vm;
   const en=locale==='en',tr=(es,english)=>en?english:es;
   const territoryModes=en?TERRITORY_FILTER_MODES.map((option,index)=>({...option,label:['Associated','Ruling in the selected year'][index]})):TERRITORY_FILTER_MODES;
   return (
@@ -69,6 +69,7 @@ export default function AtlasFiltersPanel({vm, filterCount, filtrosCompactosRest
               <span className="panel-count sk" style={{"--sk-index":4}}>
                 {visiblePeople.length !== PERSONAS.length ? `${visiblePeople.length} / ${PERSONAS.length} ${tr('visibles','visible')}` : `${PERSONAS.length} ${tr('personas','people')}`}
               </span>
+              <button type="button" className="atlas-filters-close" aria-label={tr('Cerrar filtros','Close filters')} onClick={() => alternarPanelAuxiliar('filtros')}><X size={16} aria-hidden="true"/></button>
             </div>
             <div className={`filter-active-overview${filtrosActivosCompactos.length ? " has-active" : ""}`}>
               <span className="filter-active-overview-label">{tr('Filtros activos','Active filters')}</span>

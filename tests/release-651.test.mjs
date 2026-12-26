@@ -12,7 +12,7 @@ test('651: the Atlas keeps one place for each feature',()=>{
  assert(!fs.existsSync('src/features/atlas/view/CompareBar.jsx'));assert(!fs.existsSync('src/ui/ActionDial.jsx'));
  assert(!/ActionDial|atlas-mobile-shortcuts|CompareBar/.test(view));
  assert(!/atlas-panels-menu|Compartir persona|Cobertura documental|Centrar persona/.test(toolbar));
- assert.match(toolbar,/atlas-panel-toggles/);assert.match(toolbar,/<SavedViewsMenu vm=\{vm\}/);
+ assert.match(toolbar,/atlas-filters-toggle/);assert.match(toolbar,/<SavedViewsMenu vm=\{vm\}/);
  assert(!/tree-list-toggle/.test(read('src/features/atlas/view/AtlasTreeStage.jsx')));
  assert.match(read('src/features/atlas/view/AtlasTreeStage.jsx'),/centrarSeleccion/);
  assert(!/workspace-map-hint/.test(read('src/features/atlas/view/AtlasMapStage.jsx')));

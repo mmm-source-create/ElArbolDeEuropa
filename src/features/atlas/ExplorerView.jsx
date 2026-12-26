@@ -36,8 +36,9 @@ import "../../ui/SegmentedControl.jsx";
 import "./atlas-interactions.css";
 import "./atlas-refinements.css";
 import "./atlas-mobile.css";
+import "./view/atlas-workspace.css";
 import AtlasToolbar from './view/AtlasToolbar.jsx';
-import AtlasTopbar from './view/AtlasTopbar.jsx';
+import {AtlasYearBar} from './view/AtlasTopbar.jsx';
 import FocusBar from './view/FocusBar.jsx';
 import AtlasFiltersPanel from './view/AtlasFiltersPanel.jsx';
 import AtlasTreeStage from './view/AtlasTreeStage.jsx';
@@ -54,7 +55,6 @@ const EuropeYearView = React.lazy(loadEuropeYearView);
 export default function ExplorerView({ vm, loading = false, loadError = false, onRetry, ready = true }) {
   const mobile = useAtlasMobile();
   const [searchOpen,setSearchOpen] = React.useState(false);
-  const [mobileToolsOpen,setMobileToolsOpen] = React.useState(false);
   const [guideOpen,setGuideOpen] = React.useState(() => typeof window !== "undefined" && new URLSearchParams(window.location.search).get("tutorial") === "1");
   const [bioSection,setBioSection] = React.useState('resumen');
   const bioScrollRef = React.useRef(null);
@@ -67,11 +67,9 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
     window.addEventListener('eade:preferences-changed', onPreferences);
     return () => window.removeEventListener('eade:preferences-changed', onPreferences);
   }, []);
-  const guideButtonRef = React.useRef(null);
   const guideOpenerRef = React.useRef(null);
-  const viewMenuRef = React.useRef(null);
   const toolsMenuRef = React.useRef(null);
-  const toolbarMenus = [viewMenuRef, toolsMenuRef];
+  const toolbarMenus = [toolsMenuRef];
   const closeOtherToolbarMenus = (current) => {
     toolbarMenus.forEach((ref) => { if (ref.current && ref.current !== current) ref.current.open = false; });
   };
@@ -92,18 +90,21 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
     return () => { document.removeEventListener('pointerdown', onPointerDown); document.removeEventListener('keydown', onKeyDown); };
   }, []);
   const openGuide = () => { guideOpenerRef.current = document.activeElement; setGuideOpen(true); };
-  const closeGuide = () => { setGuideOpen(false); requestAnimationFrame(() => (guideOpenerRef.current?.isConnected ? guideOpenerRef.current : guideButtonRef.current)?.focus()); };
+  const closeGuide = () => { setGuideOpen(false); requestAnimationFrame(() => (guideOpenerRef.current?.isConnected ? guideOpenerRef.current : toolsMenuRef.current?.querySelector('summary'))?.focus()); };
   const {
     connectionIds, setConnectionIds, connectionCriterion, setConnectionCriterion, connectionResult, locale, territorios,
     dinastias, titulos, siglos, relaciones, seleccion, mode, anioGlobal, atlasScene,
     infoProyecto, setInfoProyecto, favoritosOpen, setFavoritosOpen, soloFavoritos, soloDocumentados, historiaPasoIndex,
     personHistory, modoTrabajo, setModoTrabajo, graph, historiaActiva, opciones,
     actualizarAnioDesdeRango, mostrarArbol, mostrarMapa, mostrarFiltros, mostrarBiografia, mostrarCronologia, vistaPrincipal,
-    layoutLaterales, alternarPanelAuxiliar, visiblePeople, queryTrim, seleccionarPersonaPorId, centrarSeleccion,
+    alternarPanelAuxiliar, visiblePeople, queryTrim, seleccionarPersonaPorId, centrarSeleccion,
     seleccionarEvento, aplicarPasoHistoria, iniciarHistoria, cambiarPasoHistoria, salirHistoria, filtrosActivosCompactos,
     cambiarIdioma,
   } = vm;
   const en = locale === 'en';
+  // A phone shows one canvas at a time: with both views active, the tree.
+  const showTree = mostrarArbol, showMap = mostrarMapa && !(mobile && mostrarArbol);
+  const canvasView = showTree && showMap ? 'ambos' : vistaPrincipal === 'ambos' ? 'arbol' : vistaPrincipal;
   const filtrosCompactosVisibles = filtrosActivosCompactos.slice(0, 6);
   const filtrosCompactosRestantes = Math.max(0, filtrosActivosCompactos.length - filtrosCompactosVisibles.length);
   const filterCount = territorios.length + dinastias.length + titulos.length + siglos.length + relaciones.length + Number(soloFavoritos) + Number(soloDocumentados);
@@ -179,7 +180,6 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
     } else if (step.action === 'share') vm.compartirPersona();
     else if (step.action === 'favorites') {
       vm.changeAtlasScene('atlas');
-      setMobileToolsOpen(true);
       setFavoritosOpen(true);
     }
     else if (step.action === 'center') {
@@ -203,25 +203,21 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
   React.useEffect(() => {
     const header = document.querySelector('.site-header');
     const root = document.documentElement;
-    // 6.5.0: the year bar sticks right under the Atlas toolbar, so the map and the year stay on screen together.
-    const toolbar = document.querySelector('.wrap .atlas-toolbar');
+    const toolbar = document.querySelector('.wrap .atlas-toolbar'), dock = document.querySelector('.wrap .atlas-year-dock');
     const update = () => {
       const position = header && window.getComputedStyle?.(header).position;
       const sticky = position === 'sticky' || position === 'fixed';
       root.style.setProperty('--atlas-header-offset', sticky ? `${header.getBoundingClientRect().height}px` : '0px');
       root.style.setProperty('--atlas-toolbar-height', toolbar ? `${toolbar.getBoundingClientRect().height}px` : '0px');
-      // When search sits above the year (narrow screens), it slides under the toolbar and only the year row stays.
-      const topbar = document.querySelector('.wrap .workspace-topbar'), year = topbar?.querySelector('.workspace-toolbar-year');
-      const tuck = topbar && year ? Math.max(0, year.getBoundingClientRect().top - topbar.getBoundingClientRect().top - (parseFloat(window.getComputedStyle(topbar).paddingTop) || 0)) : 0;
-      root.style.setProperty('--atlas-topbar-tuck', `${tuck}px`);
+      // The months of 1789–1815 add a row to the year bar.
+      if (dock) root.style.setProperty('--atlas-dock-height', `${dock.getBoundingClientRect().height}px`);
     };
     update();
     const observer = typeof ResizeObserver === 'function' ? new ResizeObserver(update) : null;
     if (header) observer?.observe(header);
     if (toolbar) observer?.observe(toolbar);
-    const topbar = document.querySelector('.wrap .workspace-topbar');
-    if (topbar) observer?.observe(topbar);
-    return () => { observer?.disconnect(); for (const name of ['--atlas-header-offset','--atlas-toolbar-height','--atlas-topbar-tuck']) root.style.removeProperty(name); };
+    if (dock) observer?.observe(dock);
+    return () => { observer?.disconnect(); for (const name of ['--atlas-header-offset','--atlas-toolbar-height','--atlas-dock-height']) root.style.removeProperty(name); };
   }, [modoTrabajo]);
   const [sceneSliding, setSceneSliding] = React.useState(false);
   const previousSceneRef = React.useRef(atlasScene);
@@ -272,9 +268,8 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
       {loadError && <AtlasLoadError onRetry={onRetry} locale={locale}/>}
       {!modoTrabajo && <SiteHeader variant="atlas" locale={locale} onLanguageChange={cambiarIdioma} />}
     <div className={`wrap atlas-scene-${atlasScene}${historiaActiva ? " story-reading-active" : ""}${modoTrabajo ? " atlas-work-mode" : ""}`} inert={!ready}>
-      {/* V5.20 · Cabecera fija: vistas y paneles, escena en el centro y acciones. */}
-      <AtlasToolbar vm={vm} closeOtherToolbarMenus={closeOtherToolbarMenus} guideButtonRef={guideButtonRef} mobileToolsOpen={mobileToolsOpen} onToolbarMenuToggle={onToolbarMenuToggle} setGuideOpen={openGuide} setMobileToolsOpen={setMobileToolsOpen} toolsMenuRef={toolsMenuRef} vistasAntesDeConectarRef={vistasAntesDeConectarRef} filterCount={filterCount} />
-      <AtlasTopbar vm={vm} searchOpen={searchOpen} searchResults={searchResults} setSearchOpen={setSearchOpen} />
+      {/* Una sola barra fija: buscar, elegir vista, filtrar y «Más opciones». */}
+      <AtlasToolbar vm={vm} mobile={mobile} showTree={showTree} showMap={showMap} closeOtherToolbarMenus={closeOtherToolbarMenus} onToolbarMenuToggle={onToolbarMenuToggle} openGuide={openGuide} toolsMenuRef={toolsMenuRef} vistasAntesDeConectarRef={vistasAntesDeConectarRef} filterCount={filterCount} searchOpen={searchOpen} searchResults={searchResults} setSearchOpen={setSearchOpen} />
 
       <p className="atlas-visually-hidden" role="status" aria-live="polite">
         {seleccion ? `${en ? 'Selected person' : 'Persona seleccionada'}: ${seleccion.nombre}.` : en ? 'No person selected.' : 'No hay persona seleccionada.'}
@@ -313,25 +308,21 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
       <div className="atlas-scenes-track">
       <div className="atlas-traditional" hidden={atlasScene !== 'atlas' && !sceneSliding}>
       <div
-        className={`workspace-grid ${historiaActiva ? (mostrarBiografia ? "workspace-layout-right" : "workspace-layout-center") : layoutLaterales} workspace-no-timeline`}
+        className={`workspace-grid ${mostrarBiografia && !mobile ? "workspace-layout-right" : "workspace-layout-center"} workspace-no-timeline`}
         style={{
           // V5.20 · Anchos fijos: sin redimensionar, sin saltos ni marcos de arrastre.
-          "--workspace-left-width": "280px",
           "--workspace-right-width": "330px",
         }}
       >
         {mostrarFiltros && !historiaActiva && <AtlasFiltersPanel vm={vm} filterCount={filterCount} filtrosCompactosRestantes={filtrosCompactosRestantes} filtrosCompactosVisibles={filtrosCompactosVisibles} regionesDinasticas={regionesDinasticas} />}
 
         <main
-          className={`workspace-main workspace-main-${vistaPrincipal}`}
-          style={mostrarArbol && mostrarMapa ? {
-            "--tree-pane-fr": "1fr",
-            "--map-pane-fr": "1fr",
-          } : undefined}
+          className={`workspace-main workspace-main-${canvasView}`}
         >
-          {mostrarArbol && <AtlasTreeStage vm={vm} setGuideOpen={openGuide} treeListOpen={treeListOpen} />}
+          {showTree && <AtlasTreeStage vm={vm} setGuideOpen={openGuide} treeListOpen={treeListOpen} showMap={showMap} />}
 
-          {mostrarMapa && atlasScene === 'atlas' && <AtlasMapStage vm={vm} />}
+          {/* With both views, the map sits in the corner of the tree, once there is a person to show. */}
+          {showMap && atlasScene === 'atlas' && (!showTree || seleccion) && <AtlasMapStage vm={vm} inset={showTree} />}
         </main>
 
         {!mobile && biography}
@@ -346,6 +337,7 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
       </div>
 
       </StoryWorkspace>
+      <AtlasYearBar vm={vm} />
       {mobile && biography && createPortal(<div className="wrap atlas-mobile-profile-root"><div className="workspace-grid">{biography}</div></div>,document.body)}
 
       {!modoTrabajo && (

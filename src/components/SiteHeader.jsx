@@ -2,15 +2,9 @@ import { useEffect, useState } from "react";
 
 import {translatedEquivalent} from '../features/english/routes.js';
 import {CHALLENGE_PUBLIC} from '../features/desafio/visibility.js';
-import {SCREEN_NOTICE_KEY} from "../features/public/screenNotice.js";
 import {SITE_NAME, SITE_NAME_EN} from "../app/siteConfig.js";
 import SiteLogo from './SiteLogo.jsx';
 import SettingsPanel from '../features/settings/SettingsPanel.jsx';
-
-function noticeWasDismissed() {
-  try { return typeof window !== "undefined" && window.sessionStorage.getItem(SCREEN_NOTICE_KEY) === "1"; }
-  catch { return false; }
-}
 
 export default function SiteHeader({
   variant = "public",
@@ -19,12 +13,6 @@ export default function SiteHeader({
   pathname,
   prerendered = false,
 }) {
-  const [noticeDismissed, setNoticeDismissed] = useState(() => prerendered ? false : noticeWasDismissed());
-  useEffect(() => { if (prerendered) setNoticeDismissed(noticeWasDismissed()); }, [prerendered]);
-  const dismissNotice = () => {
-    setNoticeDismissed(true);
-    try { window.sessionStorage.setItem(SCREEN_NOTICE_KEY, "1"); } catch { /* Navigation works without storage. */ }
-  };
   const isAtlas = variant === "atlas";
   const path = pathname || (typeof window === "undefined" ? "/es/" : window.location.pathname);
   const active = locale === "en" ? (/\/story(?:\/|$)|\/stories/.test(path) ? "historias" : /\/person(?:\/|$)|\/people/.test(path) ? "personas" : /\/dynast(?:y|ies)/.test(path)?"dinastias":/\/territor(?:y|ies)/.test(path)?"territorios":/\/events?(?:\/|$)/.test(path)?"acontecimientos":/\/challenge/.test(path)?"desafio":null) : isAtlas ? "atlas" : /\/persona(?:s|\/|$)/.test(path) ? "personas" : /\/dinastia(?:s|\/|$)/.test(path) ? "dinastias" : /\/territorio(?:s|\/|$)/.test(path) ? "territorios" : /\/historia(?:s|\/|$)/.test(path) ? "historias" : /\/eventos?(?:\/|$)/.test(path) ? "acontecimientos" : /\/desafio/.test(path) ? "desafio" : null;
@@ -75,10 +63,6 @@ export default function SiteHeader({
           </span>
         </SettingsPanel>
       </div>
-      {isAtlas && !noticeDismissed && <aside className="site-screen-notice" aria-label={locale === "en" ? "Viewing recommendation" : "Recomendación de visualización"}>
-        <details><summary>{locale === 'en' ? 'About the mobile view' : 'Sobre la vista móvil'}</summary><p>{locale === "en" ? "For a more comfortable view of the tree, map and timeline, we recommend using a larger screen." : "Para explorar el árbol, el mapa y la cronología con más comodidad, recomendamos usar una pantalla grande."}</p></details>
-        <button type="button" onClick={dismissNotice} aria-label={locale === "en" ? "Dismiss recommendation" : "Cerrar aviso"}><span aria-hidden="true">×</span></button>
-      </aside>}
       <span id="contenido" className="skip-target" tabIndex={-1}/>
     </header>
   );

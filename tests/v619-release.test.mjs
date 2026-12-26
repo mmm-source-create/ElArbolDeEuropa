@@ -86,7 +86,7 @@ test('mobile panel choices survive resizing and remounting without overwriting d
   global.window=dom.window;global.document=dom.window.document;global.IS_REACT_ACT_ENVIRONMENT=true;
   let mobile=true, root;const listeners=new Set();
   window.matchMedia=()=>({get matches(){return mobile;},addEventListener:(_,f)=>listeners.add(f),removeEventListener:(_,f)=>listeners.delete(f)});
-  function Harness(){const state=useAtlasLayout({panelesVisibles:{filtros:true,biografia:true,cronologia:true}},null);return React.createElement('button',{onClick:()=>state.alternarPanelAuxiliar('filtros')},JSON.stringify(state.panelesVisibles));}
+  function Harness(){const state=useAtlasLayout({panelesVisibles:{filtros:true,biografia:true,cronologia:true}});return React.createElement('button',{onClick:()=>state.alternarPanelAuxiliar('filtros')},JSON.stringify(state.panelesVisibles));}
   const panels=()=>JSON.parse(document.querySelector('button').textContent);
   const resize=async value=>{mobile=value;await act(()=>listeners.forEach(f=>f()));};
   try {
@@ -112,7 +112,7 @@ test('a language or history panel snapshot applies only to the active viewport',
   const mobile={filtros:false,biografia:true,cronologia:false};
   let root;
   function Harness(){
-    const layout=useAtlasLayout({panelesVisibles:snapshot},null,true);
+    const layout=useAtlasLayout({panelesVisibles:snapshot},true);
     return React.createElement('span',null,JSON.stringify(layout.panelesVisibles));
   }
   try {
@@ -131,11 +131,11 @@ test('a language or history panel snapshot applies only to the active viewport',
   } finally {if(root)await act(()=>root.unmount());dom.window.close();Object.assign(global,previous);}
 });
 
-test('reading pages do not show a larger-screen warning; Atlas advice is collapsed',()=>{
+test('neither reading pages nor the Atlas show a larger-screen warning',()=>{
   for(const locale of ['es','en']) {
-    const publicHtml=renderToStaticMarkup(React.createElement(SiteHeader,{variant:'public',locale,prerendered:true}));
-    assert(!publicHtml.includes('site-screen-notice'));
-    const doc=new JSDOM(renderToStaticMarkup(React.createElement(SiteHeader,{variant:'atlas',locale,prerendered:true}))).window.document;
-    assert(doc.querySelector('.site-screen-notice details'));assert(!doc.querySelector('.site-screen-notice details').open);
+    for(const variant of ['public','atlas']) {
+      const html=renderToStaticMarkup(React.createElement(SiteHeader,{variant,locale,prerendered:true}));
+      assert(!html.includes('site-screen-notice'),`${variant} ${locale}`);
+    }
   }
 });

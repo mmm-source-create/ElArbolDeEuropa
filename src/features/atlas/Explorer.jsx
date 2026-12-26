@@ -70,6 +70,8 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
   const mapViewportRef = useRef(savedSession?.mapViewport || null);
   const recordMapViewport = useCallback(viewport => { mapViewportRef.current = viewport; }, []);
   const scrollRef = useRef(null);
+  // Where the tree was when it last left the screen (Map view, or a phone).
+  const treePositionRef = useRef(null);
   const tlScrollRef = useRef(null);
   const timelineListRef = useRef(null);
   const [locale, setLocale] = useState(() => {
@@ -142,7 +144,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     arbol: true,
     mapa: typeof window !== 'undefined' && !window.matchMedia('(max-width: 700px)').matches,
   });
-  const { panelesVisibles, filterSectionsOpen, bioSectionsOpen, alternarPanelAuxiliar, alternarSeccionFiltro, alternarSeccionBio, restoreAtlasLayout } = useAtlasLayout(savedSession, atlasIds, restorePanels);
+  const { panelesVisibles, filterSectionsOpen, bioSectionsOpen, alternarPanelAuxiliar, alternarSeccionFiltro, alternarSeccionBio, restoreAtlasLayout } = useAtlasLayout(savedSession, restorePanels);
   const [atlasExpansionFeedback, setAtlasExpansionFeedback] = useState(null);
   const [personHistory, setPersonHistory] = useState(savedSession?.personHistory ?? { ids: [], index: -1 });
   const [modoTrabajo, setModoTrabajo] = useState(false);
@@ -479,13 +481,6 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
   const mostrarBiografia = panelesVisibles.biografia;
   const mostrarCronologia = panelesVisibles.cronologia;
   const vistaPrincipal = mostrarArbol && mostrarMapa ? "ambos" : (mostrarArbol ? "arbol" : "mapa");
-  const layoutLaterales = mostrarFiltros && mostrarBiografia
-    ? "workspace-layout-both"
-    : mostrarFiltros
-      ? "workspace-layout-left"
-      : mostrarBiografia
-        ? "workspace-layout-right"
-        : "workspace-layout-center";
 
   // 7.16.0: inside 1789–1815 a chosen month decides who is alive and who rules (its last day).
   const diaAtlas = useMemo(() => fechaMes && monthYear(fechaMes) === anioGlobal ? civilRange(fechaMes).last : null, [fechaMes, anioGlobal]);
@@ -1557,12 +1552,12 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     eventosOrdenados, eventoSeleccionado,
     historiaActiva, opciones, personaBio, toggle, focoSet,
     hiddenByCollapse, fechaMes, cambiarFechaAtlas, actualizarAnioDesdeRango, confirmarAnioEscrito, restablecerAnio, moverAnioHistoria, alternarReproduccionHistoria,
-    mostrarArbol, mostrarMapa, mostrarFiltros, mostrarBiografia, mostrarCronologia, vistaPrincipal, layoutLaterales,
+    mostrarArbol, mostrarMapa, mostrarFiltros, mostrarBiografia, mostrarCronologia, vistaPrincipal,
     alternarPanelAuxiliar, personasVivasEnAnio, gobernantesActivosEnAnio, visiblePeople,
     renderedTreeUnits, positions, canvasSize, queryTrim, searchMatchIds, papalCompact, setPapalCompact, europeView, updateEuropeView, vacancyLabels,
     irACoincidencia, limpiarSoloFiltros,
     connectorLayerKey, connectors: [...papalLines, ...crossPartnerLines, ...connectors], scrollBy, onPointerDown,
-    onPointerMove, endDrag, cambiarZoomArbol, seleccionarPersonaPorId, navegarHistorialPersona, centrarSeleccion, cerrarSeleccion,
+    onPointerMove, endDrag, cambiarZoomArbol, seleccionarPersonaPorId, navegarHistorialPersona, centrarSeleccion, treePositionRef, cerrarSeleccion,
     centerTimelineOnYear, alternarFavorito, seleccionarEvento, aplicarPasoHistoria, iniciarHistoria, cambiarPasoHistoria, salirHistoria,
     compartirPersona, copiarEnlaceVista, savedViews, guardarVistaActual, nombreSugeridoVista, renderPersonBox, miniScaleX, miniScaleY,
     onMinimapClick, filtrosActivosCompactos, cambiarIdioma,

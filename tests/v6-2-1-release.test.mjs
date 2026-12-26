@@ -54,5 +54,4 @@ test('the empty search no longer reserves hidden space for its controls', () => 
   assert.match(css, /\.toolbar-search-count \{ width:auto; min-width:5ch;/);
   // The box keeps a fixed height and full width, so showing the controls cannot resize the bar.
   assert.match(css, /\.toolbar-search-box \{ display:flex; align-items:center; width:100%; max-width:100%; height:44px;/);
-  assert.match(css, /@media\(min-width:1200px\) \{ \.workspace-topbar \{ grid-template-columns: minmax\(250px, 420px\)/);
 });
