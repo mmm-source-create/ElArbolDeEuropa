@@ -96,9 +96,9 @@ html[data-eade-motion="reduce"] .project-support-link::before { display: none; }
   align-items: center;
   gap: 8px 10px;
 }
-/* The three footer actions (cite, support, preferred source) share one button. */
-.site-footer-actions :is(.citation-trigger, .project-support-link, .preferred-source-link),
-html[data-eade-theme="dark"] .site-footer-actions :is(.citation-trigger, .project-support-link, .preferred-source-link) {
+/* The footer actions (cite, support, preferred source, Instagram) share one button. */
+.site-footer-actions :is(.citation-trigger, .project-support-link, .preferred-source-link, .instagram-link),
+html[data-eade-theme="dark"] .site-footer-actions :is(.citation-trigger, .project-support-link, .preferred-source-link, .instagram-link) {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -115,6 +115,16 @@ html[data-eade-theme="dark"] .site-footer-actions :is(.citation-trigger, .projec
   transform: none;
   transition: border-color .15s;
 }
+/* Only the logo, as a square button at the right end of the row. */
+:root:root:root .site-footer-actions .instagram-link {
+  justify-content: center;
+  box-sizing: border-box;
+  width: var(--ctl-small);
+  min-height: var(--ctl-small);
+  margin-left: auto;
+  padding: 0;
+  border-radius: var(--r-sm);
+}
 .site-footer-actions .project-support-mark,
 .site-footer-actions .project-support-link:hover .project-support-mark {
   transform: none;
@@ -126,8 +136,8 @@ html[data-eade-theme="dark"] .site-footer-actions :is(.citation-trigger, .projec
 .site-footer-actions .project-support-brand,
 .site-footer-actions .project-support-arrow,
 .site-footer-actions .project-support-link::before { display: none; }
-.site-footer-actions :is(.citation-trigger, .project-support-link, .preferred-source-link):is(:hover, :focus-visible),
-html[data-eade-theme="dark"] .site-footer-actions :is(.citation-trigger, .project-support-link, .preferred-source-link):is(:hover, :focus-visible) {
+.site-footer-actions :is(.citation-trigger, .project-support-link, .preferred-source-link, .instagram-link):is(:hover, :focus-visible),
+html[data-eade-theme="dark"] .site-footer-actions :is(.citation-trigger, .project-support-link, .preferred-source-link, .instagram-link):is(:hover, :focus-visible) {
   border-color: currentColor;
   background: var(--eade-paper-soft);
   color: var(--eade-wine);
