@@ -11,8 +11,6 @@ import {escudoDe} from '../../src/content/dinastias/escudos.js';
 import {isNamedDynasty} from '../../src/data/dynastyNames.js';
 import {ENGLISH_DYNASTIES, ENGLISH_TERRITORIES} from '../../src/features/english/entityTranslations.js';
 import {biografiaExtensaPersona} from '../../src/content/biografias-extensas.js';
-import {HISTORIAS} from '../../src/data/historias.js';
-import {storyFaces} from '../lib/story-card.mjs';
 import {HOME_YEARS} from '../../src/features/public/homeYears.js';
 
 const readJson = async file => JSON.parse(await fs.readFile(file, 'utf8'));
@@ -62,14 +60,9 @@ const rulers = byYear[HOME_YEAR].es.personas;
 const dynasties = esDynasties.filter(d => escudoDe(d.nombre) && d.editorial).slice(0, 15);
 home.dinastiasCarrusel = dynasties.map(d => ({nombre: d.nombre, slug: d.slug, total: d.total, resumen: d.resumen || ''}));
 englishHome.dynasties = dynasties.map(d => enDynastyBySlug.get(d.slug)).filter(Boolean).map(d => ({key: d.key, nombre: d.nombre, path: d.path, total: d.total, description: d.description || ''}));
-// 6.0.11: each story shows the person who appears in most of its chapters
-// (ties: the first to appear) among those with a portrait.
-export function storyPortrait(story) {
-  return storyFaces(story)[0] || null;
-}
-const storyById = new Map(HISTORIAS.map(story => [story.id, story]));
-home.historiasCarrusel = esStories.filter(s => s.disponible).slice(0, 12).map(({retratos, ...s}) => ({...s, retrato: storyPortrait(storyById.get(s.id))}));
-englishHome.stories = (englishHome.stories || []).slice(0, 12).map(({retratos, ...s}) => ({...s, retrato: storyPortrait(storyById.get(s.id))}));
+// Each story shows the cover it has in the stories index (`portada`).
+home.historiasCarrusel = esStories.filter(s => s.disponible).slice(0, 12).map(({retratos, ...s}) => s);
+englishHome.stories = (englishHome.stories || []).slice(0, 12).map(({retratos, ...s}) => s);
 
 // 7.9.1: the «most searched» shortcuts under the search box were removed.
 delete home.masBuscados;

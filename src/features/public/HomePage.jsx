@@ -3,6 +3,7 @@ import {usePublicMeta, PublicLayout, useJson} from './publicShared.jsx';
 import {HOME_META} from './publicMeta.js';
 import HOME_DATA from '../../generated/home.json';
 import {DiscoveryCarousel, Portrait} from './HomeDiscovery.jsx';
+import StoryCover from '../stories/StoryCover.jsx';
 import HomeSearch from './HomeSearch.jsx';
 import OnThisDay from './OnThisDay.jsx';
 import DynastyArms from '../../components/DynastyArms.jsx';
@@ -72,8 +73,6 @@ const HOME_COPY = {
     aboutLink: 'About the project', aboutHref: '/en/about',
   },
 };
-
-const STORY_PORTRAITS = {borgona: 'CAR1BORG', emperadores: 'CARLOS5', 'cien-anos': 'CARLOS7FRA', papales: 'PAPA_JULIO2', condotieros: 'FRAN1SFOR', gioconda: 'LEONARDODAVINCI'};
 
 function SectionHead({eyebrow, title, href, link}) {
   return <div className="home-discovery-heading"><div><span className="home-eyebrow">{eyebrow}</span><h2>{title}</h2></div><a className="home-text-link" href={href}>{link} <ArrowRight size={14}/></a></div>;
@@ -168,8 +167,8 @@ export function HomeContent({ data = HOME_DATA, locale = "es", title, onEnterAtl
     <div className="home-feature-art home-dynasty-art"><DynastyArms dinastia={dynasty.key || dynasty.nombre} size={132} locale={locale}/><span className="home-feature-arrow"><ArrowRight size={19}/></span></div>
     <div className="home-feature-copy"><span>{dynasty.total} {copy.members}</span><h3>{dynasty.nombre}</h3><p>{en ? dynasty.description : dynasty.resumen}</p></div>
   </a>;
-  const storyCard = (story, index) => <a className={`home-feature-card home-feature-story story-tone-${index % 3}`} href={story.path || `/es/historia/${encodeURIComponent(story.slug)}`}>
-    <div className="home-feature-art"><Portrait id={story.retrato || STORY_PORTRAITS[story.id]} locale={locale} className="home-story-portrait"/><span className="home-story-chapters"><BookOpen size={14}/>{story.pasos} {copy.chapters}</span><span className="home-feature-arrow"><ArrowRight size={19}/></span></div>
+  const storyCard = story => <a className="home-feature-card home-feature-story" href={story.path || `/es/historia/${encodeURIComponent(story.slug)}`}>
+    <div className="home-feature-art"><StoryCover cover={story.portada} sizes="(max-width: 650px) 76vw, 300px"/><span className="home-story-chapters"><BookOpen size={14}/>{story.pasos} {copy.chapters}</span><span className="home-feature-arrow"><ArrowRight size={19}/></span></div>
     <div className="home-feature-copy"><span>{copy.guided}</span><h3>{en ? story.nombre : story.titulo}</h3><p>{en ? story.description : story.subtitulo || story.descripcion}</p></div>
   </a>;
 
