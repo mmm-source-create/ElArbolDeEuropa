@@ -6,10 +6,10 @@ export const HOUSE_MAPS = {
   Nassau: {author: 'chrisjager', slug: 'the-house-of-nassau-1160-2026-orange-and-luxembourg', from: 1160, to: 2026, start: 1590},
 };
 
-// The page has its own years and play button: the embed hides its bar (controls=0) and waits for them.
+// The page has its own years, play button and language: the embed hides its bar and its language switch.
 export function houseEmbedUrl(map, {en = false, theme = 'light', year = map.start} = {}) {
   const params = new URLSearchParams({lang: en ? 'en' : 'es', skin: 'treeofeurope', theme: theme === 'dark' ? 'dark' : 'light',
-    year: String(Math.max(year, map.from)), autoplay: '0', controls: '0', autoload: 'true'});
+    year: String(Math.max(year, map.from)), autoplay: '0', controls: '0', languages: '0', autoload: 'true'});
   return `${MP_ORIGIN}/embed/${map.author}/${map.slug}?${params}`;
 }
 export const houseMapUrl = map => `${MP_ORIGIN}/map/${map.author}/${map.slug}`;

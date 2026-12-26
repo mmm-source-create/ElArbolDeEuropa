@@ -121,7 +121,7 @@ export const TERRITORY_REGION={
  'Señorío de los da Romano':4,'Rímini':4,'Cesena':4,'Pesaro':4,'Ducado del Archipiélago':7,'Señorío de Lesbos':7,'Señorío de Quíos':7,'Señorío de Tinos y Mykonos':7,'Marquesado de Bodonitsa':7,
  // 7.9.1
  'Palatinado-Zweibrücken':3,
- // Lote 990: the Nassau princes of Orange (1544–1650).
+ // Lote 990: the Nassau princes of Orange (1544–1702).
  'Orange':1,
  // 6.3.11: the newly represented Italian lordships and Lorraine’s duchies.
  'Bar':1,'Lorena':1,

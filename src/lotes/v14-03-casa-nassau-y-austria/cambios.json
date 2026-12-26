@@ -1,0 +1,99 @@
+{
+ "WILLIAM3ORANGE": {
+  "reinos": [
+   "Países Bajos",
+   "Inglaterra",
+   "Escocia",
+   "Irlanda",
+   "Orange"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Inglaterra",
+    "desde": 1689,
+    "hasta": 1702,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Escocia",
+    "desde": 1689,
+    "hasta": 1702,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Irlanda",
+    "desde": 1689,
+    "hasta": 1702,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Países Bajos",
+    "desde": 1672,
+    "hasta": 1702,
+    "titulo": "Estatúder",
+    "clase": "estatuderato",
+    "condicion": "gobierno delegado",
+    "ambito": "Provincias con comisiones fechadas: Drente, Güeldres, Holanda, Overijssel, Utrecht, Zelanda",
+    "nota": "Cargo provincial delegado por los Estados, con ámbitos y fechas personales documentados; no soberanía hereditaria sobre toda la República ni las provincias españolas."
+   },
+   {
+    "territorio": "Orange",
+    "desde": 1650,
+    "hasta": 1702,
+    "titulo": "Príncipe",
+    "clase": "principado",
+    "condicion": "efectivo",
+    "nota": "Príncipe de Orange desde que nació. Francia ocupa el principado de 1660 a 1665 y de nuevo desde 1682, y se lo devuelve por la paz de Ryswick de 1697; nunca lo visitó."
+   }
+  ]
+ },
+ "WILLIAM1NETHERLANDS": {
+  "reinos": [
+   "Países Bajos",
+   "Nassau",
+   "Luxemburgo"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Países Bajos",
+    "desde": 1815,
+    "hasta": 1840,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo",
+    "desdeFecha": "1815-03-16",
+    "calendarioFechas": "gregoriano"
+   },
+   {
+    "territorio": "Países Bajos",
+    "desde": 1813,
+    "hasta": 1815,
+    "titulo": "Soberano",
+    "clase": "gobierno",
+    "condicion": "efectivo",
+    "nota": "Príncipe soberano de los Países Bajos Unidos desde el 2 de diciembre de 1813; tomó el título de rey el 16 de marzo de 1815.",
+    "desdeFecha": "1813-12-02",
+    "hastaFecha": "1815-03-16",
+    "calendarioFechas": "gregoriano"
+   },
+   {
+    "territorio": "Luxemburgo",
+    "desde": 1815,
+    "hasta": 1840,
+    "titulo": "Gran duque",
+    "clase": "gran_ducado",
+    "condicion": "efectivo",
+    "nota": "El Congreso de Viena le da Luxemburgo, elevado a gran ducado, a cambio de las tierras alemanas de su familia. Bélgica ocupa el país casi entero desde 1830, y la partición de 1839 le deja la parte oriental."
+   }
+  ]
+ },
+ "ADOLFO2MAGUNCIA": {
+  "padre": "ADOLF2IDSTEIN"
+ }
+}

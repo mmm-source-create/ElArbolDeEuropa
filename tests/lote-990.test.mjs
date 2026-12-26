@@ -30,11 +30,11 @@ test('990: Carolina of Orange-Nassau ties Weilburg to the stadtholders', () => {
   assert.equal(byId.get('FRIEDRICHWILHELMWEILBURG').madre, 'CAROLINAORANGENASSAU');
 });
 
-test('990: Orange has its Nassau princes from 1544 to 1650', () => {
+test('990: Orange has its Nassau princes from 1544 to 1702', () => {
   const reigns = PERSONAS.flatMap(p => (p.gobiernos || []).filter(g => g.territorio === 'Orange').map(g => [p.id, g.desde, g.hasta]))
     .sort((a, b) => a[1] - b[1]);
   assert.deepEqual(reigns, [['WILLIAMSILENT', 1544, 1584], ['PHILIPWILLIAMORANGE', 1584, 1618], ['MAURICEORANGE', 1618, 1625],
-    ['FREDERICKHENRYORANGE', 1625, 1647], ['WILLIAM2ORANGE', 1647, 1650]]);
+    ['FREDERICKHENRYORANGE', 1625, 1647], ['WILLIAM2ORANGE', 1647, 1650], ['WILLIAM3ORANGE', 1650, 1702]]);
 });
 
 test('990: the Nassau profiles that had no dates now have them', () => {

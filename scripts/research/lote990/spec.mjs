@@ -13,6 +13,7 @@ const S = {
   wilhelm1: ['Neue Deutsche Biographie · Wilhelm I. von Oranien-Nassau, genannt de Zwijger', DB + 'sfz69142.html#ndbcontent'],
   moritz: ['Neue Deutsche Biographie · Moritz, Prinz von Oranien', DB + 'sfz70746.html#ndbcontent'],
   philippW: ['Allgemeine Deutsche Biographie · Philipp Wilhelm, Prinz von Oranien', DB + 'sfz68842.html#adbcontent'],
+  rijks: ['Rijksmuseum · Filips Willem, prins van Oranje', 'https://www.rijksmuseum.nl/en/collection/object/Filips-Willem-prins-van-Oranje-Geb-19-Dec-1554-Overl-20-Febr-1618--f92313e8852baeb116444e6056d1b65e'],
   friedrichH: ['Allgemeine Deutsche Biographie · Friedrich Heinrich, Prinz von Oranien', DB + 'sfz68345.html#adbcontent'],
   wilhelm2: ['Allgemeine Deutsche Biographie · Wilhelm II., Prinz von Oranien', DB + 'sfz56465.html#adbcontent'],
   friedrichW: ['Neue Deutsche Biographie · Friedrich Wilhelm, Fürst von Nassau-Weilburg', DB + 'sfz56977.html#ndbcontent'],
@@ -48,7 +49,7 @@ const gKarlChristian = [prince(1753, 1788, 'Sucede a su padre en 1753, menor de 
 const gFriedrichWilhelm = [prince(1788, 1816, 'Sucede a su padre en 1788. En 1806 entra en la Confederación del Rin y funda con Federico Augusto de Nassau-Usingen el ducado de Nassau, que gobiernan juntos, Federico Augusto como duque y él como príncipe, hasta su muerte, el 9 de enero de 1816.', {hastaFecha: '1816-01-09', calendarioFechas: 'gregoriano'})];
 
 const gWilhelm1 = [orange(1544, 1584, 'Hereda en 1544 de su primo Renato de Chalon el principado de Orange, en el Ródano, y los bienes de Breda; asesinado en Delft el 10 de julio de 1584.')];
-const gPhilippW = [orange(1584, 1618, 'Príncipe de Orange a la muerte de su padre, aunque cautivo en España desde 1568 hasta 1595; muere en Bruselas el 28 de febrero de 1618.')];
+const gPhilippW = [orange(1584, 1618, 'Príncipe de Orange a la muerte de su padre, aunque cautivo en España desde 1568 hasta 1595; muere en Bruselas el 20 de febrero de 1618.')];
 const gMoritz = [orange(1618, 1625, 'Príncipe de Orange desde la muerte de su medio hermano Felipe Guillermo en 1618; muere en La Haya el 23 de abril de 1625.')];
 const gFriedrichH = [orange(1625, 1647, 'Hereda de su medio hermano Mauricio en 1625; muere en 1647.')];
 const gWilhelm2 = [orange(1647, 1650, 'Sucede a su padre Federico Enrique en 1647; muere en 1650.')];
@@ -336,8 +337,9 @@ export const LINKS = [
     notesEn: notes(gWilhelm1, ['Inherits in 1544 from his cousin René of Chalon the Principality of Orange, on the Rhône, and the Breda estates; assassinated at Delft on 10 July 1584.']),
     reviews: {[key(gWilhelm1[0])]: [src('wilhelm1', 'NDB: «1544 erbte W. von seinem Vetter René v. Chalon jene niederl. Besitzungen um das Zentrum in Breda sowie das an der Rhône gelegene kleine Fürstentum Orange»; encabezamiento: «† (ermordet) 10.7.1584 Delft».', 'NDB: “In 1544 W. inherited from his cousin René of Chalon the Netherlandish estates centred on Breda and the small Principality of Orange on the Rhône”; heading: “† (assassinated) 10.7.1584 Delft”.')]}},
   {id: 'PHILIPWILLIAMORANGE', add: {reinos: [O], gobiernos: gPhilippW},
-    notesEn: notes(gPhilippW, ['Prince of Orange on his father’s death, although a captive in Spain from 1568 to 1595; dies at Brussels on 28 February 1618.']),
-    reviews: {[key(gPhilippW[0])]: [src('philippW', 'ADB: «Nach dessen Tode Prinz von Oranien und rechtmäßiger Besitzer eines großen Theiles der väterlichen Erbschaft blieb er doch gefangen»; «Erst 1595 erhielt er die Freiheit»; «bis er am 28. Febr. 1618 starb».', 'ADB: “After his [father’s] death Prince of Orange and lawful owner of a large part of the paternal inheritance, he nevertheless remained a prisoner”; “Only in 1595 did he gain his freedom”; “until he died on 28 Feb. 1618”.')]}},
+    notesEn: notes(gPhilippW, ['Prince of Orange on his father’s death, although a captive in Spain from 1568 to 1595; dies at Brussels on 20 February 1618.']),
+    reviews: {[key(gPhilippW[0])]: [src('philippW', 'ADB: «Nach dessen Tode Prinz von Oranien und rechtmäßiger Besitzer eines großen Theiles der väterlichen Erbschaft blieb er doch gefangen»; «Erst 1595 erhielt er die Freiheit»; «bis er am 28. Febr. 1618 starb».', 'ADB: “After his [father’s] death Prince of Orange and lawful owner of a large part of the paternal inheritance, he nevertheless remained a prisoner”; “Only in 1595 did he gain his freedom”; “until he died on 28 Feb. 1618”.'),
+      src('rijks', 'Título del retrato: «Filips Willem, prins van Oranje. - Geb. 19 Dec. 1554, Overl. 20 Febr. 1618». La ADB da el 28 de febrero.', 'Title of the portrait: “Filips Willem, prins van Oranje. - Geb. 19 Dec. 1554, Overl. 20 Febr. 1618”. The ADB gives 28 February.')]}},
   {id: 'MAURICEORANGE', add: {reinos: [O], gobiernos: gMoritz},
     notesEn: notes(gMoritz, ['Prince of Orange from the death of his half-brother Philip William in 1618; dies at The Hague on 23 April 1625.']),
     reviews: {[key(gMoritz[0])]: [src('moritz', 'NDB, encabezamiento: «Moritz Graf von Nassau-Katzenelnbogen, Prinz von Oranien (seit 1618) … † 23.4.1625 Den Haag».', 'NDB, heading: “Maurice Count of Nassau-Katzenelnbogen, Prince of Orange (from 1618) … † 23.4.1625 The Hague”.'),
