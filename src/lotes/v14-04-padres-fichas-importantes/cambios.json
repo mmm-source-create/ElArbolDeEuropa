@@ -1,0 +1,62 @@
+{
+ "VSEVOLOD3VLAD": {
+  "conyuges": [
+   "MARIAOSETIA"
+  ]
+ },
+ "KONSTANTINROSTOV": {
+  "madre": "MARIAOSETIA"
+ },
+ "YURI2VLAD": {
+  "madre": "MARIAOSETIA"
+ },
+ "YAROSLAV2VLAD": {
+  "madre": "MARIAOSETIA"
+ },
+ "SVIATOSLAV3VLAD": {
+  "madre": "MARIAOSETIA"
+ },
+ "YAROSLAV3VLAD": {
+  "conyuges": [
+   "XENIATVER"
+  ]
+ },
+ "MIJAILTVER": {
+  "madre": "XENIATVER",
+  "conyuges": [
+   "ANNAKASHIN"
+  ]
+ },
+ "DMITRITVER": {
+  "madre": "ANNAKASHIN"
+ },
+ "ALEKSANDRTVER": {
+  "madre": "ANNAKASHIN"
+ },
+ "KONSTANTINTVER": {
+  "madre": "ANNAKASHIN"
+ },
+ "VASILIKASHIN": {
+  "madre": "ANNAKASHIN"
+ },
+ "VASILKOROSTOV": {
+  "conyuges": [
+   "MARIACHERNIGOV"
+  ]
+ },
+ "BORISROSTOV": {
+  "madre": "MARIACHERNIGOV",
+  "conyuges": [
+   "MARIAMUROM"
+  ]
+ },
+ "GLEBBELOOZERO": {
+  "madre": "MARIACHERNIGOV"
+ },
+ "DMITRIROSTOV": {
+  "madre": "MARIAMUROM"
+ },
+ "KONSTANTINBORISOVICH": {
+  "madre": "MARIAMUROM"
+ }
+}
