@@ -3,11 +3,11 @@ import {ArrowLeft, ArrowRight, BookOpen, Crown} from 'lucide-react';
 import {IMAGENES_PERSONAS} from '../../data/imagenesPersonas.js';
 import {responsiveImage} from '../../utils/responsiveImage.js';
 import {documentaryLife} from '../../domain/time/documentaryDates.js';
+import StoryCover from '../stories/StoryCover.jsx';
 import SegmentedControl from '../../ui/SegmentedControl.jsx';
 import useReducedMotion from '../../ui/useReducedMotion.js';
 import './home-discovery.css';
 
-const STORY_PORTRAITS = {borgona: 'CAR1BORG', emperadores: 'CARLOS5', 'cien-anos': 'CARLOS7FRA', papales: 'PAPA_JULIO2', condotieros: 'FRAN1SFOR', gioconda: 'LEONARDODAVINCI'};
 const TABS_ES = [{value: 'people', label: 'Personas'}, {value: 'stories', label: 'Historias'}];
 const TABS_EN = [{value: 'people', label: 'People'}, {value: 'stories', label: 'Stories'}];
 
@@ -125,8 +125,8 @@ export default function HomeDiscovery({people = [], stories = [], locale = 'es',
     <div className="home-feature-art"><Portrait id={person.id} name={person.nombre} locale={locale}/><span className="home-feature-index">{String(index + 1).padStart(2, '0')}</span><span className="home-feature-arrow"><ArrowRight size={19}/></span></div>
     <div className="home-feature-copy"><span>{en ? person.role || 'Historical profile' : (person.dinastia && person.dinastia !== 'Sin casa identificada' ? person.dinastia : person.titulo)}</span><h3>{person.nombre}</h3><p>{en ? documentaryLife(person,locale).replace('Fechas no documentadas', 'Dates not recorded').replace('antes de ', 'before ').replace('después de ', 'after ') : documentaryLife(person,locale)}</p></div>
   </a>;
-  const storyCard = (story, index) => <a className={`home-feature-card home-feature-story story-tone-${index % 3}`} href={story.path || `/es/historia/${encodeURIComponent(story.slug)}`}>
-    <div className="home-feature-art"><Portrait id={STORY_PORTRAITS[story.id]} locale={locale} className="home-story-portrait"/><span className="home-story-chapters"><BookOpen size={14}/>{story.pasos} {en ? 'chapters' : 'capítulos'}</span><span className="home-feature-arrow"><ArrowRight size={19}/></span></div>
+  const storyCard = story => <a className="home-feature-card home-feature-story" href={story.path || `/es/historia/${encodeURIComponent(story.slug)}`}>
+    <div className="home-feature-art"><StoryCover cover={story.portada} sizes="(max-width: 650px) 76vw, 300px"/><span className="home-story-chapters"><BookOpen size={14}/>{story.pasos} {en ? 'chapters' : 'capítulos'}</span><span className="home-feature-arrow"><ArrowRight size={19}/></span></div>
     <div className="home-feature-copy"><span>{en ? 'Guided journey' : 'Recorrido guiado'}</span><h3>{en ? story.nombre : story.titulo}</h3><p>{en ? story.description : story.subtitulo || story.descripcion}</p></div>
   </a>;
   if (!people.length && !stories.length) return null;

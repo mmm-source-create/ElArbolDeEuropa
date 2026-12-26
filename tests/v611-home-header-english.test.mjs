@@ -1,3 +1,4 @@
+import {storiesOfTheDay} from '../src/features/public/dailyPick.js';
 import {storyFaces} from '../scripts/lib/story-card.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -20,18 +21,42 @@ test('the time line previews a year on the page; only the button opens the Atlas
   assert.match(home, /<a className="home-atlas-open" href=\{atlasYear\(year\)\}>/);
   assert.match(home, /--home-map-light': `url\(\$\{mapImage\(year, false\)\}\)`/);
   assert.doesNotMatch(home, /Una vida lleva a otra|One life leads to another/);
-  assert.match(home, /story\.retrato \|\| STORY_PORTRAITS/);
 });
 
-test('each story shows the person who appears in most chapters, ties going to the first', async () => {
+test('the faces of a story go to the person who appears in most chapters, ties going to the first', async () => {
   const pass = (persona, ...personas) => ({persona, personas});
   // Charles V and Philip II appear in two chapters each; Charles V appears first. People without a portrait do not count.
   const story = {pasos: [pass('CARLOS5', 'CARLOS5', 'FEL2ESP'), pass('FEL2ESP', 'FEL2ESP', 'SIN-RETRATO'), pass('ISAB1CAST', 'CARLOS5', 'ISAB1CAST', 'SIN-RETRATO')]};
   assert.deepEqual(storyFaces(story, 4), ['CARLOS5', 'FEL2ESP', 'ISAB1CAST']);
-  assert.match(read('scripts/generate/generate-home.mjs'), /return storyFaces\(story\)\[0\] \|\| null/);
   const home = JSON.parse(read('src/generated/home.json'));
   assert.equal(Object.keys(home.gobernantesPorAnio).length, HOME_YEARS.length);
-  assert.ok(home.historiasCarrusel.filter(story => story.retrato).length >= home.historiasCarrusel.length - 2);
+});
+
+test('the home page shows each story with the cover of the stories index, in both languages', () => {
+  const same = (cards, index) => {
+    const byId = new Map(index.map(story => [story.id, story.portada]));
+    assert.ok(cards.length >= 6);
+    for (const card of cards) {
+      assert.ok(card.portada?.obra?.src, card.id);
+      assert.deepEqual(card.portada, byId.get(card.id), card.id);
+    }
+  };
+  same(JSON.parse(read('src/generated/home.json')).historiasCarrusel, JSON.parse(read('public/catalogos/historias.json')).items);
+  same(JSON.parse(read('public/english-meta/home.json')).stories, JSON.parse(read('public/english-meta/stories.json')).stories);
+  assert.match(read('src/features/public/HomePage.jsx'), /<StoryCover cover=\{story\.portada\}/);
+});
+
+test('the home page shows twelve other stories each day and every story comes round', () => {
+  const cards = JSON.parse(read('public/catalogos/historias-del-dia.json'));
+  assert.deepEqual(cards.es.map(story => story.id).sort(), cards.en.map(story => story.id).sort());
+  for (const card of [...cards.es, ...cards.en]) assert.ok(card.portada?.obra?.src && card.desde && card.subtitulo && (card.path || card.slug), card.id);
+  const ids = (key, items = cards.es) => storiesOfTheDay(items, key).map(story => story.id);
+  assert.equal(new Set(ids('2026-12-26')).size, 12);
+  assert.deepEqual(ids('2026-12-26'), ids('2026-12-26', cards.en));
+  assert.ok(!ids('2026-12-27').some(id => ids('2026-12-26').includes(id)));
+  const days = Array.from({length: Math.ceil(cards.es.length / 12)}, (_, i) => `2026-12-${20 + i}`);
+  assert.equal(new Set(days.flatMap(day => ids(day))).size, cards.es.length);
+  assert.deepEqual(storiesOfTheDay([], '2026-12-26'), []);
 });
 
 test('the current tab keeps a single underline on hover', () => {

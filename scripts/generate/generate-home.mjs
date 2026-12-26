@@ -11,8 +11,6 @@ import {escudoDe} from '../../src/content/dinastias/escudos.js';
 import {isNamedDynasty} from '../../src/data/dynastyNames.js';
 import {ENGLISH_DYNASTIES, ENGLISH_TERRITORIES} from '../../src/features/english/entityTranslations.js';
 import {biografiaExtensaPersona} from '../../src/content/biografias-extensas.js';
-import {HISTORIAS} from '../../src/data/historias.js';
-import {storyFaces} from '../lib/story-card.mjs';
 import {HOME_YEARS} from '../../src/features/public/homeYears.js';
 
 const readJson = async file => JSON.parse(await fs.readFile(file, 'utf8'));
@@ -27,6 +25,7 @@ const englishHome = await readJson('public/english-meta/home.json');
 const esPeople = (await readJson('public/catalogos/personas.json')).items;
 const esDynasties = (await readJson('public/catalogos/dinastias.json')).items;
 const esStories = (await readJson('public/catalogos/historias.json')).items;
+const enStories = (await readJson('public/english-meta/stories.json')).stories;
 const enPeople = (await readJson('public/catalogos/people-en.json')).items;
 const enDynasties = (await readJson('public/catalogos/dynasties-en.json')).items;
 const enById = new Map(enPeople.map(p => [p.id, p]));
@@ -62,14 +61,13 @@ const rulers = byYear[HOME_YEAR].es.personas;
 const dynasties = esDynasties.filter(d => escudoDe(d.nombre) && d.editorial).slice(0, 15);
 home.dinastiasCarrusel = dynasties.map(d => ({nombre: d.nombre, slug: d.slug, total: d.total, resumen: d.resumen || ''}));
 englishHome.dynasties = dynasties.map(d => enDynastyBySlug.get(d.slug)).filter(Boolean).map(d => ({key: d.key, nombre: d.nombre, path: d.path, total: d.total, description: d.description || ''}));
-// 6.0.11: each story shows the person who appears in most of its chapters
-// (ties: the first to appear) among those with a portrait.
-export function storyPortrait(story) {
-  return storyFaces(story)[0] || null;
-}
-const storyById = new Map(HISTORIAS.map(story => [story.id, story]));
-home.historiasCarrusel = esStories.filter(s => s.disponible).slice(0, 12).map(({retratos, ...s}) => ({...s, retrato: storyPortrait(storyById.get(s.id))}));
-englishHome.stories = (englishHome.stories || []).slice(0, 12).map(({retratos, ...s}) => ({...s, retrato: storyPortrait(storyById.get(s.id))}));
+// Each story shows the cover it has in the stories index (`portada`).
+home.historiasCarrusel = esStories.filter(s => s.disponible).slice(0, 12).map(({retratos, ...s}) => s);
+englishHome.stories = (englishHome.stories || []).slice(0, 12).map(({retratos, ...s}) => s);
+
+// Every story, with only what its card needs: the home page shows twelve of them each day.
+const dayCard = ({id, slug, path, titulo, nombre, subtitulo, pasos, desde, hasta, portada}) => ({id, slug, path, titulo, nombre, subtitulo, pasos, desde, hasta, portada: portada && {tono: portada.tono, tipo: portada.tipo, obra: {src: portada.obra.src, srcSet: portada.obra.srcSet, width: portada.obra.width, height: portada.obra.height, foco: portada.obra.foco}}});
+await writeJson('public/catalogos/historias-del-dia.json', {es: esStories.filter(s => s.disponible).map(dayCard), en: enStories.filter(s => s.disponible).map(dayCard)});
 
 // 7.9.1: the «most searched» shortcuts under the search box were removed.
 delete home.masBuscados;

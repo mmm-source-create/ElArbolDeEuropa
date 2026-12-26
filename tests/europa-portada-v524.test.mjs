@@ -52,7 +52,7 @@ test('portada 6.0.10: mapa, persona del día y carruseles de personas, dinastía
   // HomePage.jsx needs the bundler (JSON imports), so the order is checked on its source.
   const source = fs.readFileSync(new URL('../src/features/public/HomePage.jsx', import.meta.url), 'utf8');
   const home = source.slice(source.indexOf('export function HomeContent'));
-  const order = ['home-atlas-map', 'home-atlas-years', '<DailyPerson ', 'renderItem={personCard}', 'renderItem={dynastyCard}', 'renderItem={storyCard}'].map(token => home.indexOf(token));
+  const order = ['home-atlas-map', 'home-atlas-years', '<DailyPerson ', 'renderItem={personCard}', 'renderItem={dynastyCard}', '<Stories initial'].map(token => home.indexOf(token));
   assert.ok(order.every(i => i > 0), order.join(','));
   assert.deepEqual([...order].sort((a, b) => a - b), order);
   assert.match(home, /tutorial=1/);

@@ -78,8 +78,8 @@
 .home-daily-copy h2{margin:10px 0 6px;font: 600 clamp(34px,4vw,50px)/1.05 var(--eade-display);letter-spacing:-.025em}
 .home-daily-copy h2 a{color:var(--eade-ink);text-decoration:none}
 .home-daily-copy h2 a:hover{color:var(--eade-wine)}
-.home-daily-meta{margin:0 0 18px;color:var(--eade-muted);font: italic 17px/1.4 var(--eade-serif)}
-.home-daily-text{max-width:640px;margin:0;color:var(--eade-ink);font: 17px/1.65 var(--eade-serif)}
+.home-daily-meta{margin:0 0 18px;color:var(--eade-muted);font:15px/1.4 var(--eade-sans)}
+.home-daily-text{max-width:640px;margin:0;color:var(--eade-ink);font:16px/1.65 var(--eade-sans)}
 .home-daily-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
 .home-daily-actions :is(.public-primary,.public-secondary){min-height:46px;padding:0 22px;gap:9px;border-radius:999px;font-weight:650}
 /* Reserved space while the person of the day loads. */
@@ -112,6 +112,8 @@
 
 /* 6.1.0: on phones the map was a 240 px decorative band and the slowest element of the first view. Hidden, it is not downloaded. */
 @media (max-width:650px){.home-atlas-map{display:none}}
+/* A shorter opening on phones: three rulers. */
+@media (max-width:650px){.home-atlas-rulers li:nth-child(n+4){display:none}}
 
 /* 6.1.2: the year inside the button changes; its width must not. Figures of equal width and a fixed minimum. */
 .home-atlas-open,.home-atlas-years>div button,.home-atlas-rulers h2,.home-atlas-map-year{font-variant-numeric:tabular-nums}
