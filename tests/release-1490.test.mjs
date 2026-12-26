@@ -66,3 +66,13 @@ test('the empty search offers a way out and the lost page opens the Atlas in its
   const lost = fs.readFileSync(new URL('../src/features/public/NotFoundPage.jsx', import.meta.url), 'utf8');
   assert.match(lost, /href=\{`\$\{home\}\?atlas=1&continuar=1`\}/);
 });
+
+test('the paintings of the covers are published in two sizes, with their page on Commons', async () => {
+  const {CUADROS} = await import('../src/content/historias/cuadros.js');
+  for (const [id, {src, srcSet, source, es, en}] of Object.entries(CUADROS)) {
+    for (const file of srcSet.split(', ').map(entry => entry.split(' ')[0])) assert.ok(fs.existsSync(new URL('../public' + file, import.meta.url)), file);
+    assert.ok(srcSet.includes(src), id);
+    assert.match(source, /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/, id);
+    assert.notEqual(es.title, en.title, id);
+  }
+});

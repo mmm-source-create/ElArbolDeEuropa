@@ -3,6 +3,7 @@
 // generated, and adds each cover to the Spanish catalogue.
 import fs from 'node:fs/promises';
 import {PORTADAS} from '../../src/content/historias/portadas.js';
+import {CUADROS} from '../../src/content/historias/cuadros.js';
 import {HISTORIAS} from '../../src/data/historias.js';
 import {EVENT_ARTWORKS_831} from '../../src/content/eventos/artworks831.js';
 import {EVENT_ARTWORKS_841} from '../../src/content/eventos/artworks841.js';
@@ -32,11 +33,23 @@ function portrait({persona: id, foco}) {
   return {src, srcSet, width, height, foco: foco || image.encuadre || image.posicion || '50% 20%', source: image.fuenteUrl, licenseUrl: image.derechosUrl, es: copy(image), en: copy(english)};
 }
 
+// A painting taller than wide is laid out like a portrait.
+const painting = (id, {foco}) => {
+  const found = CUADROS[id];
+  if (!found) throw Error(`Portada: no existe el cuadro ${id}`);
+  return {tipo: found.height > found.width ? 'retrato' : 'obra', obra: {...found, foco}};
+};
+const RESOLVE = {
+  obra: (id, cover) => ({tipo: 'obra', obra: work(cover)}),
+  retrato: (id, cover) => ({tipo: 'retrato', obra: portrait(cover)}),
+  cuadro: painting,
+};
+
 const covers = {};
 for (const story of HISTORIAS.filter(h => h.disponible && h.pasos?.length)) {
   const cover = PORTADAS[story.id];
   if (!cover) throw Error(`La historia ${story.id} no tiene portada (src/content/historias/portadas.js)`);
-  covers[story.id] = {tipo: cover.tipo, tono: cover.tono, obra: cover.tipo === 'obra' ? work(cover) : portrait(cover)};
+  covers[story.id] = {tono: cover.tono, ...RESOLVE[cover.tipo](story.id, cover)};
 }
 await fs.writeFile('src/generated/storyCovers.json', JSON.stringify(covers));
 const file = 'public/catalogos/historias.json', catalogue = JSON.parse(await fs.readFile(file, 'utf8'));
