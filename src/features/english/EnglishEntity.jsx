@@ -56,7 +56,7 @@ function EnglishDynasty({data:d}){
    {!!d.territorios.length&&<section className="public-section"><SectionHeading eyebrow="Territorial context">Linked territories</SectionHeading><div className="public-entity-members">{d.territorios.map(t=><EntityLink key={t.key} kind="territorio" name={t.key} label={t.name}/>)}</div></section>}
   <HousePeople en members={d.miembros} featured={d.protagonistas} branches={ficha?.ramas} filter={filter} setFilter={setFilter}/>
       <HouseGovernments en gobiernos={d.gobiernos} personLink={g=><a href={g.persona.path}>{g.persona.nombre}{g.persona.path.startsWith('/es/')?' · ES':''}</a>} territoryLink={g=><EntityLink kind="territorio" name={g.territorio} label={g.englishTerritory}/>} titleOf={g=>g.englishTitle} conditionOf={g=>g.englishCondition} noteOf={g=>g.englishNote}/>
-  {!!d.historias?.length&&<section><h2>Related stories</h2><div className="territory-links">{d.historias.map(h=><a key={h.slug} href={h.path}>{h.titulo}{h.revisionPendiente?' · Needs review':''}{h.path.startsWith('/es/')?' · Spanish original':''}</a>)}</div></section>}
+  {!!d.historias?.length&&<section><h2>Related stories</h2><div className="territory-links">{d.historias.map(h=><a key={h.slug} href={h.path}>{h.titulo}{h.path.startsWith('/es/')?' · Spanish original':''}</a>)}</div></section>}
   <SourcesCard fuentes={d.fuentes} id="sources" eyebrow="Documentation" title="Contextual bibliography" note="General references do not by themselves verify every relationship or date. Bibliographic titles retain their original language." linkHref="/en/methodology" linkLabel="Sources and methodology"/>
  </main>;
 }

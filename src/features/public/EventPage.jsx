@@ -107,7 +107,7 @@ export default function EventPage({data, locale = 'es'}) {
           {!!part.fuentes?.length && <p className="public-long-bio-refs">{tr('Fuentes:', 'Sources:')} {uniqueIndexes(part.fuentes, canonical).map((n, i) => data.fuentes[n] && <React.Fragment key={n}>{i > 0 && ' · '}<a href={data.fuentes[n].url} target="_blank" rel="noreferrer">{data.fuentes[n].titulo}</a></React.Fragment>)}</p>}
           <details className="event-passages"><summary>{tr('Pasajes y enlace permanente','Source passages and permalink')}</summary>
             {uniqueIndexes(part.fuentes, canonical).map(n=>data.fuentes[n] && <p key={n}><a href={data.fuentes[n].url}>{data.fuentes[n].titulo}</a> · {passages(part.fuentes, n)}</p>)}
-            <ClaimLink anchor={`evidence-section-${index+1}`} en={en} pending/>
+            <ClaimLink anchor={`evidence-section-${index+1}`} en={en}/>
           </details>
         </section>)}
         {data.pacto && <p className="event-page-actions event-section-maps"><a className="event-page-map" href={data.pacto.path}>{data.pacto.nombre} →</a></p>}
@@ -115,7 +115,7 @@ export default function EventPage({data, locale = 'es'}) {
           <h2>{tr('Consecuencias políticas', 'Political consequences')}</h2>
           <p>{c.texto}</p>
           <p className="public-long-bio-refs"><a href={c.url}>{c.titulo}</a> · {c.localizador}</p>
-          <ClaimLink anchor="consecuencias" en={en} pending/>
+          <ClaimLink anchor="consecuencias" en={en}/>
         </section>)}
       </article>
       <aside className="event-page-side">

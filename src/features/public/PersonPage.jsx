@@ -16,7 +16,7 @@ import CrownTimelineView, {staticCrownModel} from '../../components/CrownTimelin
 import DocumentationNotes from '../../components/DocumentationNotes.jsx';
 import EvidencePanel, {EvidenceMark} from '../../components/EvidencePanel.jsx';
 import {formatClaimDate} from '../../evidence/claimFormat.js';
-import {authorityLinks, reviewDate} from './authorityLinks.js';
+import {authorityLinks} from './authorityLinks.js';
 import React, {useState, useEffect, useRef} from 'react';
 import {SourceList} from './ProfileLists.jsx';
 import {Shield, ExternalLink, Users, ArrowRight, Info, X} from 'lucide-react';
@@ -171,7 +171,7 @@ export function PersonContent({ persona, locale = 'es', path, onExplore, mapSlot
       </section>}
       <Institutions person={persona.id} en={en}/>
       {!!persona.eventos?.length&&<section id="acontecimientos" className="person-section"><h2>{label('Acontecimientos relacionados','Related events')}</h2><div className="person-events">{persona.eventos.map(item=><a key={item.p} href={item.p}>{item.imagen?<img src={item.imagen.src} width={item.imagen.width} height={item.imagen.height} alt="" loading="lazy" decoding="async"/>:<span className="person-event-blank" aria-hidden="true"/>}<small>{item.anio}</small><strong>{item.t}</strong></a>)}</div></section>}
-      {!!persona.historias?.length&&<section id="historias" className="person-section"><h2>{label('Aparece en estos recorridos','Follow this person through history')}</h2><div className="public-story-grid">{persona.historias.map(h=><a key={h.id} className="public-story-card" href={h.path||rutaEntidad('historia',h.slug)}><span>{en&&!h.path?'Story · Spanish original':label('Historia','Story')}</span><h3>{h.titulo}</h3>{h.revisionPendiente&&<strong className="story-review-note">{en?'Needs review':'Pendiente de revisión'}</strong>}<p>{h.subtitulo}</p><b>{label('Comenzar','Start reading')}<ArrowRight size={13}/></b></a>)}</div></section>}
+      {!!persona.historias?.length&&<section id="historias" className="person-section"><h2>{label('Aparece en estos recorridos','Follow this person through history')}</h2><div className="public-story-grid">{persona.historias.map(h=><a key={h.id} className="public-story-card" href={h.path||rutaEntidad('historia',h.slug)}><span>{en&&!h.path?'Story · Spanish original':label('Historia','Story')}</span><h3>{h.titulo}</h3><p>{h.subtitulo}</p><b>{label('Comenzar','Start reading')}<ArrowRight size={13}/></b></a>)}</div></section>}
       <ProfileSources fuentes={persona.fuentes} persona={persona} claims={claims} sourcePath={sourcePath} locale={locale}/>
       <section className="person-section"><h2>{en?`More paths from ${persona.nombre}`:`Más caminos desde ${persona.nombre}`}</h2><div className="public-follow-grid">
         {/* 7.5.2 · A column without people is left out instead of showing an empty card. */}
@@ -216,15 +216,8 @@ function AuthorityIds({persona,locale='es'}) {
   if(!links.length)return null;
   return <p className="public-authority-ids"><strong>{locale==='en'?'Authority records:':'Registros de autoridad:'}</strong> {links.map((link,i)=><React.Fragment key={link.key}>{i>0&&' · '}<a href={link.url} target="_blank" rel="noreferrer">{link.label} {link.id}</a></React.Fragment>)}</p>;
 }
-// 8.5.1 · Who reviewed the documented data of this profile, and when (the newest review of its claims).
-function ReviewNote({persona,locale='es'}) {
-  const date=reviewDate(persona.revision?.fecha,locale);
-  if(!date)return null;
-  const n=persona.revision.afirmaciones;
-  return <p className="public-review-note">{locale==='en'?`Documented data reviewed by ${persona.revision.editor==='El Árbol de Europa'?'The Tree of Europe':persona.revision.editor}; latest review ${date} (${n} recorded ${n===1?'claim':'claims'}).`:`Datos documentados revisados por ${persona.revision.editor}; última revisión el ${date} (${n} ${n===1?'afirmación registrada':'afirmaciones registradas'}).`}</p>;
-}
 // V10 · One section for the sources of a profile: every reference once (context works and the ones
-// cited for a precise claim), then the claims one by one with their passage and review.
+// cited for a precise claim), then the claims one by one with their passage.
 // 14.5.0 · Each part opens on request, and every link stays in the HTML.
 function ProfileSources({fuentes,persona,claims=[],sourcePath,locale='es'}) {
   const en=locale==='en',label=(es,english)=>en?english:es;
@@ -236,6 +229,5 @@ function ProfileSources({fuentes,persona,claims=[],sourcePath,locale='es'}) {
     <details className="person-doc" suppressHydrationWarning><summary>{label('Evidencia de cada dato','Evidence for each claim')}<small>{claims.length}</small></summary><EvidencePanel person={persona} locale={locale} embedded/></details>
     <div lang={en&&!persona.translationComplete?'es':undefined}><DocumentationNotes persona={persona} locale={en&&!persona.translationComplete?'es':locale}/></div>
     <AuthorityIds persona={persona} locale={locale}/>
-    <ReviewNote persona={persona} locale={locale}/>
   </section>;
 }

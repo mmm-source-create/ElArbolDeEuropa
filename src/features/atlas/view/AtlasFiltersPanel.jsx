@@ -180,7 +180,7 @@ export default function AtlasFiltersPanel({vm, filterCount, filtrosCompactosRest
                     <input type="checkbox" checked={soloDocumentados} onChange={event => setSoloDocumentados(event.target.checked)} />
                     <span>{tr('Con al menos un dato documentado','With at least one documented fact')}</span>
                   </label>
-                  <p className="evidence-filter-hint">{tr('La revisión es aún parcial. Cada persona visible tiene al menos una afirmación contrastada con una fuente concreta; otros datos de su ficha pueden seguir pendientes.','The review is still partial. Every visible person has at least one claim checked against a specific source; other profile data may still be pending.')}</p>
+                  <p className="evidence-filter-hint">{tr('Cada persona visible tiene al menos una afirmación contrastada con una fuente concreta; otros datos de su ficha pueden no tenerla.','Every visible person has at least one claim checked against a specific source; other profile data may not have one.')}</p>
                 </FilterSection>
               </div>
 

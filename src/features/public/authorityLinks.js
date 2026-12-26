@@ -11,14 +11,3 @@ export function authorityLinks(ids) {
   if (!ids) return [];
   return AUTHORITIES.filter(([key]) => typeof ids[key] === 'string' && ids[key]).map(([key, label, url]) => ({key, label, id: key === 'dbe' ? ids[key].split('/')[0] : ids[key], url: url(ids[key])}));
 }
-const MONTHS = {
-  es: ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'],
-  en: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
-};
-// «12 de diciembre de 2026», “12 December 2026”.
-export function reviewDate(value, locale = 'es') {
-  const match = String(value || '').match(/^(\d{4})-(\d{2})-(\d{2})$/);
-  if (!match) return '';
-  const [, y, m, d] = match.map(Number);
-  return locale === 'en' ? `${d} ${MONTHS.en[m - 1]} ${y}` : `${d} de ${MONTHS.es[m - 1]} de ${y}`;
-}
