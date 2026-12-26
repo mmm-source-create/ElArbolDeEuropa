@@ -13,7 +13,8 @@ import {Portrait} from './HomeDiscovery.jsx';
 import {LENGTH, MONTHS, stepDay, formatDay, KIND, GROUPS, groupOf, calendarNote, dayPath} from './onThisDayDates.js';
 import './on-this-day.css';
 
-const SHOWN = 6;
+// Six dates on a computer and three on a phone; the narrow count is applied in on-this-day.css.
+const SHOWN = 6, SHOWN_PHONE = 3;
 const pad = n => String(n).padStart(2, '0');
 
 function Select({label, value, onChange, children}) {
@@ -93,7 +94,7 @@ export default function OnThisDay({locale = 'es'}) {
     </div>}
     {!data && <><span className="home-onthisday-status" role="status">{tr('Cargando…', 'Loading…')}</span><ListSkeleton filters/></>}
     {data && !entries.length && <p className="home-onthisday-empty">{tr('No hay ninguna fecha documentada para este día. Prueba con otro.', 'No date is documented for this day. Try another.')}</p>}
-    {shown.length > 0 && <ol className="home-onthisday-list">{shown.map(entry => {
+    {shown.length > 0 && <ol className={`home-onthisday-list${expanded ? ' is-expanded' : ''}`}>{shown.map(entry => {
       const text = entry[lang], note = calendarNote(entry, locale);
       return <li key={`${entry.k}:${entry.id}:${entry.v}:${entry.es.t}`} data-group={groupOf(entry.k)}>
         <span className="home-onthisday-year">{entry.y}</span>
@@ -105,7 +106,7 @@ export default function OnThisDay({locale = 'es'}) {
         </div>
       </li>;
     })}</ol>}
-    {visible.length > SHOWN && <button type="button" className="home-onthisday-more" aria-expanded={expanded} onClick={() => setExpanded(!expanded)}>
+    {visible.length > SHOWN_PHONE && <button type="button" className={`home-onthisday-more${visible.length > SHOWN ? '' : ' is-phone'}`} aria-expanded={expanded} onClick={() => setExpanded(!expanded)}>
       {expanded ? tr('Mostrar menos', 'Show fewer') : tr(`Ver las ${visible.length} fechas`, `See all ${visible.length} dates`)}<ChevronDown size={15} aria-hidden="true"/></button>}
   </section>;
 }

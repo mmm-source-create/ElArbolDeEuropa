@@ -18,14 +18,14 @@
 .home-onthisday-picker :is(button,select):focus-visible,.home-onthisday-today:focus-visible,.home-onthisday-filters button:focus-visible,.home-onthisday-more:focus-visible{outline:2px solid var(--eade-wine);outline-offset:2px}
 .home-onthisday-today{display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 14px;border:0;border-radius:999px;background:transparent;color:var(--eade-wine);font:600 13px var(--eade-sans);cursor:pointer}
 .home-onthisday-today:hover{background:var(--eade-paper-bright)}
-.home-onthisday-note{max-width:680px;margin:12px 0 18px;color:var(--eade-muted);font: 15px/1.6 var(--eade-serif)}
+.home-onthisday-note{max-width:680px;margin:12px 0 18px;color:var(--eade-muted);font:15px/1.6 var(--eade-sans)}
 .home-onthisday-filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
 .home-onthisday-filters button{display:inline-flex;align-items:center;gap:7px;height:32px;padding:0 13px;border:1px solid var(--eade-border);border-radius:999px;background:transparent;color:var(--eade-ink);font:600 12.5px var(--eade-sans);cursor:pointer;transition:background .15s,border-color .15s,color .15s}
 .home-onthisday-filters button span{color:var(--eade-muted);font-weight:500;font-variant-numeric:tabular-nums}
 .home-onthisday-filters button:hover{border-color:var(--eade-border-strong, var(--eade-border))}
 .home-onthisday-filters button[aria-pressed="true"]{border-color:var(--eade-wine);background:color-mix(in srgb,var(--eade-wine) 10%,var(--eade-paper-bright));color:var(--eade-wine)}
 .home-onthisday-filters button[aria-pressed="true"] span{color:inherit}
-.home-onthisday-empty{margin:8px 0;color:var(--eade-muted);font: italic 16px/1.6 var(--eade-serif)}
+.home-onthisday-empty{margin:8px 0;color:var(--eade-muted);font:16px/1.6 var(--eade-sans)}
 .home-onthisday-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px;border-bottom:1px solid var(--eade-border)}
 .home-onthisday-list>li{display:grid;grid-template-columns:58px 48px minmax(0,1fr);gap:14px;align-items:start;padding:16px 0;border-top:1px solid var(--eade-border)}
 .home-onthisday-year{padding-top:2px;color:var(--eade-wine);font: 600 var(--fs-title)/1.2 var(--eade-title);font-variant-numeric:oldstyle-nums;text-align:right}
@@ -61,6 +61,12 @@
   .home-onthisday-art{width:40px;height:40px}
   .home-onthisday-portrait svg{width:20px;height:20px;margin:10px}
   .home-onthisday-title{font-size:16px}
+}
+/* Three dates on a phone until the reader asks for all; between four and six, the button only exists there. */
+.home-onthisday-more.is-phone{display:none}
+@media (max-width:650px){
+  .home-onthisday .home-onthisday-list:not(.is-expanded)>li:nth-child(n+4){display:none}
+  .home-onthisday-more.is-phone{display:inline-flex}
 }
 /* 7.5.0 · Link to the page of the day, and the page itself. */
 .home-onthisday-page{display:inline-flex;align-items:center;height:36px;padding:0 14px;border:1px solid var(--eade-border);border-radius:999px;color:var(--eade-wine);font:600 13px var(--eade-sans);text-decoration:none}

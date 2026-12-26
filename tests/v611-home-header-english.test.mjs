@@ -1,3 +1,4 @@
+import {storiesOfTheDay} from '../src/features/public/dailyPick.js';
 import {storyFaces} from '../scripts/lib/story-card.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -43,6 +44,19 @@ test('the home page shows each story with the cover of the stories index, in bot
   same(JSON.parse(read('src/generated/home.json')).historiasCarrusel, JSON.parse(read('public/catalogos/historias.json')).items);
   same(JSON.parse(read('public/english-meta/home.json')).stories, JSON.parse(read('public/english-meta/stories.json')).stories);
   assert.match(read('src/features/public/HomePage.jsx'), /<StoryCover cover=\{story\.portada\}/);
+});
+
+test('the home page shows twelve other stories each day and every story comes round', () => {
+  const cards = JSON.parse(read('public/catalogos/historias-del-dia.json'));
+  assert.deepEqual(cards.es.map(story => story.id).sort(), cards.en.map(story => story.id).sort());
+  for (const card of [...cards.es, ...cards.en]) assert.ok(card.portada?.obra?.src && card.desde && card.subtitulo && (card.path || card.slug), card.id);
+  const ids = (key, items = cards.es) => storiesOfTheDay(items, key).map(story => story.id);
+  assert.equal(new Set(ids('2026-12-26')).size, 12);
+  assert.deepEqual(ids('2026-12-26'), ids('2026-12-26', cards.en));
+  assert.ok(!ids('2026-12-27').some(id => ids('2026-12-26').includes(id)));
+  const days = Array.from({length: Math.ceil(cards.es.length / 12)}, (_, i) => `2026-12-${20 + i}`);
+  assert.equal(new Set(days.flatMap(day => ids(day))).size, cards.es.length);
+  assert.deepEqual(storiesOfTheDay([], '2026-12-26'), []);
 });
 
 test('the current tab keeps a single underline on hover', () => {

@@ -25,6 +25,7 @@ const englishHome = await readJson('public/english-meta/home.json');
 const esPeople = (await readJson('public/catalogos/personas.json')).items;
 const esDynasties = (await readJson('public/catalogos/dinastias.json')).items;
 const esStories = (await readJson('public/catalogos/historias.json')).items;
+const enStories = (await readJson('public/english-meta/stories.json')).stories;
 const enPeople = (await readJson('public/catalogos/people-en.json')).items;
 const enDynasties = (await readJson('public/catalogos/dynasties-en.json')).items;
 const enById = new Map(enPeople.map(p => [p.id, p]));
@@ -63,6 +64,10 @@ englishHome.dynasties = dynasties.map(d => enDynastyBySlug.get(d.slug)).filter(B
 // Each story shows the cover it has in the stories index (`portada`).
 home.historiasCarrusel = esStories.filter(s => s.disponible).slice(0, 12).map(({retratos, ...s}) => s);
 englishHome.stories = (englishHome.stories || []).slice(0, 12).map(({retratos, ...s}) => s);
+
+// Every story, with only what its card needs: the home page shows twelve of them each day.
+const dayCard = ({id, slug, path, titulo, nombre, subtitulo, pasos, desde, hasta, portada}) => ({id, slug, path, titulo, nombre, subtitulo, pasos, desde, hasta, portada: portada && {tono: portada.tono, tipo: portada.tipo, obra: {src: portada.obra.src, srcSet: portada.obra.srcSet, width: portada.obra.width, height: portada.obra.height, foco: portada.obra.foco}}});
+await writeJson('public/catalogos/historias-del-dia.json', {es: esStories.filter(s => s.disponible).map(dayCard), en: enStories.filter(s => s.disponible).map(dayCard)});
 
 // 7.9.1: the «most searched» shortcuts under the search box were removed.
 delete home.masBuscados;

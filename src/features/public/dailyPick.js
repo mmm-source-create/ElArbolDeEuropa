@@ -14,3 +14,12 @@ export function dailyIndex(key, count) {
 }
 
 export const pickOfTheDay = (items, key = todayKey()) => items?.length ? items[dailyIndex(key, items.length)] : null;
+
+// The stories of the day: a run of `size` in a fixed shuffled order that moves on by a whole run each day,
+// so two days in a row share no story and every story comes round in turn.
+export function storiesOfTheDay(items, key = todayKey(), size = 12) {
+  if (!items?.length) return [];
+  const order = [...items].sort((a, b) => dailyIndex(a.id, 4294967296) - dailyIndex(b.id, 4294967296));
+  const day = Math.floor(Date.parse(`${key}T00:00:00Z`) / 86400000), count = Math.min(size, order.length);
+  return Array.from({length: count}, (_, i) => order[(day * count + i) % order.length]);
+}

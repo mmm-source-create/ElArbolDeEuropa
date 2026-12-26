@@ -9,9 +9,10 @@ import OnThisDay from './OnThisDay.jsx';
 import DynastyArms from '../../components/DynastyArms.jsx';
 import Odometer from '../../ui/Odometer.jsx';
 import {documentaryLife} from '../../domain/time/documentaryDates.js';
-import {pickOfTheDay} from './dailyPick.js';
+import {storyPeriod, storySummary, storyTitle} from '../stories/storyCatalogModel.js';
+import {pickOfTheDay, storiesOfTheDay} from './dailyPick.js';
 import {KNOWN_PEOPLE, KNOWN_IDS} from '../../content/knownPeople.js';
-import {useState} from 'react';
+import {useMemo, useState} from 'react';
 import '../../styles/theme.css';
 import './home-discovery.css';
 import './home-atlas.css';
@@ -49,7 +50,7 @@ const HOME_COPY = {
     knownEyebrow: 'Para empezar', knownTitle: 'Empieza por un nombre que te suene', knownFamily: 'Ver su familia', knownFamilyOf: name => `Ver la familia de ${name} en el atlas`,
     peopleEyebrow: 'Personas', peopleTitle: 'Figuras de seis siglos', allPeople: 'Todas las personas',
     dynastiesEyebrow: 'Dinastías', dynastiesTitle: 'Las casas que se repartieron Europa', allDynasties: 'Todas las dinastías', members: 'personas',
-    storiesEyebrow: 'Historias', storiesTitle: 'Recorridos guiados', allStories: 'Todas las historias', chapters: 'capítulos', guided: 'Recorrido guiado',
+    storiesEyebrow: 'Historias', storiesTitle: 'Recorridos guiados', allStories: 'Todas las historias', chapters: 'capítulos',
     aboutEyebrow: 'Qué es', aboutTitle: 'Un árbol genealógico de la realeza europea, con mapa y fuentes',
     about: s => `El Árbol de Europa es un atlas gratuito de genealogía histórica: reúne ${s.personas} personas, ${s.dinastias} dinastías y casas nobles y ${s.territorios} territorios de la Europa medieval y moderna, con sus parentescos, matrimonios, reinados y fuentes. El periodo principal es 1200–1800. Se recorre por personas, dinastías, territorios, acontecimientos e historias, además del atlas interactivo y el mapa de Europa por años.`,
     uses: ['Ver cómo estaban emparentados dos reyes, reinas o papas.', 'Seguir una dinastía, como los Habsburgo, los Borbones o los Trastámara, generación a generación.', 'Saber quién gobernaba cada territorio de Europa en un año concreto.', 'Leer biografías con fechas, matrimonios, hijos y las fuentes que los documentan.'],
@@ -66,7 +67,7 @@ const HOME_COPY = {
     knownEyebrow: 'Where to start', knownTitle: 'Start with a name you know', knownFamily: 'See the family', knownFamilyOf: name => `See the family of ${name} in the Atlas`,
     peopleEyebrow: 'People', peopleTitle: 'Figures from six centuries', allPeople: 'All people',
     dynastiesEyebrow: 'Dynasties', dynastiesTitle: 'The houses that divided Europe', allDynasties: 'All dynasties', members: 'people',
-    storiesEyebrow: 'Stories', storiesTitle: 'Guided journeys', allStories: 'All stories', chapters: 'chapters', guided: 'Guided journey',
+    storiesEyebrow: 'Stories', storiesTitle: 'Guided journeys', allStories: 'All stories', chapters: 'chapters',
     aboutEyebrow: 'What it is', aboutTitle: 'A family tree of European royalty, with maps and sources',
     about: s => `The Tree of Europe is a free historical genealogy atlas: ${s.personas} people, ${s.dinastias} royal and noble houses and ${s.territorios} territories of medieval and early modern Europe, with their kinship, marriages, reigns and sources. The main period covered is 1200–1800. Browse it by people, dynasties, territories, events and stories, or through the interactive atlas and the map of Europe year by year.`,
     uses: ['See how two kings, queens or popes were related.', 'Follow a dynasty, such as the Habsburgs, the Bourbons or the Plantagenets, generation by generation.', 'Find out who ruled each European territory in a given year.', 'Read biographies with dates, marriages, children and the sources behind them.'],
@@ -136,6 +137,26 @@ function KnownPeople({people, locale}) {
   </section>;
 }
 
+// Twelve stories a day. The static page carries the first ones of the index; the browser puts those of the
+// day in their place, like the person of the day, so the page does not depend on the day it was built.
+function Stories({initial, locale}) {
+  const en = locale === 'en', copy = HOME_COPY[en ? 'en' : 'es'];
+  const {data} = useJson('/catalogos/historias-del-dia.json');
+  const stories = useMemo(() => {
+    const today = storiesOfTheDay(data?.[en ? 'en' : 'es']);
+    return today.length ? today : initial;
+  }, [data, en, initial]);
+  if (!stories.length) return null;
+  const storyCard = story => <a className="home-feature-card home-feature-story" href={story.path || `/es/historia/${encodeURIComponent(story.slug)}`}>
+    <div className="home-feature-art"><StoryCover cover={story.portada} sizes="(max-width: 650px) 76vw, 300px"/><span className="home-story-chapters"><BookOpen size={14}/>{story.pasos} {copy.chapters}</span><span className="home-feature-arrow"><ArrowRight size={19}/></span></div>
+    <div className="home-feature-copy"><span>{storyPeriod(story)}</span><h3>{storyTitle(story)}</h3><p>{storySummary(story)}</p></div>
+  </a>;
+  return <section className="home-discovery public-section">
+    <SectionHead eyebrow={copy.storiesEyebrow} title={copy.storiesTitle} href={en ? '/en/stories' : '/es/historias'} link={copy.allStories}/>
+    <DiscoveryCarousel items={stories} renderItem={storyCard} label={copy.storiesTitle} locale={locale} hint={en ? 'Find a thread. Follow the story.' : 'Encuentra un hilo. Sigue la historia.'}/>
+  </section>;
+}
+
 // Both editions share this layout; only the copy and the records differ.
 export function HomeContent({ data = HOME_DATA, locale = "es", title, onEnterAtlas, prerendered = false }) {
   // 6.0.11: the time line previews each year's map here; the button opens the Atlas.
@@ -166,10 +187,6 @@ export function HomeContent({ data = HOME_DATA, locale = "es", title, onEnterAtl
   const dynastyCard = dynasty => <a className="home-feature-card home-feature-dynasty" href={dynasty.path || `/es/dinastia/${encodeURIComponent(dynasty.slug)}`}>
     <div className="home-feature-art home-dynasty-art"><DynastyArms dinastia={dynasty.key || dynasty.nombre} size={132} locale={locale}/><span className="home-feature-arrow"><ArrowRight size={19}/></span></div>
     <div className="home-feature-copy"><span>{dynasty.total} {copy.members}</span><h3>{dynasty.nombre}</h3><p>{en ? dynasty.description : dynasty.resumen}</p></div>
-  </a>;
-  const storyCard = story => <a className="home-feature-card home-feature-story" href={story.path || `/es/historia/${encodeURIComponent(story.slug)}`}>
-    <div className="home-feature-art"><StoryCover cover={story.portada} sizes="(max-width: 650px) 76vw, 300px"/><span className="home-story-chapters"><BookOpen size={14}/>{story.pasos} {copy.chapters}</span><span className="home-feature-arrow"><ArrowRight size={19}/></span></div>
-    <div className="home-feature-copy"><span>{copy.guided}</span><h3>{en ? story.nombre : story.titulo}</h3><p>{en ? story.description : story.subtitulo || story.descripcion}</p></div>
   </a>;
 
   return (
@@ -217,10 +234,7 @@ export function HomeContent({ data = HOME_DATA, locale = "es", title, onEnterAtl
           <SectionHead eyebrow={copy.dynastiesEyebrow} title={copy.dynastiesTitle} href={en ? '/en/dynasties' : '/es/dinastias'} link={copy.allDynasties}/>
           <DiscoveryCarousel items={dynasties.map(d => ({...d, id: d.slug || d.path}))} renderItem={dynastyCard} label={copy.dynastiesTitle} locale={locale} hint={en ? 'Follow a house through the centuries.' : 'Sigue una casa a lo largo de los siglos.'}/>
         </section>}
-        {!!stories.length && <section className="home-discovery public-section">
-          <SectionHead eyebrow={copy.storiesEyebrow} title={copy.storiesTitle} href={en ? '/en/stories' : '/es/historias'} link={copy.allStories}/>
-          <DiscoveryCarousel items={stories} renderItem={storyCard} label={copy.storiesTitle} locale={locale} hint={en ? 'Find a thread. Follow the story.' : 'Encuentra un hilo. Sigue la historia.'}/>
-        </section>}
+        <Stories initial={stories} locale={locale}/>
         {/* 7.19.0: a plain summary, in the words people search with, for readers and answer engines. */}
         <section className="public-about-strip public-section home-about">
           <div>
