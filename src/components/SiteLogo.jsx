@@ -1,6 +1,6 @@
 // The lockup: the crown in its square with the name and the subtitle in a block of the same height.
 // The shapes come from public/brand (scripts/assets/brand_lockup.py); the colours, from the theme.
-const WIDTH = {es: 647.05, en: 681.48};
+const WIDTH = {es: 647.05, en: 684.03};
 
 export default function SiteLogo({locale = 'es'}) {
   const file = `/brand/lockup-${locale}-claro.svg`;

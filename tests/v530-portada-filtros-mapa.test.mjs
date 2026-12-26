@@ -29,7 +29,7 @@ test('6.2.0: todas las páginas comparten la tarjeta del sitio en su idioma, de 
   assert.equal(meta(english, 'og:image'), new URL(OG_DEFAULT_IMAGE_EN, 'https://www.treeofeurope.eu').href);
   assert.equal(meta(english, 'og:image:alt'), 'The Tree of Europe');
   for (const file of [OG_DEFAULT_IMAGE, OG_DEFAULT_IMAGE_EN]) assert.ok(fs.existsSync(new URL(`../public${file}`, import.meta.url)), file);
-  assert.match(read('index.html'), /property="og:image" content="https:\/\/www\.treeofeurope\.eu\/brand\/og-es\.jpg"/);
+  assert.match(read('index.html'), /property="og:image" content="https:\/\/www\.treeofeurope\.eu\/brand\/tarjeta-es\.png"/);
   assert.doesNotMatch(read('package.json'), /generate-og-images\.mjs/);
 });
 
