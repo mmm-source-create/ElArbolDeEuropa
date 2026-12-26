@@ -110,9 +110,9 @@ test('1655 mosaic groups actual Swiss cells while retaining the independent bish
  }
  assert(layers.filter(l=>l.entityId==='Obispado de Basilea').every(l=>l.politicalGroup!=='confederacion-suiza'));
 });
-test('both generic share cards remain 1200×630 and their generator uses the 1655 map',async()=>{
- for(const lang of ['es','en']){const m=await sharp(new URL(`../public/brand/og-${lang}.jpg`,import.meta.url).pathname).metadata();assert.equal(m.width,1200);assert.equal(m.height,630);}
- const code=fs.readFileSync(new URL('../scripts/assets/og-card.mjs',import.meta.url),'utf8');assert(code.includes('mapa-1655-claro.webp'));assert(!code.includes('mapa-1500-claro.webp'));
+test('both share cards remain 1200×630 and come from the drawing of the logo',async()=>{
+ for(const lang of ['es','en']){const m=await sharp(new URL(`../public/brand/tarjeta-${lang}.png`,import.meta.url).pathname).metadata();assert.equal(m.width,1200);assert.equal(m.height,630);}
+ const code=fs.readFileSync(new URL('../scripts/assets/og-card.mjs',import.meta.url),'utf8');assert(code.includes('scripts/assets/tarjeta-${locale}.svg'));
 });
 
 test('new source descriptions are available in English alongside their documentary locators',()=>{

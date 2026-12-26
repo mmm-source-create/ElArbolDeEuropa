@@ -167,9 +167,9 @@ revisiones (norte de Siria, Ceuta, Lampedusa) quedan fuera.
 ### Tarjeta para compartir · V6.2.0
 
 Todas las páginas comparten una tarjeta Open Graph de 1200×630 en su idioma:
-`public/brand/og-es.jpg` y `public/brand/og-en.jpg`. Son archivos estáticos que
-dibuja `scripts/assets/og-card.mjs` con Iowan Old Style y el mapa de 1500 de la
-portada; solo hay que volver a ejecutarlo si cambia el diseño. Las tarjetas por
+`public/brand/tarjeta-es.png` y `public/brand/tarjeta-en.png`. Son archivos estáticos que
+crea `scripts/assets/og-card.mjs` a partir del logotipo de `brand_lockup.py`; solo hay
+que volver a ejecutarlo si cambia el diseño. Las tarjetas por
 persona y por casa (V5.30–V6.1) se retiraron en la 6.2.0.
 
 ### Alemania · cobertura de huecos 1200–1800
@@ -186,14 +186,12 @@ verifica también que la copia existente esté íntegra. Solo se regeneran las
 imágenes que cambian o faltan. `src/features/public/homeMapManifest.json` conserva las huellas
 aceptadas; la portada y sus precargas usan el mismo `homeMapImage` para versionar
 las URL por contenido. Las imágenes y el manifiesto se incluyen en el commit.
-La tarjeta social de 1655 mantiene su composición propia en `assets/og-card.mjs`.
 
 The normal generation and test preparation check all homepage map previews,
 including both themes and responsive sizes. Shared cell painting preserves
 territorial colours and authority marks. The committed manifest verifies inputs
 and file contents; unchanged images are reused. The homepage and its image
-preloads share content-versioned URLs. The 1655 social card retains its separate
-composition script.
+preloads share content-versioned URLs.
 
 ### Europa bilingüe / Bilingual Europe
 
