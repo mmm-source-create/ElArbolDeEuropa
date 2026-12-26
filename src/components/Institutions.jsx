@@ -21,7 +21,7 @@ export default function Institutions({person,place,en=false}){
        <p>{i.text[k]}</p>
        <div className="institution-maps">{i.years.map(y=><a key={y} href={`/${lang}?atlas=1&escena=europa&anio=${y}`}>{en?'Map':'Mapa'} · {y} →</a>)}</div>
        {[i.source,i.endSource].filter(Boolean).map(s=><small key={s[1]}><a href={s[1]}>{s[0]}</a> · {s[2+k]}</small>)}
-       <ClaimLink anchor={id} en={en} checked/>
+       <ClaimLink anchor={id} en={en}/>
      </article>
    })}
  </details>;

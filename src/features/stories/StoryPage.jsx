@@ -90,7 +90,7 @@ export function StoryReader({ data, prerendered = false, locale = 'es' }) {
             <span title={en ? 'A chapter is finished when you reach its end. Saved in this browser, for both languages.' : 'Un capítulo está terminado cuando llegas a su final. Se guarda en este navegador y vale para los dos idiomas.'}>{en ? `${progress.done.length} of ${count} chapters finished` : `${progress.done.length} de ${count} capítulos terminados`}</span></div>
         </div>
       </header>
-      {data.revisionPendiente && <p className="story-review-note">{en ? 'Needs review: this story will be revised in a future update.' : 'Pendiente de revisión: esta historia se revisará en una próxima entrega.'}</p>}{!chapter && data.contexto && !en && <p className="story-context">{data.contexto}</p>}{!chapter && en && ENGLISH_STORY_CONTEXTS[data.id] && <p className="story-context">{ENGLISH_STORY_CONTEXTS[data.id]}</p>}
+      {!chapter && data.contexto && !en && <p className="story-context">{data.contexto}</p>}{!chapter && en && ENGLISH_STORY_CONTEXTS[data.id] && <p className="story-context">{ENGLISH_STORY_CONTEXTS[data.id]}</p>}
       <div className="story-layout" data-chapter={chapter || undefined}><article className="story-reading">
         {step ? <><p className="story-text"><LinkedText text={step.texto} links={step.enlaces}/></p>
           <p className="story-done" ref={end}><button type="button" aria-pressed={isDone(chapter)} onClick={() => { setByHand(true); mark(!isDone(chapter)); }}><Check size={16} aria-hidden="true"/>{isDone(chapter) ? en ? 'Chapter finished' : 'Capítulo terminado' : en ? 'Mark as finished' : 'Marcar como terminado'}</button></p>

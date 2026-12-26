@@ -7,7 +7,7 @@ import {governmentDateRange, governmentCalendarLabel} from '../domain/time/gover
 
 export const CERTAINTY = Object.freeze({
   documented: 'Documentado', approximate: 'Aproximado', disputed: 'Discutido',
-  inferred: 'Inferido', pending: 'Pendiente de revisión',
+  inferred: 'Inferido', pending: 'Sin confirmar',
 });
 
 export function citationText(claim, personName, locale = 'es', personNameById = () => null) {
@@ -18,7 +18,7 @@ export function citationText(claim, personName, locale = 'es', personNameById = 
     : ['Padre','Madre','Matrimonio o vínculo conyugal'].includes(claim.field)
       ? personNameById(claim.value) || String(claim.value) : claim.timeLabel || String(claim.value);
   const field = english ? ({Nacimiento:'birth',Fallecimiento:'death',Padre:'father',Madre:'mother','Matrimonio o vínculo conyugal':'marriage or partnership',Gobierno:'government',Sucesión:'succession'}[claim.field] || claim.field.toLowerCase()) : claim.field.toLowerCase();
-  const located = claim.sources.length ? claim.sources.map(source=>`${source.title}${source.locator ? `, ${source.locator}` : ''} (${source.url})`).join('; ')+'.' : english ? 'No claim-specific source; pending review.' : 'Sin fuente específica; pendiente de revisión.';
+  const located = claim.sources.length ? claim.sources.map(source=>`${source.title}${source.locator ? `, ${source.locator}` : ''} (${source.url})`).join('; ')+'.' : english ? 'No claim-specific source.' : 'Sin fuente específica.';
   const alternatives=claim.alternatives.length ? ` ${english ? 'Recorded alternatives' : 'Alternativas registradas'}: ${claim.alternatives.join('; ')}.` : '';
   return `${subject}, ${field}: ${value}${claim.exactDate ? ` (${claim.exactDate})` : ''}. El Árbol de Europa, ${english ? 'claim' : 'afirmación'} ${claim.id}. ${located}${alternatives}`;
 }
