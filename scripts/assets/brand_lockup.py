@@ -8,7 +8,8 @@ so the lockup never depends on a font being loaded.
     pip install fonttools brotli uharfbuzz potracer pillow numpy
     python3 scripts/assets/brand_lockup.py
 
-Writes public/brand/lockup-<language>-<theme>.svg. The header takes its shapes from the light ones
+Writes public/brand/lockup-<language>-<theme>.svg and the drawing of the card for shared links,
+scripts/assets/tarjeta-<language>.svg, which og-card.mjs turns into an image. The header takes its shapes from the light ones
 (SiteLogo.jsx), so its widths there must match the ones printed here.
 """
 import io
@@ -22,6 +23,7 @@ from fontTools.misc.transform import Transform
 from fontTools.pens.boundsPen import BoundsPen
 from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.pens.transformPen import TransformPen
+from fontTools.svgLib.path import parse_path
 from fontTools.ttLib import TTFont
 from PIL import Image
 
@@ -32,6 +34,11 @@ AIR = 16         # above and below, in the files: the accent needs it
 SPACE = 24       # between the square and the letters
 GAP = 0.27       # between the baseline of the name and the top of the subtitle, in ems of the name
 TITLE, SUBTITLE = (700, -0.022), (400, 0.0)  # weight and tracking, in ems
+INSET = {"es": 0, "en": 7}  # of the subtitle: under the arm of the T, the H looks too far to the left
+# In the card the crown has no square and stands beside the letters. Its base weighs more than its points,
+# so it is centred a little higher than they are.
+CARD, CARD_SCALE = (1200, 630), 1.31  # the card, and the size of the lockup in it
+CROWN_HEIGHT, CROWN_BASE, CROWN_SPACE = 104, 88, 28
 TEXT = {
     "es": ("El Árbol de Europa", "Atlas genealógico e histórico"),
     "en": ("The Tree of Europe", "Historical and genealogical atlas"),
@@ -95,29 +102,46 @@ def unaccented(text):
     return "".join(letter for letter in unicodedata.normalize("NFD", text) if not unicodedata.combining(letter))
 
 
-def lockup(text):
-    title, subtitle = Line(text[0], *TITLE), Line(text[1], *SUBTITLE)
-    ratio = title.width / subtitle.width
-    top = Line(unaccented(text[0]), *TITLE).top
-    size = SIDE / (top + GAP + ratio * (subtitle.top - subtitle.bottom))
+def lockup(locale):
+    title, subtitle = (Line(line, *style) for line, style in zip(TEXT[locale], (TITLE, SUBTITLE)))
+    inset, top = INSET[locale], Line(unaccented(TEXT[locale][0]), *TITLE).top
+    slope = (subtitle.top - subtitle.bottom) / subtitle.width
+    size = (SIDE + inset * slope) / (top + GAP + title.width * slope)
+    small = (size * title.width - inset) / subtitle.width
     x = SIDE + SPACE
     return {
         "width": round(x + size * title.width, 2),
         "title": title.path(size, x, size * top),
-        "subtitle": subtitle.path(size * ratio, x, SIDE + size * ratio * subtitle.bottom),
+        "subtitle": subtitle.path(small, x + inset, SIDE + small * subtitle.bottom),
+        "baseline": SIDE + small * subtitle.bottom,
     }
+
+
+def card(shape, mark):
+    """The lockup alone on wine, without the square, centred between the capitals and the last baseline."""
+    pen = BoundsPen(None)
+    parse_path(mark, pen)
+    left, top, right, bottom = pen.bounds
+    zoom = CROWN_HEIGHT / (bottom - top)
+    letters = zoom * (right - left) + CROWN_SPACE - SIDE - SPACE
+    x, y = (CARD[0] - CARD_SCALE * (letters + shape["width"])) / 2, (CARD[1] - CARD_SCALE * shape["baseline"]) / 2
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {CARD[0]} {CARD[1]}"><path fill="{WINE}" d="M0 0h{CARD[0]}v{CARD[1]}H0z"/>'
+            f'<g fill="{CREAM}" transform="translate({x:.2f} {y:.2f}) scale({CARD_SCALE})">'
+            f'<path transform="translate(0 {CROWN_BASE}) scale({zoom:.4f}) translate({-left:.2f} {-bottom:.2f})" d="{mark}"/>'
+            f'<g transform="translate({letters:.2f} 0)"><path fill="{THEMES["oscuro"][2]}" d="{shape["title"]}"/><path d="{shape["subtitle"]}"/></g></g></svg>\n')
 
 
 def main():
     mark = crown()
     for locale, text in TEXT.items():
-        shape = lockup(text)
+        shape = lockup(locale)
         for theme, (square, figure, ink, muted) in THEMES.items():
             (ROOT / f"public/brand/lockup-{locale}-{theme}.svg").write_text(
                 f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 {-AIR} {shape["width"]} {SIDE + 2 * AIR}"><title>{text[0]}</title>'
                 f'<g id="mark"><path fill="{square}" d="M0 0h{SIDE}v{SIDE}H0z"/><path fill="{figure}" d="{mark}"/></g>'
                 f'<g fill="{ink}"><path id="name" d="{shape["title"]}"/></g>'
                 f'<g fill="{muted}"><path id="subtitle" d="{shape["subtitle"]}"/></g></svg>\n')
+        (ROOT / f"scripts/assets/tarjeta-{locale}.svg").write_text(card(shape, mark))
         print(locale, shape["width"])
 
 

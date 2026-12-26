@@ -16,7 +16,10 @@ El cuadrado con la corona, el nombre y el subtítulo son una sola pieza, en los 
   `lockup-<idioma>-claro.svg` sobre crema y `-oscuro.svg` sobre fondo oscuro.
 - Alto: 36 px en ordenador, 30 px en móvil y 26 px en los móviles estrechos. Por debajo de 340 px de
   pantalla, y en los iconos, queda solo el cuadrado con la corona.
-- Los dibuja `scripts/assets/brand_lockup.py`.
+- En inglés, la H de «Historical» entra un poco respecto a la T: pegada al borde parece salirse.
+- Al compartir un enlace sale el logotipo solo sobre burdeos, sin cuadrado (`tarjeta-es.png` y `tarjeta-en.png`).
+  La corona va algo más alta que las letras, porque su base pesa más que las puntas.
+- Los dibuja `scripts/assets/brand_lockup.py`; `scripts/assets/og-card.mjs` convierte la tarjeta en imagen.
 
 ## Letra
 
