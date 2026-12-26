@@ -7,7 +7,6 @@ html[data-eade-theme="dark"]{color-scheme:dark;--eade-paper:#211f1e;--eade-paper
 html[data-eade-theme="light"]{background:var(--eade-paper)}
 html[data-eade-theme="dark"],html[data-eade-theme="dark"] body{background:var(--eade-paper);color:var(--eade-ink)}
 html[data-eade-theme="dark"] .site-header{background:rgba(33,31,30,.97);color:var(--eade-ink)}
-html[data-eade-theme="dark"] .site-brand{color:var(--eade-ink)}
 
 html[data-eade-theme="dark"] .site-footer{background:var(--eade-paper-soft);color:var(--eade-muted)}
 html[data-eade-theme="dark"] .site-footer a,html[data-eade-theme="dark"] .site-footer button,html[data-eade-theme="dark"] .site-footer-group>strong{color:var(--eade-muted)}

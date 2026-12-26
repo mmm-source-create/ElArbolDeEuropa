@@ -4,6 +4,7 @@ import {translatedEquivalent} from '../features/english/routes.js';
 import {CHALLENGE_PUBLIC} from '../features/desafio/visibility.js';
 import {SCREEN_NOTICE_KEY} from "../features/public/screenNotice.js";
 import {SITE_NAME, SITE_NAME_EN} from "../app/siteConfig.js";
+import SiteLogo from './SiteLogo.jsx';
 import SettingsPanel from '../features/settings/SettingsPanel.jsx';
 
 function noticeWasDismissed() {
@@ -46,8 +47,6 @@ export default function SiteHeader({
     return ()=>{clearTimeout(timer);window.removeEventListener('hashchange',reveal)};
   },[path]);
   const equivalent = translatedEquivalent(path, locale === "en" ? "es" : "en");
-  // 8.3.4: the logo has a text alternative (Bing reads an empty alt as missing); it stays aria-hidden beside the visible name.
-  const brandAlt = locale === "en" ? `${SITE_NAME_EN} logo` : `Logotipo de ${SITE_NAME}`;
   const links = (locale === "en" ? [["atlas", "Atlas", "/en?atlas=1&continuar=1"], ["personas", "People", "/en/people"], ["dinastias", "Dynasties", "/en/dynasties"], ["territorios", "Territories", "/en/territories"], ["acontecimientos", "Events", "/en/events"], ["historias", "Stories", "/en/stories"], ["desafio", "Challenge", "/en/challenge"]] : [["atlas", "Atlas", "/es?atlas=1&continuar=1"], ["personas", "Personas", "/es/personas"], ["dinastias", "Dinastías", "/es/dinastias"], ["territorios", "Territorios", "/es/territorios"], ["acontecimientos", "Acontecimientos", "/es/eventos"], ["historias", "Historias", "/es/historias"], ["desafio", "Desafío", "/es/desafio"]]).filter(([key]) => CHALLENGE_PUBLIC || key !== "desafio");
   const target = locale === 'en' ? 'es' : 'en';
   const label = target.toUpperCase();
@@ -60,11 +59,7 @@ export default function SiteHeader({
     <header className="site-header">
       <a className="skip-link" href="#contenido">{locale === "en" ? "Skip to content" : "Saltar al contenido"}</a>
       <a className="site-brand" href={locale === "en" ? "/en" : "/es"} aria-label={locale === "en" ? `${SITE_NAME_EN} — home` : `${SITE_NAME} — inicio`}>
-        {isAtlas ? <span className={isAtlas ? 'sk dim atlas-logo-holder' : undefined}><img className="site-brand-logo" src="/brand/logo-28.webp" srcSet="/brand/logo-28.webp 1x, /brand/logo-56.webp 2x, /brand/logo-84.webp 3x" width="28" height="28" alt={brandAlt} aria-hidden="true" /></span> : <img className="site-brand-logo" src="/brand/logo-28.webp" srcSet="/brand/logo-28.webp 1x, /brand/logo-56.webp 2x, /brand/logo-84.webp 3x" width="28" height="28" alt={brandAlt} aria-hidden="true" />}
-        <span className="site-brand-copy">
-          <strong className={isAtlas ? 'sk' : undefined}>{locale === "en" ? SITE_NAME_EN : SITE_NAME}</strong>
-          <small>{locale === "en" ? "Historical and genealogical atlas" : "Atlas genealógico e histórico"}</small>
-        </span>
+        {isAtlas ? <span className="sk dim"><SiteLogo locale={locale}/></span> : <SiteLogo locale={locale}/>}
       </a>
 
       <nav className="site-nav" aria-label={locale === "en" ? "Main navigation" : "Navegación principal"}>

@@ -63,28 +63,15 @@
 }
 
 
-.site-brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  width: fit-content;
-  color: var(--eade-ink);
-  text-decoration: none;
-}
-.site-brand-logo {
-  width: 28px;
-  height: 28px;
-  object-fit: contain;
-  flex: 0 0 auto;
-}
-.site-brand-copy { display: grid; gap: 1px; }
-.site-brand-copy strong { font: 700 16px/1.2 var(--eade-title); letter-spacing: -.01em; }
-.site-brand-copy small {
-  color: var(--eade-muted);
-  font-size: 12px;
-  font-weight: 400;
-  white-space: nowrap;
-}
+.site-brand { display: inline-flex; width: fit-content; }
+/* The lockup only changes size. Below 340 px the width is that of the square, which leaves the crown alone. */
+/* The accent of «Árbol» rises above the box. */
+.site-logo { display: block; overflow: visible; height: var(--logo-height, 36px); width: calc(var(--logo-height, 36px) * var(--logo-ratio)); }
+.site-logo-name { fill: var(--eade-ink); }
+.site-logo-subtitle { fill: var(--eade-muted); }
+@media (max-width: 620px) { .site-logo { --logo-height: 30px; } }
+@media (max-width: 380px) { .site-logo { --logo-height: 26px; } }
+@media (max-width: 340px) { .site-logo { width: 30px; height: 30px; overflow: hidden; } }
 
 .site-nav {
   display: flex;
@@ -137,7 +124,6 @@
   .site-tools { gap: 0; }
 }
 @media (max-width: 370px) {
-  .site-header .site-brand-copy { display: none; }
   .site-header .site-nav { display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); padding-top:0; }
   .site-header .site-nav a { padding:5px 0; min-height:32px; }
 }
@@ -206,10 +192,6 @@
 @media (max-width: 1150px) {
   .site-header { grid-template-columns: minmax(0, 1fr) auto; gap: 6px 10px; padding-block: 4px; }
   .site-nav { grid-column: 1 / -1; order: 3; width: 100%; overflow-x: auto; padding-top: 4px; justify-content: safe center; }
-}
-
-@media (max-width: 860px) {
-    .site-brand-copy small { display: none; }
 }
 
 @media (max-width: 620px) {
