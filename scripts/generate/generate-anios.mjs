@@ -15,6 +15,7 @@ import {eventRouteById, eventRouteByDate, eventPath} from '../../src/content/eve
 import {profileEntityPath} from '../../src/features/english/profilePresentation.js';
 import {TRANSLATED_PEOPLE, englishRoute} from '../../src/features/english/routes.js';
 import {buildBiographyLinkIndex, biographyLinks} from '../../src/domain/people/biographyLinks.js';
+import {personThumbnail} from '../../src/features/public/personThumbnail.js';
 import {eventMentions} from '../../src/domain/events/eventMentions.js';
 
 const readJson = async file => JSON.parse(await fs.readFile(file, 'utf8'));
@@ -146,7 +147,7 @@ for (const [i, text] of ANIOS.entries()) {
       secciones, fuentes,
       enlaces: [...people, ...events.filter(event => !people.some(person => person.t === event.t))],
       gobernantes: await Promise.all(rulers.map(async r => ({
-        ...personRef(r.id, locale),
+        ...personRef(r.id, locale), retrato: personThumbnail(r.id),
         reinos: await Promise.all(r.reinos.map(async reign => ({...await territoryRef(reign.territorio, locale), desde: reign.desde, hasta: reign.hasta}))),
       }))),
       hitos: around.map(e => {

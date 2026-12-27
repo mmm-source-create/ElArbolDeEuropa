@@ -1,6 +1,6 @@
 // 7.0.6 · «En este mes»: the dated events, births and deaths of a month of 1789–1815, above the year's
 // chronology. Each line keeps its source calendar and links to its source and its people.
-import {formatAtlasDate, formatMonth} from '../../domain/time/atlasDate.js';
+import {formatAtlasDate} from '../../domain/time/atlasDate.js';
 import {gregorianEquivalent} from '../../domain/time/calendars.js';
 import {PERSONAS} from '../../data/personas.js';
 
@@ -35,10 +35,10 @@ export function itemDate(item, locale = 'es') {
   return text;
 }
 
-export function MonthChronology({month, items, locale = 'es', onSelect}) {
+export function MonthChronology({items, locale = 'es', onSelect}) {
   const en = locale === 'en', tr = (es, english) => en ? english : es;
   return <div className="europe-month-chronology">
-    <h3>{tr('En este mes','This month')} <small>{formatMonth(month, locale)}</small></h3>
+    <h3>{tr('En este mes','This month')}</h3>
     {!items.length && <p className="europe-empty">{tr('Ningún acontecimiento, nacimiento ni muerte del registro tiene fecha dentro de este mes.','No event, birth or death in the registry is dated within this month.')}</p>}
     {items.length > 0 && <ol>{items.map(item => {
       const people = item.persona ? [item.persona] : (item.evento.personas || []).map(id => byId.get(id)).filter(Boolean);
