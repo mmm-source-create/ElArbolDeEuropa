@@ -35,13 +35,14 @@ test('Atlas real: enlace de rama, búsqueda, retirada, exportación y salida con
  window.sessionStorage.clear();window.localStorage.clear();const errors=[],originalError=console.error;console.error=(...args)=>errors.push(args.join(' '));
  try{
  await act(async()=>{app=runtime.mountAtlas(document.getElementById('root'),treeBase);await new Promise(r=>setTimeout(r,100));});
- assert.equal(document.querySelectorAll('.connection-chip').length,3);assert.match(document.querySelector('.connection-status').textContent,/conexión mínima/);
- assert.equal(document.querySelectorAll('.svg-overlay path').length,2);assert.equal(new URLSearchParams(window.location.search).getAll('conectar').length,3);
+ assert.equal(document.querySelectorAll('.connection-chip').length,3);assert.match(document.querySelector('.connection-status').textContent,/2 vínculos/);
+ assert.equal(document.querySelectorAll('.svg-overlay .connection-line').length,2);assert.equal(new URLSearchParams(window.location.search).getAll('conectar').length,3);
  const input=document.querySelector('.connection-search input');await act(async()=>{Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype,'value').set.call(input,'Catalina Micaela');input.dispatchEvent(new window.Event('input',{bubbles:true}));});
  await click(document.querySelector('.connection-search li button'));assert.equal(document.querySelectorAll('.connection-chip').length,4);
  await click(document.querySelector('[aria-label="Quitar Catalina Micaela de España"]'));assert.equal(document.querySelectorAll('.connection-chip').length,3);
  await click(document.querySelector('[aria-label="Exportar el árbol"]'));assert.ok(document.querySelector('dialog[open]'));await click(button('Descargar SVG'));assert.equal(downloads[0].type,'image/svg+xml;charset=utf-8');const svg=await downloads[0].text();assert.match(svg,/Tomás Francisco/);assert.match(svg,/El Árbol de Europa/);await click(document.querySelector('[aria-label="Cerrar exportación"]'));
  await click(button('Conectar personas'));assert.equal(document.querySelector('.connection-controls'),null);assert.equal(new URLSearchParams(window.location.search).has('conectar'),false);
+ assert.equal(new URLSearchParams(window.location.search).getAll('seleccion').length,3,'el camino se queda en el árbol');assert.match(document.querySelector('.atlas-growth-bar').textContent,/El camino se queda en el árbol: \+3 personas/);
  await click(button('Ayuda'));assert.equal(document.querySelectorAll('.atlas-guide-courses li').length,8);
  await click(document.querySelector('.atlas-guide-courses li button'));
  await click(button('Buscar a Carlos V'));assert.equal(document.getElementById('atlas-guide-body').hidden,true);
@@ -146,23 +147,24 @@ test('una persona encontrada amplía el árbol en un clic y cada ampliación se 
  await act(async()=>{Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype,'value').set.call(input,'Carlos V');input.dispatchEvent(new window.Event('input',{bubbles:true}));});
  const result=[...document.querySelectorAll('.atlas-search-results button')].find(item=>item.querySelector('span')?.textContent==='Carlos V');
  await click(result);
- assert.equal(document.querySelector('.tree-scope-label').textContent.trim(),'0 personas');
- // The close family is expanded from the biography; the toolbar no longer repeats it.
+ assert.equal(document.querySelector('.tree-scope-label').textContent.trim(),'1 persona','elegir en el buscador añade al árbol');
+ assert.match(document.querySelector('.atlas-growth-bar .is-primary').textContent,/Añadir su familia\s*\+\d+/);
+ // The biography offers the same family, with ancestors and descendants.
  await click([...document.querySelectorAll('.bio-tabs button')].find(item=>item.textContent==='Familia'));
  assert.match(document.querySelector('.bio-family-actions .family-add-button').textContent,/Familia cercana\s*\+\d+/);
  await click(document.querySelector('.bio-family-actions .family-add-button'));
  const closeFamilyCount=Number(document.querySelector('.tree-scope-label').textContent.match(/\d+/)?.[0]);
  assert.ok(closeFamilyCount>1);
- assert.match(document.querySelector('.family-expansion-feedback').textContent,/Se añadieron/);
+ assert.match(document.querySelector('.atlas-growth-bar').textContent,/\+\d+ personas de la familia de Carlos V/);
  await click([...document.querySelectorAll('.bio-tabs button')].find(item=>item.textContent==='Familia'));
  const descendants=[...document.querySelectorAll('.bio-family-actions button')].find(item=>item.textContent.includes('Descendientes'));
  assert.ok(descendants,'la rama adicional está visible junto a la biografía');
  await click(descendants);
  assert.ok(Number(document.querySelector('.tree-scope-label').textContent.match(/\d+/)?.[0])>closeFamilyCount);
- await click(document.querySelector('.family-expansion-feedback button'));
+ await click(document.querySelector('.atlas-growth-bar .is-quiet'));
  assert.equal(Number(document.querySelector('.tree-scope-label').textContent.match(/\d+/)?.[0]),closeFamilyCount);
  await click(document.querySelector('.atlas-filters-toggle'));
- await click(document.querySelector('.atlas-scope button:last-child'));
+ await click(button('Nueva selección'));
  assert.equal(document.querySelector('.tree-scope-label').textContent.trim(),'0 personas');
 });
 
@@ -210,4 +212,27 @@ test('Europa es una vista del Atlas: agrupa títulos, abre una persona y restaur
 
   assert.deepEqual(errors.filter(e=>!e.includes('not wrapped in act')),[]);
  } finally {console.error=originalError;}
+});
+
+// The last one: English names replace the Spanish ones for the rest of the process.
+test('conectar conserva el árbol, dibuja el camino elegido y deja deshacerlo',async()=>{
+ if(app){await act(async()=>app.unmount());app=null;}
+ document.getElementById('root').innerHTML='';
+ window.history.replaceState(null,'','/en/?atlas=1&persona=ENRIQ8ING&seleccion=ENRIQ8ING&seleccion=JUANA1CAST');
+ window.sessionStorage.clear();window.localStorage.clear();
+ await act(async()=>{app=runtime.mountAtlas(document.getElementById('root'),treeBase);await new Promise(r=>setTimeout(r,150));});
+ await click(button('Connect people'));
+ const input=document.querySelector('.connection-search input');
+ await act(async()=>{Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype,'value').set.call(input,'Charles V');input.dispatchEvent(new window.Event('input',{bubbles:true}));});
+ await click(document.querySelector('.connection-search li button'));
+ let params=new URLSearchParams(window.location.search);
+ assert.equal(window.location.pathname,'/en');assert.deepEqual(params.getAll('conectar'),['ENRIQ8ING','CARLOS5'],'el nombre exacto va primero');
+ const path=document.querySelectorAll('.connection-route li').length;
+ assert.equal(document.querySelectorAll('.connection-line').length,path-1,'el árbol dibuja el mismo camino que se lee');
+ assert.equal(Number.parseInt(document.querySelector('.tree-scope-label').textContent,10),path+1,'el árbol anterior sigue a la vista');
+ await click(document.querySelector('.connection-done'));
+ params=new URLSearchParams(window.location.search);
+ assert.ok(params.getAll('seleccion').length>path-1);
+ await click(document.querySelector('.atlas-growth-bar .is-quiet'));
+ assert.deepEqual(new URLSearchParams(window.location.search).getAll('seleccion'),['ENRIQ8ING','JUANA1CAST']);
 });

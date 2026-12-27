@@ -1338,6 +1338,9 @@ export function routeFamilyConnectors({ groupsByRow, positions, pairContacts, ge
         return {
           childId,
           d: roundedPath(points, 10),
+          // From the parents to this child alone, to highlight one relationship.
+          lineD: roundedPath([...group.anchorPoints, [anchorTailX, startY], ...(direct ? [] : [[group.trunkX, startY], [group.trunkX, busY]]),
+            ...(Number.isFinite(papalEntryX) ? points : [[childX, busY], [childX, childPos.y]])], 10),
         };
       }),
     };

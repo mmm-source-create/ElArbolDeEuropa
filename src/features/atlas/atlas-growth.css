@@ -16,8 +16,6 @@
 .tree-with-map .atlas-start h2{font-size:clamp(21px,2vw,26px);margin:6px 0}
 .tree-with-map .atlas-start p{margin-bottom:10px}
 .tree-with-map .atlas-start-help{margin-top:12px}
-.family-expansion-feedback{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 8px;padding:7px 10px;border:1px solid var(--eade-border);border-radius:var(--r-sm, 6px);background:var(--eade-paper-soft);color:var(--eade-ink);font:var(--fs-xs, 11px)/1.4 var(--eade-sans)}
-.family-expansion-feedback button{flex-shrink:0;border:0;background:transparent;color:var(--eade-wine);font:700 var(--fs-xs, 11px) var(--eade-sans);text-decoration:underline;cursor:pointer}
 .family-add-button[aria-disabled="true"]{opacity:.62;cursor:not-allowed}
 .focus-scope-select{display:inline-flex;align-items:center;gap:5px}
 .focus-scope-select select{max-width:175px;padding:4px 6px;border:1px solid var(--eade-border);border-radius:var(--r-sm, 6px);background:var(--eade-paper-bright);color:var(--eade-ink);font:inherit}
@@ -29,14 +27,18 @@
 .bio-family-actions .bio-focus-link{justify-self:start;border:0;background:transparent;color:var(--eade-wine);text-decoration:underline;text-underline-offset:3px}
 @media(max-width:650px){.workspace-tree-stage .atlas-start{padding:70px 12px 12px}.tree-with-map .atlas-start{padding:54px 12px 8px}.atlas-start h2{font-size:var(--fs-2xl, 22px)}.atlas-start .nav-btn{font-size:var(--fs-2xs, 10px)}}
 
-/* V5.19 · Siguiente paso: una sugerencia flotante cuando el árbol solo tiene a una persona. */
-.atlas-next-step{position:absolute;left:50%;bottom:18px;z-index:6;display:flex;align-items:center;gap:12px;max-width:calc(100% - 32px);padding:8px 10px 8px 16px;border:1px solid var(--eade-border);border-radius:999px;background:var(--eade-paper-bright);box-shadow:0 10px 30px #0000001f;transform:translateX(-50%);animation:atlas-next-in .5s cubic-bezier(.34,1.56,.64,1) both;font:var(--fs-xs,11px)/1.3 var(--eade-sans)}
-.atlas-next-step>span{color:var(--eade-muted);font-weight:700;font-size:var(--fs-2xs,10px)}
-.atlas-next-step button{flex:none;white-space:nowrap;display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border:0;border-radius:999px;background:var(--eade-wine-fill);color:#fff8ef;font:600 var(--fs-sm,12px)/1 var(--eade-sans);cursor:pointer;transition:transform .2s cubic-bezier(.34,1.56,.64,1),background .2s}
-.atlas-next-step button:hover{transform:translateY(-1px);background:var(--eade-wine-fill-hover)}
-.atlas-next-step button:active{transform:scale(.97)}
-.atlas-next-step button small{padding:2px 6px;border-radius:999px;background:#ffffff26;font-size:var(--fs-2xs,10px)}
-.atlas-next-step em{min-width:150px;color:var(--eade-muted);font-style:normal}
-@keyframes atlas-next-in{from{opacity:0;transform:translate(-50%,12px) scale(.96)}to{opacity:1;transform:translate(-50%,0)}}
-@media(max-width:700px){.atlas-next-step{flex-wrap:wrap;justify-content:center;border-radius:var(--r-md, 10px)}.atlas-next-step em{width:100%;text-align:center}}
-@media(prefers-reduced-motion:reduce){.atlas-next-step{animation:none}}
+/* Barra al pie del árbol: añade a la persona elegida o a su familia, y deshace. */
+.atlas-growth-bar{position:absolute;left:12px;bottom:14px;z-index:7;box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;gap:8px;max-width:calc(100% - 24px);padding:7px;border:1px solid var(--eade-border-strong);border-radius:var(--r-md,10px);background:var(--eade-paper-bright);box-shadow:0 6px 20px #2c26201f;color:var(--eade-ink);font:var(--fs-sm,12px)/1.35 var(--eade-sans)}
+.tree-with-map .atlas-growth-bar{max-width:calc(100% - clamp(250px,38%,440px) - 36px)}
+.atlas-growth-bar>span{padding:0 6px 0 8px}
+.atlas-growth-bar button{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border:1px solid var(--eade-border-strong);border-radius:var(--r-sm,6px);background:transparent;color:var(--eade-ink);font:600 var(--fs-sm,12px)/1.2 var(--eade-sans);text-align:left;cursor:pointer}
+.atlas-growth-bar button:hover{border-color:var(--eade-wine);color:var(--eade-wine)}
+.atlas-growth-bar button:focus-visible{outline:2px solid var(--eade-wine);outline-offset:2px}
+.atlas-growth-bar button.is-primary{border-color:transparent;background:var(--eade-wine-fill);color:#fff8ef}
+.atlas-growth-bar button.is-primary:hover{background:var(--eade-wine-fill-hover)}
+.atlas-growth-bar button.is-quiet{border-color:transparent;color:var(--eade-wine)}
+.atlas-growth-bar small{font-size:var(--fs-xs,11px);font-weight:600;opacity:.85}
+@media(max-width:700px){.atlas-growth-bar{left:8px;bottom:8px;max-width:calc(100% - 16px)}.atlas-growth-bar button{min-height:44px}}
+/* Room under the last row, so that nobody stays behind the bar or the corner map. */
+html[data-eade-theme] .wrap.wrap .tree-outer:has(>.atlas-growth-bar) .tree-canvas-frame{margin-bottom:90px}
+html[data-eade-theme] .wrap.wrap .tree-with-map .tree-canvas-frame{margin-bottom:340px}

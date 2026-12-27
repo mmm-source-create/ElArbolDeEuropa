@@ -87,19 +87,19 @@ test('Charles V and Philip II have a single translated link in either direction'
   const {createElement} = await import('react');
   const {renderToStaticMarkup} = await import('react-dom/server');
   const {default:Controls} = await import('../src/features/connections/ConnectionControls.jsx');
-  const {buildGraph} = await import('../src/domain/genealogy/relationshipGraph.js');
-  const {connectionTree} = await import('../src/features/connections/connectionTree.js');
+  const {buildGraph,rutasEntre} = await import('../src/domain/genealogy/relationshipGraph.js');
+  const {routeConnection} = await import('../src/features/connections/connectionTree.js');
   const people = ['CARLOS5','FEL2ESP'].map(id=>index.byId[id]);
   const graph = buildGraph(people);
   for (const locale of ['es','en']) {
     for (const reverse of [false,true]) {
       const ids = people.map(p=>p.id);
       if (reverse) ids.reverse();
-      const result = connectionTree(graph,ids,'sangre');
-      const html = renderToStaticMarkup(createElement(Controls,{people,graph,ids,result,criterion:'sangre',locale}));
+      const routes = rutasEntre(graph,ids[0],ids[1],'sangre');
+      const html = renderToStaticMarkup(createElement(Controls,{vm:{connectionIds:ids,connectionCriterion:'sangre',connectionRoutes:routes,connectionRoute:routes[0],connectionResult:routeConnection(routes[0],'sangre'),locale}}));
       const label = locale==='en' ? (reverse?'father':'child') : (reverse?'padre':'hijo/a');
       assert.ok(html.includes('class="connection-route-edge">'+label+'</span>'),label);
-      assert.ok(html.includes(locale==='en'?'1 documented link ·':'1 vínculo documentado ·'));
+      assert.ok(html.includes(locale==='en'?'<b>1 link</b>':'<b>1 vínculo</b>'));
     }
   }
 });

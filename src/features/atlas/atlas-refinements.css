@@ -163,22 +163,11 @@ html[data-eade-theme] .wrap.wrap .ui-segments:not(:has(.ui-segments-indicator))>
 html[data-eade-theme] .wrap.wrap .bio-tabs .ui-segments{display:flex;width:100%}
 html[data-eade-theme] .wrap.wrap .bio-tabs .ui-segments>button{flex:1;padding:7px 6px;font-size:var(--fs-xs)}
 
-/* Conectar personas: superficie del tema, no un recuadro claro fijo. */
-html[data-eade-theme] .wrap.wrap .connection-controls{background:var(--eade-paper-soft);color:var(--eade-ink);border:0;border-radius:var(--r-md,10px)}
-html[data-eade-theme] .wrap.wrap .connection-controls :is(.connection-heading span,.connection-heading label,.connection-search label,.connection-status,.connection-note){color:var(--eade-muted)}
-html[data-eade-theme] .wrap.wrap .connection-controls .connection-heading strong{color:var(--eade-ink)}
-html[data-eade-theme] .wrap.wrap .connection-controls :is(input,select){background:var(--eade-paper-bright);color:var(--eade-ink);border:1px solid var(--eade-border);border-radius:var(--r-sm,6px)}
-html[data-eade-theme] .wrap.wrap .connection-controls .connection-route{background:var(--eade-paper-bright)}
-html[data-eade-theme] .wrap.wrap .connection-controls .connection-chip{background:var(--eade-paper-bright);border-color:var(--eade-border);color:var(--eade-ink)}
-html[data-eade-theme] .wrap.wrap .connection-controls :is(a,.clear-btn){color:var(--eade-wine)}
 
 /* Filtros agrupados por región, iguales en Territorios y Dinastías. */
 html[data-eade-theme] .wrap.wrap .atlas-filter-region+.atlas-filter-region{margin-top:12px}
 html[data-eade-theme] .wrap.wrap .atlas-filter-region>.atlas-filter-heading{display:flex;align-items:baseline;justify-content:space-between;margin:0 0 6px;color:var(--eade-muted);font:700 var(--fs-2xs)/1.2 var(--eade-sans);}
 html[data-eade-theme] .wrap.wrap .atlas-filter-region>.atlas-filter-heading small{font-weight:600;letter-spacing:0;color:var(--eade-muted-soft)}
-html[data-eade-theme] .wrap.wrap .connection-controls .connection-chip button{color:var(--eade-ink)}
-html[data-eade-theme] .wrap.wrap .connection-controls .connection-chip button[aria-label]{color:var(--eade-muted)}
-html[data-eade-theme] .wrap.wrap .connection-controls .connection-search :is(li button,li){color:var(--eade-ink)}
 
 html[data-eade-theme] .wrap.wrap .atlas-panel-count{display:inline-block;min-width:16px;margin-left:5px;padding:0 4px;border-radius:999px;background:var(--eade-wine-fill);color:#fff8ef;font:700 var(--fs-2xs,10px)/16px var(--eade-sans);text-align:center}
 html[data-eade-theme] .wrap.wrap .tree-center-btn:disabled{opacity:.4;cursor:default}

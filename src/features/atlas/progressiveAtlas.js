@@ -20,6 +20,8 @@ export function atlasIdsFromLocation(pathname,search,index,personId=null) {
  const params=new URLSearchParams(search);
  if(params.has('seleccion'))return [...new Set(params.getAll('seleccion'))].filter(id=>Object.hasOwn(index.byId,id));
  if(params.get('arbol')==='completo')return null;
+ // A shared connection opens as a tree of its own: only its path.
+ if(params.has('conectar'))return [];
  if(params.has('familia'))return familyIds(index,params.get('familia'));
  // Existing thematic/shared URLs keep their original scope.
  if(!/^\/(?:es|en)\/?$/.test(pathname)||[...params.keys()].some(k=>!['atlas','continuar','panel','regreso'].includes(k)))return null;
