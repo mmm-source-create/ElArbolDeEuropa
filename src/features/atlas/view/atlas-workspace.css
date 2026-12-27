@@ -45,7 +45,7 @@ html[data-eade-theme] .wrap.wrap.wrap .atlas-year-dock .global-year-months{margi
 
 /* 3 · Lienzo */
 html[data-eade-theme] .wrap.wrap.wrap .workspace-grid{position:relative;margin-top:0;padding-top:0}
-html[data-eade-theme] .wrap.wrap.wrap .workspace-grid.workspace-no-timeline{--workspace-stage-height:max(420px,calc(100dvh - var(--atlas-header-offset,66px) - var(--atlas-toolbar-height,60px) - var(--atlas-dock-height,56px)))}
+html[data-eade-theme] .wrap.wrap.wrap :is(.workspace-grid.workspace-no-timeline,.story-workspace){--workspace-stage-height:max(420px,calc(100dvh - var(--atlas-header-offset,66px) - var(--atlas-toolbar-height,60px) - var(--atlas-dock-height,56px)))}
 html[data-eade-theme] .wrap.wrap.wrap .workspace-main{height:var(--workspace-stage-height);min-height:0;margin:0;padding:0}
 html[data-eade-theme] .wrap.wrap.wrap .workspace-main-ambos{display:block;position:relative}
 html[data-eade-theme] .wrap.wrap.wrap .workspace-main-ambos>.workspace-tree-stage{height:100%}
@@ -74,10 +74,15 @@ html[data-eade-theme] .wrap.wrap.wrap .atlas-filters-close:is(:hover,:focus-visi
 }
 html[data-eade-theme] .wrap.wrap.wrap .bio-history-nav:has(button:first-of-type:disabled):has(button:last-of-type:disabled){display:none}
 
-/* 6 · Historia guiada: la guía empieza bajo la barra */
+/* 6 · Historia guiada: la tarjeta se abre encima del lienzo, como los filtros. En Europa, que es una página larga, va al lado. */
+html[data-eade-theme] .wrap.wrap.wrap .story-workspace.is-over{display:block;position:relative}
+html[data-eade-theme] .wrap.wrap.wrap .story-workspace.is-over>.story-atlas-guide{position:absolute;top:10px;left:10px;z-index:14;width:320px;max-height:calc(var(--workspace-stage-height) - 20px);box-shadow:0 8px 28px #2c262026}
+/* Room beside the card, so that whoever is on that edge can be moved out from under it. */
+html[data-eade-theme] .wrap.wrap.wrap .story-workspace.is-over .tree-canvas-frame{margin-left:340px}
 @media(min-width:701px){
-  html[data-eade-theme] .wrap.wrap.wrap .story-atlas-guide{top:calc(var(--atlas-header-offset,66px) + var(--atlas-toolbar-height,60px));max-height:calc(100dvh - var(--atlas-header-offset,66px) - var(--atlas-toolbar-height,60px) - var(--atlas-dock-height,56px))}
+  html[data-eade-theme] .wrap.wrap.wrap .story-workspace:not(.is-over)>.story-atlas-guide{top:calc(var(--atlas-header-offset,66px) + var(--atlas-toolbar-height,60px));max-height:calc(100dvh - var(--atlas-header-offset,66px) - var(--atlas-toolbar-height,60px) - var(--atlas-dock-height,56px))}
 }
+@media(min-width:701px) and (max-width:1000px){html[data-eade-theme] .wrap.wrap.wrap .story-workspace.is-over>.story-atlas-guide{width:290px}}
 html[data-eade-theme] .wrap.wrap.wrap.atlas-work-mode .atlas-toolbar{padding-right:42px}
 
 /* 7 · Tableta: la ficha baja y el lienzo conserva todo el ancho */
@@ -86,7 +91,7 @@ html[data-eade-theme] .wrap.wrap.wrap.atlas-work-mode .atlas-toolbar{padding-rig
   html[data-eade-theme] .wrap.wrap.wrap .atlas-view-pills>button{padding-inline:10px}
 }
 @container linajes-app (min-width: 1px) and (max-width: 820px) {
-  html[data-eade-theme] .wrap.wrap.wrap .workspace-grid.workspace-no-timeline{--workspace-stage-height:max(420px,calc(100dvh - var(--atlas-header-offset,66px) - var(--atlas-toolbar-height,60px) - var(--atlas-dock-height,56px)))}
+  html[data-eade-theme] .wrap.wrap.wrap :is(.workspace-grid.workspace-no-timeline,.story-workspace){--workspace-stage-height:max(420px,calc(100dvh - var(--atlas-header-offset,66px) - var(--atlas-toolbar-height,60px) - var(--atlas-dock-height,56px)))}
   html[data-eade-theme] .wrap.wrap.wrap .workspace-main:not(.workspace-main-ambos){grid-template-rows:minmax(0,1fr)}
 }
 
@@ -107,7 +112,7 @@ html[data-eade-theme] .wrap.wrap.wrap.atlas-work-mode .atlas-toolbar{padding-rig
   html[data-eade-theme] .wrap.wrap.wrap .atlas-tools-menu .atlas-toolbar-menu-panel>button{min-height:44px}
   html[data-eade-theme] .wrap.wrap.wrap :is(.atlas-toolbar.is-europa,.atlas-year-dock){background:var(--eade-paper)}
   html[data-eade-theme] .wrap.wrap.wrap .workspace-grid{margin:0;padding:0}
-  html[data-eade-theme] .wrap.wrap.wrap .workspace-grid.workspace-no-timeline{--workspace-stage-height:max(280px,calc(100dvh - var(--atlas-header-offset,0px) - var(--atlas-toolbar-height,112px) - var(--atlas-dock-height,56px) - var(--atlas-profile-space)))}
+  html[data-eade-theme] .wrap.wrap.wrap :is(.workspace-grid.workspace-no-timeline,.story-workspace){--workspace-stage-height:max(280px,calc(100dvh - var(--atlas-header-offset,0px) - var(--atlas-toolbar-height,112px) - var(--atlas-dock-height,56px) - var(--atlas-profile-space)))}
   html[data-eade-theme] .wrap.wrap.wrap .workspace-main{height:var(--workspace-stage-height);grid-template-rows:minmax(0,1fr)}
   html[data-eade-theme] .wrap.wrap.wrap :is(.tree-scroll,.mapa-wrapper,.workspace-tree-stage,.workspace-map-stage){border-radius:0}
   html[data-eade-theme] .wrap.wrap.wrap .workspace-grid>.workspace-sidebar{inset:8px 8px auto;width:auto;height:calc(var(--workspace-stage-height) - 16px)}
@@ -122,7 +127,13 @@ html[data-eade-theme] .wrap.wrap.wrap.atlas-work-mode .atlas-toolbar{padding-rig
   html[data-eade-theme] .wrap.wrap.wrap .atlas-year-dock .global-year-number{flex:none;width:56px;height:44px}
   html[data-eade-theme] .wrap.wrap.wrap .atlas-year-dock :is(.global-year-reset,.history-playback-btn){width:40px;min-width:40px;height:44px}
   html[data-eade-theme] .wrap.wrap.wrap .atlas-year-dock .global-year-control-inline:has(.is-idle) .global-year-reset{display:none}
-  html[data-eade-theme] .wrap.wrap.wrap .site-footer{width:auto;max-width:100%;margin-inline:0;box-sizing:border-box}
+  /* The story, over the lower part of the canvas; the chapter sets the year. */
+  html[data-eade-theme] .wrap.wrap.wrap .story-workspace.is-over>.story-atlas-guide{top:calc(var(--workspace-stage-height) - 8px);left:8px;width:calc(100% - 16px);max-height:clamp(260px,calc(var(--workspace-stage-height)*.62),400px);overflow:auto;transform:translateY(-100%)}
+  html[data-eade-theme] .wrap.wrap.wrap .story-workspace.is-over .story-atlas-reading{min-height:90px}
+  html[data-eade-theme] .wrap.wrap.wrap .story-workspace.is-over .tree-canvas-frame{margin-left:0;margin-bottom:400px}
+  html[data-eade-theme] .wrap.wrap.wrap.story-reading-active.atlas-scene-atlas .atlas-year-dock{display:none}
+  /* The closed profile stays at the bottom of the window. */
+  body:has(.atlas-mobile-profile-root .has-person) .atlas-loading>.site-footer{padding-bottom:84px}
 }
 @media(max-width:360px){
   html[data-eade-theme] .wrap.wrap.wrap .atlas-toolbar{column-gap:4px}

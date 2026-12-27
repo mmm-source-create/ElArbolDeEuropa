@@ -35,7 +35,7 @@ import {connectionTree,connectionFromSearch,connectionUrl} from "../connections/
 import {selectionLayout,selectionEdges,edgePath} from "../connections/selectionLayout.js";
 import ExplorerView from "./ExplorerView.jsx";
 import { useTreeViewport } from "./useTreeViewport.js";
-import { intersectsViewport } from "./treeViewport.js";
+import { intersectsViewport, uncoveredArea } from "./treeViewport.js";
 import { useVirtualRows } from "./useVirtualRows.js";
 import { useViewportTask } from "./useViewportTask.js";
 import { centeredScroll, personToReveal } from "./virtualRows.js";
@@ -592,19 +592,16 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     const tree = scrollRef.current, timeline = tlScrollRef.current, list = timelineListRef.current;
     const previousTimeline = timeline && { left: timeline.scrollLeft, top: timeline.scrollTop };
     if (task.treeId && tree && positions[task.treeId] && !secondPass) {
-      const box = tree.getBoundingClientRect();
-      const visibleHeight = historiaActiva ? Math.max(120,Math.min(tree.clientHeight,window.innerHeight-box.top)) : tree.clientHeight;
-      tree.scrollTo({ ...centeredScroll(positions[task.treeId], zoom, {clientWidth:tree.clientWidth,clientHeight:visibleHeight}), behavior: "smooth" });
+      const clear = uncoveredArea(tree);
+      const target = centeredScroll(positions[task.treeId], zoom, {clientWidth:clear.width,clientHeight:clear.height});
+      tree.scrollTo({ left: Math.max(0, target.left + clear.margin - clear.left), top: target.top, behavior: "smooth" });
     }
     if (task.treeCenter && tree && !secondPass) {
       tree.scrollTo({ left: task.treeCenter.x * zoom - tree.clientWidth / 2, top: task.treeCenter.y * zoom - tree.clientHeight / 2, behavior: "instant" });
     }
     if (task.revealPeople && tree && !secondPass && !task.treeCenter && !positions[task.treeId]) {
-      // An open filter panel covers the left edge of the tree.
-      const width = tree.clientWidth, panel = document.getElementById('atlas-filters-panel');
-      const covered = panel ? Math.max(0, panel.getBoundingClientRect().right - tree.getBoundingClientRect().left) : 0;
-      const left = covered < width / 2 ? covered : 0;
-      const id = personToReveal(positions, visibleIds, {left: (tree.scrollLeft + left) / zoom, top: tree.scrollTop / zoom, width: (width - left) / zoom, height: tree.clientHeight / zoom}, seleccion?.id);
+      const {left, width} = uncoveredArea(tree);
+      const id = personToReveal(positions, visibleIds, {left: (tree.scrollLeft + left) / zoom, top: tree.scrollTop / zoom, width: width / zoom, height: tree.clientHeight / zoom}, seleccion?.id);
       if (id) tree.scrollTo({ ...centeredScroll(positions[id], zoom, tree), behavior: "instant" });
     }
     if (task.timelineScroll && timeline) {
