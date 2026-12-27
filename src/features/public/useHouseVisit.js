@@ -27,7 +27,7 @@ export function useHousePosition(ready) {
     const saved = window.history.state?.houseVisit;
     const list = () => document.querySelector('.hr-rulers');
     const timeline = () => document.querySelector('.house-timeline')?.parentElement;
-    const frame = requestAnimationFrame(() => {
+    function restore() {
       if (!Number.isFinite(saved?.top)) {
         // The HTML shell can arrive before the asynchronous dynasty record.
         if (['#lands','#tierras'].includes(window.location.hash)) {
@@ -44,7 +44,9 @@ export function useHousePosition(ready) {
         list().scrollTop = saved.inner || 0;
       }
       window.scrollTo({top:saved.top, behavior:'instant'});
-    });
+    }
+    const frame = window.requestAnimationFrame?.(restore);
+    if (frame === undefined) restore();
     function save() {
       const state = window.history.state;
       const openRulers = Array.from(document.querySelectorAll('.hr-rulers details[open]'), item=>item.dataset.ruler);
@@ -52,6 +54,6 @@ export function useHousePosition(ready) {
       try { window.history.replaceState({...state, houseVisit}, ''); } catch { /* Browser restores scroll. */ }
     }
     window.addEventListener('pagehide', save);
-    return () => { cancelAnimationFrame(frame); window.removeEventListener('pagehide', save); };
+    return () => { window.cancelAnimationFrame?.(frame); window.removeEventListener('pagehide', save); };
   }, [ready]);
 }
