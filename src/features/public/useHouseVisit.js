@@ -1,10 +1,14 @@
-import {useEffect, useState} from 'react';
+import {useEffect, useLayoutEffect, useState} from 'react';
+
+const useBrowserLayoutEffect = typeof window === 'undefined' ? useEffect : useLayoutEffect;
 
 // Keep transient reading choices on this browser history entry only. Changing
 // the year (including playback) must never add entries or start an embed.
 export function useHouseChoice(key, initial, valid) {
   const [value, setValue] = useState(initial);
-  useEffect(() => {
+  // Restore choices before the next paint. Otherwise the position callback can
+  // run against the default year's rulers, which the selected year replaces.
+  useBrowserLayoutEffect(() => {
     const saved = window.history.state?.houseVisit?.[key];
     if (saved !== undefined && valid(saved)) setValue(saved);
   }, [key]);
@@ -37,9 +41,8 @@ export function useHousePosition(ready) {
       }
       if (timeline()) timeline().open = !!saved.expanded;
       if (list()) {
-        for (const id of saved.openRulers || []) {
-          const details = list().querySelector('[data-ruler="'+CSS.escape(id)+'"]');
-          if (details) details.open = true;
+        for (const details of list().querySelectorAll('details[data-ruler]')) {
+          if (saved.openRulers?.includes(details.dataset.ruler)) details.open = true;
         }
         list().scrollTop = saved.inner || 0;
       }
