@@ -3,7 +3,7 @@ import {isNamedDynasty} from '../../data/dynastyNames.js';
 import {dynastyRegions} from '../../domain/filters/atlasFilters.js';
 import AtlasTimeline from './AtlasTimeline.jsx';
 import './europe-panorama.css';
-import {AtlasLoadError} from './AtlasSkeleton.jsx';
+import {AtlasLoadError,AtlasSkeletonSurface} from './AtlasSkeleton.jsx';
 import './AtlasGrowth.jsx';
 import StoryAtlasGuide from './StoryAtlasGuide.jsx';
 import StoryWorkspace from './StoryWorkspace.jsx';
@@ -266,6 +266,7 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
       {loading && <span className="atlas-loading-status" role="status">{en ? 'Loading the Atlas…' : 'Cargando el atlas…'}</span>}
       {loadError && <AtlasLoadError onRetry={onRetry} locale={locale}/>}
       {!modoTrabajo && <SiteHeader variant="atlas" locale={locale} onLanguageChange={cambiarIdioma} />}
+      {loading && <AtlasSkeletonSurface locale={locale} person={Boolean(seleccion) && showTree && showMap}/>}
     <div className={`wrap atlas-scene-${atlasScene}${historiaActiva ? " story-reading-active" : ""}${modoTrabajo ? " atlas-work-mode" : ""}`} inert={!ready}>
       {/* Una sola barra fija: buscar, elegir vista, filtrar y «Más opciones». */}
       <AtlasToolbar vm={vm} mobile={mobile} showTree={showTree} showMap={showMap} closeOtherToolbarMenus={closeOtherToolbarMenus} onToolbarMenuToggle={onToolbarMenuToggle} openGuide={openGuide} toolsMenuRef={toolsMenuRef} vistasAntesDeConectarRef={vistasAntesDeConectarRef} filterCount={filterCount} searchOpen={searchOpen} searchResults={searchResults} setSearchOpen={setSearchOpen} />
@@ -300,7 +301,7 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
 
 
 
-      <StoryWorkspace active={Boolean(historiaActiva)}>
+      <StoryWorkspace active={Boolean(historiaActiva)} over={atlasScene==='atlas'}>
       {historiaActiva && <StoryAtlasGuide story={historiaActiva} index={historiaPasoIndex} returnPath={vm.storyReturn} count={vm.growth.ids?.length || 0} onStep={cambiarPasoHistoria} onCenter={()=>aplicarPasoHistoria(historiaActiva,historiaPasoIndex,{replace:true})} onExit={salirHistoria} onPerson={()=>{if(atlasScene==='europa')vm.changeAtlasScene('atlas');if(!mostrarBiografia)alternarPanelAuxiliar('biografia');setBioMobileOpen(true);}}/>}
       {/* V5.20 · Atlas y Europa comparten URL y se deslizan como dos paneles contiguos. */}
       <div className={`atlas-scenes is-${atlasScene}${sceneSliding ? ' is-sliding' : ''}`}>
@@ -339,19 +340,13 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
       <AtlasYearBar vm={vm} />
       {mobile && biography && createPortal(<div className="wrap atlas-mobile-profile-root"><div className="workspace-grid">{biography}</div></div>,document.body)}
 
-      {!modoTrabajo && (
-        <SiteFooter
-          compact
-          onReport={() => setInfoProyecto("reportar")}
-          locale={locale}
-        />
-      )}
-
       {guideOpen && <AtlasGuide locale={locale} onClose={closeGuide} onAction={tutorialAction} selectedId={seleccion?.id} selectedInTree={Boolean(vm.positions[seleccion?.id])} canExpand={canAddFamily} exampleReady={!historiaActiva && mode === 'view' && atlasScene === 'atlas'} hasFilters={filterCount > 0} onClearFilters={vm.limpiarSoloFiltros} getExportSelection={vm.getExportSelection} favoriteSaved={vm.favoritos.includes('CARLOS5')} shareStatus={vm.shareStatus} ready={ready} />}
       {infoProyecto && createPortal(<ModalProyecto seccion={infoProyecto} onClose={() => setInfoProyecto(null)} persona={seleccion} onStartHistoria={iniciarHistoria} locale={locale} />,
       document.body)}
 
     </div>
+      {/* Outside `.wrap`, whose smaller type scale is only for the workspace. */}
+      {!modoTrabajo && <SiteFooter onReport={() => setInfoProyecto("reportar")} locale={locale}/>}
     </div>
   );
 }
