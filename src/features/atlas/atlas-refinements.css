@@ -75,26 +75,6 @@ html[data-eade-theme] .wrap.wrap .atlas-view-pills>button{color:var(--eade-muted
 html[data-eade-theme] .wrap.wrap .atlas-view-pills>button.is-active{color:var(--eade-wine)}
 html[data-eade-theme] .wrap.wrap .atlas-view-pills .ui-segments-indicator{background:var(--eade-paper-bright);box-shadow:0 1px 4px #0000001f}
 
-/* Línea temporal con el lenguaje del resto del Atlas. */
-html[data-eade-theme] .wrap.wrap .atlas-timeline{margin:20px 24px;border-radius:var(--r-sm, 6px);background:var(--eade-paper-soft)}
-html[data-eade-theme] .wrap.wrap .atlas-timeline-heading h2{font:650 var(--fs-xs)/1 var(--eade-sans);letter-spacing:.08em;color:var(--eade-ink)}
-html[data-eade-theme] .wrap.wrap .atlas-timeline-heading span{font-size:var(--fs-xs)}
-html[data-eade-theme] .wrap.wrap .atlas-timeline-zoom{border:0;gap:2px}
-html[data-eade-theme] .wrap.wrap .atlas-timeline-zoom button{border-radius:999px;padding:7px}
-html[data-eade-theme] .wrap.wrap .atlas-timeline-zoom button:hover:not(:disabled){background:var(--eade-paper-bright)}
-html[data-eade-theme] .wrap.wrap .atlas-timeline-legend button{display:inline-flex;align-items:center;gap:6px;background:transparent;border-color:var(--eade-border);color:var(--eade-ink);font-size:var(--fs-xs)}
-html[data-eade-theme] .wrap.wrap .atlas-timeline-legend button::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--event-color)}
-html[data-eade-theme] .wrap.wrap .atlas-timeline-legend button span{margin-left:2px}
-html[data-eade-theme] .wrap.wrap :is(.atlas-timeline-axis,.atlas-timeline-events){background:var(--eade-paper-soft)}
-html[data-eade-theme] .wrap.wrap .atlas-timeline-event{border-color:color-mix(in srgb,var(--event-color) 55%,var(--eade-border));background:var(--eade-paper-bright);border-radius:999px;font-size:var(--fs-2xs)}
-html[data-eade-theme] .wrap.wrap .atlas-timeline-event::after{content:"";position:absolute;left:0;top:4px;bottom:4px;width:3px;border-radius:var(--r-sm, 6px);background:var(--event-color)}
-html[data-eade-theme] .wrap.wrap .atlas-timeline-event>i{display:none}
-html[data-eade-theme] .wrap.wrap .atlas-timeline-group{background:var(--eade-paper-soft);font-size:var(--fs-xs)}
-html[data-eade-theme] .wrap.wrap .atlas-timeline-life{opacity:.55}
-html[data-eade-theme] .wrap.wrap .atlas-timeline-period{opacity:.035}
-html[data-eade-theme] .wrap.wrap :is(.atlas-timeline-status,.atlas-timeline-footer){font-size:var(--fs-xs)}
-html[data-eade-theme] .wrap.wrap .atlas-timeline-status small{font-size:var(--fs-2xs)}
-
 /* Escala tipográfica: nada por debajo de 10px y saltos regulares. */
 html[data-eade-theme] .wrap.wrap :is(.bio-discover-links a,.bio-portrait-rights,.bio-portrait-rights a,.bio-collapsible-toggle span,.bio-portrait-caption span,.bio-history-position,.bio-discover-group>span,.box .role,.bio-panel small){font-size:var(--fs-2xs)}
 html[data-eade-theme] .wrap.wrap :is(.bio-panel dt,.bio-panel dd,.bio-sobrenombre,.bio-full-profile-link,.panel-title,.toolbar-label,.panel-count){font-size:var(--fs-xs)}

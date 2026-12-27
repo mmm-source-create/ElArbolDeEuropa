@@ -3,7 +3,7 @@ import {territoriosDe} from '../../domain/genealogy/personAccessors.js';
 import {territorioCoincideConFiltro} from '../../domain/filters/territoryFilters.js';
 import {REINO_COLOR} from '../../cartography/kingdomMaps.js';
 import {groupedGovernmentIntervals} from '../../domain/government/governmentPresentation.js';
-import {anioInicioPersona,anioFinPersona,TL_MIN,inicioEvento,finEvento} from './timelineUtils.js';
+import {anioInicioPersona,anioFinPersona,TL_MIN,inicioEvento,finEvento,nivelTimelineEvento} from './timelineUtils.js';
 
 export const EVENT_CATEGORIES={guerra:['Guerras','#c15e4a'],religion:['Religión','#9073ad'],politica:['Política y tratados','#438f95'],dinastia:['Dinastías','#b28a46'],cultura:['Cultura','#6c936b'],crisis:['Crisis','#b67d53'],sociedad:['Sociedad','#b67d53']};
 export const timelineX=(year,scale)=>(year-TL_MIN)*scale;
@@ -35,13 +35,37 @@ export function buildTimelineRows(people,scale) {
  }
  return rows;
 }
-export function layoutTimelineEvents(events,scale) {
- const ends=[];
- const items=events.toSorted((a,b)=>inicioEvento(a)-inicioEvento(b)||a.id.localeCompare(b.id)).map(event=>{
-  const start=timelineX(inicioEvento(event),scale),duration=Math.max(0,(finEvento(event)-inicioEvento(event))*scale);
-  const width=Math.max(duration,Math.min(260,event.titulo.length*6+24));
-  let lane=ends.findIndex(end=>end+10<=start);if(lane<0)lane=ends.length;ends[lane]=start+width;
-  return {event,start,duration,width,lane};
- });
- return {items,height:Math.max(36,ends.length*27+8)};
+// The events share one band of fixed height. Those lasting long enough to be seen are bars; the rest,
+// dots, and dots that would touch become one with their number. A title is written only where it fits,
+// the main events first; the others are read by pointing at their dot or opening it.
+export const EVENT_GAP=20,EVENT_PERIOD_WIDTH=64;
+const EVENT_RANK=['principal','secundario','historia'];
+export function layoutTimelineEvents(events,scale,{rows=2,title=event=>event.titulo}={}) {
+ const periods=[],ends=[],dots=[];
+ for(const event of events.toSorted((a,b)=>inicioEvento(a)-inicioEvento(b)||a.id.localeCompare(b.id))){
+  const x=timelineX(inicioEvento(event),scale),width=(finEvento(event)-inicioEvento(event))*scale;
+  if(width>=EVENT_PERIOD_WIDTH){
+   let row=ends.findIndex(end=>end+3<=x);if(row<0)row=ends.length;
+   ends[row]=x+width;periods.push({event,x,width,row});
+  }else if(dots.length&&x-dots.at(-1).x<EVENT_GAP)dots.at(-1).events.push(event);
+  else dots.push({x,events:[event]});
+ }
+ const rank=event=>EVENT_RANK.indexOf(nivelTimelineEvento(event));
+ for(const dot of dots){
+  dot.lead=dot.events.reduce((best,event)=>rank(event)<rank(best)?event:best);
+  dot.row=null;dot.labelWidth=Math.min(220,title(dot.lead).length*5.8+(dot.events.length>1?26:8));
+ }
+ const taken=Array.from({length:rows},()=>[]),free=(row,from,to)=>taken[row].every(([a,b])=>to<=a||from>=b);
+ for(const dot of dots.toSorted((a,b)=>rank(a.lead)-rank(b.lead)||b.events.length-a.events.length||a.x-b.x)){
+  // The stem of a title on the second row goes through the first one.
+  for(let row=0;row<rows;row++){
+   if(free(row,dot.x-6,dot.x+dot.labelWidth+8)){
+    dot.row=row;taken[row].push([dot.x-6,dot.x+dot.labelWidth+8]);
+    for(let above=0;above<row;above++)taken[above].push([dot.x-3,dot.x+3]);
+    break;
+   }
+   if(!free(row,dot.x-3,dot.x+3))break;
+  }
+ }
+ return {periods,dots,periodRows:ends.length,titleRows:1+Math.max(-1,...dots.map(dot=>dot.row??-1))};
 }
