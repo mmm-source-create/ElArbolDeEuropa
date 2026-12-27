@@ -1,8 +1,8 @@
 """Draws the site's lockup: the crown in its square with the name and the subtitle beside it.
 
-The name and the subtitle form a block: both have the same width, and the block has the height of the
-square, from the top of the letters to the lowest descender. Only the accent of the name rises above it,
-so the lockup has almost the same size in both languages. The letters are DM Sans turned into outlines,
+The name and the subtitle form a block: both have the same width. In the lockup the block is centred on the
+square and a little lower than it, so the name does not weigh more than the crown; the accent of the name
+stays inside the square too. In the card for shared links the block has the height of the square. The letters are DM Sans turned into outlines,
 so the lockup never depends on a font being loaded.
 
     pip install fonttools brotli uharfbuzz potracer pillow numpy
@@ -32,8 +32,11 @@ FONT = "src/styles/fonts/dm-sans-latin-{}-normal.woff2"
 SIDE = 100       # the square
 AIR = 16         # above and below, in the files: the accent needs it
 SPACE = 24       # between the square and the letters
-GAP = 0.27       # between the baseline of the name and the top of the subtitle, in ems of the name
-TITLE, SUBTITLE = (700, -0.022), (400, 0.0)  # weight and tracking, in ems
+SUBTITLE = (400, 0.0)  # weight and tracking, in ems
+# The style of the name, the space between its baseline and the top of the subtitle (in ems of the name)
+# and the height of the block, for the lockup and for the card.
+LOCKUP = {"title": (600, 0.0), "gap": 0.36, "height": 82}
+CARD_LETTERS = {"title": (700, -0.022), "gap": 0.27, "height": SIDE}
 INSET = {"es": 0, "en": 7}  # of the subtitle: under the arm of the T, the H looks too far to the left
 # In the card the crown has no square and stands beside the letters. Its base weighs more than its points,
 # so it is centred a little higher than they are.
@@ -102,18 +105,19 @@ def unaccented(text):
     return "".join(letter for letter in unicodedata.normalize("NFD", text) if not unicodedata.combining(letter))
 
 
-def lockup(locale):
-    title, subtitle = (Line(line, *style) for line, style in zip(TEXT[locale], (TITLE, SUBTITLE)))
-    inset, top = INSET[locale], Line(unaccented(TEXT[locale][0]), *TITLE).top
+def lockup(locale, style):
+    title, subtitle = (Line(line, *letters) for line, letters in zip(TEXT[locale], (style["title"], SUBTITLE)))
+    height, start = style["height"], (SIDE - style["height"]) / 2
+    inset, top = INSET[locale] * height / SIDE, Line(unaccented(TEXT[locale][0]), *style["title"]).top
     slope = (subtitle.top - subtitle.bottom) / subtitle.width
-    size = (SIDE + inset * slope) / (top + GAP + title.width * slope)
+    size = (height + inset * slope) / (top + style["gap"] + title.width * slope)
     small = (size * title.width - inset) / subtitle.width
     x = SIDE + SPACE
     return {
         "width": round(x + size * title.width, 2),
-        "title": title.path(size, x, size * top),
-        "subtitle": subtitle.path(small, x + inset, SIDE + small * subtitle.bottom),
-        "baseline": SIDE + small * subtitle.bottom,
+        "title": title.path(size, x, start + size * top),
+        "subtitle": subtitle.path(small, x + inset, start + height + small * subtitle.bottom),
+        "baseline": start + height + small * subtitle.bottom,
     }
 
 
@@ -134,14 +138,14 @@ def card(shape, mark):
 def main():
     mark = crown()
     for locale, text in TEXT.items():
-        shape = lockup(locale)
+        shape = lockup(locale, LOCKUP)
         for theme, (square, figure, ink, muted) in THEMES.items():
             (ROOT / f"public/brand/lockup-{locale}-{theme}.svg").write_text(
                 f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 {-AIR} {shape["width"]} {SIDE + 2 * AIR}"><title>{text[0]}</title>'
                 f'<g id="mark"><path fill="{square}" d="M0 0h{SIDE}v{SIDE}H0z"/><path fill="{figure}" d="{mark}"/></g>'
                 f'<g fill="{ink}"><path id="name" d="{shape["title"]}"/></g>'
                 f'<g fill="{muted}"><path id="subtitle" d="{shape["subtitle"]}"/></g></svg>\n')
-        (ROOT / f"scripts/assets/tarjeta-{locale}.svg").write_text(card(shape, mark))
+        (ROOT / f"scripts/assets/tarjeta-{locale}.svg").write_text(card(lockup(locale, CARD_LETTERS), mark))
         print(locale, shape["width"])
 
 

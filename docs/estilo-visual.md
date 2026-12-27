@@ -7,14 +7,13 @@ Una página nueva usa estas variables y no declara letras ni colores propios.
 
 El cuadrado con la corona, el nombre y el subtítulo son una sola pieza, en los dos idiomas:
 
-- El nombre y el subtítulo tienen el mismo ancho y juntos ocupan el alto del cuadrado, desde las letras
-  altas del nombre hasta la parte más baja de la «g». Solo la tilde de «Árbol» sale por arriba, para que
-  el logotipo mida casi lo mismo en los dos idiomas.
-- Las letras son DM Sans convertida en trazos: 700 el nombre y 400 el subtítulo. No se escribe el
+- El nombre y el subtítulo tienen el mismo ancho. Juntos miden algo menos que el cuadrado (82 de 100) y van
+  centrados con él, para que el nombre no pese más que la corona (Manuel, 27 de diciembre de 2026).
+- Las letras son DM Sans convertida en trazos: 600 el nombre y 400 el subtítulo. No se escribe el
   logotipo con texto ni se cambian por separado el tamaño, el color o la separación de sus partes.
 - En la web se usa `SiteLogo.jsx`. Fuera de ella, los archivos de `public/brand/`:
   `lockup-<idioma>-claro.svg` sobre crema y `-oscuro.svg` sobre fondo oscuro.
-- Alto: 36 px en ordenador, 30 px en móvil y 26 px en los móviles estrechos. Por debajo de 340 px de
+- Alto: 36 px en ordenador, 32 px en móvil y 28 px en los móviles estrechos. Por debajo de 340 px de
   pantalla, y en los iconos, queda solo el cuadrado con la corona.
 - En inglés, la H de «Historical» entra un poco respecto a la T: pegada al borde parece salirse.
 - Al compartir un enlace sale el logotipo solo sobre burdeos, sin cuadrado (`tarjeta-es.png` y `tarjeta-en.png`).

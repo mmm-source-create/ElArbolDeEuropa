@@ -4,10 +4,10 @@
 .home-atlas-map{position:absolute;z-index:-1;top:0;bottom:0;left:calc(50% - 50vw);right:calc(50% - 50vw);overflow:hidden;background:var(--home-map-light,url(/home/mapa-1500-claro.webp)) calc(50% + 22vw) 30%/auto 800px no-repeat;transition:background-image .35s ease}
 /* The gradient lies on the map itself: paper on the left, under the copy, and at the bottom. */
 .home-atlas-map::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--eade-paper) 0%,var(--eade-paper) calc(50% - 300px),color-mix(in srgb,var(--eade-paper) 80%,transparent) calc(50% - 120px),color-mix(in srgb,var(--eade-paper) 20%,transparent) calc(50% + 60px),transparent calc(50% + 200px)),linear-gradient(180deg,transparent 70%,var(--eade-paper) 100%)}
-.home-atlas-map-year{position:absolute;right:calc(50% - 600px);bottom:110px;color:color-mix(in srgb,var(--eade-ink) 22%,transparent);font: 600 clamp(64px,8vw,112px)/1 var(--eade-display);letter-spacing:-.04em;pointer-events:none}
+.home-atlas-map-year{position:absolute;right:calc(50% - 590px);bottom:200px;color:color-mix(in srgb,var(--eade-ink) 22%,transparent);font: 600 clamp(64px,8vw,112px)/1 var(--eade-display);letter-spacing:-.04em;pointer-events:none}
 :root[data-eade-theme="dark"] .home-atlas-map{background-image:var(--home-map-dark,url(/home/mapa-1500-oscuro.webp))}
 .home-atlas-copy{grid-column:1;align-self:start;padding:18px 0 0}
-.home-atlas-copy h1{margin:14px 0 16px;color:var(--eade-ink);font: 600 clamp(40px,5vw,64px)/1.03 var(--eade-display);letter-spacing:-.03em}
+.home-atlas-copy h1{margin:14px 0 16px;color:var(--eade-ink);font: 600 clamp(40px,5vw,64px)/1.03 var(--eade-display);letter-spacing:-.03em;text-wrap:balance}
 .home-atlas-copy>p{max-width:500px;margin:0 0 22px;color:var(--eade-muted);font-size:var(--fs-lg, 15px);line-height:1.65}
 .home-atlas-copy .home-search{margin:0;max-width:540px}
 /* A defined field: card ground, border and shadow instead of an underline. */
@@ -18,15 +18,17 @@
 .home-atlas-copy .public-hero-actions{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:12px;margin-top:24px}
 .home-atlas-copy .public-hero-actions :is(.public-primary,.public-secondary){min-height:50px;padding:0 26px;gap:10px;border-radius:999px;font-size:var(--fs-md, 14px);font-weight:650}
 .home-atlas-copy .public-hero-actions .public-secondary{background:var(--eade-paper-bright);border:1px solid var(--eade-border-strong)}
-.home-atlas-rulers{grid-column:2;justify-self:end;align-self:start;width:300px;padding:18px 18px 14px;border:1px solid var(--eade-border);border-radius:var(--r-lg, 16px);background:color-mix(in srgb,var(--eade-paper-bright) 92%,transparent);box-shadow:var(--eade-shadow-card);backdrop-filter:blur(6px)}
-.home-atlas-rulers h2{margin:6px 0 10px;font: 600 var(--fs-title)/1.2 var(--eade-title);color:var(--eade-ink)}
-.home-atlas-rulers ul{list-style:none;margin:0 0 12px;padding:0}
-.home-atlas-rulers li a{display:flex;gap:11px;align-items:center;padding:8px 0;border-top:1px solid var(--eade-border);color:var(--eade-ink);text-decoration:none}
+/* Under the map: the years, and the sovereigns of the chosen one. */
+.home-atlas-panel{grid-column:1/-1;border:1px solid var(--eade-border);border-radius:var(--r-lg, 16px);background:color-mix(in srgb,var(--eade-paper-bright) 94%,transparent)}
+.home-atlas-label{flex:none;color:var(--eade-muted);font:600 var(--fs-sm)/1.4 var(--eade-sans)}
+.home-atlas-rulers{display:flex;align-items:center;gap:20px;padding:12px 20px;border-top:1px solid var(--eade-border)}
+.home-atlas-rulers ul{flex:1;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;list-style:none;margin:0;padding:0}
+.home-atlas-rulers li a{display:flex;gap:10px;align-items:center;color:var(--eade-ink);text-decoration:none}
 .home-atlas-rulers li a:hover strong{color:var(--eade-wine)}
 .home-atlas-rulers .home-atlas-ruler-portrait{flex:none;width:38px;height:38px;border-radius:50%;overflow:hidden;background:var(--home-art)}
-.home-atlas-rulers strong{display:block;font-size:13px;font-weight:600}
-.home-atlas-rulers small{display:block;color:var(--eade-muted);font-size:12px}
-.home-atlas-years{grid-column:1/-1;display:flex;align-items:center;gap:20px;padding:14px 20px;border:1px solid var(--eade-border);border-radius:var(--r-lg, 16px);background:color-mix(in srgb,var(--eade-paper-bright) 92%,transparent);backdrop-filter:blur(6px)}
+.home-atlas-rulers strong{display:block;font-size:13px;font-weight:600;line-height:1.3}
+.home-atlas-rulers small{display:block;color:var(--eade-muted);font-size:12px;line-height:1.4}
+.home-atlas-years{display:flex;align-items:center;gap:20px;padding:14px 20px}
 .home-atlas-years>div{position:relative;flex:1;display:flex;justify-content:space-between}
 .home-atlas-years>div::before{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:var(--eade-border-strong)}
 .home-atlas-years>div button{font:600 13px/1 var(--eade-sans);cursor:pointer;position:relative;padding:6px 12px;border:1px solid var(--eade-border-strong);border-radius:999px;background:var(--eade-paper-bright);color:var(--eade-ink);font:600 13px/1 var(--eade-sans);text-decoration:none}
@@ -44,34 +46,22 @@
    go above the years, as on a tablet, instead of shrinking under their own text. */
 @media (min-width:981px) and (max-width:1180px){
   .home-atlas-years{flex-wrap:wrap;row-gap:14px}
-  .home-atlas-years>.home-eyebrow{flex:1}
+  .home-atlas-years>.home-atlas-label{flex:1}
   .home-atlas-years>div{flex-basis:100%;order:2}
 }
-/* Well-known people, right under the opening */
-.home-known{padding:44px 0 12px!important;border-top:0!important}
-.home-known ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:28px 20px}
-.home-known li{display:flex;flex-direction:column;min-width:0}
-.home-known-art{display:block;aspect-ratio:4/5;border-radius:var(--r-md, 10px);overflow:hidden;background:var(--home-art)}
-.home-known-copy{display:flex;flex:1;flex-direction:column;align-items:flex-start;padding-top:14px}
-.home-known h3{margin:0 0 6px;font:600 17px/1.25 var(--eade-title);letter-spacing:-.01em}
-.home-known h3 a{color:var(--eade-ink);text-decoration:none}
-.home-known h3 a:hover{color:var(--eade-wine)}
-.home-known p{margin:0 0 8px;color:var(--eade-muted);font:14px/1.5 var(--eade-sans)}
-.home-known .home-text-link{min-height:32px;margin-top:auto;font-size:13px}
-.home-known li:hover .home-portrait img{transform:scale(1.045)}
-.home-known a:focus-visible{outline:2px solid var(--eade-wine);outline-offset:4px}
-@media (max-width:1100px){.home-known ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (max-width:650px){
-  .home-known{padding-top:32px!important}
-  .home-known .home-discovery-heading h2{max-width:none}
-  .home-known ul{grid-template-columns:1fr;gap:18px}
-  .home-known li{flex-direction:row;gap:16px}
-  .home-known-art{flex:none;width:96px;height:120px;aspect-ratio:auto}
-  .home-known-copy{padding-top:0}
-  .home-known p{margin-bottom:0}
-  .home-known .home-text-link{min-height:44px}
-}
-@media (prefers-reduced-motion:reduce){.home-known li:hover .home-portrait img{transform:none}}
+/* The cards of people and stories: an image, a title, a line and a link or the years. */
+.home-card{display:flex;flex-direction:column;height:100%}
+.public-site .home-card-main{display:block;color:var(--eade-ink);text-decoration:none}
+.home-card-art{display:block;aspect-ratio:4/5;border-radius:var(--r-md, 10px);overflow:hidden;background:var(--home-art)}
+.home-card-art img{transition:transform .7s cubic-bezier(.22,1,.36,1)}
+.home-card-main:is(:hover,:focus-visible) .home-card-art img{transform:scale(1.045)}
+.home-card h3{margin:14px 0 6px;font:600 17px/1.25 var(--eade-title);letter-spacing:-.01em}
+.home-card-main:hover h3{color:var(--eade-wine)}
+.home-card p{margin:0 0 8px;text-wrap:pretty;color:var(--eade-muted);font:14px/1.5 var(--eade-sans)}
+.home-card small{margin-top:auto;color:var(--eade-muted);font:600 var(--fs-sm)/1.5 var(--eade-sans)}
+.home-card .home-text-link{align-self:flex-start;min-height:32px;margin-top:auto;font-size:13px}
+@media (max-width:650px){.home-card .home-text-link{min-height:44px}}
+@media (prefers-reduced-motion:reduce){.home-card-art img{transition:none}.home-card-main:is(:hover,:focus-visible) .home-card-art img{transform:none}}
 /* Person of the day */
 .home-daily{display:grid;grid-template-columns:340px 1fr;gap:40px;align-items:center;padding:48px 0 30px!important;border-top:0!important}
 .home-daily-art{display:block;height:420px;border-radius:var(--r-md, 10px);overflow:hidden;background:var(--home-art)}
@@ -86,7 +76,6 @@
 .home-daily-loading{min-height:420px}
 /* Dynasty cards: arms on a plain ground. */
 .home-feature-art.home-dynasty-art{height:220px}
-.home-dynasty-art .home-feature-arrow{background:var(--eade-wine-fill);color:#fff}
 .home-dynasty-art{display:grid;place-items:center;background:var(--eade-paper-soft);border:1px solid var(--eade-border)}
 .home-feature-dynasty .home-feature-copy p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 @media (max-width:980px){
@@ -95,7 +84,9 @@
   .home-atlas-hero{grid-template-columns:1fr;min-height:0;padding-top:0}
   .home-atlas-map{position:relative;z-index:0;grid-row:1;left:auto;right:auto;margin:0;border-radius:var(--r-md, 10px);height:240px;background-size:cover;background-position:58% 30%;-webkit-mask-image:linear-gradient(180deg,#000 70%,transparent);mask-image:linear-gradient(180deg,#000 70%,transparent)}
   .home-atlas-copy{grid-column:1;padding:0;background:none}
-  .home-atlas-rulers{grid-column:1;justify-self:stretch;width:auto}
+  .home-atlas-panel{grid-column:1}
+  .home-atlas-rulers{align-items:flex-start;flex-direction:column;gap:12px}
+  .home-atlas-rulers ul{width:100%;grid-template-columns:repeat(3,minmax(0,1fr))}
   .home-atlas-years{flex-wrap:wrap}
   .home-atlas-years>div{flex-basis:100%;flex-wrap:wrap;gap:8px;justify-content:flex-start;order:2}
   .home-atlas-years>div::before{display:none}
@@ -113,10 +104,10 @@
 /* 6.1.0: on phones the map was a 240 px decorative band and the slowest element of the first view. Hidden, it is not downloaded. */
 @media (max-width:650px){.home-atlas-map{display:none}}
 /* A shorter opening on phones: three rulers. */
-@media (max-width:650px){.home-atlas-rulers li:nth-child(n+4){display:none}}
+@media (max-width:650px){.home-atlas-rulers ul{grid-template-columns:1fr}.home-atlas-rulers li:nth-child(n+4){display:none}}
 
 /* 6.1.2: the year inside the button changes; its width must not. Figures of equal width and a fixed minimum. */
-.home-atlas-open,.home-atlas-years>div button,.home-atlas-rulers h2,.home-atlas-map-year{font-variant-numeric:tabular-nums}
+.home-atlas-open,.home-atlas-years>div button,.home-atlas-map-year{font-variant-numeric:tabular-nums}
 
 /* 7.9.0: the wide map is its own box, the size of the image, feathered on every
    edge with a mask. The page no longer shows the image's hard edges (Greenland
@@ -158,11 +149,14 @@
 .home-sk-link{width:120px;height:36px;border-radius:999px}
 .home-sk-note{width:min(640px,100%);height:16px;margin:16px 0 22px}
 .home-sk-chip{height:32px;border-radius:999px}
-.home-sk-year{width:42px;height:20px;margin-left:auto}
-.home-onthisday-skeleton .home-onthisday-art.home-sk{border-radius:50%;box-shadow:none}
+.home-onthisday-skeleton .home-onthisday-art.home-sk{border-radius:var(--r-sm, 6px)}
 .home-onthisday-skeleton .home-onthisday-copy{display:grid;gap:7px}
 .home-sk-kind{width:90px;height:10px}
 .home-sk-line{height:15px}
 .home-sk-line.short{width:55%}
 .home-onthisday-status{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .home-sk-more{width:170px;height:40px;margin-top:6px;border-radius:999px}
+
+/* The colours of the previews are those of the Atlas; on the home page they step back behind the text. */
+.home-atlas-map{filter:saturate(.48) sepia(.14);opacity:.82}
+:root[data-eade-theme="dark"] .home-atlas-map{filter:saturate(.5) brightness(.8);opacity:.85}

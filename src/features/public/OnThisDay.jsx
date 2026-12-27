@@ -10,7 +10,7 @@ import {ChevronDown, ChevronLeft, ChevronRight, CalendarDays, RotateCcw} from 'l
 import {useJson} from './publicShared.jsx';
 import {todayKey} from './dailyPick.js';
 import {Portrait} from './HomeDiscovery.jsx';
-import {LENGTH, MONTHS, stepDay, formatDay, KIND, GROUPS, groupOf, calendarNote, dayPath} from './onThisDayDates.js';
+import {LENGTH, MONTHS, stepDay, formatDay, GROUPS, groupOf, calendarNote, dayPath} from './onThisDayDates.js';
 import './on-this-day.css';
 
 // Six dates on a computer and three on a phone; the narrow count is applied in on-this-day.css.
@@ -29,7 +29,6 @@ function ListSkeleton({filters}) {
   return <div className="home-onthisday-skeleton" aria-hidden="true">
     {filters && <div className="home-onthisday-filters">{[64, 128, 152, 92].map((width, i) => <i key={i} className="home-sk home-sk-chip" style={{width}}/>)}</div>}
     <ol className="home-onthisday-list">{Array.from({length: SHOWN}, (_, i) => <li key={i}>
-      <span className="home-onthisday-year"><i className="home-sk home-sk-year"/></span>
       <span className="home-onthisday-art home-sk"/>
       <span className="home-onthisday-copy"><i className="home-sk home-sk-kind"/><i className="home-sk home-sk-line"/><i className="home-sk home-sk-line short"/></span>
     </li>)}</ol>
@@ -86,8 +85,8 @@ export default function OnThisDay({locale = 'es'}) {
         <a className="home-onthisday-page" href={dayPath(date, locale)}>{tr('Página del día', 'Page of the day')}</a>
       </div>
     </div>
-    <p className="home-onthisday-note">{tr('Lo que ocurrió un día como este: acontecimientos, nacimientos, muertes y relevos de gobierno, cada uno en el calendario de su fuente.', 'What happened on a day like this: events, births, deaths and changes of government, each in the calendar of its source.')} <a href={en ? '/en/events' : '/es/eventos'}>{tr('Ver todos los acontecimientos', 'Browse all events')} →</a></p>
-    {entries.length > 0 && <div className="home-onthisday-filters" role="group" aria-label={tr('Filtrar por tipo', 'Filter by kind')}>
+    <p className="home-onthisday-note">{tr('Nacimientos, muertes, reinados y acontecimientos de esta fecha.', 'Births, deaths, reigns and events on this date.')} <a href={en ? '/en/events' : '/es/eventos'}>{tr('Ver todos los acontecimientos', 'Browse all events')}&nbsp;→</a></p>
+    {GROUPS.filter(group => counts[group]).length > 1 && <div className="home-onthisday-filters" role="group" aria-label={tr('Filtrar por tipo', 'Filter by kind')}>
       <button type="button" aria-pressed={filter === 'all'} onClick={() => { setFilter('all'); setExpanded(false); }}>{tr('Todo', 'All')} <span>{entries.length}</span></button>
       {GROUPS.filter(group => counts[group]).map(group => <button type="button" key={group} data-group={group} aria-pressed={filter === group} onClick={() => { setFilter(group); setExpanded(false); }}>
         {GROUP_LABEL[group]} <span>{counts[group]}</span></button>)}
@@ -97,10 +96,9 @@ export default function OnThisDay({locale = 'es'}) {
     {shown.length > 0 && <ol className={`home-onthisday-list${expanded ? ' is-expanded' : ''}`}>{shown.map(entry => {
       const text = entry[lang], note = calendarNote(entry, locale);
       return <li key={`${entry.k}:${entry.id}:${entry.v}:${entry.es.t}`} data-group={groupOf(entry.k)}>
-        <span className="home-onthisday-year">{entry.y}</span>
-        <a className="home-onthisday-art" href={text.p} tabIndex={-1} aria-hidden="true"><Portrait id={entry.id} locale={locale} className="home-onthisday-portrait" sizes="48px"/></a>
+        <a className="home-onthisday-art" href={text.p} tabIndex={-1} aria-hidden="true"><Portrait id={entry.id} locale={locale} className="home-onthisday-portrait" sizes="72px"/></a>
         <div className="home-onthisday-copy">
-          <span className="home-onthisday-kind">{KIND[entry.k][en ? 1 : 0]}</span>
+          <span className="home-onthisday-year">{entry.y}</span>
           <a className="home-onthisday-title" href={text.e || text.p}>{text.t}</a>
           {(note || entry.f) && <small>{note}{note && entry.f ? ' · ' : ''}{entry.f ? <a href={entry.f.u} target="_blank" rel="noreferrer">{tr('Fuente', 'Source')}: {entry.f.t}</a> : null}</small>}
         </div>

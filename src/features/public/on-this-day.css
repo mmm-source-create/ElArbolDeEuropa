@@ -68,6 +68,16 @@
   .home-onthisday .home-onthisday-list:not(.is-expanded)>li:nth-child(n+4){display:none}
   .home-onthisday-more.is-phone{display:inline-flex}
 }
+/* On the home page each date is a portrait with the year above its title, which already says what happened. */
+.home-onthisday .home-onthisday-list{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 32px;margin-top:4px;border:0}
+.home-onthisday .home-onthisday-list>li{grid-template-columns:72px minmax(0,1fr);gap:16px;padding:0;border:0}
+.home-onthisday .home-onthisday-art{width:72px;height:90px;border-radius:var(--r-sm, 6px);box-shadow:none;background:color-mix(in srgb,var(--home-art) 55%,transparent)}
+.home-onthisday .home-onthisday-portrait svg{width:26px;height:26px;margin:32px 23px;opacity:.6}
+.home-onthisday .home-onthisday-year{display:block;padding:0;font-size:17px;text-align:left}
+.home-onthisday .home-onthisday-title{margin-top:4px;font:600 16px/1.3 var(--eade-title)}
+.home-onthisday .home-onthisday-more{margin-top:26px}
+@media (max-width:1000px){.home-onthisday .home-onthisday-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:650px){.home-onthisday .home-onthisday-list{grid-template-columns:minmax(0,1fr);gap:18px}}
 /* 7.5.0 · Link to the page of the day, and the page itself. */
 .home-onthisday-page{display:inline-flex;align-items:center;height:36px;padding:0 14px;border:1px solid var(--eade-border);border-radius:999px;color:var(--eade-wine);font:600 13px var(--eade-sans);text-decoration:none}
 .home-onthisday-page:hover{border-color:var(--eade-wine)}
