@@ -9,21 +9,37 @@ export function AtlasLoadError({onRetry,locale='es'}) {
     <button className="public-primary" onClick={onRetry}>{en?'Try again':'Reintentar'}</button>
     <a href={en?'/en/stories':'/es/historias'}>{en?'View stories':'Ver historias'}</a></div>;
 }
-// Bootstrap draws the Atlas outline (scene, search, year, view row, tree and
-// side panel) until the code arrives; Explorer then overlays its real boxes.
+// Three generations of a family: where each card goes, and the lines between them.
+const CARDS=[[214,20],[388,20],[40,170],[214,170],[388,170],[562,170],[127,320],[301,320],[475,320]];
+const LINES='M366 48H388M377 48V126M116 170V126H638V170M290 126V170M464 126V170M192 198H214M203 198V276H377V320M203 276V320M540 198H562M551 198V320';
+// Since when the visitor has been waiting: the wait goes on when the code arrives and the tree does not.
+let waitingSince=null;
+export function AtlasSkeletonSurface({locale='es',person=false}) {
+  const en=locale==='en';
+  waitingSince??=Date.now();
+  return <div className="atlas-bootstrap-surface" aria-hidden="true"><span className="atlas-loading-bar"/>
+    <div className="atlas-bs-bar"><i className="atlas-bs-search sk"/><i className="atlas-bs-pills sk"/><span className="atlas-bs-actions"><i className="sk"/><i className="sk"/><i className="sk"/></span></div>
+    <div className="atlas-bs-grid">
+      <div className="atlas-bs-tree">
+        <svg viewBox="0 0 754 396"><path d={LINES}/>{CARDS.map(([x,y])=><g key={`${x}-${y}`}><rect x={x} y={y} width="152" height="56" rx="6"/><path d={`M${x+16} ${y+22}h84M${x+16} ${y+37}h52`}/></g>)}</svg>
+        {person&&<i className="atlas-bs-map"/>}
+        <div className="crowny-waiting" style={{animationDelay:`${Math.max(0,3000-Date.now()+waitingSince)}ms`}}><Crowny pose={carrera} size={150}/>{en?'Fetching the whole family…':'Reuniendo a toda la familia…'}</div>
+      </div>
+      <div className="atlas-bs-panel"><i className="sk"/><b className="sk"/><div><i className="sk"/><span><i className="sk"/><i className="sk"/><i className="sk"/></span></div><i className="sk"/><i className="sk"/><i className="sk"/><i className="sk"/></div>
+    </div>
+    <div className="atlas-bs-year"><i className="sk"/><b className="sk"/><i className="sk"/></div>
+  </div>;
+}
+const openingPerson=()=>typeof window!=='undefined'&&/^\/(es\/persona|en\/person)\//.test(window.location.pathname);
+// The outline of the Atlas (bar, tree, profile and year) until the code arrives;
+// Explorer keeps it over its own boxes until it has the tree.
 export default function AtlasSkeleton({error=false,onRetry,locale='es'}) {
   const en=locale==='en';
   return <div className={'atlas-loading atlas-bootstrap '+(error ? '' : 'loading')} aria-busy={!error}>
     <SiteHeader variant="atlas" locale={locale}/>
     {error ? <AtlasLoadError onRetry={onRetry} locale={locale}/> : <>
       <span className="atlas-loading-status" role="status">{en?'Loading the Atlas…':'Cargando el atlas…'}</span>
-      <main className="atlas-bootstrap-surface" aria-hidden="true"><span className="atlas-loading-bar"/>
-        <div className="atlas-bs-scene sk" style={{"--sk-index":0}}/>
-        <div className="atlas-bs-topbar"><div className="atlas-bs-search sk" style={{"--sk-index":1}}/><div className="atlas-bs-year"><i className="sk" style={{"--sk-index":2}}/><b className="sk" style={{"--sk-index":3}}/></div></div>
-        <div className="atlas-bs-row"><div className="atlas-bs-pills sk" style={{"--sk-index":4}}/><div className="atlas-bs-icons">{[5,6,7,8].map(i=><i key={i} className="sk" style={{"--sk-index":i}}/>)}</div></div>
-        <div className="atlas-bs-grid"><div className="atlas-bs-tree sk dim"><span/><span/><span/></div><div className="atlas-bs-panel sk dim"/></div>
-        <div className="crowny-waiting"><Crowny pose={carrera} size={150}/>{en?'Fetching the whole family…':'Reuniendo a toda la familia…'}</div>
-      </main>
+      <main><AtlasSkeletonSurface locale={locale} person={openingPerson()}/></main>
     </>}
   </div>;
 }

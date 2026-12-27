@@ -3,6 +3,7 @@ import {GitCompare, CircleHelp, Ellipsis, Share2, Maximize2, ListFilter, Calenda
 import {PAPAL_RANK} from '../../../domain/genealogy/papalSuccession.js';
 import SegmentedControl from '../../../ui/SegmentedControl.jsx';
 import SavedViewsMenu from './SavedViewsMenu.jsx';
+import useReducedMotion from '../../../ui/useReducedMotion.js';
 import AtlasSearch from './AtlasTopbar.jsx';
 
 // Barra única del Atlas: buscar, elegir vista y filtrar. Lo que se usa menos va en «Más opciones».
@@ -10,6 +11,7 @@ export default function AtlasToolbar({vm, mobile, showTree, showMap, closeOtherT
   const {alternarPanelAuxiliar, atlasScene, changeAtlasScene, compartirPersona, connectionIds, getExportSelection, historiaActiva, locale, mode, modoTrabajo, mostrarArbol, mostrarBiografia, mostrarCronologia, mostrarFiltros, mostrarMapa, papalCompact, seleccion, setConnectionIds, setFocoMenuOpen, setMode, setModoTrabajo, setPapalCompact, setVistasActivas, shareStatus, visiblePeople} = vm;
   const en = locale === 'en', tr = (es, english) => en ? english : es;
   const europe = atlasScene === 'europa';
+  const reducedMotion = useReducedMotion();
   const views = [
     {value: 'arbol', label: tr('Árbol', 'Tree')},
     {value: 'mapa', label: tr('Mapa', 'Map')},
@@ -40,8 +42,15 @@ export default function AtlasToolbar({vm, mobile, showTree, showMap, closeOtherT
     setFocoMenuOpen(false);
     closeMenu();
   };
-  const panelOption = (key, pressed, label, Icon) => (
-    <button type="button" aria-pressed={pressed} onClick={() => alternarPanelAuxiliar(key)}><Icon size={15} aria-hidden="true"/>{label}</button>
+  // The timeline opens under the canvas, out of view: go to it.
+  const showTimeline = () => {
+    alternarPanelAuxiliar('cronologia');
+    if (mostrarCronologia) return;
+    closeMenu();
+    setTimeout(() => document.querySelector('.atlas-timeline')?.scrollIntoView?.({block: 'start', behavior: reducedMotion ? 'instant' : 'smooth'}), 60);
+  };
+  const panelOption = (key, pressed, label, Icon, onClick = () => alternarPanelAuxiliar(key)) => (
+    <button type="button" aria-pressed={pressed} onClick={onClick}><Icon size={15} aria-hidden="true"/>{label}</button>
   );
   return (
     <div className={`atlas-toolbar${europe ? ' is-europa' : ''}`}>
@@ -62,7 +71,7 @@ export default function AtlasToolbar({vm, mobile, showTree, showMap, closeOtherT
               <hr/>
               {!mobile && panelOption('biografia', mostrarBiografia, tr('Biografía', 'Biography'), UserRound)}
             </>}
-            {panelOption('cronologia', mostrarCronologia, tr('Cronología', 'Timeline'), CalendarRange)}
+            {panelOption('cronologia', mostrarCronologia, tr('Cronología', 'Timeline'), CalendarRange, showTimeline)}
             {!europe && visiblePeople.some(person => PAPAL_RANK.has(person.id)) && <button type="button" aria-pressed={papalCompact} onClick={() => setPapalCompact(value => !value)}><Church size={15} aria-hidden="true"/>{tr('Pontificados compactos', 'Compact pontificates')}</button>}
             <hr/>
             {!mobile && !europe && <button type="button" onClick={() => setModoTrabajo(true)}><Maximize2 size={15} aria-hidden="true"/>{tr('Pantalla de trabajo', 'Work screen')}</button>}
