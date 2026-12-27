@@ -1,6 +1,6 @@
-// The six names offered first to someone who arrives without one in mind: on the home page, each with
-// a line that leads to a relative or a house, and in the empty Atlas. All six belong to one family web:
-// Isabella is the grandmother of Charles V and the mother-in-law of Henry VIII, and so on.
+// The best-known people, in the order of the home page carousel, each with a line that leads to a relative
+// or a house. The first six are also offered in the empty Atlas; they belong to one family web: Isabella is
+// the grandmother of Charles V and the mother-in-law of Henry VIII, and so on.
 export const KNOWN_PEOPLE = Object.freeze([
   {id: 'ISAB1CAST', es: 'Su hija Catalina se casó con Enrique VIII y su nieto fue Carlos V.',
     en: 'Her daughter Catherine married Henry VIII, and her grandson was Charles V.'},
@@ -14,5 +14,23 @@ export const KNOWN_PEOPLE = Object.freeze([
     en: 'The Sun King was the son of a Spanish infanta and a great-great-grandson of Charles V.'},
   {id: 'MARIAANTONIETA', es: 'Hija de María Teresa de Austria. Su boda con el futuro Luis XVI selló la alianza con Francia.',
     en: 'Daughter of Maria Theresa of Austria. Her marriage to the future Louis XVI sealed the alliance with France.'},
+  {id: 'FEL2ESP', es: 'Hijo de Carlos V. Se casó cuatro veces, una de ellas con María I de Inglaterra.',
+    en: 'Son of Charles V. He married four times; Mary I of England was one of his wives.'},
+  {id: 'MARIAESTUARDO', es: 'Reina de Escocia y, por su primer marido, también de Francia. Su hijo Jacobo heredó Inglaterra.',
+    en: 'Queen of Scots and, through her first husband, of France too. Her son James inherited England.'},
+  {id: 'ENRIQ4FRA', es: 'El primer Borbón que reinó en Francia. Su madre era Juana III, reina de Navarra.',
+    en: 'The first Bourbon king of France. His mother was Jeanne III, queen of Navarre.'},
+  {id: 'MARIATERESAHAB', es: 'Heredó los dominios de los Habsburgo. Fue la madre de María Antonieta.',
+    en: 'She inherited the Habsburg lands and was the mother of Marie Antoinette.'},
+  {id: 'CATHERINE2RUS', es: 'Princesa alemana casada con Pedro III de Rusia, al que quitó el trono en 1762.',
+    en: 'A German princess married to Peter III of Russia, whose throne she took in 1762.'},
+  {id: 'PETER1RUS', es: 'Fundó San Petersburgo. Después reinaron su viuda, Catalina I, y más tarde su hija Isabel.',
+    en: 'He founded Saint Petersburg. His widow, Catherine I, succeeded him, and later his daughter Elizabeth ruled.'},
+  {id: 'SULEIMAN1OSM', es: 'Hijo de Selim I. Tomó Belgrado y Rodas, y en 1529 sitió Viena.',
+    en: 'Son of Selim I. He took Belgrade and Rhodes, and besieged Vienna in 1529.'},
+  {id: 'FED2HOH', es: 'Nieto de Federico Barbarroja. Fue emperador y rey de Sicilia y de Jerusalén.',
+    en: 'Grandson of Frederick Barbarossa. He was emperor and king of Sicily and Jerusalem.'},
+  {id: 'LORENZOMEDICI', es: 'Dirigió Florencia sin ser príncipe. Uno de sus hijos fue el papa León X.',
+    en: 'He led Florence without being a prince. One of his sons became Pope Leo X.'},
 ]);
-export const KNOWN_IDS = Object.freeze(KNOWN_PEOPLE.map(person => person.id));
+export const KNOWN_IDS = Object.freeze(KNOWN_PEOPLE.slice(0, 6).map(person => person.id));
