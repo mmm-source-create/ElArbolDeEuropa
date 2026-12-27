@@ -1,13 +1,13 @@
 /* The Statistics page: figures, bars and short lists on the plain page, without cards. */
 .stats-page { --page-width:1080px; max-width:1080px; font-family:var(--eade-sans); }
-.stats-page > header { margin:0 0 28px; }
+.stats-page > header { margin:0 0 32px; text-align:center; }
 .public-site .stats-page h1 { margin:0 0 10px; color:var(--eade-ink); font:600 clamp(38px,4.4vw,54px)/1 var(--eade-display); }
 .stats-page > header p { margin:0; color:var(--eade-muted); font-size:var(--fs-lg); line-height:1.5; }
-.stats-page :is(ol,ul,dl) { margin:0; padding:0; list-style:none; }
+.stats-page :where(ol,ul,dl) { margin:0; padding:0; list-style:none; }
 .stats-page dd { margin:0; }
 .stats-page a { color:inherit; text-decoration:none; }
 .stats-page a:hover { color:var(--eade-wine); text-decoration:underline; text-underline-offset:3px; }
-.stats-figures { display:grid; grid-template-columns:repeat(6,auto); justify-content:space-between; gap:20px 24px; padding:26px 0 22px; border-block:1px solid var(--eade-border); }
+.stats-figures { display:grid; grid-template-columns:repeat(6,auto); justify-content:space-between; gap:20px 24px; padding:28px 0; border-block:1px solid var(--eade-border); }
 .stats-figures > div { display:flex; flex-direction:column-reverse; justify-content:flex-end; gap:6px; }
 .stats-figures dt { max-width:15ch; color:var(--eade-muted); font-size:var(--fs-md); line-height:1.35; }
 .stats-figures dt a { text-decoration:underline; text-underline-offset:3px; }
