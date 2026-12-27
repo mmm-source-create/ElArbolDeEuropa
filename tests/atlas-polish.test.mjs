@@ -51,8 +51,10 @@ test('la tarjeta de la historia va encima del lienzo y el árbol se centra en lo
  const tree={clientWidth:880,clientHeight:600,getBoundingClientRect:()=>({left:20,top:120}),querySelector:()=>frame};
  try{
   globalThis.window={getComputedStyle:()=>({marginLeft:'340px'})};
-  globalThis.document={querySelector:()=>null};
+  globalThis.document={querySelector:()=>null,querySelectorAll:()=>[]};
   assert.deepEqual(uncoveredArea(tree),{left:0,width:880,height:600,margin:340});
+  globalThis.document={querySelector:()=>null,querySelectorAll:()=>[card({top:660}),card({top:480})]};
+  assert.deepEqual(uncoveredArea(tree),{left:0,width:880,height:360,margin:340},'el mapa de la esquina y la barra del pie también tapan');
   globalThis.document={querySelector:()=>card({left:30,right:350,top:130})};
   assert.deepEqual(uncoveredArea(tree),{left:330,width:550,height:600,margin:340});
   globalThis.document={querySelector:()=>card({left:28,right:890,top:420})};

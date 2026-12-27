@@ -91,10 +91,10 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
   const openGuide = () => { guideOpenerRef.current = document.activeElement; setGuideOpen(true); };
   const closeGuide = () => { setGuideOpen(false); requestAnimationFrame(() => (guideOpenerRef.current?.isConnected ? guideOpenerRef.current : toolsMenuRef.current?.querySelector('summary'))?.focus()); };
   const {
-    connectionIds, setConnectionIds, connectionCriterion, setConnectionCriterion, connectionResult, locale, territorios,
+    locale, territorios,
     dinastias, titulos, siglos, relaciones, seleccion, mode, anioGlobal, atlasScene,
     infoProyecto, setInfoProyecto, favoritosOpen, setFavoritosOpen, soloFavoritos, soloDocumentados, historiaPasoIndex,
-    personHistory, modoTrabajo, setModoTrabajo, graph, historiaActiva, opciones,
+    personHistory, modoTrabajo, setModoTrabajo, historiaActiva, opciones,
     actualizarAnioDesdeRango, mostrarArbol, mostrarMapa, mostrarFiltros, mostrarBiografia, mostrarCronologia, vistaPrincipal,
     alternarPanelAuxiliar, queryTrim, seleccionarPersonaPorId, centrarSeleccion,
     seleccionarEvento, aplicarPasoHistoria, iniciarHistoria, cambiarPasoHistoria, salirHistoria, filtrosActivosCompactos,
@@ -137,15 +137,10 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
     } else if (step.action === 'year') actualizarAnioDesdeRango(step.year);
     else if (step.action === 'timeline') { if (!mostrarCronologia) alternarPanelAuxiliar('cronologia'); }
     else if (step.action === 'connection') {
-      if (mode !== 'conexion') vistasAntesDeConectarRef.current = {arbol:mostrarArbol,mapa:mostrarMapa};
       prepareTutorialPerson(step.people[0]);
-      vm.setVistasActivas({arbol:true,mapa:false});
-      setConnectionIds(step.people);
-      setConnectionCriterion(step.criterion || 'matrimonio');
-      vm.setMode('conexion');
+      vm.startConnection(step.people, step.criterion || 'matrimonio');
     } else if (step.action === 'connectionExit') {
-      vm.setMode('view');
-      if (vistasAntesDeConectarRef.current) vm.setVistasActivas(vistasAntesDeConectarRef.current);
+      if (mode === 'conexion') vm.endConnection();
     } else if (step.action === 'personalMap') {
       prepareTutorialPerson(step.person);
       actualizarAnioDesdeRango(step.year);
@@ -187,7 +182,6 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
       centrarSeleccion();
     }
   };
-  const vistasAntesDeConectarRef = React.useRef(null);
   const regionesDinasticas = React.useMemo(() => dynastyRegions(PERSONAS, opciones.dinastias), [opciones.dinastias]);
   // Changing scene slides the whole view; the inactive pane is hidden once it settles.
   const reducedMotion = useReducedMotion();
@@ -269,19 +263,12 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
       {loading && <AtlasSkeletonSurface locale={locale} person={Boolean(seleccion) && showTree && showMap}/>}
     <div className={`wrap atlas-scene-${atlasScene}${historiaActiva ? " story-reading-active" : ""}${modoTrabajo ? " atlas-work-mode" : ""}`} inert={!ready}>
       {/* Una sola barra fija: buscar, elegir vista, filtrar y «Más opciones». */}
-      <AtlasToolbar vm={vm} mobile={mobile} showTree={showTree} showMap={showMap} closeOtherToolbarMenus={closeOtherToolbarMenus} onToolbarMenuToggle={onToolbarMenuToggle} openGuide={openGuide} toolsMenuRef={toolsMenuRef} vistasAntesDeConectarRef={vistasAntesDeConectarRef} filterCount={filterCount} searchOpen={searchOpen} searchResults={searchResults} setSearchOpen={setSearchOpen} />
+      <AtlasToolbar vm={vm} mobile={mobile} showTree={showTree} showMap={showMap} closeOtherToolbarMenus={closeOtherToolbarMenus} onToolbarMenuToggle={onToolbarMenuToggle} openGuide={openGuide} toolsMenuRef={toolsMenuRef} filterCount={filterCount} searchOpen={searchOpen} searchResults={searchResults} setSearchOpen={setSearchOpen} />
 
       <p className="atlas-visually-hidden" role="status" aria-live="polite">
         {seleccion ? `${en ? 'Selected person' : 'Persona seleccionada'}: ${seleccion.nombre}.` : en ? 'No person selected.' : 'No hay persona seleccionada.'}
         {Number.isFinite(anioGlobal) ? ` ${en ? 'Year' : 'Año'} ${anioGlobal}.` : en ? ' All years.' : ' Todos los años.'}
       </p>
-
-      {vm.growth.feedback && !historiaActiva && (
-        <div className="family-expansion-feedback" role="status">
-          <span>{en ? `${vm.growth.feedback.count} ${vm.growth.feedback.count === 1 ? 'person' : 'people'} from ${vm.growth.feedback.person}’s family added to the tree.` : `Se añadieron ${vm.growth.feedback.count} persona${vm.growth.feedback.count === 1 ? '' : 's'} de la familia de ${vm.growth.feedback.person} al árbol.`}</span>
-          <button type="button" onClick={vm.growth.onUndo}>{en ? 'Undo' : 'Deshacer'}</button>
-        </div>
-      )}
 
       {modoTrabajo && (
         <button
@@ -294,8 +281,6 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
           <X size={16} />
         </button>
       )}
-
-      {mode === "conexion" && <ConnectionControls people={PERSONAS} graph={graph} ids={connectionIds} onChange={setConnectionIds} criterion={connectionCriterion} onCriterion={setConnectionCriterion} result={connectionResult} onSelect={seleccionarPersonaPorId} locale={locale}/>}
 
       {mode === "foco" && <FocusBar vm={vm} />}
 
@@ -314,7 +299,8 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
           "--workspace-right-width": "330px",
         }}
       >
-        {mostrarFiltros && !historiaActiva && <AtlasFiltersPanel vm={vm} filterCount={filterCount} filtrosCompactosRestantes={filtrosCompactosRestantes} filtrosCompactosVisibles={filtrosCompactosVisibles} regionesDinasticas={regionesDinasticas} />}
+        {mode === 'conexion' && showTree && <ConnectionControls vm={vm} mobile={mobile}/>}
+        {mostrarFiltros && !historiaActiva && mode !== 'conexion' && <AtlasFiltersPanel vm={vm} filterCount={filterCount} filtrosCompactosRestantes={filtrosCompactosRestantes} filtrosCompactosVisibles={filtrosCompactosVisibles} regionesDinasticas={regionesDinasticas} />}
 
         <main
           className={`workspace-main workspace-main-${canvasView}`}
@@ -322,7 +308,7 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
           {showTree && <AtlasTreeStage vm={vm} setGuideOpen={openGuide} treeListOpen={treeListOpen} showMap={showMap} />}
 
           {/* With both views, the map sits in the corner of the tree, once there is a person to show. */}
-          {showMap && atlasScene === 'atlas' && (!showTree || seleccion) && <AtlasMapStage vm={vm} inset={showTree} />}
+          {showMap && atlasScene === 'atlas' && (!showTree || (seleccion && vm.visiblePeople.length > 0)) && <AtlasMapStage vm={vm} inset={showTree} />}
         </main>
 
         {!mobile && biography}

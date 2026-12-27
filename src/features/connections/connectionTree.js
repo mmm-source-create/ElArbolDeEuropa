@@ -1,5 +1,6 @@
 // Árbol de Steiner exacto para un máximo de cinco terminales: cada vínculo cuenta uno.
 // Programación dinámica por subconjuntos + caminos mínimos; no infiere filiaciones.
+import {tipoRelacionEntre} from '../../domain/genealogy/relationshipGraph.js';
 export const CONNECTION_LIMIT = 5;
 const CONNECTION_TYPES = {sangre:['sangre'],matrimonio:['sangre','matrimonio']};
 const pairKey=(a,b)=>[a,b].sort().join('|');
@@ -57,6 +58,15 @@ export function connectionTree(graph,requested,criterion='matrimonio') {
   trace(full,root);
  }
  return {terminals,ids:[...nodes].sort(),edges:[...edges.entries()].sort(([a],[b])=>a.localeCompare(b)).map(([,edge])=>edge),groups,connected:groups.length<=1,criterion:allowed.has('matrimonio')?'matrimonio':'sangre'};
+}
+// Two people: the chosen path itself, so the tree and the written route always agree.
+export function routeConnection(route,criterion='matrimonio') {
+ const edges=route.slice(1).map((to,i)=>{
+  const kind=tipoRelacionEntre(route[i],to);
+  return {from:route[i],to,type:['padre','madre','hijo/a'].includes(kind)?'sangre':'matrimonio'};
+ });
+ const terminals=[route[0],route.at(-1)];
+ return {terminals,ids:[...route],edges,groups:[terminals],connected:true,criterion:criterion==='sangre'?'sangre':'matrimonio'};
 }
 export function connectionUrl(ids,criterion='matrimonio',locale='es') {
  const params=new URLSearchParams({atlas:'1',vista:'arbol',vinculos:criterion==='sangre'?'sangre':'matrimonio'});

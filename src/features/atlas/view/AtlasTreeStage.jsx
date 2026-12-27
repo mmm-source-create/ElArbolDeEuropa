@@ -28,7 +28,7 @@ export default function AtlasTreeStage({vm, setGuideOpen, treeListOpen, showMap}
   return (
     <section className={`workspace-stage sk dim workspace-tree-stage${showMap ? " tree-with-map" : ""}${historiaActiva ? " story-tree-stage" : ""}${treeListOpen ? " showing-list" : ""}`} aria-label={tr('Árbol genealógico','Family tree')}>
               <div className="tree-toolbar" aria-label={tr('Controles del árbol','Tree controls')}>
-                <span className="tree-scope-label sk" style={{"--sk-index":2}}>{visiblePeople.length} {tr('personas','people')}</span>
+                <span className="tree-scope-label sk" style={{"--sk-index":2}}>{visiblePeople.length} {visiblePeople.length===1?tr('persona','person'):tr('personas','people')}</span>
                 {modoTrabajo && <TreeExport getSelection={getExportSelection} label={tr('Exportar árbol','Export tree')} locale={locale} />}
                 {!treeListOpen && <button type="button" className="nav-btn" aria-pressed={overviewOpen} onClick={() => setOverviewOpen(open => !open)} title={tr('Vista general del árbol','Tree overview')} aria-label={tr('Vista general del árbol','Tree overview')}><MapIcon size={13} aria-hidden="true"/></button>}
                 {!treeListOpen && <button type="button" className="nav-btn tree-center-btn" disabled={!seleccion} onClick={centrarSeleccion} title={tr('Centrar persona','Centre person')} aria-label={tr('Centrar persona seleccionada','Centre the selected person')}><Crosshair size={13} aria-hidden="true"/></button>}
@@ -46,7 +46,7 @@ export default function AtlasTreeStage({vm, setGuideOpen, treeListOpen, showMap}
               )}
 
               <div className="tree-outer">
-                {!historiaActiva && mode!=="foco" && <AtlasGrowth {...vm.growth} onHelp={() => setGuideOpen(true)} locale={locale}/>}
+                {!historiaActiva && mode==="view" && <AtlasGrowth {...vm.growth} onHelp={() => setGuideOpen(true)} locale={locale}/>}
                 {overviewOpen && !treeListOpen && <div className="minimap" onClick={onMinimapClick}>
                   {PERSONAS.map((persona) => {
                     const pos = positions[persona.id];

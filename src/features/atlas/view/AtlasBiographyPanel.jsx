@@ -70,7 +70,7 @@ function VenetianOfficeSequence({ persona, onSelect, locale='es' }) {
 
 // Inspector biográfico de la persona seleccionada.
 export default function AtlasBiographyPanel({vm, bioMobileOpen, bioScrollRef, bioSection, personaAnteriorId, personaSiguienteId, scrollToBioSection, setBioMobileOpen, updateBioSectionOnScroll}) {
-  const {actualizarAnioDesdeRango, alternarFavorito, alternarSeccionBio, anioGlobal, bioSectionsOpen, cerrarSeleccion, fechaMes, favoritosSet, historiaActiva, hovered, iniciarHistoria, locale, navegarHistorialPersona, personHistory, personaBio, seleccion, seleccionarPersonaPorId, setCompareMenuOpen, setFocoAlcance, setFocoId, setInfoProyecto, setMode} = vm;
+  const {actualizarAnioDesdeRango, alternarFavorito, alternarSeccionBio, anioGlobal, bioSectionsOpen, cerrarSeleccion, fechaMes, favoritosSet, historiaActiva, hovered, iniciarHistoria, locale, navegarHistorialPersona, personHistory, personaBio, seleccion, seleccionarPersonaPorId, setFocoAlcance, setFocoId, setInfoProyecto, setMode} = vm;
   // 7.0.6: with a month of 1789–1815 chosen, the profile answers by its last day.
   const mesFicha = parseMonth(fechaMes) && Number(fechaMes.slice(0, 4)) === anioGlobal ? fechaMes : null;
   const diaFicha = mesFicha ? civilRange(mesFicha)?.last ?? null : null;
@@ -210,7 +210,9 @@ export default function AtlasBiographyPanel({vm, bioMobileOpen, bioScrollRef, bi
                           </div>
                         </>
                       )}
-                      <button type="button" className="bio-focus-link" onClick={() => { setFocoId(personaBio.id); setFocoAlcance('cercana'); setMode('foco'); setCompareMenuOpen(false); }}>{tr('Ver solo esta rama','Show only this branch')}</button>
+                      <button type="button" className="bio-focus-link" onClick={() => { setFocoId(personaBio.id); setFocoAlcance('cercana'); setMode('foco'); }}>{tr('Ver solo esta rama','Show only this branch')}</button>
+                      <button type="button" className="bio-focus-link" onClick={vm.growth.onConnect}>{tr('Conectar con otra persona','Connect with someone else')}</button>
+                      {vm.growth.inTree && vm.mode === 'view' && <button type="button" className="bio-focus-link" onClick={() => vm.growth.onRemove(personaBio.id)}>{tr('Quitar del árbol','Remove from the tree')}</button>}
                     </div>
                   )}
 
