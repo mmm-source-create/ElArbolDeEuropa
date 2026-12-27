@@ -1869,6 +1869,12 @@
     "url": "https://www.deutsche-biographie.de/sfz39944.html#adbcontent",
     "locator": "ADB: «† am 17. Mai 1803»; muerte del hermano al que sucede.",
     "locatorEn": "ADB: “† am 17. Mai 1803”; death of the brother he succeeds."
+   },
+   {
+    "title": "Digithèque MJP · Acte de la Confédération du Rhin (1806)",
+    "url": "https://mjp.univ-perp.fr/constit/de1806.htm",
+    "locator": "Artículos 1 y 5 y cláusula final. Nassau-Usingen figura entre los confederados. El artículo 5 otorga el título ducal al jefe de la casa de Nassau. Firma en París el 12 de julio de 1806. La fecha corresponde al cambio de título, distinto de la unión administrativa con Weilburg.",
+    "locatorEn": "Articles 1 and 5 and closing clause. Nassau-Usingen is among the members. Article 5 confers the ducal title on the head of the house of Nassau. Signed in Paris on 12 July 1806. This dates the change of title, distinct from the administrative union with Weilburg."
    }
   ],
   "dateSources": {
@@ -1884,6 +1890,20 @@
      "url": "https://www.deutsche-biographie.de/sfz39944.html#adbcontent",
      "locator": "ADB: «† am 17. Mai 1803»; muerte del hermano al que sucede.",
      "locatorEn": "ADB: “† am 17. Mai 1803”; death of the brother he succeeds."
+    }
+   ],
+   "hastaFecha": [
+    {
+     "title": "Digithèque MJP · Acte de la Confédération du Rhin (1806)",
+     "url": "https://mjp.univ-perp.fr/constit/de1806.htm",
+     "locator": "Artículos 1 y 5 y cláusula final. Nassau-Usingen figura entre los confederados. El artículo 5 otorga el título ducal al jefe de la casa de Nassau. Firma en París el 12 de julio de 1806. La fecha corresponde al cambio de título, distinto de la unión administrativa con Weilburg.",
+     "locatorEn": "Articles 1 and 5 and closing clause. Nassau-Usingen is among the members. Article 5 confers the ducal title on the head of the house of Nassau. Signed in Paris on 12 July 1806. This dates the change of title, distinct from the administrative union with Weilburg."
+    },
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+     "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+     "locator": "MedLands: «He succeeded his brother in 1803 as FRIEDRICH AUGUST Fürst von Nassau-Usingen».",
+     "locatorEn": "MedLands: “He succeeded his brother in 1803 as FRIEDRICH AUGUST Fürst von Nassau-Usingen”."
     }
    ]
   }
@@ -1904,6 +1924,12 @@
     "url": "https://www.deutsche-biographie.de/sfz17410.html#adbcontent",
     "locator": "ADB: «starb am 24. März 1816».",
     "locatorEn": "ADB: “starb am 24. März 1816”."
+   },
+   {
+    "title": "Digithèque MJP · Acte de la Confédération du Rhin (1806)",
+    "url": "https://mjp.univ-perp.fr/constit/de1806.htm",
+    "locator": "Artículos 1 y 5 y cláusula final. Nassau-Usingen figura entre los confederados. El artículo 5 otorga el título ducal al jefe de la casa de Nassau. Firma en París el 12 de julio de 1806. La fecha corresponde al cambio de título, distinto de la unión administrativa con Weilburg.",
+    "locatorEn": "Articles 1 and 5 and closing clause. Nassau-Usingen is among the members. Article 5 confers the ducal title on the head of the house of Nassau. Signed in Paris on 12 July 1806. This dates the change of title, distinct from the administrative union with Weilburg."
    }
   ],
   "dateSources": {
@@ -1919,6 +1945,20 @@
      "url": "https://www.deutsche-biographie.de/sfz17410.html#adbcontent",
      "locator": "ADB: «starb am 24. März 1816».",
      "locatorEn": "ADB: “starb am 24. März 1816”."
+    }
+   ],
+   "desdeFecha": [
+    {
+     "title": "Digithèque MJP · Acte de la Confédération du Rhin (1806)",
+     "url": "https://mjp.univ-perp.fr/constit/de1806.htm",
+     "locator": "Artículos 1 y 5 y cláusula final. Nassau-Usingen figura entre los confederados. El artículo 5 otorga el título ducal al jefe de la casa de Nassau. Firma en París el 12 de julio de 1806. La fecha corresponde al cambio de título, distinto de la unión administrativa con Weilburg.",
+     "locatorEn": "Articles 1 and 5 and closing clause. Nassau-Usingen is among the members. Article 5 confers the ducal title on the head of the house of Nassau. Signed in Paris on 12 July 1806. This dates the change of title, distinct from the administrative union with Weilburg."
+    },
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+     "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+     "locator": "MedLands: «Nassau-Usingen joined the Confederation of the Rhine in 1806 and together with Nassau-Weilburg became the duchy of Nassau. Friedrich August assumed the title sovereign Herzog von Nassau».",
+     "locatorEn": "MedLands: “Nassau-Usingen joined the Confederation of the Rhine in 1806 and together with Nassau-Weilburg became the duchy of Nassau. Friedrich August assumed the title sovereign Herzog von Nassau”."
     }
    ]
   }
@@ -3383,8 +3423,30 @@
     "url": "https://archive.org/details/encyclopaediabri28chisrich",
     "locator": "Britannica 1911: «In 1840, on the abdication of his father, he ascended the throne as William II»; final del reinado de Guillermo I.",
     "locatorEn": "Britannica 1911: “In 1840, on the abdication of his father, he ascended the throne as William II”; end of the reign of William I."
+   },
+   {
+    "title": "Digithèque MJP · Acte final du Congrès de Vienne (1815)",
+    "url": "https://mjp.univ-perp.fr/traites/1815vienne2.htm",
+    "locator": "Encabezamiento y artículo 67. El Acta final de 9 de junio de 1815 cede el territorio al rey de los Países Bajos y le atribuye el título de gran duque de Luxemburgo. Fecha de la firma del Acta.",
+    "locatorEn": "Heading and article 67. The Final Act of 9 June 1815 grants the territory to the King of the Netherlands and adds Grand Duke of Luxembourg to his titles. Date of signature of the Act."
    }
-  ]
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Digithèque MJP · Acte final du Congrès de Vienne (1815)",
+     "url": "https://mjp.univ-perp.fr/traites/1815vienne2.htm",
+     "locator": "Encabezamiento y artículo 67. El Acta final de 9 de junio de 1815 cede el territorio al rey de los Países Bajos y le atribuye el título de gran duque de Luxemburgo. Fecha de la firma del Acta.",
+     "locatorEn": "Heading and article 67. The Final Act of 9 June 1815 grants the territory to the King of the Netherlands and adds Grand Duke of Luxembourg to his titles. Date of signature of the Act."
+    },
+    {
+     "title": "Encyclopædia Britannica, 11.ª ed. (1911), vol. 17",
+     "url": "https://archive.org/details/encyclopaediabri17chisrich",
+     "locator": "Britannica 1911: «The congress of Vienna (1814-1815) erected Luxemburg into a grand-duchy, added part of the duchy of Bouillon to it, and assigned it to William I., king of the Netherlands, in return for the German territories of the house of Orange-Nassau».",
+     "locatorEn": "Britannica 1911: “The congress of Vienna (1814-1815) erected Luxemburg into a grand-duchy, added part of the duchy of Bouillon to it, and assigned it to William I., king of the Netherlands, in return for the German territories of the house of Orange-Nassau”."
+    }
+   ]
+  }
  },
  "person:ADOLFO2MAGUNCIA:father": {
   "reviewedAt": "2026-12-26",

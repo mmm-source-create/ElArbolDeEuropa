@@ -4,7 +4,7 @@ import './thumbnailLookup.js';
 import {connectionUrl} from '../connections/connectionTree.js';
 import {entityMeta} from "./publicMeta.js";
 import {HousePeople,initialFilter} from './HouseReader.jsx';
-import {useState} from 'react';
+import {useHouseChoice,useHousePosition} from '../public/useHouseVisit.js';
 import {ArrowRight} from 'lucide-react';
 import LinkedText,{linkedParts} from './LinkedText.jsx';
 import SiteHeader from '../../components/SiteHeader.jsx';
@@ -45,7 +45,9 @@ function DynastyHouseGroup({title,items,relationship,branches}) {
 
 export default function DynastyPage({slug,initialData=null}) {
   const {data:d,loading,error}=useJson(`/dinastias-meta/${encodeURIComponent(slug)}.json`,initialData);
-  const [filter,setFilter]=useState(initialFilter);
+  const [filter,setFilter]=useHouseChoice('gallery',initialFilter, value =>
+    typeof value?.query==='string' && typeof value.branch==='string' && Number.isInteger(value.limit));
+  useHousePosition(!!d);
   const showBranch=branch=>setFilter({...initialFilter,branch});
   usePublicMeta(entityMeta('dinastia',d,slug));
   const atlas=`/es/dinastia/${d?.slug||slug}?atlas=1`;

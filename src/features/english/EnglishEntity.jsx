@@ -4,7 +4,7 @@ import '../public/thumbnailLookup.js';
 import {escudoDe,nombreEmblema} from '../../content/dinastias/escudos.js';
 import {HouseArms,Opening} from '../public/DynastyParts.jsx';
 import {HousePeople,initialFilter} from '../public/HouseReader.jsx';
-import {useState} from 'react';
+import {useHouseChoice,useHousePosition} from '../public/useHouseVisit.js';
 import {ArrowRight} from 'lucide-react';
 import LinkedText,{linkedParts} from '../public/LinkedText.jsx';
 import DynastyCard from '../public/DynastyCard.jsx';
@@ -29,7 +29,9 @@ export default function EnglishEntity({data}){
  return data.type==='dynasty'?<EnglishDynasty data={data}/>:<EnglishTerritory data={data}/>;
 }
 function EnglishDynasty({data:d}){
- const [filter,setFilter]=useState(initialFilter);
+ const [filter,setFilter]=useHouseChoice('gallery',initialFilter, value =>
+    typeof value?.query==='string' && typeof value.branch==='string' && Number.isInteger(value.limit));
+  useHousePosition(!!d);
   const showBranch=branch=>setFilter({...initialFilter,branch});
   const ficha=d.ficha;
  const internalBranches=d.ramas.filter(r=>r.origen===d.key&&r.destino===d.key);

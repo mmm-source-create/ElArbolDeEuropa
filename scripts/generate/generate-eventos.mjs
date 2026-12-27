@@ -1,3 +1,4 @@
+import {HOUSE_MAPS} from '../../src/domain/genealogy/animatedHouses.js';
 import {EXHIBITED} from '../../src/content/eventos/exhibit.js';
 import {MARRIAGE_MILESTONES} from '../../src/data/datedEvents1020.js';
 import {eventConnections} from '../../src/content/eventos/conexiones.js';
@@ -173,7 +174,14 @@ for (const [i, {event, record, anio}] of dated.entries()) {
         ...eventMentions([text.resumen, ...text.secciones.map(part => part.texto)], MENTION_TARGETS[locale].filter(item => item.id !== event.id)).map(({t, p}) => ({t, p})),
       ],
       personas,
-      dinastias: await Promise.all(dynastyNames.map(name => entityRef('dinastia', name, locale))),
+      dinastias: await Promise.all(dynastyNames.map(async name => {
+        const ref = await entityRef('dinastia', name, locale);
+        const map = HOUSE_MAPS[name];
+        if (map && anio >= map.from && anio <= map.to) {
+          ref.mapa = ref.path + '?anio=' + anio + (en && !ref.es ? '#lands' : '#tierras');
+        }
+        return ref;
+      })),
       territorios: await Promise.all(event.territorios.map(name => entityRef('territorio', name, locale))),
       historias: relatedStories(event, anio, locale),
       mapa: `/${locale}?atlas=1&escena=europa&anio=${event.anioAtlas || anio}`,

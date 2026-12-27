@@ -89,7 +89,9 @@
     "titulo": "Gran duque",
     "clase": "gran_ducado",
     "condicion": "efectivo",
-    "nota": "El Congreso de Viena le da Luxemburgo, elevado a gran ducado, a cambio de las tierras alemanas de su familia. Bélgica ocupa el país casi entero desde 1830, y la partición de 1839 le deja la parte oriental."
+    "nota": "El artículo 67 del Acta final de Viena, firmada el 9 de junio de 1815, le atribuye el Gran Ducado de Luxemburgo a cambio de las tierras alemanas de su familia. Bélgica ocupa el país casi entero desde 1830, y la partición de 1839 le deja la parte oriental.",
+    "desdeFecha": "1815-06-09",
+    "calendarioFechas": "gregoriano"
    }
   ]
  },

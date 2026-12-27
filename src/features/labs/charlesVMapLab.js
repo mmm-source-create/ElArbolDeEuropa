@@ -1,7 +1,8 @@
 // 8.7.0 · Lab 2: the Moving Polygons map of the Habsburgs inside the profile of Charles V.
 // Pure data and helpers, shared by the page and its tests.
 export const MP_ORIGIN = 'https://www.movingpolygons.com';
-export const HABSBURG_MAP = {author: 'chrisjager', slug: 'the-habsburgs-1273-1918-tu-felix-austria-nube'};
+import {HABSBURG_MAP} from '../../domain/genealogy/animatedHouses.js';
+export {HABSBURG_MAP};
 export const CHARLES_V = 'CARLOS5';
 
 export const LAB2_PATHS = {es: '/es/laboratorio/ficha-carlos-v', en: '/en/lab/charles-v-profile'};

@@ -142,3 +142,10 @@
 .hr-chapters article>a>img,.hr-chapters .hr-portrait { margin-bottom:10px; }
 .hr-history .house-founder { display:grid; grid-template-columns:minmax(0,28%) minmax(0,1fr); gap:8px 4%; margin-top:30px; align-items:center; }
 .house-founder>span { grid-column:1/-1; }
+
+.hr-rulers h3 { display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 16px; }
+.hr-rulers h3 a.hr-branch-tree { font-size:13px; min-height:32px; }
+.house-timeline a.hr-link { margin-inline-start:4px; min-height:32px; }
+@media(max-width:760px) {
+  .hr-rulers h3 a.hr-branch-tree,.house-timeline a.hr-link { min-height:44px; }
+}

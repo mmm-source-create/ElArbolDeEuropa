@@ -3,7 +3,7 @@ import {ExternalLink, Pause, Play} from 'lucide-react';
 import {embedCommand, parseEmbedMessage} from '../labs/movingPolygonsBridge.js';
 import {MP_ORIGIN} from '../labs/charlesVMapLab.js';
 import './animatedHouseMap.css';
-import {cutAt, houseEmbedUrl, houseMapUrl} from './houseMaps.js';
+import {houseEmbedUrl, houseMapUrl} from './houseMaps.js';
 import {useSiteTheme} from './useSiteTheme.js';
 
 const TEXT = {
@@ -23,9 +23,10 @@ export default function AnimatedHouseMap({map, name, year, years, onYear, en = f
   const [src, setSrc] = useState(null);
   const [attempt, setAttempt] = useState(0);
   const [link, setLink] = useState({ready: false, playing: false});
+  const [frameYear, setFrameYear] = useState(null);
   const [slow, setSlow] = useState(false);
   const send = (type, date) => frame.current?.contentWindow?.postMessage(embedCommand(type, date), MP_ORIGIN);
-  const load = () => { sent.current = null; setLink({ready: false, playing: false}); setSrc(houseEmbedUrl(map, {en, theme, year})); setAttempt(n => n + 1); };
+  const load = () => { setFrameYear(null); sent.current = null; setLink({ready: false, playing: false}); setSrc(houseEmbedUrl(map, {en, theme, year})); setAttempt(n => n + 1); };
 
   useEffect(() => {
     if (!src) return undefined;
@@ -37,10 +38,18 @@ export default function AnimatedHouseMap({map, name, year, years, onYear, en = f
       if (message?.type === 'ready') { clearTimeout(timer); timer = setTimeout(() => setLink(l => ({...l, ready: true})), 600); }
       if (message?.type === 'state') {
         setLink(l => ({...l, playing: message.playing}));
-        // While it plays, the list below follows the map.
-        // Past the last year of the page, the map stops there.
-        if (message.playing && Number(message.date?.slice(0, 4)) > map.to) { send('pause'); send('seek', `${map.to}-12-31`); sent.current = map.to; onYear(map.to); }
-        else if (message.playing && message.date) { const cut = cutAt(years, message.date); sent.current = cut; onYear(cut); }
+        // A paused seek reports the last mapped change, which can predate
+        // the chosen event. Only playback changes the reader's selection.
+        const current = Number(message.date?.slice(0, 4));
+        if (!(current >= map.from)) return;
+        if (current <= map.to) setFrameYear(current);
+        if (!message.playing) return;
+        if (current > map.to) {
+          send('pause');
+          send('seek', `${map.to}-12-31`);
+        }
+        sent.current = Math.min(current, map.to);
+        onYear(sent.current);
       }
     };
     window.addEventListener('message', onMessage);
@@ -54,6 +63,7 @@ export default function AnimatedHouseMap({map, name, year, years, onYear, en = f
   }, [year, link, map]);
   // A change of theme or language with the map open loads it again: both come in the address.
   useEffect(() => {
+    setFrameYear(null);
     setLink({ready: false, playing: false});
     setSrc(current => current && houseEmbedUrl(map, {en, theme, year: sent.current ?? map.start}));
     sent.current = null;
@@ -87,6 +97,8 @@ export default function AnimatedHouseMap({map, name, year, years, onYear, en = f
     </div>
     <figcaption>
       {year < map.from && <span role="status">{t.before(map.from)}</span>}
+      {src && link.ready && !link.playing && frameYear && frameYear < year &&
+        <span role="status">{en?`Rulers in ${year} · Last mapped change in ${frameYear}`:`Gobernantes de ${year} · Último cambio en el mapa en ${frameYear}`}</span>}
       {slow && !link.ready && <span role="status">{t.slow} <button type="button" onClick={load}>{t.retry}</button></span>}
       <span>{t.by} <a href="https://www.movingpolygons.com/" target="_blank" rel="noopener">Moving Polygons</a> · {t.data}</span>
       <a href={houseMapUrl(map)} target="_blank" rel="noopener">{t.full} <ExternalLink size={12} aria-hidden="true"/></a>
