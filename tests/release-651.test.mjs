@@ -19,7 +19,7 @@ test('651: the Atlas keeps one place for each feature',()=>{
  assert(!/SkipBack/.test(read('src/features/atlas/view/AtlasTopbar.jsx'))); // 7.0.4: SkipForward is «Siguiente cambio»
  assert(!/vidas compatibles/.test(read('src/features/atlas/AtlasTimeline.jsx')));
  assert.match(read('src/features/atlas/view/SavedViewsMenu.jsx'),/role="tablist"/);
- assert.match(read('src/features/atlas/ExplorerPrimitives.jsx'),/onOpenCoverage/);
+ assert(!/onOpenCoverage|onOpenStats/.test(read('src/features/atlas/ExplorerPrimitives.jsx')+view)); // They have their own page: /es/estadisticas.
  assert(!read('src/features/atlas/atlasSession.js').includes("'compare'"));
 });
 

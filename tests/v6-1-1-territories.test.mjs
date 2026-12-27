@@ -90,7 +90,8 @@ test('both editions retain the same identities, filters and native HTML director
     assert.equal(doc.querySelectorAll('.catalog-order select').length,1);
     assert.equal(doc.querySelectorAll('.catalog-filters select').length,6);
     assert.equal(doc.querySelectorAll('.catalog-filters input[type="number"]').length,1);
-    assert.equal(doc.querySelectorAll('.territory-catalog-region').length,10);
+    // The static page carries the gallery and the list; preferences-bootstrap.js shows one of them.
+    for(const view of ['gallery','list'])assert.equal(doc.querySelectorAll(`.catalog-first-${view} .territory-catalog-region`).length,10);
     if(locale==='en')assert.doesNotMatch(doc.querySelector('.catalog-tools').textContent,/Naturaleza|Península|Con gobierno|Quitar filtros/);
   }
 });

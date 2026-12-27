@@ -8,9 +8,9 @@ import {normalizarBusquedaPublica} from '../../domain/people/personLabels.js';
 import {centuryLabel} from './centuries.js';
 import {groupByLetter} from './peopleIndex.js';
 import useCatalogParams from './useCatalogParams.js';
-import CatalogTools,{CatalogHeader,MoreCards} from './catalog/CatalogTools.jsx';
+import CatalogTools,{CatalogResults,CatalogHeader,MoreCards} from './catalog/CatalogTools.jsx';
 import EmptyCatalog from './catalog/EmptyCatalog.jsx';
-import {facetCounts,useCatalogReturn,useCatalogView,useCompleteItems,useOpenCards,useSignature} from './catalog/useCatalogList.js';
+import {VIEW_PARAM,facetCounts,useCatalogReturn,useCatalogView,useCompleteItems,useOpenCards,useSignature} from './catalog/useCatalogList.js';
 import {TERRITORY_CLASSES,TERRITORY_NATURES,TERRITORY_ORDERS,TERRITORY_REGIONS,filterTerritories,orderTerritories,territoryCenturies,territoryDirectory,territoryExcerpt,territoryFacets,territoryFeaturedOrder,territoryLabel,territoryPath} from './territoryCatalog.js';
 import './territoryCatalog.css';
 
@@ -26,7 +26,7 @@ const PARAMS={
   year:{param:'anio',initial:'',valid:value=>/^\d{3,4}$/.test(value)},
   letter:{param:'letra',initial:'',valid:value=>/^[A-Z]$/.test(value)},
   order:{param:'orden',initial:'regions',valid:value=>TERRITORY_ORDERS.includes(value)},
-  view:{param:'vista',initial:'gallery',valid:value=>['gallery','list'].includes(value)},
+  view: VIEW_PARAM,
 };
 const NO_FILTERS={query:'',region:'',century:'',type:'',nature:'',history:'',year:'',letter:''};
 const VALUES={region:item=>item.regiones||[],century:item=>[...territoryCenturies(item)],type:item=>[item.clase],nature:item=>[item.naturaleza],history:item=>item.editorial?['1']:[],letter:item=>[initialLetter(item.nombre)]};
@@ -83,7 +83,7 @@ export default function TerritoryCatalog({locale='es',initialData=null}) {
     return ()=>{cancelled=true;};
   },[]);
   const saved=useCatalogReturn(path);
-  const [filters,update,,ready]=useCatalogParams(PARAMS),[view,setView]=useCatalogView(filters,update,ready);
+  const [filters,update,,ready]=useCatalogParams(PARAMS),[view,setView]=useCatalogView(filters,update);
   const [limit,more]=useOpenCards({path,step:STEP,signature:useSignature(filters),ready:ready&&!partial&&!loading,saved});
   const all=useMemo(()=>data?.territoryFacets||territoryFacets(items),[data,items]);
   const directory=useMemo(()=>data?.directory||territoryDirectory(items,locale),[data,items,locale]);
@@ -96,9 +96,9 @@ export default function TerritoryCatalog({locale='es',initialData=null}) {
   const total=partial&&!active?partial.total:found.length;
   const count=(key,value,n)=>counts?counts[key].get(String(value))||0:n;
   const labelled=(key,labels,found)=>Object.keys(labels).filter(value=>found[value]).map(value=>[value,territoryLabel(labels,value,locale),count(key,value,found[value])]);
-  const grouped=filters.order==='regions'&&!filters.region&&!filters.query.trim(),list=view==='list',first=list?8:4;
-  const card=(item,showRegion)=><TerritoryCard key={item.key||item.slug} item={item} locale={locale} map={maps[item.key]} showRegion={showRegion} list={list}/>;
-  const shell=list?'catalog-rows':'territory-catalog-grid';
+  const grouped=filters.order==='regions'&&!filters.region&&!filters.query.trim();
+  const card=(item,showRegion,list)=><TerritoryCard key={item.key||item.slug} item={item} locale={locale} map={maps[item.key]} showRegion={showRegion} list={list}/>;
+  const shell=list=>list?'catalog-rows':'territory-catalog-grid';
   return <main className="public-main public-catalog territory-catalog">
     <CatalogHeader title={title} description={description} locale={locale}/>
     {loading&&<ReadingSkeleton kind="catalog-list" list="entities" locale={locale}/>}
@@ -115,15 +115,16 @@ export default function TerritoryCatalog({locale='es',initialData=null}) {
           {key:'letter',label:tr('Inicial','First letter'),value:filters.letter,options:letters.map(letter=>[letter,letter,counts?count('letter',letter):undefined])},
           {key:'year',label:tr('Año','Year'),text:tr('Con gobierno registrado en el año','With a government recorded in the year'),value:filters.year},
         ]}
-        view={view} onChange={update} onView={setView}
+        view={view} viewReady={ready} onChange={update} onView={setView}
         status={<>{total} {total===1?tr('territorio','territory'):tr('territorios','territories')}{partial&&active?tr(' · resultados iniciales',' · initial results'):''}</>}
         link={<a className="catalog-az" href="#territory-directory" onClick={()=>{const index=document.getElementById('territory-directory');if(index)index.open=true;}}>{tr('Índice de la A a la Z','A–Z index')}</a>}/>
       {partial&&failed&&<p className="territory-catalog-load" role="status">{tr('No se ha podido cargar la lista ampliada. El índice A–Z contiene todas las fichas.','The extended list could not load. The A–Z index contains every record.')} <button type="button" onClick={retry}>{tr('Reintentar','Retry')}</button></p>}
-      {grouped&&found.length>0?<div className="territory-catalog-sections">{Object.keys(TERRITORY_REGIONS).map(region=>{
+      <CatalogResults ready={ready} view={view}>{list=>grouped&&found.length>0?<div className="territory-catalog-sections">{Object.keys(TERRITORY_REGIONS).map(region=>{
+        const first=list?8:4;
         const members=territoryFeaturedOrder(found.filter(item=>item.regiones.includes(region)),locale,region);if(!members.length)return null;
         const amount=partial&&!active?all.regiones[region]:members.length;
-        return <section className="territory-catalog-region" key={region}><div className="territory-catalog-region-head"><h2>{territoryLabel(TERRITORY_REGIONS,region,locale)}<small>{amount}</small></h2>{amount>first&&<button type="button" onClick={()=>{update({region});window.scrollTo({top:0,behavior:'instant'});}}>{tr('Ver todos','View all')}<ArrowRight size={14} aria-hidden="true"/></button>}</div><div className={shell}>{members.slice(0,first).map(item=>card(item,false))}</div></section>;
-      })}</div>:<div className={shell}>{found.slice(0,limit).map(item=>card(item,!filters.region))}</div>}
+        return <section className="territory-catalog-region" key={region}><div className="territory-catalog-region-head"><h2>{territoryLabel(TERRITORY_REGIONS,region,locale)}<small>{amount}</small></h2>{amount>first&&<button type="button" onClick={()=>{update({region});window.scrollTo({top:0,behavior:'instant'});}}>{tr('Ver todos','View all')}<ArrowRight size={14} aria-hidden="true"/></button>}</div><div className={shell(list)}>{members.slice(0,first).map(item=>card(item,false,list))}</div></section>;
+      })}</div>:<div className={shell(list)}>{found.slice(0,limit).map(item=>card(item,!filters.region,list))}</div>}</CatalogResults>
       {!grouped&&!!found.length&&<MoreCards shown={Math.min(limit,found.length)} total={total} onMore={more} locale={locale}/>}
       {!found.length&&<EmptyCatalog onClear={()=>update(NO_FILTERS)} locale={locale}>{tr('Ningún territorio coincide con estos filtros.','No territories match these filters.')}</EmptyCatalog>}
       <details id="territory-directory" className="territory-catalog-directory" onToggle={e=>{if(e.currentTarget.open&&window.location.hash==='#territory-directory')e.currentTarget.scrollIntoView({block:'start'});}}><summary>{tr('Índice completo de territorios A–Z','Complete A–Z territory index')} <span>({directory.length})</span></summary><p>{tr('Todos los territorios, con enlace directo a su ficha.','Every territory, with a direct link to its record.')}</p><nav className="people-index-letters" aria-label={tr('Letras del índice','Index letters')}>{groups.map(([letter])=><a key={letter} href={`#territory-letter-${letter}`}>{letter}</a>)}</nav>{groups.map(([letter,entries])=><section key={letter} id={`territory-letter-${letter}`} className="people-index-group"><h2>{letter}</h2><ul>{entries.map(item=><li key={item.p}><a href={item.p}>{item.n}</a></li>)}</ul></section>)}</details>

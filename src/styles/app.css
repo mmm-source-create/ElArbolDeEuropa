@@ -2253,29 +2253,6 @@ html, body {
    estadÃƒÂ­sticas y recorridos guiados.
    ========================================== */
 
-.stats-scope-toggle {
-  display: inline-flex;
-  align-items: center;
-}
-
-.stats-scope-toggle button {
-  min-height: 36px;
-  padding: 0 14px;
-  border: 1px solid var(--eade-border-strong);
-  background: var(--eade-paper-bright);
-  color: var(--eade-ink);
-  font: 600 var(--fs-md)/1 var(--eade-sans);
-  cursor: pointer;
-}
-.stats-scope-toggle button:disabled { color: var(--eade-muted); cursor: default; }
-.stats-scope-toggle button:first-child { border-right: 0; border-radius: var(--r-sm) 0 0 var(--r-sm); }
-.stats-scope-toggle button:last-child { border-radius: 0 var(--r-sm) var(--r-sm) 0; }
-.stats-scope-toggle button.active {
-  background: var(--eade-wine-fill);
-  border-color: var(--eade-wine);
-  color: #F8F3E6;
-}
-
 /* Densidad progresiva de eventos en modo "Ambos".
    Los secundarios se reducen a puntos/barras en el zoom normal; el tÃ­tulo
    reaparece en el zoom mÃ¡ximo. Los eventos de Historia sÃ³lo llegan aquÃ­
@@ -2315,26 +2292,6 @@ html, body {
 
 .bio-head-actions { display: flex; align-items: center; gap: 5px; }
 
-.stats-scope-toggle { margin: 14px 0 8px; }
-.stats-summary-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 0 24px; margin: 12px 0 8px; }
-.stats-summary-grid > div { padding: 14px 0; border-top: 1px solid var(--eade-border); }
-.stats-summary-grid strong, .stats-summary-grid span { display: block; }
-.stats-summary-grid strong { font: 600 34px/1 var(--eade-display); color: var(--eade-wine); }
-.stats-summary-grid span { margin-top: 5px; font-size: var(--fs-md); color: var(--eade-muted); }
-.stats-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
-.stats-ranking { list-style: none; margin: 8px 0 0; padding: 0; }
-/* The bar compares each row with the first one. */
-.stats-ranking li { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 7px 0 10px; font-size: var(--fs-md); }
-.stats-ranking li::before, .stats-ranking li::after { content: ''; position: absolute; left: 0; bottom: 3px; height: 3px; border-radius: 2px; }
-.stats-ranking li::before { width: 100%; background: var(--eade-border); opacity: .6; }
-.stats-ranking li::after { width: var(--share, 0); background: var(--eade-wine); }
-.stats-ranking strong { color: var(--eade-ink); font-variant-numeric: tabular-nums; }
-.stats-curiosities { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 28px; margin-top: 24px; }
-.stats-curiosities > div { padding: 14px 0 0; border-top: 1px solid var(--eade-border); }
-.stats-curiosities span, .stats-curiosities strong, .stats-curiosities small { display: block; }
-.stats-curiosities span { font-size: var(--fs-md); color: var(--eade-muted); }
-.stats-curiosities strong { margin-top: 3px; color: var(--eade-ink); font-size: var(--fs-lg); }
-.stats-curiosities small { margin-top: 2px; color: var(--eade-muted); font-size: var(--fs-md); }
 
 .stories-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px; margin-top: 16px; }
 .story-catalog-card { padding: 14px; border: 1px solid #DDD2BB; border-radius: var(--r-sm, 6px); background: #F9F3E6; }
@@ -2347,8 +2304,7 @@ html, body {
 .story-start-btn:disabled { border-color: #CFC4AE; background: #E8DFCE; color: #9A907A; cursor: default; }
 
 @media (max-width: 760px) {
-  .stories-grid, .stats-columns, .stats-curiosities { grid-template-columns: 1fr; }
-  .stats-summary-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .stories-grid { grid-template-columns: 1fr; }
 }
 
 

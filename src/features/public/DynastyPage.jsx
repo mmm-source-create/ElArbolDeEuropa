@@ -1,11 +1,9 @@
 import Breadcrumbs from '../../components/Breadcrumbs.jsx';
 import EntityEvidence from '../../components/ClaimLink.jsx';
 import './thumbnailLookup.js';
-import {connectionUrl} from '../connections/connectionTree.js';
 import {entityMeta} from "./publicMeta.js";
 import {HousePeople,initialFilter} from './HouseReader.jsx';
 import {useState} from 'react';
-import {ArrowRight} from 'lucide-react';
 import LinkedText,{linkedParts} from './LinkedText.jsx';
 import SiteHeader from '../../components/SiteHeader.jsx';
 import SiteFooter from '../../components/SiteFooter.jsx';
@@ -17,31 +15,11 @@ import {escudoDe} from '../../content/dinastias/escudos.js';
 import './dynasty.css';
 
 import {condicionTexto} from './governmentLabels.js';
-import DynastyCard from './DynastyCard.jsx';
+import HouseLinks from './HouseLinks.jsx';
 import {HouseGovernments,SourcesCard} from './ProfileLists.jsx';
 import DynastyProfile from './DynastyProfile.jsx';
 import {dynastyTexts,splitProfileParts} from '../../domain/genealogy/dynastyTexts.js';
 import '../../styles/theme.css';
-
-function DynastyConnection({branch:r,internal=false}) {
-  return <section id={r.id} className="dynasty-connection" aria-label={`${r.etiqueta} · ${r.periodo}`}>
-    <span className="dynasty-connection-label">{r.etiqueta} · {r.periodo}</span>
-    {internal&&<h3>{r.fundador.nombre}</h3>}
-    <p>{r.texto}</p>
-    <div className="public-entity-members">{r.personas.map(p=><a key={p.id} href={`/es/persona/${p.slug}`}>{p.nombre}</a>)}</div>
-    <a className="public-entity-action" href={r.arbol?.ids?.length>1?connectionUrl(r.arbol.ids,r.arbol.criterion):`/es/persona/${r.fundador.slug}?atlas=1`}>Ver la conexión en el árbol <ArrowRight size={12}/></a>
-  </section>;
-}
-
-function DynastyHouseGroup({title,items,relationship,branches}) {
-  if(!items?.length)return null;
-  return <div className="dynasty-house-group"><h3>{title}</h3><div className="public-entity-grid">{items.map(item=>{
-    const connections=branches.filter(r=>item.conexiones?item.conexiones.includes(r.id):r.origen===item.nombre||r.destino===item.nombre);
-    return <DynastyCard key={item.slug} item={item} headingLevel={3} relationship={relationship} showMembers={!connections.length}>
-      {!!connections.length&&connections.map(r=><DynastyConnection key={r.id} branch={r}/>)}
-    </DynastyCard>;
-  })}</div></div>;
-}
 
 export default function DynastyPage({slug,initialData=null}) {
   const {data:d,loading,error}=useJson(`/dinastias-meta/${encodeURIComponent(slug)}.json`,initialData);
@@ -74,11 +52,7 @@ export default function DynastyPage({slug,initialData=null}) {
       {hasConnections&&<section id="casas" className="public-section">
         <span id="ramas" className="dynasty-anchor" aria-hidden="true"/>
         <div className="public-section-heading"><div><span>Genealogía, herencias y alianzas</span><h2>{ficha?'Vínculos con otras casas':'Casas de origen y ramas'}</h2></div></div>
-        <p className="dynasty-intro">El parentesco entre casas y las conexiones por matrimonio o herencia se reúnen aquí. Cada vínculo documentado explica su origen y permite seguir a sus protagonistas en el árbol.</p>
-        <DynastyHouseGroup title="Casa de origen" items={d.casasOrigen} relationship="Casa de origen" branches={branches}/>
-        <DynastyHouseGroup title="Ramas de esta casa" items={d.casasDerivadas} relationship="Rama de esta casa" branches={branches}/>
-        <DynastyHouseGroup title="Alianzas y transmisiones" items={d.casasConectadas} relationship="Casa conectada" branches={branches}/>
-        {!!internalBranches.length&&<div className="dynasty-house-group"><h3>Ramas y conexiones internas</h3><div className="dynasty-branches">{internalBranches.map(r=><article key={r.id} className="public-content-card dynasty-branch"><DynastyConnection branch={r} internal/></article>)}</div></div>}
+        <HouseLinks data={d} internal={internalBranches}/>
       </section>}
       <EntityEvidence data={d} house/>
       {!!d.protagonistas.length&&<section className="public-section"><div className="public-section-heading"><div><span>Personas que conectan la historia</span><h2>Protagonistas y enlaces</h2></div></div><div className="public-person-grid">{d.protagonistas.map(p=><PersonaMiniCard key={p.id} persona={p} compact/>)}</div></section>}

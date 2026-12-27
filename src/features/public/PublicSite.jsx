@@ -31,29 +31,23 @@ const INFO_PAGES = {
     sections: [
       // 7.19.0: a plain summary first, in the words people search with.
       { title: "En pocas palabras", paragraphs: [
-        `El Árbol de Europa es un árbol genealógico interactivo y gratuito de la realeza y la nobleza europeas, unido a un mapa histórico de Europa. Reúne ${n(SITE_META.personCount)} personas, ${n(SITE_META.dynastyCount)} dinastías y casas nobles, ${n(SITE_META.territoryCount)} territorios y ${n(SITE_META.storyCount)} historias guiadas, sobre todo entre 1200 y 1800.`,
-        "Se puede entrar por cinco índices: personas, dinastías, territorios, acontecimientos e historias. A ellos se suman el atlas interactivo y el mapa de Europa por años.",
-        "Cada persona tiene su ficha con fechas, padres, cónyuges, hijos, títulos, reinados y las fuentes que los documentan. El atlas está en español y en inglés y no exige registrarse."
+        `El Árbol de Europa es un árbol genealógico interactivo y gratuito de la realeza y la nobleza europeas, unido a un mapa histórico de Europa. Reúne ${n(SITE_META.personCount)} personas, ${n(SITE_META.dynastyCount)} dinastías, ${n(SITE_META.territoryCount)} territorios y ${n(SITE_META.storyCount)} historias guiadas, sobre todo entre 1200 y 1800.`,
+        "Cada persona tiene su ficha con fechas, familia, títulos, reinados y fuentes. Está en español y en inglés y no exige registrarse."
       ]},
       { title: "Para qué sirve", paragraphs: [
-        "Para ver cómo estaban emparentados dos reyes, reinas, papas o nobles, y por qué caminos llegaba una herencia o una pretensión al trono.",
-        "Para seguir una dinastía, como los Habsburgo, los Borbones, los Trastámara o los Valois, generación a generación, con sus ramas y matrimonios.",
-        "Para saber quién gobernaba cada reino, ducado o ciudad de Europa en un año concreto, en el mapa político de esa fecha.",
-        "Para estudiar o enseñar historia de Europa, preparar una clase o comprobar un dato genealógico con su fuente."
-      ]},
-      { title: "Qué intenta hacer", paragraphs: [
-        "El Árbol de Europa es un proyecto interactivo de genealogía histórica que busca visualizar parentescos, dinastías, reinados y conexiones políticas de la Europa medieval y moderna en una misma red navegable.",
-        "La aplicación combina genealogía, cronología y cartografía para que una misma persona pueda estudiarse dentro de su familia, su época y los territorios con los que estuvo vinculada."
+        "Ver cómo estaban emparentados dos reyes, reinas, papas o nobles.",
+        "Seguir una dinastía, como los Habsburgo, los Borbones o los Trastámara, generación a generación.",
+        "Saber quién gobernaba cada reino, ducado o ciudad de Europa en un año concreto.",
+        "Preparar una clase o comprobar un dato genealógico con su fuente."
       ]},
       { title: "Cómo leer la base", paragraphs: [
-        "La ausencia de una relación o de un personaje no implica que históricamente no existiera: puede significar simplemente que todavía no se ha incorporado a la base.",
-        "Se priorizan figuras que conectan ramas, ejercen gobierno, fundan una línea relevante o aportan una conexión históricamente útil para la red. Las correcciones documentadas tienen prioridad sobre la mera coherencia visual."
+        "Si falta una persona o un parentesco, puede que todavía no se haya incorporado: no significa que no existiera. Tienen prioridad quienes gobernaron, fundaron una línea o unen varias ramas."
       ]},
-      MAP_READING_GUIDE,
       { title: "Ámbito principal", paragraphs: [
-        "El periodo principal de trabajo es 1200–1800. El proyecto está en desarrollo y la base continúa ampliándose, corrigiéndose y documentándose.",
+        "El periodo principal es 1200–1800. La base sigue ampliándose y corrigiéndose.",
         "Lo mantiene Manuel Muriel Cagigal, estudiante de Estudios Europeos con especialización en Relaciones Internacionales."
       ]},
+      MAP_READING_GUIDE,
     ],
   },
   fuentes: {
@@ -64,18 +58,16 @@ const INFO_PAGES = {
     ...INFO_META.licencias,
     sections: [
       { title: "Contenido original", paragraphs: [
-        "Salvo indicación expresa en sentido contrario, el código, el diseño, los textos, los recorridos históricos y la estructura original de la base de datos de El Árbol de Europa se mantienen con todos los derechos reservados.",
-        "Esta reserva de derechos no se aplica a materiales de terceros, que permanecen sujetos a sus respectivas licencias."
+        "Salvo indicación expresa, el código, el diseño, los textos, los recorridos históricos y la estructura original de la base de datos tienen todos los derechos reservados. Los materiales de terceros conservan sus propias licencias."
       ]},
       { title: "Cartografía de MapChart", paragraphs: [
-        "La base cartográfica utilizada en el mapa procede de MapChart y ha sido modificada y adaptada para este proyecto.",
-        "El material cartográfico correspondiente se publica bajo Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0). Esa licencia no se extiende automáticamente al resto del proyecto."
+        "La base cartográfica procede de MapChart y se ha modificado para este proyecto. Ese material se publica bajo Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0), una licencia que no se extiende al resto del proyecto."
       ], links: [
         ["MapChart", "https://www.mapchart.net/"],
         ["CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/"]
       ]},
       { id: "escudos", title: "Escudos: autores y licencias", paragraphs: [
-        "Los dibujos proceden de Wikimedia Commons, de WappenWiki y de las aportaciones de Manuel Muriel Cagigal realizadas con Heraldicon. Cada imagen conserva su autoría, procedencia y licencia o autorización de uso. Las obras propias de Manuel Muriel Cagigal se utilizan con su autorización para el Atlas. Zrinski conserva la licencia CC BY-NC-SA 3.0 de WappenWiki. Las fichas describen las adaptaciones, como la retirada de coronas exteriores o la composición del león coronado de Nassau, y las imágenes para compartir incorporan sus créditos."
+        "Los dibujos proceden de Wikimedia Commons, de WappenWiki y de Manuel Muriel Cagigal, que ha creado los suyos con Heraldicon y autoriza su uso en el Atlas. Cada uno conserva su autoría y su licencia; el de Zrinski, la CC BY-NC-SA 3.0 de WappenWiki. Las adaptaciones, como la retirada de coronas exteriores, se describen en cada ficha."
       ], links: CREDITOS_ESCUDOS.flatMap(c => [[`${c.dinastia} · ${c.autor} · ${c.licencia}`, c.fuente],...(c.fuentesAdicionales||[]).map(f=>[`${c.dinastia} · ${f.titulo} · ${f.autor} · ${f.licencia}`,f.fuente])]).concat(CREDITOS_HISTORICOS.map(c => [`${c.titulo.replace(/\.\w+$/, '')} · ${c.autor} · ${c.licencia}`, c.fuente]))},
     ],
   },
@@ -83,20 +75,20 @@ const INFO_PAGES = {
     ...INFO_META.agradecimientos,
     sections: [
       { title: "Correcciones y aportaciones", paragraphs: [
-        "El Árbol de Europa está preparado para acreditar a quienes detecten errores, aporten documentación o ayuden a mejorar la base. Las correcciones documentadas forman parte esencial del crecimiento del proyecto."
+        "Quien detecta un error o aporta documentación figura en esta página."
       ]},
       { title: "Lectores que han mejorado el atlas", paragraphs: ["Pulsa un nombre para ver su aportación."], people: [
         ["DecoGambit", "Pomerania Ulterior, fuera del Sacro Imperio (corregido en la 7.6.1)."],
         ["Lars", "Fuentes sobre Frisia, Ravensberg, el obispado de Münster y la guerra de Sucesión de Limburgo."]
       ]},
       { title: "Cartografía", paragraphs: [
-        "La representación territorial utiliza como base cartográfica material de MapChart, adaptado para el proyecto bajo sus condiciones de atribución."
+        "El mapa utiliza como base material de MapChart, adaptado para el proyecto."
       ], links: [["MapChart", "https://www.mapchart.net/"]]},
       { title: "Mapas animados", paragraphs: [
-        "Gracias a Chris, de Moving Polygons, que ha convertido los datos del Atlas en mapas animados de dinastías, como el de los Habsburgo entre 1273 y 1918, y los ha adaptado al estilo del Atlas para que puedan verse dentro de él. Al revisar esos mapas encontramos y completamos gobiernos que faltaban."
+        "Gracias a Chris, de Moving Polygons, que ha convertido los datos del Atlas en mapas animados de dinastías, como el de los Habsburgo entre 1273 y 1918. Su trabajo también ayudó a encontrar gobiernos que faltaban."
       ], links: [["Moving Polygons", "https://www.movingpolygons.com/"]]},
       { title: "Heráldica", paragraphs: [
-        "Gracias a Heraldicon, la herramienta con la que Manuel Muriel Cagigal ha creado y aportado los escudos propios. La autoría y las condiciones de uso de cada dibujo se indican en sus créditos."
+        "Gracias a Heraldicon, la herramienta con la que Manuel Muriel Cagigal ha creado los escudos propios."
       ], links: [["Heraldicon", "https://heraldicon.org/"]]},
     ],
   },

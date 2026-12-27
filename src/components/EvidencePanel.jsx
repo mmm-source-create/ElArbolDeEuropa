@@ -2,7 +2,7 @@ import {uniqueSources} from '../content/uniqueSources.js';
 import {ClaimLink} from './ClaimLink.jsx';
 import {englishSourceTitle} from '../features/english/v535Vocabulary.js';
 import {useState} from 'react';
-import {CERTAINTY,citationText,formatClaimDate} from '../evidence/claimFormat.js';
+import {CERTAINTY,CLAIM_FIELD_EN,citationText,formatClaimDate} from '../evidence/claimFormat.js';
 import './evidence.css';
 import {profileClaims,profileLabel} from '../features/english/profilePresentation.js';
 import {governmentDateRange, governmentCalendarLabel} from '../domain/time/governmentDates.js';
@@ -32,7 +32,6 @@ export default function EvidencePanel({person,personId=person?.id,personNameById
   if (!person) return null;
   const en=locale==='en';
   const label=(es,english)=>en?english:es;
-  const fieldEn={'Nacimiento':'Birth','Fallecimiento':'Death','Padre':'Father','Madre':'Mother','Matrimonio o vínculo conyugal':'Marriage or partnership','Gobierno':'Government','Sucesión':'Succession'};
   const certaintyEn={documented:'Documented',approximate:'Approximate',disputed:'Disputed',inferred:'Inferred',pending:'Unconfirmed'};
   const claims=givenClaims||profileClaims(person);
   const relatedNames=new Map([...(person.padres||[]),...(person.conyuges||[]),...(person.hijos||[])].filter(p=>p?.id&&p?.nombre).map(p=>[p.id,p.nombre]));
@@ -41,7 +40,7 @@ export default function EvidencePanel({person,personId=person?.id,personNameById
   const unsourced=claims.filter(claim=>!claim.sources.length).length;
   const copy=async(claim)=>{
     const translated=en&&claim.field==='Gobierno'?{...claim,value:{...claim.value,titulo:profileLabel(person,claim.value.titulo),territorio:profileLabel(person,claim.value.territorio)}}:claim;
-    try { await navigator.clipboard.writeText(citationText(translated,person.nombre,locale,nameById)); setCopyStatus(label(`Cita copiada: ${claim.field}.`,`Citation copied: ${fieldEn[claim.field]}.`)); }
+    try { await navigator.clipboard.writeText(citationText(translated,person.nombre,locale,nameById)); setCopyStatus(label(`Cita copiada: ${claim.field}.`,`Citation copied: ${CLAIM_FIELD_EN[claim.field]}.`)); }
     catch { setCopyStatus(label('No se pudo copiar. Selecciona el texto de la ficha.','Could not copy. Select the text on the profile.')); }
   };
   const groups=[
@@ -56,7 +55,7 @@ export default function EvidencePanel({person,personId=person?.id,personNameById
     {groups.map(group=><details key={group.key} suppressHydrationWarning>
       <summary>{label(group.es,group.english)} <small>({group.claims.filter(c=>c.sources.length).length}/{group.claims.length} {label('con fuente precisa','with a precise source')})</small></summary>
       <ul className="evidence-claim-list">{group.claims.map(claim=><li key={claim.id} id={`evidence-${claim.id}`}>
-        <div><strong>{en?fieldEn[claim.field]:claim.field}</strong><span className={`evidence-status evidence-${claim.certainty}`}>{en?certaintyEn[claim.certainty]:CERTAINTY[claim.certainty]}</span></div>
+        <div><strong>{en?CLAIM_FIELD_EN[claim.field]:claim.field}</strong><span className={`evidence-status evidence-${claim.certainty}`}>{en?certaintyEn[claim.certainty]:CERTAINTY[claim.certainty]}</span></div>
         <p>{claimValue(claim,locale,nameById,person)}</p>
         {claim.note&&<small lang={locale}>{claim.note}</small>}
         {claim.alternatives.length>0&&<small>{label('Alternativas registradas:','Recorded alternatives:')} {claim.alternatives.join(' · ')}</small>}

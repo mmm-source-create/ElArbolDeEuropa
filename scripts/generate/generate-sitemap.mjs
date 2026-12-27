@@ -63,7 +63,7 @@ const { CHALLENGE_PUBLIC, isChallengePath } = await import("../../src/features/d
 // 6.0.10: homes without the trailing slash (Cloudflare redirects /en/ to /en).
 const englishUrls = englishPaths().map((p) => (p === "/en/" ? "/en" : p)).filter((p) => CHALLENGE_PUBLIC || !isChallengePath(p));
 
-const catalogoUrls = ["/es/personas", "/es/personas/indice", "/es/dinastias", "/es/territorios", "/es/historias", "/en/people/a-z"];
+const catalogoUrls = ["/es/personas", "/es/personas/indice", "/es/dinastias", "/es/territorios", "/es/historias", "/en/people/a-z", "/es/estadisticas", "/en/statistics"];
 // 7.5.0: the page of each day of «Hoy en la Historia», in both languages.
 const { ALL_DAYS, dayPath } = await import("../../src/features/public/onThisDayDates.js");
 const diaUrls = ["es", "en"].flatMap((locale) => ALL_DAYS.map((date) => dayPath(date, locale)));

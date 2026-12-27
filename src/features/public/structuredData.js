@@ -5,6 +5,7 @@ import {canonicalPath} from './publicMeta.js';
 import {dayFromPath, formatDay, GROUPS, groupOf} from './onThisDayDates.js';
 import {SITE_NAME, SITE_NAME_EN, SUPPORT_URL} from '../../app/siteConfig.js';
 import {INFO_META} from './infoPages.js';
+import {STATISTICS_META, statisticsLocale} from './statisticsRoutes.js';
 import {yearFromCatalogSlug, YEAR_INDEX_SLUG} from '../../content/anios/rutas.js';
 import {homeMapImage} from './homeMapAssets.js';
 import {authorityLinks} from './authorityLinks.js';
@@ -195,6 +196,7 @@ export function pageJsonLd(page, meta, site) {
   if (kind === 'english' && data.type === 'story') return storyJsonLd(data, {...options, locale: 'en'});
   if (kind === 'catalogo' && page.slug === 'inicio') return siteJsonLd({...options, locale: 'es', stats: data.stats});
   if (kind === 'catalogo' && INFO_META[page.slug]) return infoJsonLd(page.slug, {...options, name: INFO_META[page.slug].title});
+  if (kind === 'catalogo' && statisticsLocale(page.slug)) return infoJsonLd(page.slug, {...options, locale: statisticsLocale(page.slug), name: STATISTICS_META[statisticsLocale(page.slug)].heading});
   if (kind === 'english' && ['about', 'methodology', 'licences', 'acknowledgements'].includes(data.type)) return infoJsonLd(data.type, {...options, locale: 'en', name: data.nombre});
   if (kind === 'catalogo' && /^(evento|event)-/.test(page.slug) && data?.path) return eventJsonLd(data, options);
   if (kind === 'catalogo' && yearFromCatalogSlug(page.slug) && data?.path) return yearJsonLd(data, options);

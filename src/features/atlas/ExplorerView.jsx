@@ -29,7 +29,6 @@ import AtlasGuide from "./AtlasGuide.jsx";
 import { atlasSearch } from "./atlasSearch.js";
 import '../../components/EvidencePanel.jsx';
 // 9.3: the coverage report reads all the evidence; it is downloaded when opened.
-const CoverageDialog = React.lazy(() => import('../../components/CoverageDialog.jsx'));
 import {readPreferences} from '../settings/preferences.js';
 import "./atlas-controls.css";
 import "../../ui/SegmentedControl.jsx";
@@ -97,7 +96,7 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
     infoProyecto, setInfoProyecto, favoritosOpen, setFavoritosOpen, soloFavoritos, soloDocumentados, historiaPasoIndex,
     personHistory, modoTrabajo, setModoTrabajo, graph, historiaActiva, opciones,
     actualizarAnioDesdeRango, mostrarArbol, mostrarMapa, mostrarFiltros, mostrarBiografia, mostrarCronologia, vistaPrincipal,
-    alternarPanelAuxiliar, visiblePeople, queryTrim, seleccionarPersonaPorId, centrarSeleccion,
+    alternarPanelAuxiliar, queryTrim, seleccionarPersonaPorId, centrarSeleccion,
     seleccionarEvento, aplicarPasoHistoria, iniciarHistoria, cambiarPasoHistoria, salirHistoria, filtrosActivosCompactos,
     cambiarIdioma,
   } = vm;
@@ -342,14 +341,12 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
       {mobile && biography && createPortal(<div className="wrap atlas-mobile-profile-root"><div className="workspace-grid">{biography}</div></div>,document.body)}
 
       {guideOpen && <AtlasGuide locale={locale} onClose={closeGuide} onAction={tutorialAction} selectedId={seleccion?.id} selectedInTree={Boolean(vm.positions[seleccion?.id])} canExpand={canAddFamily} exampleReady={!historiaActiva && mode === 'view' && atlasScene === 'atlas'} hasFilters={filterCount > 0} onClearFilters={vm.limpiarSoloFiltros} getExportSelection={vm.getExportSelection} favoriteSaved={vm.favoritos.includes('CARLOS5')} shareStatus={vm.shareStatus} ready={ready} />}
-      {infoProyecto && createPortal(infoProyecto === 'cobertura'
-        ? <React.Suspense fallback={null}><CoverageDialog onClose={() => setInfoProyecto(null)} locale={locale} /></React.Suspense>
-        : <ModalProyecto seccion={infoProyecto} onClose={() => setInfoProyecto(null)} onOpenCoverage={() => setInfoProyecto('cobertura')} persona={seleccion} personasVista={visiblePeople} onStartHistoria={iniciarHistoria} locale={locale} />,
+      {infoProyecto && createPortal(<ModalProyecto seccion={infoProyecto} onClose={() => setInfoProyecto(null)} persona={seleccion} onStartHistoria={iniciarHistoria} locale={locale} />,
       document.body)}
 
     </div>
       {/* Outside `.wrap`, whose smaller type scale is only for the workspace. */}
-      {!modoTrabajo && <SiteFooter onOpenStats={() => setInfoProyecto("estadisticas")} onReport={() => setInfoProyecto("reportar")} locale={locale}/>}
+      {!modoTrabajo && <SiteFooter onReport={() => setInfoProyecto("reportar")} locale={locale}/>}
     </div>
   );
 }

@@ -2,12 +2,13 @@ import {useCallback,useEffect,useRef,useState} from 'react';
 
 // Filters of a catalogue kept in the address, so that a filtered list can be
 // shared and is still there when the reader comes back from a record.
-// `schema` maps each filter to {param, initial, valid}; it must be constant.
+// `schema` maps each filter to {param, initial, valid, stored}; it must be constant.
+// `stored` reads the reader's last choice, for an address that does not name one.
 // The first render always uses the initial values, as the static page does.
 export function readCatalogParams(schema,search) {
   const params=new URLSearchParams(search);
-  return Object.fromEntries(Object.entries(schema).map(([key,{param,initial,valid}])=>{
-    const value=params.get(param);
+  return Object.fromEntries(Object.entries(schema).map(([key,{param,initial,valid,stored}])=>{
+    const value=params.get(param)??stored?.()??null;
     return [key,value!==null&&(!valid||valid(value))?value:initial];
   }));
 }

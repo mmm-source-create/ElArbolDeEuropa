@@ -2,9 +2,9 @@ import {useLayoutEffect,useMemo,useRef} from 'react';
 import {ArrowRight} from 'lucide-react';
 import {centuryLabel} from '../public/centuries.js';
 import useCatalogParams from '../public/useCatalogParams.js';
-import CatalogTools,{MoreCards} from '../public/catalog/CatalogTools.jsx';
+import CatalogTools,{CatalogResults,FIRST_ROWS,MoreCards} from '../public/catalog/CatalogTools.jsx';
 import EmptyCatalog from '../public/catalog/EmptyCatalog.jsx';
-import {useCatalogReturn,useCatalogView,useOpenCards,useSignature} from '../public/catalog/useCatalogList.js';
+import {VIEW_PARAM,useCatalogReturn,useCatalogView,useOpenCards,useSignature} from '../public/catalog/useCatalogList.js';
 import StoryCover from './StoryCover.jsx';
 import {catalogStoryAtlasUrl} from './storyModel.js';
 import {STORY_COLLECTIONS} from './storyThemes.js';
@@ -21,7 +21,7 @@ const PARAMS={
   century:{param:'siglo',initial:'',valid:value=>/^1\d$/.test(value)},
   state:{param:'lectura',initial:'',valid:value=>STORY_STATES.includes(value)},
   order:{param:'orden',initial:'featured',valid:value=>STORY_ORDERS.includes(value)},
-  view:{param:'vista',initial:'gallery',valid:value=>['gallery','list'].includes(value)},
+  view: VIEW_PARAM,
 };
 const NO_FILTERS={query:'',collection:'',century:'',state:''};
 // Prerendering has no layout to keep.
@@ -89,7 +89,7 @@ function Collections({groups,en,onOpen}) {
 export default function StoryCatalog({items,progress={},locale='es'}) {
   const en=locale==='en',tr=(es,english)=>en?english:es,path=en?'/en/stories':'/es/historias';
   const saved=useCatalogReturn(path);
-  const [filters,update,,ready]=useCatalogParams(PARAMS),[view,setView]=useCatalogView(filters,update,ready);
+  const [filters,update,,ready]=useCatalogParams(PARAMS),[view,setView]=useCatalogView(filters,update);
   const [limit,more]=useOpenCards({path,step:STEP,signature:useSignature(filters),ready,saved});
   const available=useMemo(()=>items.filter(s=>s.disponible!==false),[items]);
   const planned=items.filter(s=>s.disponible===false);
@@ -97,7 +97,7 @@ export default function StoryCatalog({items,progress={},locale='es'}) {
   const found=useMemo(()=>orderStories(filterStories(available,filters,progress,locale),filters.order,locale),[available,filters,progress,locale]);
   const started=useMemo(()=>startedStories(available,progress),[available,progress]);
   const groups=useMemo(()=>STORY_COLLECTIONS.map(c=>{const stories=available.filter(story=>inCollection(story,c.id));return {id:c.id,label:en?c.en:c.es,total:stories.length,cover:(stories.find(story=>story.id===c.portada)||stories[0])?.portada};}).filter(c=>c.total),[available,en]);
-  const active=Object.keys(NO_FILTERS).some(key=>filters[key]),list=view==='list';
+  const active=Object.keys(NO_FILTERS).some(key=>filters[key]);
   const opening=started[0]||available.find(story=>story.id===FEATURED)||available[0];
   // A filter hides the opening and the collections above: the controls stay where the reader was using them.
   const tools=useRef(null),place=useRef(null);
@@ -122,10 +122,10 @@ export default function StoryCatalog({items,progress={},locale='es'}) {
         {key:'century',label:tr('Siglo','Century'),value:filters.century,options:Object.entries(facets.siglos).map(([century,n])=>[century,centuryLabel(Number(century),locale),n])},
         {key:'state',label:tr('Lectura','Reading'),value:filters.state,options:STORY_STATES.map(state=>[state,states[state],facets.estados[state]||0])},
       ]}
-      view={view} onChange={change} onView={setView}
+      view={view} viewReady={ready} onChange={change} onView={setView}
       status={<>{found.length} {found.length===1?tr('historia','story'):tr('historias','stories')}</>}/>
     {/* Every story stays in the page, so its link does not depend on «Show more». */}
-    <div className={list?'catalog-rows':'story-library'}>{found.map((story,index)=><StoryBook key={story.id} story={story} reading={storyReading(story,progress)} hidden={index>=limit} en={en} locale={locale} list={list}/>)}</div>
+    <CatalogResults ready={ready} view={view}>{list=><div className={list?'catalog-rows':'story-library'}>{(list&&!ready?found.slice(0,FIRST_ROWS):found).map((story,index)=><StoryBook key={story.id} story={story} reading={storyReading(story,progress)} hidden={index>=limit} en={en} locale={locale} list={list}/>)}</div>}</CatalogResults>
     {!!found.length&&<MoreCards shown={Math.min(limit,found.length)} total={found.length} onMore={more} locale={locale}/>}
     {!found.length&&<EmptyCatalog onClear={()=>change(NO_FILTERS)} locale={locale}>{tr('Ninguna historia coincide con estos filtros.','No stories match these filters.')}</EmptyCatalog>}
     {planned.length>0&&!active&&<div className="story-coming"><h3>{tr('En preparación','In preparation')}</h3><ul className="story-coming-list">{planned.map(s=><li key={s.id}><strong>{storyTitle(s)}</strong><span>{storySummary(s)}</span></li>)}</ul></div>}

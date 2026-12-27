@@ -25,6 +25,10 @@
 .catalog-view button { display:inline-flex; align-items:center; gap:7px; padding:0 13px; border:0; border-radius:4px; background:transparent; color:var(--eade-muted); font-size:var(--fs-sm); font-weight:600; transition:background .18s,color .18s; }
 .catalog-view button:hover { color:var(--eade-wine); }
 .catalog-view button[aria-pressed="true"] { background:var(--eade-paper-bright); color:var(--eade-wine); box-shadow:0 1px 4px #0000001f; }
+/* Until the page is ready, the static HTML holds both views and the reader's choice picks one. */
+html:not([data-eade-catalog="list"]) .catalog-first-list,html[data-eade-catalog="list"] .catalog-first-gallery { display:none; }
+html[data-eade-catalog="list"] .catalog-view[data-pending] button { background:transparent; color:var(--eade-muted); box-shadow:none; }
+html[data-eade-catalog="list"] .catalog-view[data-pending] button:last-child { background:var(--eade-paper-bright); color:var(--eade-wine); box-shadow:0 1px 4px #0000001f; }
 /* The filters wait behind a button on phones and, in the library of stories, on every screen. */
 .catalog-filters-toggle { display:none; align-items:center; gap:7px; height:48px; padding:0 14px; border:1px solid var(--eade-border-strong); border-radius:var(--r-sm); background:var(--eade-paper-bright); color:var(--eade-ink); font-size:var(--fs-md); font-weight:600; }
 .catalog-filters-toggle[aria-expanded="true"] { border-color:var(--eade-wine); color:var(--eade-wine); }

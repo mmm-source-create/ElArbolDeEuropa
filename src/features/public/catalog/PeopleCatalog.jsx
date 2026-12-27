@@ -12,10 +12,10 @@ import {PEOPLE_INDEX_PATHS} from '../peopleIndex.js';
 import {personaDates, rutaEntidad, useJson, usePublicMeta} from '../publicShared.jsx';
 import {personThumbnail} from '../personThumbnail.js';
 import useCatalogParams from '../useCatalogParams.js';
-import CatalogTools, {CatalogHeader, MoreCards} from './CatalogTools.jsx';
+import CatalogTools, {CatalogResults, FIRST_ROWS, CatalogHeader, MoreCards} from './CatalogTools.jsx';
 import EmptyCatalog from './EmptyCatalog.jsx';
 import {PEOPLE_ORDERS, orderPeople, peopleTests, peopleValues} from './peopleCatalog.js';
-import {facetCounts, useCatalogReturn, useCatalogView, useCompleteItems, useOpenCards, useSignature} from './useCatalogList.js';
+import {VIEW_PARAM, facetCounts, useCatalogReturn, useCatalogView, useCompleteItems, useOpenCards, useSignature} from './useCatalogList.js';
 
 const STEP = 60;
 const PARAMS = {
@@ -25,7 +25,7 @@ const PARAMS = {
   region: {param: 'region', initial: ''},
   letter: {param: 'letra', initial: '', valid: value => /^[A-Z]$/.test(value)},
   order: {param: 'orden', initial: 'destacadas', valid: value => PEOPLE_ORDERS.includes(value)},
-  view: {param: 'vista', initial: 'gallery', valid: value => ['gallery', 'list'].includes(value)},
+  view: VIEW_PARAM,
 };
 
 function Card({person, locale, list, eager}) {
@@ -52,7 +52,7 @@ export default function PeopleCatalog({locale = 'es', initialData = null, title:
   const {data, loading, error} = useJson(en ? '/catalogos/people-en.json' : '/catalogos/personas.json', initialData);
   const {items, partial} = useCompleteItems(data);
   const saved = useCatalogReturn(path);
-  const [filters, update, , ready] = useCatalogParams(PARAMS), [view, setView] = useCatalogView(filters, update, ready);
+  const [filters, update, , ready] = useCatalogParams(PARAMS), [view, setView] = useCatalogView(filters, update);
   const [limit, more] = useOpenCards({path, step: STEP, signature: useSignature(filters), ready: ready && !partial && !loading, saved});
   const tests = useMemo(() => peopleTests(filters), [filters]);
   const found = useMemo(() => orderPeople(items.filter(item => Object.values(tests).every(test => test(item))), filters.order, filters.query, locale), [items, tests, filters.order, filters.query, locale]);
@@ -75,10 +75,10 @@ export default function PeopleCatalog({locale = 'es', initialData = null, title:
           {key: 'region', label: tr('Región', 'Region'), value: filters.region, options: options('region', all.regiones, value => value === 'Otros' ? tr('Sin territorio registrado', 'No recorded territory') : en ? englishLabel(value) : value)},
           {key: 'letter', label: tr('Inicial', 'First letter'), value: filters.letter, options: all.letras.map(letter => [letter, letter, counts ? count('letter', letter) : undefined])},
         ]}
-        view={view} onChange={update} onView={setView}
+        view={view} viewReady={ready} onChange={update} onView={setView}
         status={<>{total.toLocaleString(en ? 'en-GB' : 'es-ES')} {total === 1 ? tr('persona', 'person') : tr('personas', 'people')}</>}
         link={<a className="catalog-az" href={PEOPLE_INDEX_PATHS[en ? 'en' : 'es']}>{tr('Índice de la A a la Z', 'A–Z index')}</a>}/>
-      <div className={view === 'list' ? 'catalog-rows' : 'catalog-people'}>{found.slice(0, limit).map((person, index) => <Card key={person.id} person={person} locale={locale} list={view === 'list'} eager={index < 6}/>)}</div>
+      <CatalogResults ready={ready} view={view}>{list => <div className={list ? 'catalog-rows' : 'catalog-people'}>{found.slice(0, list && !ready ? FIRST_ROWS : limit).map((person, index) => <Card key={person.id} person={person} locale={locale} list={list} eager={!list && index < 6}/>)}</div>}</CatalogResults>
       {!!found.length && <MoreCards shown={Math.min(limit, found.length)} total={total} onMore={more} locale={locale}/>}
       {!found.length && <EmptyCatalog onClear={() => update({query: '', century: '', role: '', region: '', letter: ''})} locale={locale}>{tr('Ninguna persona coincide con estos filtros. Prueba con otra grafía o quita algún filtro.', 'No people match these filters. Try another spelling or remove a filter.')}</EmptyCatalog>}
     </>}

@@ -26,7 +26,7 @@ export function CatalogHeader({title, description, locale, search = null}) {
 
 // `folded` keeps the filters behind their button on every screen, not only on phones.
 // `filters`: [{key, label, value, options: [[value, label, count]], text?}]. A filter without options is a year.
-export default function CatalogTools({locale = 'es', label, query, placeholder, filters, order, orders, view, onChange, onView, status, link, folded = false}) {
+export default function CatalogTools({locale = 'es', label, query, placeholder, filters, order, orders, view, viewReady = true, onChange, onView, status, link, folded = false}) {
   const en = locale === 'en', tr = (es, english) => en ? english : es;
   const [open, setOpen] = useState(false), id = useId();
   const active = filters.filter(filter => filter.value);
@@ -37,7 +37,7 @@ export default function CatalogTools({locale = 'es', label, query, placeholder, 
       <label className="public-search"><Search size={18} aria-hidden="true"/><input id={SEARCH_ID} type="search" value={query} onChange={event => onChange({query: event.target.value})} placeholder={placeholder} aria-label={placeholder.replace('…', '')}/></label>
       <button type="button" className="catalog-filters-toggle" aria-expanded={open} aria-controls={id} onClick={() => setOpen(!open)}><SlidersHorizontal size={16} aria-hidden="true"/>{tr('Filtros', 'Filters')}{active.length > 0 && <b>{active.length}</b>}</button>
       <label className="catalog-order"><span>{tr('Ordenar por', 'Sort by')}</span><select value={order} onChange={event => onChange({order: event.target.value})}>{orders.map(([value, text]) => <option key={value} value={value}>{text}</option>)}</select></label>
-      <div className="catalog-view" role="group" aria-label={tr('Vista', 'View')}>
+      <div className="catalog-view" data-pending={viewReady ? undefined : ''} role="group" aria-label={tr('Vista', 'View')}>
         <button type="button" aria-pressed={view === 'gallery'} onClick={() => onView('gallery')}><LayoutGrid size={17} aria-hidden="true"/><span>{tr('Galería', 'Gallery')}</span></button>
         <button type="button" aria-pressed={view === 'list'} onClick={() => onView('list')}><List size={18} aria-hidden="true"/><span>{tr('Lista', 'List')}</span></button>
       </div>
@@ -60,6 +60,15 @@ export default function CatalogTools({locale = 'es', label, query, placeholder, 
     </div>
   </section>;
 }
+
+// The static page cannot know whether the reader prefers the list, so it carries both views and
+// catalog.css shows the chosen one from the first paint. Once `ready`, only that view remains.
+// `children` draws the results: true for the list.
+export function CatalogResults({ready, view, children}) {
+  return ['gallery', 'list'].filter(name => !ready || name === view).map(name => <div key={name} className={ready ? undefined : `catalog-first-${name}`}>{children(name === 'list')}</div>);
+}
+// Rows of the list in the static page: enough for a tall screen.
+export const FIRST_ROWS = 24;
 
 export function MoreCards({shown, total, onMore, locale}) {
   if (shown >= total) return null;

@@ -13,7 +13,7 @@ import {nameReviewIssues,displayedNickname} from '../src/domain/people/personNam
 import {PERSON_NAME_REVIEWS,CURRENT_PERSON_NAME_REVIEWS} from '../src/data/personNameReviews.js';
 import {TRANSLATED_PEOPLE,translatedEquivalent} from '../src/features/english/routes.js';
 import {portraitSuggestions} from '../src/features/desafio/portraitSearch.js';
-import DynastyCard from '../src/features/public/DynastyCard.jsx';
+import HouseLinks from '../src/features/public/HouseLinks.jsx';
 
 test('the twenty additional editions preserve every canonical government and biography section',()=>{
  assert.equal(Object.keys(V536_ENGLISH_PROFILES).length,20);
@@ -46,11 +46,11 @@ test('separate nicknames and former familiar names remain searchable in English'
  }
 });
 
-test('English and Spanish dynasty cards share the same layout elements and classes',()=>{
- const item={nombre:'Anjou',slug:'anjou',total:4,resumen:'A house',miembros:[{id:'a',nombre:'A',slug:'a'}]};
- const render=locale=>new JSDOM(renderToStaticMarkup(React.createElement(DynastyCard,{item,locale}))).window.document;
- const es=render('es'),en=render('en');
+test('the links of a house share the same layout in English and Spanish',()=>{
+ const data={casasOrigen:[{nombre:'Anjou',slug:'anjou',total:4,resumen:'A house'}],ramas:[]};
+ const render=en=>new JSDOM(renderToStaticMarkup(React.createElement(HouseLinks,{data,en}))).window.document;
+ const es=render(false),en=render(true);
  assert.deepEqual([...en.querySelectorAll('[class]')].map(n=>n.getAttribute('class')),[...es.querySelectorAll('[class]')].map(n=>n.getAttribute('class')));
- assert(en.querySelector('.public-entity-card-head h2'));assert.equal(en.querySelector('strong small').textContent,'people');
- assert.match(en.querySelector('.public-entity-action').textContent,/Read the record · ES/);
+ assert.equal(en.querySelector('.house-link h3').textContent,'Anjou · ES');
+ assert.equal(en.querySelector('.house-link small').textContent,'Parent house · 4 people');
 });

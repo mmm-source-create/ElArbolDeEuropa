@@ -2,6 +2,7 @@ import {englishRoute} from '../english/routes.js';
 import {packPage, parsePage} from './pageTransport.js';
 import {dayFromPath, daySlug, dayPath} from './onThisDayDates.js';
 import {INFO_SLUGS} from './infoPages.js';
+import {STATISTICS_PATH, STATISTICS_SLUG, statisticsLocale} from './statisticsRoutes.js';
 import {yearFromPath, yearFromCatalogSlug, yearCatalogSlug, yearPath, yearIndexLocale, YEAR_INDEX, YEAR_INDEX_SLUG} from '../../content/anios/rutas.js';
 import {eventFromPath, eventCatalogSlug, eventPath, eventFromCatalogSlug, EVENT_INDEX, EVENT_INDEX_SLUG} from '../../content/eventos/rutas.js';
 export {parsePage} from './pageTransport.js';
@@ -13,6 +14,7 @@ export const STATIC_FOLDERS = {persona:'personas-meta',dinastia:'dinastias-meta'
 // languages) are also served as static HTML, so that every record is reachable
 // through plain links. Slug = data file in /catalogos.
 export const CATALOG_ROUTES = Object.freeze({'/es':'inicio','/es/personas':'personas','/es/dinastias':'dinastias','/es/territorios':'territorios','/es/historias':'historias','/es/personas/indice':'indice','/en/people/a-z':'index-en',
+ [STATISTICS_PATH.es]:STATISTICS_SLUG.es,[STATISTICS_PATH.en]:STATISTICS_SLUG.en,
  // 7.19.0: the Spanish information pages, so crawlers that run no JavaScript can read them.
  ...Object.fromEntries(INFO_SLUGS.map(slug=>[`/es/${slug}`,slug]))});
 export function staticRoute(pathname) {
@@ -40,6 +42,7 @@ export function validatePage(page) {
  if(page.kind==='english')return page.data.path===route.path&&page.chapter===route.chapter&&page.data.chapter===route.chapter&&['home','about','stories','people','methodology','licences','acknowledgements','person','story','dynasty','territory','dynasties','territories','challenge'].includes(page.data.type)&&(page.data.type!=='story'||Array.isArray(page.data.pasos)&&page.data.pasos.length>0&&(!page.chapter||page.chapter<=page.data.pasos.length)&&Array.isArray(page.data.protagonists));
  if(page.kind==='historia')return page.chapter===route.chapter&&page.data.chapter===route.chapter&&Array.isArray(page.data.pasos)&&page.data.pasos.length>0&&(!page.chapter||page.chapter<=page.data.pasos.length)&&['protagonists','fuentes'].every(k=>Array.isArray(page.data[k]));
  if(page.kind==='catalogo'&&INFO_SLUGS.includes(page.slug))return page.data.slug===page.slug;
+ if(page.kind==='catalogo'&&statisticsLocale(page.slug))return ['centuries','houses','lands','longest','children'].every(k=>Array.isArray(page.data[k])&&page.data[k].length>0)&&Array.isArray(page.data.coverage?.fields);
  if(page.kind==='catalogo'&&eventFromCatalogSlug(page.slug))return Array.isArray(page.data.secciones)&&page.data.secciones.length>0&&Array.isArray(page.data.fuentes)&&page.data.fuentes.length>0&&typeof page.data.fecha?.valor==='string';
  if(page.kind==='catalogo'&&yearFromCatalogSlug(page.slug))return Array.isArray(page.data.secciones)&&page.data.secciones.length>0&&Array.isArray(page.data.fuentes)&&page.data.fuentes.length>0&&Array.isArray(page.data.gobernantes)&&page.data.anio===yearFromCatalogSlug(page.slug).year;
  if(page.kind==='catalogo')return page.slug==='inicio'?typeof page.data.stats==='object'&&page.data.stats!==null:Array.isArray(page.data.items)&&page.data.items.length>0;
