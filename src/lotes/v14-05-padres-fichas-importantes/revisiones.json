@@ -1,0 +1,626 @@
+{
+ "person:ANNAMARIAHESSEN:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «m (Kassel 8 Jun 1589) ANNA MARIE Landgräfin von Hessen-Cassel , daughter of WILHELM IV Landgraf von Hessen-Kassel & his wife Sophie Sabine Herzogin von Württemberg (Kassel 27 Jan 1567-Neunkirchen 21 Nov 1626, bur St Arnoul). 1. WILHELM LUDWIG (Ottweiler 18 Dec 1590-Metz 22 Aug 1640)» … «reuniting once more all the territories of the Walramian line»",
+    "locatorEn": "MedLands: “m (Kassel 8 Jun 1589) ANNA MARIE Landgräfin von Hessen-Cassel , daughter of WILHELM IV Landgraf von Hessen-Kassel & his wife Sophie Sabine Herzogin von Württemberg (Kassel 27 Jan 1567-Neunkirchen 21 Nov 1626, bur St Arnoul). 1. WILHELM LUDWIG (Ottweiler 18 Dec 1590-Metz 22 Aug 1640)” … “reuniting once more all the territories of the Walramian line”"
+   }
+  ]
+ },
+ "person:ANNAMARIAHESSEN:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «m (Kassel 8 Jun 1589) ANNA MARIE Landgräfin von Hessen-Cassel , daughter of WILHELM IV Landgraf von Hessen-Kassel & his wife Sophie Sabine Herzogin von Württemberg (Kassel 27 Jan 1567-Neunkirchen 21 Nov 1626, bur St Arnoul). 1. WILHELM LUDWIG (Ottweiler 18 Dec 1590-Metz 22 Aug 1640)» … «reuniting once more all the territories of the Walramian line»",
+    "locatorEn": "MedLands: “m (Kassel 8 Jun 1589) ANNA MARIE Landgräfin von Hessen-Cassel , daughter of WILHELM IV Landgraf von Hessen-Kassel & his wife Sophie Sabine Herzogin von Württemberg (Kassel 27 Jan 1567-Neunkirchen 21 Nov 1626, bur St Arnoul). 1. WILHELM LUDWIG (Ottweiler 18 Dec 1590-Metz 22 Aug 1640)” … “reuniting once more all the territories of the Walramian line”"
+   }
+  ]
+ },
+ "person:ANNAMARIAHESSEN:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «m (Kassel 8 Jun 1589) ANNA MARIE Landgräfin von Hessen-Cassel , daughter of WILHELM IV Landgraf von Hessen-Kassel & his wife Sophie Sabine Herzogin von Württemberg (Kassel 27 Jan 1567-Neunkirchen 21 Nov 1626, bur St Arnoul). 1. WILHELM LUDWIG (Ottweiler 18 Dec 1590-Metz 22 Aug 1640)» … «reuniting once more all the territories of the Walramian line»",
+    "locatorEn": "MedLands: “m (Kassel 8 Jun 1589) ANNA MARIE Landgräfin von Hessen-Cassel , daughter of WILHELM IV Landgraf von Hessen-Kassel & his wife Sophie Sabine Herzogin von Württemberg (Kassel 27 Jan 1567-Neunkirchen 21 Nov 1626, bur St Arnoul). 1. WILHELM LUDWIG (Ottweiler 18 Dec 1590-Metz 22 Aug 1640)” … “reuniting once more all the territories of the Walramian line”"
+   }
+  ]
+ },
+ "person:ANNAMARIAHESSEN:spouse:LUDWIG2WEILBURG": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «m (Kassel 8 Jun 1589) ANNA MARIE Landgräfin von Hessen-Cassel , daughter of WILHELM IV Landgraf von Hessen-Kassel & his wife Sophie Sabine Herzogin von Württemberg (Kassel 27 Jan 1567-Neunkirchen 21 Nov 1626, bur St Arnoul). 1. WILHELM LUDWIG (Ottweiler 18 Dec 1590-Metz 22 Aug 1640)» … «reuniting once more all the territories of the Walramian line»",
+    "locatorEn": "MedLands: “m (Kassel 8 Jun 1589) ANNA MARIE Landgräfin von Hessen-Cassel , daughter of WILHELM IV Landgraf von Hessen-Kassel & his wife Sophie Sabine Herzogin von Württemberg (Kassel 27 Jan 1567-Neunkirchen 21 Nov 1626, bur St Arnoul). 1. WILHELM LUDWIG (Ottweiler 18 Dec 1590-Metz 22 Aug 1640)” … “reuniting once more all the territories of the Walramian line”"
+   }
+  ]
+ },
+ "person:ANNAAMALIEBADEN:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «m (Saarbrücken 25 Nov 1615) ANNA AMALIE Markgräfin von Baden-Durlach , daughter of GEORG FRIEDRICH Markgraf von Baden-Durlach & his wife Juliane Ursula Wild- und Rheingräfin von Salm zu Neufville (9 Jul 1595-Saarbrücken 18 Nov 1651). Wilhelm Ludwig & his wife had twelve children»",
+    "locatorEn": "MedLands: “m (Saarbrücken 25 Nov 1615) ANNA AMALIE Markgräfin von Baden-Durlach , daughter of GEORG FRIEDRICH Markgraf von Baden-Durlach & his wife Juliane Ursula Wild- und Rheingräfin von Salm zu Neufville (9 Jul 1595-Saarbrücken 18 Nov 1651). Wilhelm Ludwig & his wife had twelve children”"
+   }
+  ]
+ },
+ "person:ANNAAMALIEBADEN:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «m (Saarbrücken 25 Nov 1615) ANNA AMALIE Markgräfin von Baden-Durlach , daughter of GEORG FRIEDRICH Markgraf von Baden-Durlach & his wife Juliane Ursula Wild- und Rheingräfin von Salm zu Neufville (9 Jul 1595-Saarbrücken 18 Nov 1651). Wilhelm Ludwig & his wife had twelve children»",
+    "locatorEn": "MedLands: “m (Saarbrücken 25 Nov 1615) ANNA AMALIE Markgräfin von Baden-Durlach , daughter of GEORG FRIEDRICH Markgraf von Baden-Durlach & his wife Juliane Ursula Wild- und Rheingräfin von Salm zu Neufville (9 Jul 1595-Saarbrücken 18 Nov 1651). Wilhelm Ludwig & his wife had twelve children”"
+   }
+  ]
+ },
+ "person:ANNAAMALIEBADEN:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «m (Saarbrücken 25 Nov 1615) ANNA AMALIE Markgräfin von Baden-Durlach , daughter of GEORG FRIEDRICH Markgraf von Baden-Durlach & his wife Juliane Ursula Wild- und Rheingräfin von Salm zu Neufville (9 Jul 1595-Saarbrücken 18 Nov 1651). Wilhelm Ludwig & his wife had twelve children»",
+    "locatorEn": "MedLands: “m (Saarbrücken 25 Nov 1615) ANNA AMALIE Markgräfin von Baden-Durlach , daughter of GEORG FRIEDRICH Markgraf von Baden-Durlach & his wife Juliane Ursula Wild- und Rheingräfin von Salm zu Neufville (9 Jul 1595-Saarbrücken 18 Nov 1651). Wilhelm Ludwig & his wife had twelve children”"
+   }
+  ]
+ },
+ "person:ANNAAMALIEBADEN:spouse:WILHELMLUDWIGSAARBR": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «m (Saarbrücken 25 Nov 1615) ANNA AMALIE Markgräfin von Baden-Durlach , daughter of GEORG FRIEDRICH Markgraf von Baden-Durlach & his wife Juliane Ursula Wild- und Rheingräfin von Salm zu Neufville (9 Jul 1595-Saarbrücken 18 Nov 1651). Wilhelm Ludwig & his wife had twelve children»",
+    "locatorEn": "MedLands: “m (Saarbrücken 25 Nov 1615) ANNA AMALIE Markgräfin von Baden-Durlach , daughter of GEORG FRIEDRICH Markgraf von Baden-Durlach & his wife Juliane Ursula Wild- und Rheingräfin von Salm zu Neufville (9 Jul 1595-Saarbrücken 18 Nov 1651). Wilhelm Ludwig & his wife had twelve children”"
+   }
+  ]
+ },
+ "person:CATHERINECROY:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «m firstly (Mechelen 16/26 Jun 1678) CATHERINE FRANÇOISE Ctss de Croÿ , daugher of EUSTACHE de Croÿ Comte de Roeulx & his wife Theodora Freiin von Kettler und Laghen (-Frankfurt am Main 20/30 May 1686). m secondly (Binderen, near Helmond 18/28 Jun 1688)» … «Walrad & his first wife had five children»",
+    "locatorEn": "MedLands: “m firstly (Mechelen 16/26 Jun 1678) CATHERINE FRANÇOISE Ctss de Croÿ , daugher of EUSTACHE de Croÿ Comte de Roeulx & his wife Theodora Freiin von Kettler und Laghen (-Frankfurt am Main 20/30 May 1686). m secondly (Binderen, near Helmond 18/28 Jun 1688)” … “Walrad & his first wife had five children”"
+   }
+  ]
+ },
+ "person:CATHERINECROY:spouse:WALRADUSINGEN": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «m firstly (Mechelen 16/26 Jun 1678) CATHERINE FRANÇOISE Ctss de Croÿ , daugher of EUSTACHE de Croÿ Comte de Roeulx & his wife Theodora Freiin von Kettler und Laghen (-Frankfurt am Main 20/30 May 1686). m secondly (Binderen, near Helmond 18/28 Jun 1688)» … «Walrad & his first wife had five children»",
+    "locatorEn": "MedLands: “m firstly (Mechelen 16/26 Jun 1678) CATHERINE FRANÇOISE Ctss de Croÿ , daugher of EUSTACHE de Croÿ Comte de Roeulx & his wife Theodora Freiin von Kettler und Laghen (-Frankfurt am Main 20/30 May 1686). m secondly (Binderen, near Helmond 18/28 Jun 1688)” … “Walrad & his first wife had five children”"
+   }
+  ]
+ },
+ "person:CHARLOTTEAMALIENASSAU:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «m (Dillenburg Apr 1706) CHARLOTTE AMALIE Gräfin von Nassau-Dillenburg , daughter of HEINRICH Fürst von Nassau-Dillenburg & his wife Dorothea Elisabeth Herzogin von Liegnitz (13/23 Jun 1680-Schloß Biebrich 11 Oct 1738, bur Usingen). William Heinrich & his wife had ten children»",
+    "locatorEn": "MedLands: “m (Dillenburg Apr 1706) CHARLOTTE AMALIE Gräfin von Nassau-Dillenburg , daughter of HEINRICH Fürst von Nassau-Dillenburg & his wife Dorothea Elisabeth Herzogin von Liegnitz (13/23 Jun 1680-Schloß Biebrich 11 Oct 1738, bur Usingen). William Heinrich & his wife had ten children”"
+   }
+  ]
+ },
+ "person:CHARLOTTEAMALIENASSAU:spouse:WILHELMHEINRICHUSINGEN": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «m (Dillenburg Apr 1706) CHARLOTTE AMALIE Gräfin von Nassau-Dillenburg , daughter of HEINRICH Fürst von Nassau-Dillenburg & his wife Dorothea Elisabeth Herzogin von Liegnitz (13/23 Jun 1680-Schloß Biebrich 11 Oct 1738, bur Usingen). William Heinrich & his wife had ten children»",
+    "locatorEn": "MedLands: “m (Dillenburg Apr 1706) CHARLOTTE AMALIE Gräfin von Nassau-Dillenburg , daughter of HEINRICH Fürst von Nassau-Dillenburg & his wife Dorothea Elisabeth Herzogin von Liegnitz (13/23 Jun 1680-Schloß Biebrich 11 Oct 1738, bur Usingen). William Heinrich & his wife had ten children”"
+   }
+  ]
+ },
+ "person:CHRISTIANEWILHEIS:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «m firstly (Eisenach 26 Dec 1734) CHRISTIANE WILHELMINE Herzogin von Sachsen-Eisenach , daughter of JOHANN WILHELM Herzog von Sachsen-Eisenach & his third wife Magdalene Sibylle Herzogin von Sachsen-Weissenfels (Altenkirchen 3 Sep 1711-Idstein 27 Nov 1740, bur Usingen)» … «Karl & his first wife had four children: 1. KARL WILHELM Erbprinz von Nassau-Usingen (Usingen 9 Nov 1735-Biebrich 17 May 1803)»",
+    "locatorEn": "MedLands: “m firstly (Eisenach 26 Dec 1734) CHRISTIANE WILHELMINE Herzogin von Sachsen-Eisenach , daughter of JOHANN WILHELM Herzog von Sachsen-Eisenach & his third wife Magdalene Sibylle Herzogin von Sachsen-Weissenfels (Altenkirchen 3 Sep 1711-Idstein 27 Nov 1740, bur Usingen)” … “Karl & his first wife had four children: 1. KARL WILHELM Erbprinz von Nassau-Usingen (Usingen 9 Nov 1735-Biebrich 17 May 1803)”"
+   }
+  ]
+ },
+ "person:CHRISTIANEWILHEIS:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «m firstly (Eisenach 26 Dec 1734) CHRISTIANE WILHELMINE Herzogin von Sachsen-Eisenach , daughter of JOHANN WILHELM Herzog von Sachsen-Eisenach & his third wife Magdalene Sibylle Herzogin von Sachsen-Weissenfels (Altenkirchen 3 Sep 1711-Idstein 27 Nov 1740, bur Usingen)» … «Karl & his first wife had four children: 1. KARL WILHELM Erbprinz von Nassau-Usingen (Usingen 9 Nov 1735-Biebrich 17 May 1803)»",
+    "locatorEn": "MedLands: “m firstly (Eisenach 26 Dec 1734) CHRISTIANE WILHELMINE Herzogin von Sachsen-Eisenach , daughter of JOHANN WILHELM Herzog von Sachsen-Eisenach & his third wife Magdalene Sibylle Herzogin von Sachsen-Weissenfels (Altenkirchen 3 Sep 1711-Idstein 27 Nov 1740, bur Usingen)” … “Karl & his first wife had four children: 1. KARL WILHELM Erbprinz von Nassau-Usingen (Usingen 9 Nov 1735-Biebrich 17 May 1803)”"
+   }
+  ]
+ },
+ "person:CHRISTIANEWILHEIS:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «m firstly (Eisenach 26 Dec 1734) CHRISTIANE WILHELMINE Herzogin von Sachsen-Eisenach , daughter of JOHANN WILHELM Herzog von Sachsen-Eisenach & his third wife Magdalene Sibylle Herzogin von Sachsen-Weissenfels (Altenkirchen 3 Sep 1711-Idstein 27 Nov 1740, bur Usingen)» … «Karl & his first wife had four children: 1. KARL WILHELM Erbprinz von Nassau-Usingen (Usingen 9 Nov 1735-Biebrich 17 May 1803)»",
+    "locatorEn": "MedLands: “m firstly (Eisenach 26 Dec 1734) CHRISTIANE WILHELMINE Herzogin von Sachsen-Eisenach , daughter of JOHANN WILHELM Herzog von Sachsen-Eisenach & his third wife Magdalene Sibylle Herzogin von Sachsen-Weissenfels (Altenkirchen 3 Sep 1711-Idstein 27 Nov 1740, bur Usingen)” … “Karl & his first wife had four children: 1. KARL WILHELM Erbprinz von Nassau-Usingen (Usingen 9 Nov 1735-Biebrich 17 May 1803)”"
+   }
+  ]
+ },
+ "person:CHRISTIANEWILHEIS:spouse:KARLUSINGEN": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «m firstly (Eisenach 26 Dec 1734) CHRISTIANE WILHELMINE Herzogin von Sachsen-Eisenach , daughter of JOHANN WILHELM Herzog von Sachsen-Eisenach & his third wife Magdalene Sibylle Herzogin von Sachsen-Weissenfels (Altenkirchen 3 Sep 1711-Idstein 27 Nov 1740, bur Usingen)» … «Karl & his first wife had four children: 1. KARL WILHELM Erbprinz von Nassau-Usingen (Usingen 9 Nov 1735-Biebrich 17 May 1803)»",
+    "locatorEn": "MedLands: “m firstly (Eisenach 26 Dec 1734) CHRISTIANE WILHELMINE Herzogin von Sachsen-Eisenach , daughter of JOHANN WILHELM Herzog von Sachsen-Eisenach & his third wife Magdalene Sibylle Herzogin von Sachsen-Weissenfels (Altenkirchen 3 Sep 1711-Idstein 27 Nov 1740, bur Usingen)” … “Karl & his first wife had four children: 1. KARL WILHELM Erbprinz von Nassau-Usingen (Usingen 9 Nov 1735-Biebrich 17 May 1803)”"
+   }
+  ]
+ },
+ "person:CHRISTIANEELISABETHSAYN:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «m (Homburg 26 May/5 Jun 1663) CHRISTIANE ELISABETH Gräfin von Sayn-Wittgenstein-Homburg , daughter of ERNST Graf von Sayn-Wittgenstein in Homburg & his wife Christiane Gräfin von Waldeck (Schloß Wittgenstein 27 Aug/6 Sep 1646-Homburg 19/29 Apr 1678). Friedrich & his wife had three children: a) JOHANN ERNST Erbgraf von Nassau-Weilburg (Weilburg 13/23 Jun 1664-Heidelberg 27 Feb 1719) . He succeeded his father in 1675 as JOHANN ERNST Graf von Nassau-Saarbrücken in Weilburg . From 4 Aug 1688, Fürst zu Nassau-Weilburg»",
+    "locatorEn": "MedLands: “m (Homburg 26 May/5 Jun 1663) CHRISTIANE ELISABETH Gräfin von Sayn-Wittgenstein-Homburg , daughter of ERNST Graf von Sayn-Wittgenstein in Homburg & his wife Christiane Gräfin von Waldeck (Schloß Wittgenstein 27 Aug/6 Sep 1646-Homburg 19/29 Apr 1678). Friedrich & his wife had three children: a) JOHANN ERNST Erbgraf von Nassau-Weilburg (Weilburg 13/23 Jun 1664-Heidelberg 27 Feb 1719) . He succeeded his father in 1675 as JOHANN ERNST Graf von Nassau-Saarbrücken in Weilburg . From 4 Aug 1688, Fürst zu Nassau-Weilburg”"
+   }
+  ]
+ },
+ "person:CHRISTIANEELISABETHSAYN:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «m (Homburg 26 May/5 Jun 1663) CHRISTIANE ELISABETH Gräfin von Sayn-Wittgenstein-Homburg , daughter of ERNST Graf von Sayn-Wittgenstein in Homburg & his wife Christiane Gräfin von Waldeck (Schloß Wittgenstein 27 Aug/6 Sep 1646-Homburg 19/29 Apr 1678). Friedrich & his wife had three children: a) JOHANN ERNST Erbgraf von Nassau-Weilburg (Weilburg 13/23 Jun 1664-Heidelberg 27 Feb 1719) . He succeeded his father in 1675 as JOHANN ERNST Graf von Nassau-Saarbrücken in Weilburg . From 4 Aug 1688, Fürst zu Nassau-Weilburg»",
+    "locatorEn": "MedLands: “m (Homburg 26 May/5 Jun 1663) CHRISTIANE ELISABETH Gräfin von Sayn-Wittgenstein-Homburg , daughter of ERNST Graf von Sayn-Wittgenstein in Homburg & his wife Christiane Gräfin von Waldeck (Schloß Wittgenstein 27 Aug/6 Sep 1646-Homburg 19/29 Apr 1678). Friedrich & his wife had three children: a) JOHANN ERNST Erbgraf von Nassau-Weilburg (Weilburg 13/23 Jun 1664-Heidelberg 27 Feb 1719) . He succeeded his father in 1675 as JOHANN ERNST Graf von Nassau-Saarbrücken in Weilburg . From 4 Aug 1688, Fürst zu Nassau-Weilburg”"
+   }
+  ]
+ },
+ "person:CHRISTIANEELISABETHSAYN:spouse:FRIEDRICHWEILBURG": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «m (Homburg 26 May/5 Jun 1663) CHRISTIANE ELISABETH Gräfin von Sayn-Wittgenstein-Homburg , daughter of ERNST Graf von Sayn-Wittgenstein in Homburg & his wife Christiane Gräfin von Waldeck (Schloß Wittgenstein 27 Aug/6 Sep 1646-Homburg 19/29 Apr 1678). Friedrich & his wife had three children: a) JOHANN ERNST Erbgraf von Nassau-Weilburg (Weilburg 13/23 Jun 1664-Heidelberg 27 Feb 1719) . He succeeded his father in 1675 as JOHANN ERNST Graf von Nassau-Saarbrücken in Weilburg . From 4 Aug 1688, Fürst zu Nassau-Weilburg»",
+    "locatorEn": "MedLands: “m (Homburg 26 May/5 Jun 1663) CHRISTIANE ELISABETH Gräfin von Sayn-Wittgenstein-Homburg , daughter of ERNST Graf von Sayn-Wittgenstein in Homburg & his wife Christiane Gräfin von Waldeck (Schloß Wittgenstein 27 Aug/6 Sep 1646-Homburg 19/29 Apr 1678). Friedrich & his wife had three children: a) JOHANN ERNST Erbgraf von Nassau-Weilburg (Weilburg 13/23 Jun 1664-Heidelberg 27 Feb 1719) . He succeeded his father in 1675 as JOHANN ERNST Graf von Nassau-Saarbrücken in Weilburg . From 4 Aug 1688, Fürst zu Nassau-Weilburg”"
+   }
+  ]
+ },
+ "person:MARIEPOLYXENALEININGEN:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «m (Homburg Apr 1683) MARIE POLYXENA Gräfin von Leiningen-Dagsburg-Hartenburg , daughter of FRIEDRICH Emich Graf von Leiningen-Dagsburg in Hartenburg & his wife Sibylle Gräfin von Waldeck (Hardenberg 7/17 Feb 1662-Kirchheim 22 Apr 1725). Johann Ernst & his wife had nine children: 1. FRIEDRICH LUDWIG Erbprinz von Nassau-Weilburg (Weilburg 28 Dec 1683-killed in battle Speierbach 15 Nov 1703)» … «He succeeded his father in 1719 as KARL AUGUST Fürst zu Nassau-Weilburg»",
+    "locatorEn": "MedLands: “m (Homburg Apr 1683) MARIE POLYXENA Gräfin von Leiningen-Dagsburg-Hartenburg , daughter of FRIEDRICH Emich Graf von Leiningen-Dagsburg in Hartenburg & his wife Sibylle Gräfin von Waldeck (Hardenberg 7/17 Feb 1662-Kirchheim 22 Apr 1725). Johann Ernst & his wife had nine children: 1. FRIEDRICH LUDWIG Erbprinz von Nassau-Weilburg (Weilburg 28 Dec 1683-killed in battle Speierbach 15 Nov 1703)” … “He succeeded his father in 1719 as KARL AUGUST Fürst zu Nassau-Weilburg”"
+   }
+  ]
+ },
+ "person:MARIEPOLYXENALEININGEN:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «m (Homburg Apr 1683) MARIE POLYXENA Gräfin von Leiningen-Dagsburg-Hartenburg , daughter of FRIEDRICH Emich Graf von Leiningen-Dagsburg in Hartenburg & his wife Sibylle Gräfin von Waldeck (Hardenberg 7/17 Feb 1662-Kirchheim 22 Apr 1725). Johann Ernst & his wife had nine children: 1. FRIEDRICH LUDWIG Erbprinz von Nassau-Weilburg (Weilburg 28 Dec 1683-killed in battle Speierbach 15 Nov 1703)» … «He succeeded his father in 1719 as KARL AUGUST Fürst zu Nassau-Weilburg»",
+    "locatorEn": "MedLands: “m (Homburg Apr 1683) MARIE POLYXENA Gräfin von Leiningen-Dagsburg-Hartenburg , daughter of FRIEDRICH Emich Graf von Leiningen-Dagsburg in Hartenburg & his wife Sibylle Gräfin von Waldeck (Hardenberg 7/17 Feb 1662-Kirchheim 22 Apr 1725). Johann Ernst & his wife had nine children: 1. FRIEDRICH LUDWIG Erbprinz von Nassau-Weilburg (Weilburg 28 Dec 1683-killed in battle Speierbach 15 Nov 1703)” … “He succeeded his father in 1719 as KARL AUGUST Fürst zu Nassau-Weilburg”"
+   }
+  ]
+ },
+ "person:MARIEPOLYXENALEININGEN:spouse:JOHANNERNSTWEILBURG": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «m (Homburg Apr 1683) MARIE POLYXENA Gräfin von Leiningen-Dagsburg-Hartenburg , daughter of FRIEDRICH Emich Graf von Leiningen-Dagsburg in Hartenburg & his wife Sibylle Gräfin von Waldeck (Hardenberg 7/17 Feb 1662-Kirchheim 22 Apr 1725). Johann Ernst & his wife had nine children: 1. FRIEDRICH LUDWIG Erbprinz von Nassau-Weilburg (Weilburg 28 Dec 1683-killed in battle Speierbach 15 Nov 1703)» … «He succeeded his father in 1719 as KARL AUGUST Fürst zu Nassau-Weilburg»",
+    "locatorEn": "MedLands: “m (Homburg Apr 1683) MARIE POLYXENA Gräfin von Leiningen-Dagsburg-Hartenburg , daughter of FRIEDRICH Emich Graf von Leiningen-Dagsburg in Hartenburg & his wife Sibylle Gräfin von Waldeck (Hardenberg 7/17 Feb 1662-Kirchheim 22 Apr 1725). Johann Ernst & his wife had nine children: 1. FRIEDRICH LUDWIG Erbprinz von Nassau-Weilburg (Weilburg 28 Dec 1683-killed in battle Speierbach 15 Nov 1703)” … “He succeeded his father in 1719 as KARL AUGUST Fürst zu Nassau-Weilburg”"
+   }
+  ]
+ },
+ "person:AUGUSTEFRIEDERIKENASSAU:birth": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «m (Wiesbaden 17 Aug 1723) AUGUSTE FRIEDERIKE Pss von Nassau-Saarbrücken , daughter of GEORG AUGUST Samuel Fürst zu Nassau-Saarbrücken (Idstein 17/27 Aug 1699-Kirchheim 8 Jun 1750). Karl August & his wife had seven children»",
+    "locatorEn": "MedLands: “m (Wiesbaden 17 Aug 1723) AUGUSTE FRIEDERIKE Pss von Nassau-Saarbrücken , daughter of GEORG AUGUST Samuel Fürst zu Nassau-Saarbrücken (Idstein 17/27 Aug 1699-Kirchheim 8 Jun 1750). Karl August & his wife had seven children”"
+   }
+  ]
+ },
+ "person:AUGUSTEFRIEDERIKENASSAU:death": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «m (Wiesbaden 17 Aug 1723) AUGUSTE FRIEDERIKE Pss von Nassau-Saarbrücken , daughter of GEORG AUGUST Samuel Fürst zu Nassau-Saarbrücken (Idstein 17/27 Aug 1699-Kirchheim 8 Jun 1750). Karl August & his wife had seven children»",
+    "locatorEn": "MedLands: “m (Wiesbaden 17 Aug 1723) AUGUSTE FRIEDERIKE Pss von Nassau-Saarbrücken , daughter of GEORG AUGUST Samuel Fürst zu Nassau-Saarbrücken (Idstein 17/27 Aug 1699-Kirchheim 8 Jun 1750). Karl August & his wife had seven children”"
+   }
+  ]
+ },
+ "person:AUGUSTEFRIEDERIKENASSAU:father": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «m (Wiesbaden 17 Aug 1723) AUGUSTE FRIEDERIKE Pss von Nassau-Saarbrücken , daughter of GEORG AUGUST Samuel Fürst zu Nassau-Saarbrücken (Idstein 17/27 Aug 1699-Kirchheim 8 Jun 1750). Karl August & his wife had seven children»",
+    "locatorEn": "MedLands: “m (Wiesbaden 17 Aug 1723) AUGUSTE FRIEDERIKE Pss von Nassau-Saarbrücken , daughter of GEORG AUGUST Samuel Fürst zu Nassau-Saarbrücken (Idstein 17/27 Aug 1699-Kirchheim 8 Jun 1750). Karl August & his wife had seven children”"
+   }
+  ]
+ },
+ "person:AUGUSTEFRIEDERIKENASSAU:spouse:KARLAUGUSTWEILBURG": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «m (Wiesbaden 17 Aug 1723) AUGUSTE FRIEDERIKE Pss von Nassau-Saarbrücken , daughter of GEORG AUGUST Samuel Fürst zu Nassau-Saarbrücken (Idstein 17/27 Aug 1699-Kirchheim 8 Jun 1750). Karl August & his wife had seven children»",
+    "locatorEn": "MedLands: “m (Wiesbaden 17 Aug 1723) AUGUSTE FRIEDERIKE Pss von Nassau-Saarbrücken , daughter of GEORG AUGUST Samuel Fürst zu Nassau-Saarbrücken (Idstein 17/27 Aug 1699-Kirchheim 8 Jun 1750). Karl August & his wife had seven children”"
+   }
+  ]
+ },
+ "person:LUDWIG2WEILBURG:spouse:ANNAMARIAHESSEN": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «m (Kassel 8 Jun 1589) ANNA MARIE Landgräfin von Hessen-Cassel , daughter of WILHELM IV Landgraf von Hessen-Kassel & his wife Sophie Sabine Herzogin von Württemberg (Kassel 27 Jan 1567-Neunkirchen 21 Nov 1626, bur St Arnoul). 1. WILHELM LUDWIG (Ottweiler 18 Dec 1590-Metz 22 Aug 1640)» … «reuniting once more all the territories of the Walramian line»",
+    "locatorEn": "MedLands: “m (Kassel 8 Jun 1589) ANNA MARIE Landgräfin von Hessen-Cassel , daughter of WILHELM IV Landgraf von Hessen-Kassel & his wife Sophie Sabine Herzogin von Württemberg (Kassel 27 Jan 1567-Neunkirchen 21 Nov 1626, bur St Arnoul). 1. WILHELM LUDWIG (Ottweiler 18 Dec 1590-Metz 22 Aug 1640)” … “reuniting once more all the territories of the Walramian line”"
+   }
+  ]
+ },
+ "person:WILHELMLUDWIGSAARBR:mother": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «WILHELM LUDWIG Graf von Nassau-Saarbrücken , son of LUDWIG II Graf von Nassau-Saarbrücken & his wife Anna Maria Landgräfin von Hessen-Kassel (Ottweiler 18 Dec 1590-Metz 22 Aug 1640)» … «He divided the territories with his brothers in 1629, retaining Saarbrücken himself. He was exiled in 1635»",
+    "locatorEn": "MedLands: “WILHELM LUDWIG Graf von Nassau-Saarbrücken , son of LUDWIG II Graf von Nassau-Saarbrücken & his wife Anna Maria Landgräfin von Hessen-Kassel (Ottweiler 18 Dec 1590-Metz 22 Aug 1640)” … “He divided the territories with his brothers in 1629, retaining Saarbrücken himself. He was exiled in 1635”"
+   }
+  ]
+ },
+ "person:WILHELMLUDWIGSAARBR:spouse:ANNAAMALIEBADEN": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «m (Saarbrücken 25 Nov 1615) ANNA AMALIE Markgräfin von Baden-Durlach , daughter of GEORG FRIEDRICH Markgraf von Baden-Durlach & his wife Juliane Ursula Wild- und Rheingräfin von Salm zu Neufville (9 Jul 1595-Saarbrücken 18 Nov 1651). Wilhelm Ludwig & his wife had twelve children»",
+    "locatorEn": "MedLands: “m (Saarbrücken 25 Nov 1615) ANNA AMALIE Markgräfin von Baden-Durlach , daughter of GEORG FRIEDRICH Markgraf von Baden-Durlach & his wife Juliane Ursula Wild- und Rheingräfin von Salm zu Neufville (9 Jul 1595-Saarbrücken 18 Nov 1651). Wilhelm Ludwig & his wife had twelve children”"
+   }
+  ]
+ },
+ "person:JOHANN2IDSTEIN:mother": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «m (Kassel 8 Jun 1589) ANNA MARIE Landgräfin von Hessen-Cassel» … «11. JOHANN (Saarbrücken 24 Nov 1603-Idstein 23 May/2 Jun 1677)» … «He and his brothers divided the territories in 1629, Johann taking Idstein»",
+    "locatorEn": "MedLands: “m (Kassel 8 Jun 1589) ANNA MARIE Landgräfin von Hessen-Cassel” … “11. JOHANN (Saarbrücken 24 Nov 1603-Idstein 23 May/2 Jun 1677)” … “He and his brothers divided the territories in 1629, Johann taking Idstein”"
+   }
+  ]
+ },
+ "person:ERNSTKASIMIRWEILBURG:mother": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «LUDWIG II Graf von Nassau-Weilburg & his wife Anna Maria Landgräfin von Hessen-Cassel (Saarbrücken 15 Nov 1607-Weilburg 16/26 Apr 1655)» … «He and his brothers divided the territories in 1629, Ernst Kasimir taking Weilburg»",
+    "locatorEn": "MedLands: “LUDWIG II Graf von Nassau-Weilburg & his wife Anna Maria Landgräfin von Hessen-Cassel (Saarbrücken 15 Nov 1607-Weilburg 16/26 Apr 1655)” … “He and his brothers divided the territories in 1629, Ernst Kasimir taking Weilburg”"
+   }
+  ]
+ },
+ "person:JOHANNLUDWIGOTTWEILER:mother": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «Wilhelm Ludwig & his wife had twelve children» … «6. JOHANN LUDWIG Graf von Nassau-Saarbrücken (Saarbrücken 24 May 1625-Reichelsheim 9 Feb 1690»",
+    "locatorEn": "MedLands: “Wilhelm Ludwig & his wife had twelve children” … “6. JOHANN LUDWIG Graf von Nassau-Saarbrücken (Saarbrücken 24 May 1625-Reichelsheim 9 Feb 1690”"
+   }
+  ]
+ },
+ "person:GUSTAVADOLFSAARBR:mother": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «Wilhelm Ludwig & his wife had twelve children» … «10. GUSTAV ADOLF Graf von Nassau-Saarbrücken (Saarbrücken 27 Mar 1632-Strasbourg after an engagement on Kochersberg 9 Oct 1677)»",
+    "locatorEn": "MedLands: “Wilhelm Ludwig & his wife had twelve children” … “10. GUSTAV ADOLF Graf von Nassau-Saarbrücken (Saarbrücken 27 Mar 1632-Strasbourg after an engagement on Kochersberg 9 Oct 1677)”"
+   }
+  ]
+ },
+ "person:WALRADUSINGEN:mother": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «Wilhelm Ludwig & his wife had twelve children» … «12. WALRAD (Metz 24 Feb 1635-killed in battle Hellenrod, near Ruremonde 17 Oct 1702)» … «In 1659, he agreed a further partition with his brothers»",
+    "locatorEn": "MedLands: “Wilhelm Ludwig & his wife had twelve children” … “12. WALRAD (Metz 24 Feb 1635-killed in battle Hellenrod, near Ruremonde 17 Oct 1702)” … “In 1659, he agreed a further partition with his brothers”"
+   }
+  ]
+ },
+ "person:WALRADUSINGEN:spouse:CATHERINECROY": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «m firstly (Mechelen 16/26 Jun 1678) CATHERINE FRANÇOISE Ctss de Croÿ , daugher of EUSTACHE de Croÿ Comte de Roeulx & his wife Theodora Freiin von Kettler und Laghen (-Frankfurt am Main 20/30 May 1686). m secondly (Binderen, near Helmond 18/28 Jun 1688)» … «Walrad & his first wife had five children»",
+    "locatorEn": "MedLands: “m firstly (Mechelen 16/26 Jun 1678) CATHERINE FRANÇOISE Ctss de Croÿ , daugher of EUSTACHE de Croÿ Comte de Roeulx & his wife Theodora Freiin von Kettler und Laghen (-Frankfurt am Main 20/30 May 1686). m secondly (Binderen, near Helmond 18/28 Jun 1688)” … “Walrad & his first wife had five children”"
+   }
+  ]
+ },
+ "person:WILHELMHEINRICHUSINGEN:mother": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «WILHELM HEINRICH Erbgraf von Nassau-Saarbrücken-Usingen , son of WALRAD Graf von Nassau-Saarbrücken [later Fürst zu Nassau-Usingen] and his first wife Catherine Françoise Ctss de Croÿ ('s-Hertogenbosch 2/12 May 1684-Usingen 14 Feb 1718)»",
+    "locatorEn": "MedLands: “WILHELM HEINRICH Erbgraf von Nassau-Saarbrücken-Usingen , son of WALRAD Graf von Nassau-Saarbrücken [later Fürst zu Nassau-Usingen] and his first wife Catherine Françoise Ctss de Croÿ ('s-Hertogenbosch 2/12 May 1684-Usingen 14 Feb 1718)”"
+   }
+  ]
+ },
+ "person:WILHELMHEINRICHUSINGEN:spouse:CHARLOTTEAMALIENASSAU": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «m (Dillenburg Apr 1706) CHARLOTTE AMALIE Gräfin von Nassau-Dillenburg , daughter of HEINRICH Fürst von Nassau-Dillenburg & his wife Dorothea Elisabeth Herzogin von Liegnitz (13/23 Jun 1680-Schloß Biebrich 11 Oct 1738, bur Usingen). William Heinrich & his wife had ten children»",
+    "locatorEn": "MedLands: “m (Dillenburg Apr 1706) CHARLOTTE AMALIE Gräfin von Nassau-Dillenburg , daughter of HEINRICH Fürst von Nassau-Dillenburg & his wife Dorothea Elisabeth Herzogin von Liegnitz (13/23 Jun 1680-Schloß Biebrich 11 Oct 1738, bur Usingen). William Heinrich & his wife had ten children”"
+   }
+  ]
+ },
+ "person:KARLUSINGEN:mother": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «KARL Erbprinz von Nassau-Usingen , son of WILHELM HEINRICH Fürst von Nassau-Usingen & his wife Charlotte Amalie Gräfin von Nassau-Dillenburg (Usingen 1 Jan 1712-Biebrich 21 Jun 1775)» … «He succeeded his father in 1718 as KARL Joint Fürst zu Nassau-Usingen , jointly with his brother, minor until 1733»",
+    "locatorEn": "MedLands: “KARL Erbprinz von Nassau-Usingen , son of WILHELM HEINRICH Fürst von Nassau-Usingen & his wife Charlotte Amalie Gräfin von Nassau-Dillenburg (Usingen 1 Jan 1712-Biebrich 21 Jun 1775)” … “He succeeded his father in 1718 as KARL Joint Fürst zu Nassau-Usingen , jointly with his brother, minor until 1733”"
+   }
+  ]
+ },
+ "person:KARLUSINGEN:spouse:CHRISTIANEWILHEIS": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «m firstly (Eisenach 26 Dec 1734) CHRISTIANE WILHELMINE Herzogin von Sachsen-Eisenach , daughter of JOHANN WILHELM Herzog von Sachsen-Eisenach & his third wife Magdalene Sibylle Herzogin von Sachsen-Weissenfels (Altenkirchen 3 Sep 1711-Idstein 27 Nov 1740, bur Usingen)» … «Karl & his first wife had four children: 1. KARL WILHELM Erbprinz von Nassau-Usingen (Usingen 9 Nov 1735-Biebrich 17 May 1803)»",
+    "locatorEn": "MedLands: “m firstly (Eisenach 26 Dec 1734) CHRISTIANE WILHELMINE Herzogin von Sachsen-Eisenach , daughter of JOHANN WILHELM Herzog von Sachsen-Eisenach & his third wife Magdalene Sibylle Herzogin von Sachsen-Weissenfels (Altenkirchen 3 Sep 1711-Idstein 27 Nov 1740, bur Usingen)” … “Karl & his first wife had four children: 1. KARL WILHELM Erbprinz von Nassau-Usingen (Usingen 9 Nov 1735-Biebrich 17 May 1803)”"
+   }
+  ]
+ },
+ "person:WILHELMHEINRICHSAARBR:mother": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «William Heinrich & his wife had ten children» … «WILHELM HEINRICH Prinz von Nassau-Usingen (Usingen 6 Mar 1718-Saarbrücken 24 Jul 1768)»",
+    "locatorEn": "MedLands: “William Heinrich & his wife had ten children” … “WILHELM HEINRICH Prinz von Nassau-Usingen (Usingen 6 Mar 1718-Saarbrücken 24 Jul 1768)”"
+   }
+  ]
+ },
+ "person:KARLWILHELMUSINGEN:mother": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «m firstly (Eisenach 26 Dec 1734) CHRISTIANE WILHELMINE Herzogin von Sachsen-Eisenach , daughter of JOHANN WILHELM Herzog von Sachsen-Eisenach & his third wife Magdalene Sibylle Herzogin von Sachsen-Weissenfels (Altenkirchen 3 Sep 1711-Idstein 27 Nov 1740, bur Usingen)» … «Karl & his first wife had four children: 1. KARL WILHELM Erbprinz von Nassau-Usingen (Usingen 9 Nov 1735-Biebrich 17 May 1803)»",
+    "locatorEn": "MedLands: “m firstly (Eisenach 26 Dec 1734) CHRISTIANE WILHELMINE Herzogin von Sachsen-Eisenach , daughter of JOHANN WILHELM Herzog von Sachsen-Eisenach & his third wife Magdalene Sibylle Herzogin von Sachsen-Weissenfels (Altenkirchen 3 Sep 1711-Idstein 27 Nov 1740, bur Usingen)” … “Karl & his first wife had four children: 1. KARL WILHELM Erbprinz von Nassau-Usingen (Usingen 9 Nov 1735-Biebrich 17 May 1803)”"
+   }
+  ]
+ },
+ "person:FRIEDRICHAUGUSTUSINGEN:mother": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «Karl & his first wife had four children» … «FRIEDRICH AUGUST Prinz von Nassau-Usingen (Usingen 23 Apr 1738-Biebrich 24 Mar 1816) . He succeeded his brother in 1803 as FRIEDRICH AUGUST Fürst von Nassau-Usingen» … «Friedrich August assumed the title sovereign Herzog von Nassau»",
+    "locatorEn": "MedLands: “Karl & his first wife had four children” … “FRIEDRICH AUGUST Prinz von Nassau-Usingen (Usingen 23 Apr 1738-Biebrich 24 Mar 1816) . He succeeded his brother in 1803 as FRIEDRICH AUGUST Fürst von Nassau-Usingen” … “Friedrich August assumed the title sovereign Herzog von Nassau”"
+   }
+  ]
+ },
+ "person:FRIEDRICHWEILBURG:spouse:CHRISTIANEELISABETHSAYN": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «m (Homburg 26 May/5 Jun 1663) CHRISTIANE ELISABETH Gräfin von Sayn-Wittgenstein-Homburg , daughter of ERNST Graf von Sayn-Wittgenstein in Homburg & his wife Christiane Gräfin von Waldeck (Schloß Wittgenstein 27 Aug/6 Sep 1646-Homburg 19/29 Apr 1678). Friedrich & his wife had three children: a) JOHANN ERNST Erbgraf von Nassau-Weilburg (Weilburg 13/23 Jun 1664-Heidelberg 27 Feb 1719) . He succeeded his father in 1675 as JOHANN ERNST Graf von Nassau-Saarbrücken in Weilburg . From 4 Aug 1688, Fürst zu Nassau-Weilburg»",
+    "locatorEn": "MedLands: “m (Homburg 26 May/5 Jun 1663) CHRISTIANE ELISABETH Gräfin von Sayn-Wittgenstein-Homburg , daughter of ERNST Graf von Sayn-Wittgenstein in Homburg & his wife Christiane Gräfin von Waldeck (Schloß Wittgenstein 27 Aug/6 Sep 1646-Homburg 19/29 Apr 1678). Friedrich & his wife had three children: a) JOHANN ERNST Erbgraf von Nassau-Weilburg (Weilburg 13/23 Jun 1664-Heidelberg 27 Feb 1719) . He succeeded his father in 1675 as JOHANN ERNST Graf von Nassau-Saarbrücken in Weilburg . From 4 Aug 1688, Fürst zu Nassau-Weilburg”"
+   }
+  ]
+ },
+ "person:JOHANNERNSTWEILBURG:mother": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «m (Homburg 26 May/5 Jun 1663) CHRISTIANE ELISABETH Gräfin von Sayn-Wittgenstein-Homburg , daughter of ERNST Graf von Sayn-Wittgenstein in Homburg & his wife Christiane Gräfin von Waldeck (Schloß Wittgenstein 27 Aug/6 Sep 1646-Homburg 19/29 Apr 1678). Friedrich & his wife had three children: a) JOHANN ERNST Erbgraf von Nassau-Weilburg (Weilburg 13/23 Jun 1664-Heidelberg 27 Feb 1719) . He succeeded his father in 1675 as JOHANN ERNST Graf von Nassau-Saarbrücken in Weilburg . From 4 Aug 1688, Fürst zu Nassau-Weilburg»",
+    "locatorEn": "MedLands: “m (Homburg 26 May/5 Jun 1663) CHRISTIANE ELISABETH Gräfin von Sayn-Wittgenstein-Homburg , daughter of ERNST Graf von Sayn-Wittgenstein in Homburg & his wife Christiane Gräfin von Waldeck (Schloß Wittgenstein 27 Aug/6 Sep 1646-Homburg 19/29 Apr 1678). Friedrich & his wife had three children: a) JOHANN ERNST Erbgraf von Nassau-Weilburg (Weilburg 13/23 Jun 1664-Heidelberg 27 Feb 1719) . He succeeded his father in 1675 as JOHANN ERNST Graf von Nassau-Saarbrücken in Weilburg . From 4 Aug 1688, Fürst zu Nassau-Weilburg”"
+   }
+  ]
+ },
+ "person:JOHANNERNSTWEILBURG:spouse:MARIEPOLYXENALEININGEN": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «m (Homburg Apr 1683) MARIE POLYXENA Gräfin von Leiningen-Dagsburg-Hartenburg , daughter of FRIEDRICH Emich Graf von Leiningen-Dagsburg in Hartenburg & his wife Sibylle Gräfin von Waldeck (Hardenberg 7/17 Feb 1662-Kirchheim 22 Apr 1725). Johann Ernst & his wife had nine children: 1. FRIEDRICH LUDWIG Erbprinz von Nassau-Weilburg (Weilburg 28 Dec 1683-killed in battle Speierbach 15 Nov 1703)» … «He succeeded his father in 1719 as KARL AUGUST Fürst zu Nassau-Weilburg»",
+    "locatorEn": "MedLands: “m (Homburg Apr 1683) MARIE POLYXENA Gräfin von Leiningen-Dagsburg-Hartenburg , daughter of FRIEDRICH Emich Graf von Leiningen-Dagsburg in Hartenburg & his wife Sibylle Gräfin von Waldeck (Hardenberg 7/17 Feb 1662-Kirchheim 22 Apr 1725). Johann Ernst & his wife had nine children: 1. FRIEDRICH LUDWIG Erbprinz von Nassau-Weilburg (Weilburg 28 Dec 1683-killed in battle Speierbach 15 Nov 1703)” … “He succeeded his father in 1719 as KARL AUGUST Fürst zu Nassau-Weilburg”"
+   }
+  ]
+ },
+ "person:KARLAUGUSTWEILBURG:mother": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «KARL AUGUST Fürst von Nassau-Weilburg , son of JOHANN ERNST Fürst von Nassau-Weilburg & his wife Marie Polyxena Gräfin von Leiningen-Dagsburg-Hartenburg (Weilburg 17 Sep 1685-Weilburg 9 Nov 1753)»",
+    "locatorEn": "MedLands: “KARL AUGUST Fürst von Nassau-Weilburg , son of JOHANN ERNST Fürst von Nassau-Weilburg & his wife Marie Polyxena Gräfin von Leiningen-Dagsburg-Hartenburg (Weilburg 17 Sep 1685-Weilburg 9 Nov 1753)”"
+   }
+  ]
+ },
+ "person:KARLAUGUSTWEILBURG:spouse:AUGUSTEFRIEDERIKENASSAU": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «m (Wiesbaden 17 Aug 1723) AUGUSTE FRIEDERIKE Pss von Nassau-Saarbrücken , daughter of GEORG AUGUST Samuel Fürst zu Nassau-Saarbrücken (Idstein 17/27 Aug 1699-Kirchheim 8 Jun 1750). Karl August & his wife had seven children»",
+    "locatorEn": "MedLands: “m (Wiesbaden 17 Aug 1723) AUGUSTE FRIEDERIKE Pss von Nassau-Saarbrücken , daughter of GEORG AUGUST Samuel Fürst zu Nassau-Saarbrücken (Idstein 17/27 Aug 1699-Kirchheim 8 Jun 1750). Karl August & his wife had seven children”"
+   }
+  ]
+ },
+ "person:KARLCHRISTIANWEILBURG:mother": {
+  "reviewedAt": "2026-12-26",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «KARL CHRISTIAN Erbgraf von Nassau-Saarbrücken-Weilburg , son of KARL AUGUST Fürst zu Nassau-Weilburg & his wife Auguste Friederike Pss von Nassau-Saarbrücken (Weilburg 16 Jan 1735-Münster-Dreissen near Kirchheim 28 Nov 1788» … «He succeeded his father in 1753» … «Governor of Maastricht from 5 Jan 1773 to 1784»",
+    "locatorEn": "MedLands: “KARL CHRISTIAN Erbgraf von Nassau-Saarbrücken-Weilburg , son of KARL AUGUST Fürst zu Nassau-Weilburg & his wife Auguste Friederike Pss von Nassau-Saarbrücken (Weilburg 16 Jan 1735-Münster-Dreissen near Kirchheim 28 Nov 1788” … “He succeeded his father in 1753” … “Governor of Maastricht from 5 Jan 1773 to 1784”"
+   }
+  ]
+ }
+}
