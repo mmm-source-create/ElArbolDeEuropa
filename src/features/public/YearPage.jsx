@@ -31,7 +31,7 @@ function YearMap({year, alt, atlas, locale, priority = true}) {
   const image = dark => <img className={dark ? 'year-map-dark' : 'year-map-light'} src={src(dark)} srcSet={`${small(dark)} 800w, ${src(dark)} 2000w`} sizes="(max-width: 860px) 94vw, 1100px" width="2000" height="1524" alt={alt} loading={dark || !priority ? 'lazy' : undefined} fetchPriority={!dark && priority ? 'high' : undefined} decoding="async"/>;
   return <figure className="year-map">
     <a href={atlas} aria-label={en ? `Open Europe in ${year} in the interactive Atlas` : `Abrir Europa en ${year} en el Atlas interactivo`}>{image(false)}{image(true)}</a>
-    <figcaption>{en ? `Europe in ${year}, from the Atlas data. Each colour is a state; open the Atlas to see its name, its ruler and its borders year by year.` : `Europa en ${year}, según los datos del Atlas. Cada color es un Estado; abre el Atlas para ver su nombre, su gobernante y sus fronteras año a año.`}</figcaption>
+    <figcaption>{en ? 'Each colour is a state. The Atlas gives its name, its ruler and its borders year by year.' : 'Cada color es un Estado. En el Atlas están su nombre, su gobernante y sus fronteras año a año.'}</figcaption>
   </figure>;
 }
 
@@ -40,6 +40,21 @@ function YearNav({current, locale}) {
   return <nav className="year-page-years" aria-label={en ? 'Europe year by year' : 'Europa por años'}>
     {YEARS.map(year => year === current ? <span key={year} aria-current="page">{year}</span> : <a key={year} href={yearPath(year, locale)}>{year}</a>)}
   </nav>;
+}
+
+// The rulers of the largest states as cards with their portrait; the others, one line each.
+const RULER_CARDS = 9;
+function YearRulers({rulers, en}) {
+  const reigns = person => person.reinos.map((reign, i) => <React.Fragment key={reign.path}>{i > 0 && ', '}<span><a href={reign.path}>{reign.nombre}</a> <small>{reign.desde}–{reign.hasta}</small></span></React.Fragment>);
+  const name = person => <><a className="year-ruler-name" href={person.path}>{person.nombre}</a>{person.es && <small> · ES</small>}</>;
+  return <section className="year-page-rulers" aria-labelledby="gobernantes">
+    <h2 id="gobernantes">{en ? 'Who ruled' : 'Quién gobernaba'}</h2>
+    <ul className="year-ruler-cards">{rulers.slice(0, RULER_CARDS).map(person => <li key={person.id}>
+      {person.retrato ? <img src={person.retrato.src} srcSet={person.retrato.srcSet} sizes="56px" width="56" height="72" alt="" loading="lazy" decoding="async" style={{objectPosition: person.retrato.position}}/> : <span className="year-ruler-initial" aria-hidden="true">{person.nombre[0]}</span>}
+      <div>{name(person)}<p>{reigns(person)}</p></div>
+    </li>)}</ul>
+    {rulers.length > RULER_CARDS && <ul className="year-ruler-list">{rulers.slice(RULER_CARDS).map(person => <li key={person.id}><div>{name(person)}</div><p>{reigns(person)}</p></li>)}</ul>}
+  </section>;
 }
 
 export default function YearPage({data, locale = 'es'}) {
@@ -51,13 +66,9 @@ export default function YearPage({data, locale = 'es'}) {
   return <Page locale={locale} path={data.path}>
     <Breadcrumbs locale={locale} items={[{label: tr('Inicio', 'Home'), href: home}, {label: tr('Europa por años', 'Europe year by year'), href: YEAR_INDEX[locale]}, {label: String(data.anio)}]}/>
     <header className="public-page-title event-page-head">
-      <span>{tr('Europa por años', 'Europe year by year')}</span>
       <h1>{data.nombre}</h1>
       <p className="event-page-summary"><Linked parts={summaryParts}/></p>
-      <dl className="event-page-facts">
-        <div><dt>{tr('Fecha de referencia', 'Reference date')}</dt><dd>{tr(`el año ${data.anio}: mapa, gobernantes y cifras corresponden a ese año en los datos del Atlas`, `the year ${data.anio}: map, rulers and figures are those of that year in the Atlas data`)}</dd></div>
-      </dl>
-      <p className="event-page-actions"><a className="event-page-map" href={data.mapa.atlas}>{tr(`Abrir ${data.anio} en el Atlas interactivo`, `Open ${data.anio} in the interactive Atlas`)}</a></p>
+      <p className="event-page-actions"><a className="event-page-map" href={data.mapa.atlas}>{tr('Abrir en el Atlas', 'Open in the Atlas')}</a></p>
     </header>
     <YearMap year={data.anio} alt={data.mapa.alt} atlas={data.mapa.atlas} locale={locale}/>
     <dl className="year-page-figures" aria-label={tr(`Cifras de ${data.anio}`, `Figures for ${data.anio}`)}>
@@ -75,28 +86,17 @@ export default function YearPage({data, locale = 'es'}) {
         </section>)}
       </article>
       <aside className="event-page-side">
-        {!!data.hitos?.length && <section className="public-content-card year-page-dates"><h2>{tr(`Fechas en torno a ${data.anio}`, `Dates around ${data.anio}`)}</h2><ol>
+        {!!data.hitos?.length && <section className="public-content-card year-page-dates"><h2>{tr('Fechas cercanas', 'Dates around this time')}</h2><ol>
           {data.hitos.map(item => <li key={`${item.fecha}-${item.titulo}`}><small>{formatEventDate({valor: item.fecha, precision: item.precision}, locale)}</small>{item.path ? <a href={item.path}>{item.titulo}</a> : <span>{item.titulo}</span>}</li>)}
         </ol></section>}
       </aside>
     </div>
-    {!!data.gobernantes?.length && <section className="year-page-rulers" aria-labelledby="gobernantes">
-      <h2 id="gobernantes">{tr(`Quién gobernaba en ${data.anio}`, `Who ruled in ${data.anio}`)}</h2>
-      <p>{tr('Los gobernantes de los Estados del mapa que tienen ficha en el árbol, de mayor a menor extensión en el mapa. Si un reinado empezó o terminó ese año, figuran los dos.', 'The rulers of the states on the map who have a page in the tree, from the largest holdings on the map to the smallest. When a reign began or ended that year, both rulers are listed.')}</p>
-      <ul>{data.gobernantes.map(person => <li key={person.id}>
-        <a href={person.path}><strong>{person.nombre}</strong></a>{person.es && <small> · ES</small>}
-        <span>{person.reinos.map((reign, i) => <React.Fragment key={reign.path}>{i > 0 && ', '}<a href={reign.path}>{reign.nombre}</a> <small>{reign.desde}–{reign.hasta}</small></React.Fragment>)}</span>
-      </li>)}</ul>
-    </section>}
+    {!!data.gobernantes?.length && <YearRulers rulers={data.gobernantes} en={en}/>}
     <section className="public-content-card event-page-sources"><h2>{tr('Fuentes', 'Sources')}</h2><ul>
       {uniqueSources(data.fuentes).map(f => <li key={`${f.url}-${f.localizador || ''}`}><a href={f.url} target="_blank" rel="noreferrer">{f.titulo}</a>{f.localizador && <small> · {f.localizador}</small>}</li>)}
       <li>{tr('Mapa, gobernantes y cifras: datos del Atlas para ese año; las fuentes de cada frontera y de cada reinado están en las fichas de territorio y de persona.', 'Map, rulers and figures: the Atlas data for that year; the sources for each border and each reign are on the territory and person pages.')}</li>
     </ul></section>
     <YearNav current={data.anio} locale={locale}/>
-    <nav className="event-page-steps" aria-label={tr('Otros años', 'Other years')}>
-      {data.anterior ? <a href={data.anterior.path} rel="prev">← {tr(`Europa en ${data.anterior.anio}`, `Europe in ${data.anterior.anio}`)}</a> : <span/>}
-      {data.siguiente ? <a href={data.siguiente.path} rel="next">{tr(`Europa en ${data.siguiente.anio}`, `Europe in ${data.siguiente.anio}`)} →</a> : <span/>}
-    </nav>
   </Page>;
 }
 
