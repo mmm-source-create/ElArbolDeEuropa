@@ -179,15 +179,6 @@
   line-height: 1.45;
 }
 .site-footer-meta a { font-size: inherit; }
-.site-footer.is-compact {
-  margin: 16px -24px -24px;
-  padding: 18px 24px 16px;
-}
-.site-footer.is-compact .site-footer-inner {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 18px;
-}
-.site-footer.is-compact .site-footer-meta { margin-top: 14px; padding-top: 12px; }
 
 @media (max-width: 1150px) {
   .site-header { grid-template-columns: minmax(0, 1fr) auto; gap: 6px 10px; padding-block: 4px; }
@@ -198,16 +189,11 @@
   .site-header { padding-inline: 14px; }
   .site-nav { gap: 0; justify-content: space-between; }
   .site-nav a { padding-inline: 3px; }
-    .site-footer-inner,
-  .site-footer.is-compact .site-footer-inner { grid-template-columns: 1fr; }
+  .site-footer-inner { grid-template-columns: 1fr; }
   .site-footer-meta { align-items: flex-start; flex-direction: column; }
 }
 
 .site-nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 4px; }
-
-@media (max-width: 760px) {
-  .site-footer.is-compact { margin: 16px -12px -12px; padding-inline: 12px; }
-}
 
 /* Documentary notes share the site typography and palette. */
 .documentary-notes { margin: 18px 0; padding: 14px 0; border-block: 1px solid var(--eade-border); color: var(--eade-muted); font: 400 var(--fs-sm, 12px)/1.6 var(--eade-sans); }

@@ -47,27 +47,25 @@ function documentFor(component, check) {
 }
 
 for (const locale of ['es', 'en']) {
-  test(`el pie de página ${locale} ofrece un único enlace seguro a Ko-fi, también compacto`, () => {
-    for (const compact of [false, true]) {
-      documentFor(React.createElement(SiteFooter, {locale, compact}), doc => {
-        const links = doc.querySelectorAll(`a[href="${SUPPORT_URL}"]`);
-        const preferred=doc.querySelectorAll('.preferred-source-link');
-        assert.equal(preferred.length,1);
-        assert.equal(new URL(preferred[0].href).origin,'https://www.google.com');
-        assert.equal(new URL(preferred[0].href).searchParams.get('q'),'https://www.treeofeurope.eu');
-        assert.equal(links[0].parentElement,preferred[0].parentElement);
-        assert.match(preferred[0].textContent,locale==='es'?/fuente preferida/:/preferred source/);
-        const instagram=doc.querySelectorAll('.site-footer-actions .instagram-link');
-        assert.equal(instagram.length,1);
-        assert.equal(instagram[0].href,INSTAGRAM_URL);
-        assert.ok(instagram[0].relList.contains('noopener'));
-        assert.match(instagram[0].getAttribute('aria-label'),locale==='es'?/Instagram.*otra pestaña/:/Instagram.*new tab/);
-        assert.equal(links.length, 1);
-        assert.match(links[0].textContent, locale === 'es' ? /Apoyar el proyecto/ : /Support the project/);
-        assert.match(links[0].getAttribute('aria-label'), locale === 'es' ? /otra pestaña/ : /new tab/);
-        assert.ok(doc.querySelector(`a[href="${locale === 'es' ? '/es/privacidad' : '/en/privacy'}"]`));
-      });
-    }
+  test(`el pie de página ${locale} ofrece un único enlace seguro a Ko-fi`, () => {
+    documentFor(React.createElement(SiteFooter, {locale}), doc => {
+      const links = doc.querySelectorAll(`a[href="${SUPPORT_URL}"]`);
+      const preferred=doc.querySelectorAll('.preferred-source-link');
+      assert.equal(preferred.length,1);
+      assert.equal(new URL(preferred[0].href).origin,'https://www.google.com');
+      assert.equal(new URL(preferred[0].href).searchParams.get('q'),'https://www.treeofeurope.eu');
+      assert.equal(links[0].parentElement,preferred[0].parentElement);
+      assert.match(preferred[0].textContent,locale==='es'?/fuente preferida/:/preferred source/);
+      const instagram=doc.querySelectorAll('.site-footer-actions .instagram-link');
+      assert.equal(instagram.length,1);
+      assert.equal(instagram[0].href,INSTAGRAM_URL);
+      assert.ok(instagram[0].relList.contains('noopener'));
+      assert.match(instagram[0].getAttribute('aria-label'),locale==='es'?/Instagram.*otra pestaña/:/Instagram.*new tab/);
+      assert.equal(links.length, 1);
+      assert.match(links[0].textContent, locale === 'es' ? /Apoyar el proyecto/ : /Support the project/);
+      assert.match(links[0].getAttribute('aria-label'), locale === 'es' ? /otra pestaña/ : /new tab/);
+      assert.ok(doc.querySelector(`a[href="${locale === 'es' ? '/es/privacidad' : '/en/privacy'}"]`));
+    });
   });
   test(`el bloque de apoyo ${locale} mantiene el acceso gratuito y sin contraprestación`, () => {
     documentFor(React.createElement(ProjectSupport, {locale}), doc => {

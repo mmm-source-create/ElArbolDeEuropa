@@ -5,6 +5,7 @@ import {renderToStaticMarkup} from 'react-dom/server';
 import {createRoot} from 'react-dom/client';
 import {JSDOM} from 'jsdom';
 import StoryAtlasGuide from '../src/features/atlas/StoryAtlasGuide.jsx';
+import {uncoveredArea} from '../src/features/atlas/treeViewport.js';
 import {HISTORIAS} from '../src/data/historias.js';
 import {ENGLISH_STORIES} from '../src/features/english/content.js';
 import {useAtlasLayout} from '../src/features/atlas/useAtlasLayout.js';
@@ -44,4 +45,17 @@ test('the latest saved panel preference takes priority over an older session and
   await act(()=>root.unmount());root=createRoot(document.getElementById('root'));await act(()=>root.render(React.createElement(Harness)));
   assert.equal(document.querySelector('button').textContent,'false');
  }finally{if(root)await act(()=>root.unmount());dom.window.close();Object.assign(global,previous);}
+});
+test('la tarjeta de la historia va encima del lienzo y el árbol se centra en lo que queda a la vista',()=>{
+ const card=rect=>({getBoundingClientRect:()=>rect}),frame={},previous={document:globalThis.document,window:globalThis.window};
+ const tree={clientWidth:880,clientHeight:600,getBoundingClientRect:()=>({left:20,top:120}),querySelector:()=>frame};
+ try{
+  globalThis.window={getComputedStyle:()=>({marginLeft:'340px'})};
+  globalThis.document={querySelector:()=>null};
+  assert.deepEqual(uncoveredArea(tree),{left:0,width:880,height:600,margin:340});
+  globalThis.document={querySelector:()=>card({left:30,right:350,top:130})};
+  assert.deepEqual(uncoveredArea(tree),{left:330,width:550,height:600,margin:340});
+  globalThis.document={querySelector:()=>card({left:28,right:890,top:420})};
+  assert.deepEqual(uncoveredArea(tree),{left:0,width:880,height:300,margin:340});
+ }finally{Object.assign(globalThis,previous);}
 });
