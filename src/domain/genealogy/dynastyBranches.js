@@ -1,6 +1,7 @@
 // V13 · The branches of a house. A branch starts in one or more people (`raices`); everyone who descends from
 // them in the male line belongs to it, until another branch starts lower down. `miembros` places the people whose
 // father is not in the database.
+import {HOUSE_MAPS} from './animatedHouses.js';
 import {armsGallery} from '../../content/dinastias/armasGalerias.js';
 import {canonicalDynasty} from '../../data/dynastyAliases.js';
 import {slugPublico} from '../people/personLabels.js';
@@ -73,6 +74,13 @@ export function auditDynastyProfile(profile, personas) {
 // The profile in one language, with the people as page references. A house may have only its branches and
 // lands: then it keeps the short texts, and `capitulos` is missing here too.
 export function buildDynastyProfile(profile, personas, ref) {
+  const members = branchByPerson(profile, personas);
+  const people = new Map(personas.map(p => [p.id, p]));
+  const branchRuler = entry => {
+    if (!HOUSE_MAPS[profile.casa]) return ruler(entry);
+    const mandatos = effectiveGovernments(people.get(entry.id)).map(({desde,hasta,territorio}) => ({desde,hasta,territorio}));
+    return {...ruler(entry), mandatos};
+  };
   const summaries = new Map(branchSummaries(profile, personas).map(s => [s.id, s]));
   const ruler = ({id, ...rest}) => ({persona: ref(id), ...rest});
   return {
@@ -85,7 +93,7 @@ export function buildDynastyProfile(profile, personas, ref) {
     ...(profile.armas ? {armas: armsGallery(profile.armas)} : {}),
     ramas: profile.ramas.map(({id, nombre, desde, hasta, de, casa, texto}) => {
       const {total, otra, gobernantes, inicio, fin} = summaries.get(id);
-      return {id, nombre, desde, hasta, de, casa, texto, total, otra, inicio, fin, gobernantes: gobernantes.map(ruler)};
+      return {id, nombre, desde, hasta, de, casa, texto, total, otra, inicio, fin, miembros: [...members].filter(([,branch]) => branch === id).map(([person]) => person), gobernantes: gobernantes.map(branchRuler)};
     }),
     cortes: profile.cortes.map(anio => ({anio, ramas: landsIn(profile, personas, anio).map(b => ({rama: b.rama, gobernantes: b.gobernantes.map(ruler)}))})),
     mapa: {archivo: `/dinastias-mapa/${slugPublico(profile.casa)}.json`, anios: mapYears(profile), maximo: profile.maximo},
@@ -94,7 +102,9 @@ export function buildDynastyProfile(profile, personas, ref) {
 
 // The same data in English: `person` turns a page reference into its English card and `term` names a place.
 export function englishDynastyProfile(data, profile, person, term, housePath) {
-  const ruler = r => ({...r, persona: person(r.persona), ...(r.territorios ? {territorios: r.territorios.map(key => ({key, name: term(key)}))} : {})});
+  const ruler = r => ({...r, persona: person(r.persona), ...(r.mandatos ? {
+    mandatos: r.mandatos.map(({territorio:key, ...dates}) => ({...dates, territorio:{key, name:term(key)}}))
+  } : {}), ...(r.territorios ? {territorios: r.territorios.map(key => ({key, name: term(key)}))} : {})});
   return {
     ...(data.capitulos ? {
       fundador: {persona: person(data.fundador.persona), texto: profile.fundador.text},

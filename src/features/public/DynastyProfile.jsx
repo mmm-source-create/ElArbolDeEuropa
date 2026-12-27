@@ -7,7 +7,8 @@ import {HouseSummary} from './DynastyParts.jsx';
 import {personThumbnail} from './personThumbnail.js';
 import {personaDates} from './publicShared.jsx';
 import AnimatedHouseMap from './AnimatedHouseMap.jsx';
-import {HOUSE_MAPS} from './houseMaps.js';
+import {useHouseChoice} from './useHouseVisit.js';
+import {HOUSE_MAPS, branchTreeLink, houseYearLink, rulersInYear} from './houseMaps.js';
 import {slugPublico} from '../../domain/people/personLabels.js';
 import {EntityLink} from '../english/englishEntityLinks.jsx';
 
@@ -86,6 +87,7 @@ function YearScale({years, year, max, onYear, en}) {
 function Lands({ficha,house,name,en,year,setYear}) {
   const animated=HOUSE_MAPS[house];
   const years=useMemo(()=>ficha.cortes.map(c=>c.anio),[ficha]);
+  const scale=animated && !years.includes(year)?[...years,year].sort((a,b)=>a-b):years;
   const [playing,play]=useState(false);
   const position=years.indexOf(year);
   useEffect(()=>{
@@ -100,22 +102,28 @@ function Lands({ficha,house,name,en,year,setYear}) {
   const ariaPlay=playing?(en?'Pause':'Pausar'):(en?'Play':'Reproducir');
   const maximum=<button type="button" className="hr-max" onClick={()=>{play(false);setYear(ficha.mapa.maximo);}}>
     {en?'Largest extent':'Mayor extensión'} · {ficha.mapa.maximo}</button>;
-  const rulerList=ficha.cortes.map(cut=><div key={cut.anio} className={'hr-rulers'+(animated?' wide':'')} hidden={cut.anio!==year}>
-    {cut.ramas.map(b=>{
+  const branches=animated?rulersInYear(ficha.ramas,year):ficha.cortes[position].ramas;
+  const rulerList=<div className={'hr-rulers'+(animated?' wide':'')}>
+    {!branches.length&&<p>{en?'No rulers recorded for ':'Sin gobernantes registrados para '}{year}.</p>}
+    {branches.map(b=>{
       const i=ficha.ramas.findIndex(r=>r.id===b.rama);
+      const branch=ficha.ramas[i];
       return <div key={b.rama}><h3><a href={'#'+(en?'branch-':'rama-')+b.rama}>
-        {!animated&&<i style={{background:branchColor(i)}}/>}{ficha.ramas[i].nombre}</a></h3>
+        {!animated&&<i style={{background:branchColor(i)}}/>}{branch.nombre}</a>
+        <a className="hr-link hr-branch-tree" href={branchTreeLink(branch,year,en,b.gobernantes[0].persona.id)}
+          aria-label={(en?'View branch in tree: ':'Ver rama en el árbol: ')+branch.nombre}>
+          {en?'View branch in tree':'Ver rama en el árbol'} <ArrowRight size={15}/></a></h3>
         {b.gobernantes.map(({persona:p,territorios:ts})=><div key={p.id} className="hr-ruler">
           <Portrait p={p} size={48}/><div><PersonLink persona={p}/>
-            <details><summary>{ts.length} {en?(ts.length===1?'territory':'territories'):(ts.length===1?'territorio':'territorios')}</summary>
+            <details key={year} data-ruler={p.id}><summary>{ts.length} {en?(ts.length===1?'territory':'territories'):(ts.length===1?'territorio':'territorios')}</summary>
               {ts.map((t,j)=><span key={t.key||t}>{j>0&&', '}{en?<EntityLink kind="territorio" name={t.key} label={t.name}/>:<a href={'/es/territorio/'+slugPublico(t)}>{t}</a>}</span>)}</details>
           </div></div>)}</div>;
     })}
-  </div>);
+  </div>;
   return <section id={en?'lands':'tierras'} className="hr-block hr-lands">
     <header className="hr-heading"><div><small>{en?'Dynastic atlas':'Atlas dinástico'}</small><h2>{en?'Lands of the house':'Los dominios de la casa'}</h2></div></header>
     {animated?<><AnimatedHouseMap map={animated} name={name} year={year} years={years} onYear={setYear} en={en}>
-      <YearScale years={years} year={year} max={ficha.mapa.maximo} onYear={setYear} en={en}/>
+      <YearScale years={scale} year={year} max={ficha.mapa.maximo} onYear={setYear} en={en}/>
     </AnimatedHouseMap>{maximum}{rulerList}</>:<div className="hr-land-grid">
       {ficha.mapa.anios.includes(year)?<DynastyMap {...{ficha,year,en}}/>:<p className="house-no-map">{en?'The map covers the years 1200 to 1815.':'El mapa cubre los años 1200 a 1815.'}</p>}
       <div className="hr-scale"><div><strong>{year}</strong>
@@ -133,7 +141,7 @@ function Lands({ficha,house,name,en,year,setYear}) {
 
 function Branches({ficha,parts,en,onPeople}) {
   const rows=ficha.ramas, prefix=en?'branch-':'rama-';
-  const [active,select]=useState(rows[0].id);
+  const [active,select]=useHouseChoice('branch',rows[0].id,id=>rows.some(r=>r.id===id));
   const panel=useRef(null);
   useEffect(()=>{
     function follow(){
@@ -144,7 +152,7 @@ function Branches({ficha,parts,en,onPeople}) {
         panel.current.scrollIntoView({block:'start'});
       }
     }
-    follow();
+    if (!window.history.state?.houseVisit) follow();
     window.addEventListener('hashchange',follow);
     return ()=>window.removeEventListener('hashchange',follow);
   },[rows,prefix]);
@@ -175,21 +183,28 @@ function Branches({ficha,parts,en,onPeople}) {
   </section>;
 }
 
-function Marriages({ficha,parts,en,setYear}) {
-  const [index,select]=useState(0);
+function MapLink({ficha,house,en,setYear,year}) {
+  const href=houseYearLink(house,ficha.mapa.anios,year,en);
+  if(!href)return null;
+  const local=href.startsWith('#');
+  return <a className="hr-link" href={href} onClick={local?()=>setYear(year):undefined}>
+    {local?(en?'View the map for ':'Ver el mapa de '):(en?'Europe in ':'Europa en ')}{year}<ArrowRight size={16}/></a>;
+}
+
+function Marriages({ficha,parts,en,setYear,house}) {
+  const [index,select]=useHouseChoice('marriage',0,i=>!!ficha.matrimonios[i]);
   return <section id={en?'marriages':'matrimonios'} className="hr-block">
     <header className="hr-heading"><div><small>{en?'Dynastic alliances':'Alianzas dinásticas'}</small><h2>{en?'Decisive marriages':'Matrimonios decisivos'}</h2></div></header>
     <div className="hr-weddings">{ficha.matrimonios.map((m,i)=><button type="button" key={i} aria-pressed={i===index} onClick={()=>select(i)}>
       <b>{m.anio}</b>{m.personas.map(p=>p.nombre).join(' · ')}</button>)}</div>
     {ficha.matrimonios.map((m,i)=>{
-      const cut=ficha.cortes.find(c=>c.anio>=m.anio);
       return <article className="hr-vow" key={i} hidden={i!==index}>
         <div className="hr-couple">{m.personas.map(p=><a key={p.id} href={personPath(p)}>
           <Portrait p={p} size={240}/><b>{p.nombre}</b><small>{personaDates(p,en?'en':'es')}</small></a>)}</div>
         <div><small>{en?'Marriage':'Matrimonio'} · {m.anio}</small>
           <h3>{m.personas.map((p,j)=><span key={p.id}>{j>0&&<em>{en?' and ':' y '}</em>}<PersonLink persona={p}/></span>)}</h3>
           <p><LinkedText parts={parts.matrimonios[i]}/></p>
-          {cut&&<a className="hr-link" href={en?'#lands':'#tierras'} onClick={()=>setYear(cut.anio)}>{en?'View the map for ':'Ver el mapa de '}{cut.anio}<ArrowRight/></a>}
+          <MapLink {...{ficha,house,en,setYear}} year={m.anio}/>
         </div></article>;
     })}
   </section>;
@@ -199,7 +214,7 @@ function Marriages({ficha,parts,en,setYear}) {
 const habsburgPortraits={ascenso:'ROD1HAB',division:'FED3HAB',expansion:'MAXIM1','dos-monarquias':'FEL2ESP',sucesion:'MARIATERESAHAB',final:'FRAN2HRE'};
 
 function Chapters({ficha,parts,house,en}) {
-  const [index,select]=useState(0);
+  const [index,select]=useHouseChoice('chapter',0,i=>!!ficha.capitulos[i]);
   const panel=useRef(null);
   const people=[ficha.fundador.persona,...ficha.ramas.flatMap(b=>b.gobernantes.map(g=>g.persona)),...ficha.matrimonios.flatMap(m=>m.personas)];
   return <section id={en?'history':'historia'} className="hr-block hr-history">
@@ -227,17 +242,24 @@ function Chapters({ficha,parts,house,en}) {
 }
 
 export default function DynastyProfile({ficha,house,name=house,parts,history,arms,en=false,onPeople}) {
-  const [year,setYear]=useState(HOUSE_MAPS[house]?.start??ficha?.mapa.anios[0]);
+  const map=HOUSE_MAPS[house];
+  const [year,setYear]=useHouseChoice('year',map?.start??ficha?.mapa.anios[0],
+    y=>Number.isInteger(y)&&(ficha?.cortes.some(c=>c.anio===y)||(map&&y>=map.from&&y<=map.to)));
+  useEffect(()=>{
+    if(!map || window.history.state?.houseVisit)return;
+    const requested=Number(new URLSearchParams(window.location.search).get('anio'));
+    if(Number.isInteger(requested)&&requested>=map.from&&requested<=map.to)setYear(requested);
+  },[map]);
   if(!ficha)return <>{arms}{history}</>;
   return <>
     <Lands {...{ficha,house,name,en,year,setYear}}/>
     {arms}
     <Branches {...{ficha,parts,en,onPeople}}/>
-    {!!ficha.matrimonios?.length&&<Marriages {...{ficha,parts,en,setYear}}/>}
+    {!!ficha.matrimonios?.length&&<Marriages {...{ficha,parts,en,setYear,house}}/>}
     {ficha.capitulos?<Chapters {...{ficha,parts,house,en}}/>:history}
     {ficha.cronologia&&<details className="hr-extra" id={en?'timeline':'cronologia'}>
       <summary>{en?'Timeline of the house':'Cronología de la casa'}</summary>
-      <ol className="house-timeline">{ficha.cronologia.map((item,i)=><li key={i}><strong>{item.anio}</strong><span><LinkedText parts={parts.cronologia[i]}/></span></li>)}</ol>
+      <ol className="house-timeline">{ficha.cronologia.map((item,i)=><li key={i}><strong>{item.anio}</strong><span><LinkedText parts={parts.cronologia[i]}/> <MapLink {...{ficha,house,en,setYear}} year={item.anio}/></span></li>)}</ol>
     </details>}
   </>;
 }
