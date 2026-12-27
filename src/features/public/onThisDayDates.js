@@ -65,3 +65,11 @@ export function dayDescription(date, count, locale) {
     ? `What happened on ${formatDay(date, 'en')} in medieval and early modern Europe: ${count} ${count === 1 ? 'date' : 'dates'} of events, births, deaths and changes of government, each with its calendar and source.`
     : `Lo que ocurrió un ${formatDay(date, 'es')} en la Europa medieval y moderna: ${count} ${count === 1 ? 'fecha' : 'fechas'} de acontecimientos, nacimientos, muertes y relevos de gobierno, cada una con su calendario y su fuente.`;
 }
+
+// The dates of a day shown on the home page: spread over the centuries, rather than the oldest ones, and with a
+// portrait when there are enough.
+export function datesToShow(entries, hasPortrait = () => true, size = 5) {
+  const pictured = entries.filter(entry => hasPortrait(entry.id)), pool = pictured.length >= size ? pictured : entries;
+  if (pool.length <= size) return pool;
+  return Array.from({length: size}, (_, i) => pool[Math.round(i * (pool.length - 1) / (size - 1))]);
+}

@@ -54,9 +54,9 @@ test('7.2.1: 162 new dates with their source, and more days covered', () => {
   assert(on('05-04', 1471).some(e => e.es.t === 'Batalla de Tewkesbury'));
 });
 
-test('7.2.1: filters by kind and a date capsule on the home page', () => {
+test('7.2.1: kinds of dates, and a date capsule on the home page', () => {
   for (const kind of Object.keys(KIND)) assert(GROUPS.includes(groupOf(kind)), kind);
   assert(all.every(e => KIND[e.k]), 'every entry has a label');
   const page = fs.readFileSync(new URL('../src/features/public/OnThisDay.jsx', import.meta.url), 'utf8');
-  for (const piece of ['home-onthisday-filters', 'home-onthisday-today', 'aria-pressed', 'home-onthisday-select']) assert(page.includes(piece), piece);
+  for (const piece of ['home-onthisday-today', 'home-onthisday-select', 'datesToShow']) assert(page.includes(piece), piece);
 });

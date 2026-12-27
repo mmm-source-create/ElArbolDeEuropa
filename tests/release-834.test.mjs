@@ -38,10 +38,10 @@ test('8.3.4: ningún título de página supera los 70 caracteres', () => {
 test('8.3.4: los retratos y el logotipo llevan texto alternativo', () => {
   // The pages import Vite-only JSON, so the components are checked in their source.
   assert.match(read('src/features/public/publicShared.jsx'), /alt=\{`\$\{locale === 'en' \? 'Portrait of' : 'Retrato de'\} \$\{persona\.nombre\}`\} aria-hidden="true"/);
-  assert.match(read('src/features/public/HomeDiscovery.jsx'), /alt=\{portraitAlt\(image, name, locale\)\}/);
+  assert.match(read('src/features/public/Portrait.jsx'), /alt=\{portraitAlt\(image, name, locale\)\}/);
   assert.doesNotMatch(read('src/components/SiteHeader.jsx'), /alt=""/);
   assert.doesNotMatch(read('src/features/public/publicShared.jsx'), /alt=""/);
-  assert.doesNotMatch(read('src/features/public/HomeDiscovery.jsx'), /alt=""/);
+  assert.doesNotMatch(read('src/features/public/Portrait.jsx'), /alt=""/);
 });
 
 test('8.3.4: la privacidad es HTML estático y el Desafío oculto no se indexa', () => {

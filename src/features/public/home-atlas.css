@@ -1,158 +1,219 @@
-/* 6.0.10 · Home page: the map of Europe opens the page. */
-.public-home.home-atlas{max-width:1240px}
-.home-atlas-hero{position:relative;display:grid;grid-template-columns:minmax(0,560px) 1fr;grid-template-rows:1fr auto;gap:28px 32px;min-height:680px;padding:56px 0 30px;isolation:isolate}
-.home-atlas-map{position:absolute;z-index:-1;top:0;bottom:0;left:calc(50% - 50vw);right:calc(50% - 50vw);overflow:hidden;background:var(--home-map-light,url(/home/mapa-1500-claro.webp)) calc(50% + 22vw) 30%/auto 800px no-repeat;transition:background-image .35s ease}
-/* The gradient lies on the map itself: paper on the left, under the copy, and at the bottom. */
-.home-atlas-map::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--eade-paper) 0%,var(--eade-paper) calc(50% - 300px),color-mix(in srgb,var(--eade-paper) 80%,transparent) calc(50% - 120px),color-mix(in srgb,var(--eade-paper) 20%,transparent) calc(50% + 60px),transparent calc(50% + 200px)),linear-gradient(180deg,transparent 70%,var(--eade-paper) 100%)}
-.home-atlas-map-year{position:absolute;right:calc(50% - 590px);bottom:200px;color:color-mix(in srgb,var(--eade-ink) 22%,transparent);font: 600 clamp(64px,8vw,112px)/1 var(--eade-display);letter-spacing:-.04em;pointer-events:none}
-:root[data-eade-theme="dark"] .home-atlas-map{background-image:var(--home-map-dark,url(/home/mapa-1500-oscuro.webp))}
-.home-atlas-copy{grid-column:1;align-self:start;padding:18px 0 0}
-.home-atlas-copy h1{margin:14px 0 16px;color:var(--eade-ink);font: 600 clamp(40px,5vw,64px)/1.03 var(--eade-display);letter-spacing:-.03em;text-wrap:balance}
-.home-atlas-copy>p{max-width:500px;margin:0 0 22px;color:var(--eade-muted);font-size:var(--fs-lg, 15px);line-height:1.65}
-.home-atlas-copy .home-search{margin:0;max-width:540px}
-/* A defined field: card ground, border and shadow instead of an underline. */
-.home-atlas-copy .home-search-field{padding:13px 16px;border:1px solid var(--eade-border-strong);border-radius:14px;background:var(--eade-paper-bright);box-shadow:0 10px 30px color-mix(in srgb,var(--eade-ink) 14%,transparent);color:var(--eade-muted)}
-.home-atlas-copy .home-search-field:focus-within{border-color:var(--eade-wine);box-shadow:0 0 0 3px color-mix(in srgb,var(--eade-wine) 22%,transparent),0 10px 30px color-mix(in srgb,var(--eade-ink) 14%,transparent)}
-.home-atlas-copy .home-search-field input{font-size:16px;color:var(--eade-ink)}
-.home-atlas-copy .home-search form>label{margin-bottom:8px}
-.home-atlas-copy .public-hero-actions{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:12px;margin-top:24px}
-.home-atlas-copy .public-hero-actions :is(.public-primary,.public-secondary){min-height:50px;padding:0 26px;gap:10px;border-radius:999px;font-size:var(--fs-md, 14px);font-weight:650}
-.home-atlas-copy .public-hero-actions .public-secondary{background:var(--eade-paper-bright);border:1px solid var(--eade-border-strong)}
-/* Under the map: the years, and the sovereigns of the chosen one. */
-.home-atlas-panel{grid-column:1/-1;border:1px solid var(--eade-border);border-radius:var(--r-lg, 16px);background:color-mix(in srgb,var(--eade-paper-bright) 94%,transparent)}
-.home-atlas-label{flex:none;color:var(--eade-muted);font:600 var(--fs-sm)/1.4 var(--eade-sans)}
-.home-atlas-rulers{display:flex;align-items:center;gap:20px;padding:12px 20px;border-top:1px solid var(--eade-border)}
-.home-atlas-rulers ul{flex:1;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;list-style:none;margin:0;padding:0}
-.home-atlas-rulers li a{display:flex;gap:10px;align-items:center;color:var(--eade-ink);text-decoration:none}
-.home-atlas-rulers li a:hover strong{color:var(--eade-wine)}
-.home-atlas-rulers .home-atlas-ruler-portrait{flex:none;width:38px;height:38px;border-radius:50%;overflow:hidden;background:var(--home-art)}
-.home-atlas-rulers strong{display:block;font-size:13px;font-weight:600;line-height:1.3}
-.home-atlas-rulers small{display:block;color:var(--eade-muted);font-size:12px;line-height:1.4}
-.home-atlas-years{display:flex;align-items:center;gap:20px;padding:14px 20px}
-.home-atlas-years>div{position:relative;flex:1;display:flex;justify-content:space-between}
-.home-atlas-years>div::before{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:var(--eade-border-strong)}
-.home-atlas-years>div button{font:600 13px/1 var(--eade-sans);cursor:pointer;position:relative;padding:6px 12px;border:1px solid var(--eade-border-strong);border-radius:999px;background:var(--eade-paper-bright);color:var(--eade-ink);font:600 13px/1 var(--eade-sans);text-decoration:none}
-.home-atlas-years>div button:hover{border-color:var(--eade-wine);color:var(--eade-wine)}
-.home-atlas-years>div button[aria-pressed="true"]{background:var(--eade-wine-fill);border-color:var(--eade-wine-fill);color:#fff}
-.public-home .home-atlas-stats{max-width:none;margin:8px 0 0;border-top:1px solid var(--eade-border);border-bottom:1px solid var(--eade-border)}
-.home-atlas-open{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:190px;min-height:40px;padding:0 18px;border-radius:999px;background:var(--eade-wine-fill);color:#fff!important;font:650 13px/1 var(--eade-sans);text-decoration:none!important;white-space:nowrap}
-.home-atlas-open:hover{background:var(--eade-wine-fill-hover)}
-.home-atlas-open.home-atlas-year-page{min-width:0;background:transparent;border:1px solid var(--eade-wine);color:var(--eade-wine)!important}
-.home-atlas-open.home-atlas-year-page:hover{background:var(--eade-wine-fill);color:#fff!important}
-/* 14.5.1 · DM Sans has no tabular figures: every year takes the same width, so the two buttons and the row of
-   years stay still when another year is chosen. */
-.home-atlas-open-year{display:inline-block;width:2.4em}
-/* Between the tablet layout and 1180 px the years and the two buttons do not fit in one row: the buttons
-   go above the years, as on a tablet, instead of shrinking under their own text. */
-@media (min-width:981px) and (max-width:1180px){
-  .home-atlas-years{flex-wrap:wrap;row-gap:14px}
-  .home-atlas-years>.home-atlas-label{flex:1}
-  .home-atlas-years>div{flex-basis:100%;order:2}
-}
-/* The cards of people and stories: an image, a title, a line and a link or the years. */
-.home-card{display:flex;flex-direction:column;height:100%}
-.public-site .home-card-main{display:block;color:var(--eade-ink);text-decoration:none}
-.home-card-art{display:block;aspect-ratio:4/5;border-radius:var(--r-md, 10px);overflow:hidden;background:var(--home-art)}
-.home-card-art img{transition:transform .7s cubic-bezier(.22,1,.36,1)}
-.home-card-main:is(:hover,:focus-visible) .home-card-art img{transform:scale(1.045)}
-.home-card h3{margin:14px 0 6px;font:600 17px/1.25 var(--eade-title);letter-spacing:-.01em}
-.home-card-main:hover h3{color:var(--eade-wine)}
-.home-card p{margin:0 0 8px;text-wrap:pretty;color:var(--eade-muted);font:14px/1.5 var(--eade-sans)}
-.home-card small{margin-top:auto;color:var(--eade-muted);font:600 var(--fs-sm)/1.5 var(--eade-sans)}
-.home-card .home-text-link{align-self:flex-start;min-height:32px;margin-top:auto;font-size:13px}
-@media (max-width:650px){.home-card .home-text-link{min-height:44px}}
-@media (prefers-reduced-motion:reduce){.home-card-art img{transition:none}.home-card-main:is(:hover,:focus-visible) .home-card-art img{transform:none}}
-/* Person of the day */
-.home-daily{display:grid;grid-template-columns:340px 1fr;gap:40px;align-items:center;padding:48px 0 30px!important;border-top:0!important}
-.home-daily-art{display:block;height:420px;border-radius:var(--r-md, 10px);overflow:hidden;background:var(--home-art)}
-.home-daily-copy h2{margin:10px 0 6px;font: 600 clamp(34px,4vw,50px)/1.05 var(--eade-display);letter-spacing:-.025em}
-.home-daily-copy h2 a{color:var(--eade-ink);text-decoration:none}
-.home-daily-copy h2 a:hover{color:var(--eade-wine)}
-.home-daily-meta{margin:0 0 18px;color:var(--eade-muted);font:15px/1.4 var(--eade-sans)}
-.home-daily-text{max-width:640px;margin:0;color:var(--eade-ink);font:16px/1.65 var(--eade-sans)}
-.home-daily-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
-.home-daily-actions :is(.public-primary,.public-secondary){min-height:46px;padding:0 22px;gap:9px;border-radius:999px;font-weight:650}
-/* Reserved space while the person of the day loads. */
-.home-daily-loading{min-height:420px}
-/* Dynasty cards: arms on a plain ground. */
-.home-feature-art.home-dynasty-art{height:220px}
-.home-dynasty-art{display:grid;place-items:center;background:var(--eade-paper-soft);border:1px solid var(--eade-border)}
-.home-feature-dynasty .home-feature-copy p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-@media (max-width:980px){
-  .home-atlas-map{background-image:var(--home-map-light-small,url(/home/mapa-1500-claro-800.webp))}
-  :root[data-eade-theme="dark"] .home-atlas-map{background-image:var(--home-map-dark-small,url(/home/mapa-1500-oscuro-800.webp))}
-  .home-atlas-hero{grid-template-columns:1fr;min-height:0;padding-top:0}
-  .home-atlas-map{position:relative;z-index:0;grid-row:1;left:auto;right:auto;margin:0;border-radius:var(--r-md, 10px);height:240px;background-size:cover;background-position:58% 30%;-webkit-mask-image:linear-gradient(180deg,#000 70%,transparent);mask-image:linear-gradient(180deg,#000 70%,transparent)}
-  .home-atlas-copy{grid-column:1;padding:0;background:none}
-  .home-atlas-panel{grid-column:1}
-  .home-atlas-rulers{align-items:flex-start;flex-direction:column;gap:12px}
-  .home-atlas-rulers ul{width:100%;grid-template-columns:repeat(3,minmax(0,1fr))}
-  .home-atlas-years{flex-wrap:wrap}
-  .home-atlas-years>div{flex-basis:100%;flex-wrap:wrap;gap:8px;justify-content:flex-start;order:2}
-  .home-atlas-years>div::before{display:none}
-  .home-daily{grid-template-columns:1fr;gap:22px}
-  .home-daily-art{height:320px}
-}
-@media (max-width:980px){.home-atlas-map::before{background:linear-gradient(180deg,transparent 65%,var(--eade-paper) 100%)}.home-atlas-map-year{right:14px;bottom:14px;font-size:44px}}
+/* Home page. One column of 1280 px, ten columns inside it and one card: an image, a name and a line. */
+.public-home.home-atlas{--home-band:color-mix(in srgb,var(--eade-border) 30%,var(--eade-paper));--home-track:color-mix(in srgb,var(--eade-border) 60%,var(--eade-paper));--house-share:50%;--home-gap:80px;--home-side:max(clamp(16px,5.5vw,80px),calc((100% - 1280px)/2));width:100%;max-width:none;padding:0;overflow-x:clip;line-height:1.35}
+html[data-eade-theme="dark"] .public-home.home-atlas{--home-band:var(--eade-paper-soft);--home-track:color-mix(in srgb,var(--eade-border) 50%,var(--eade-paper-soft));--house-share:42%}
+.home-section{padding:var(--home-gap) var(--home-side)}
+.home-band{--home-ground:var(--home-band);background:var(--home-band)}
+.home-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:4px 32px;margin-bottom:28px}
+.home-head h2{margin:0;font:600 44px/1.08 var(--eade-display);letter-spacing:0;text-wrap:balance}
+.home-atlas .home-link{display:inline-flex;align-items:center;min-height:44px;padding:0;border:0;background:none;color:var(--eade-wine);font:700 16px/1.3 var(--eade-sans);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;cursor:pointer}
+.home-atlas .home-link:hover{color:var(--eade-ink)}
+.home-atlas :is(a,button,input):focus-visible{outline:2px solid var(--eade-wine);outline-offset:3px;border-radius:var(--r-sm)}
+.home-year{color:var(--eade-wine);font-variant-numeric:lining-nums}
 
-/* 6.0.15: the hero's own stacking context sits above the stats and carousels
-   that follow it, and the text column above the time line, so the search
-   dropdown is never painted over. */
-.home-atlas-hero{z-index:2}
-.home-atlas-copy{position:relative;z-index:3}
+/* The row of cards: ten in a line, or a strip that scrolls sideways when they do not fit. */
+.home-row{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:12px;margin:0;padding:0;list-style:none}
+.public-site .home-tile{display:block;color:var(--eade-ink);text-decoration:none}
+.home-tile strong{display:block;font-size:16px;font-weight:700;line-height:1.25;overflow-wrap:break-word}
+.home-tile small{display:block;margin-top:4px;color:var(--eade-muted);font-size:14px;line-height:1.35}
+.home-tile:hover strong{color:var(--eade-wine)}
+.home-photo{position:relative;display:block;width:100%;height:auto;aspect-ratio:3/4;margin-bottom:12px;border-radius:8px;overflow:hidden;background-color:var(--home-track)}
+.home-photo img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.22,1,.36,1)}
+.home-photo.home-portrait:has(svg){display:grid}
+.home-tile:hover .home-photo img{transform:scale(var(--photo-hover,1.03))}
+@media (prefers-reduced-motion:reduce){.home-photo img{transition:none}}
 
-/* 6.1.0: on phones the map was a 240 px decorative band and the slowest element of the first view. Hidden, it is not downloaded. */
-@media (max-width:650px){.home-atlas-map{display:none}}
-/* A shorter opening on phones: three rulers. */
-@media (max-width:650px){.home-atlas-rulers ul{grid-template-columns:1fr}.home-atlas-rulers li:nth-child(n+4){display:none}}
+/* Opening: the title and the search over the map, and the panel of the chosen year. */
+.home-atlas-hero{position:relative;z-index:2;isolation:isolate;padding-top:40px;padding-bottom:72px}
+.home-atlas-map{position:absolute;z-index:-1;top:0;left:max(540px,calc(100% - 900px));width:900px;height:640px;background:var(--home-map-light) 60% 40%/cover no-repeat;filter:saturate(.48) sepia(.14);opacity:.82;transition:background-image .35s ease;
+  -webkit-mask-image:linear-gradient(90deg,transparent 4%,#000 46%),linear-gradient(#000 70%,transparent);-webkit-mask-composite:source-in;
+  mask-image:linear-gradient(90deg,transparent 4%,#000 46%),linear-gradient(#000 70%,transparent);mask-composite:intersect}
+html[data-eade-theme="dark"] .home-atlas-map{background-image:var(--home-map-dark);filter:saturate(.5) brightness(.8)}
+/* On very wide screens the right edge of the map would show. */
+@media (min-width:1600px){.home-atlas-map{left:calc(50% - 100px);-webkit-mask-image:linear-gradient(90deg,transparent 4%,#000 46%,#000 88%,transparent),linear-gradient(#000 70%,transparent);mask-image:linear-gradient(90deg,transparent 4%,#000 46%,#000 88%,transparent),linear-gradient(#000 70%,transparent)}}
+/* The results of the search open over the panel. */
+.home-atlas-copy{position:relative;z-index:3;width:min(560px,100%);margin-bottom:36px}
+.home-atlas-copy h1{margin:0;font:600 66px/1 var(--eade-display);letter-spacing:-.01em;text-wrap:balance}
+.home-atlas-copy>p{margin:20px 0 24px;color:var(--eade-muted);font-size:18px;line-height:1.55}
+.home-atlas-copy .home-search{max-width:none;margin:0}
+.home-atlas-copy .home-search :is(form>label,.home-search-hint){position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.home-atlas-copy .home-search-field{height:56px;padding:0 8px 0 18px;border:1px solid var(--eade-border-strong);border-radius:10px;background:var(--eade-paper-bright);box-shadow:0 6px 22px color-mix(in srgb,var(--eade-ink) 9%,transparent)}
+html[data-eade-theme="dark"] .home-atlas-copy .home-search-field{box-shadow:none}
+.home-atlas-copy .home-search-field:focus-within{outline:0;border-color:var(--eade-wine);box-shadow:0 0 0 3px color-mix(in srgb,var(--eade-wine) 22%,transparent)}
+.home-atlas-copy .home-search-field input{height:100%;font-size:16px;text-overflow:ellipsis}
+.home-atlas-copy .home-search-field input:focus-visible{outline:0}
+.home-atlas-copy .home-search-results strong{font-family:var(--eade-sans)}
+.home-atlas-copy .home-known{display:flex;flex-wrap:wrap;gap:0 18px;margin:10px 0 0;font-size:15px}
+.home-known>*{display:inline-flex;align-items:center;min-height:32px}
+.public-site .home-known a{color:var(--eade-ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.public-site .home-known a:hover{color:var(--eade-wine)}
+.home-atlas-copy .public-hero-actions{justify-content:flex-start;gap:10px;margin-top:14px}
+.home-atlas-panel{position:relative;padding:22px 28px 26px;border:1px solid var(--eade-border);border-radius:12px;background:var(--eade-paper-bright)}
+.home-panel-head{display:flex;align-items:center;justify-content:space-between;gap:16px 32px;margin-bottom:20px}
+.home-panel-head h2{margin:0;font:600 36px/1 var(--eade-display);white-space:nowrap}
+.home-panel-head .home-year{display:inline-block;min-width:2.1em}
+.home-panel-actions{display:flex;gap:10px}
+/* The years are points on a line; each one is as wide as its share of it. */
+.home-atlas-years{flex:1;max-width:560px}
+.home-atlas-years>div{position:relative;display:grid;grid-template-columns:repeat(8,1fr)}
+.home-atlas-years>div::before{content:"";position:absolute;left:6.25%;right:6.25%;top:13px;height:2px;background:color-mix(in srgb,var(--eade-wine) 45%,var(--eade-paper-bright))}
+.home-atlas-years button{position:relative;height:48px;padding:24px 0 0;border:0;background:none;color:var(--eade-muted);font:600 15px/1.2 var(--eade-sans);cursor:pointer}
+.home-atlas-years button::before{content:"";position:absolute;left:calc(50% - 6px);top:8px;width:12px;height:12px;border:2px solid var(--eade-wine);border-radius:50%;background:var(--eade-paper-bright)}
+.home-atlas-years button:is(:hover,[aria-pressed="true"]){color:var(--eade-wine)}
+.home-atlas-years button[aria-pressed="true"]{font-weight:700}
+.home-atlas-years button[aria-pressed="true"]::before{background:var(--eade-wine);box-shadow:0 0 0 4px color-mix(in srgb,var(--eade-wine) 20%,var(--eade-paper-bright))}
+.home-atlas-open{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap}
+/* 14.5.1: the year takes a fixed width, so choosing another one moves nothing. */
+.home-atlas-open-year{display:inline-block;width:2.25em;text-align:left}
+.home-atlas-open,.home-atlas-years button{font-variant-numeric:tabular-nums}
 
-/* 6.1.2: the year inside the button changes; its width must not. Figures of equal width and a fixed minimum. */
-.home-atlas-open,.home-atlas-years>div button,.home-atlas-map-year{font-variant-numeric:tabular-nums}
+/* Twelve kingdoms, 1200–1800. The colours are those of the houses, mixed with the ground. */
+.home-chart{--chart-columns:117px minmax(0,1fr) 208px;position:relative;margin-bottom:52px}
+.home-chart-head,.home-chart li{display:grid;grid-template-columns:var(--chart-columns);gap:12px;align-items:center}
+.home-chart-head label{grid-column:3;grid-row:1;padding-left:6px;font:600 30px/1 var(--eade-display);white-space:nowrap}
+.home-chart-scale{grid-column:2;grid-row:1;min-width:0}
+.home-chart input{appearance:none;-webkit-appearance:none;position:relative;z-index:3;display:block;width:calc(100% + 24px);height:44px;margin:0 -12px;background:none;cursor:ew-resize;touch-action:pan-y}
+.home-chart input::-webkit-slider-runnable-track{height:2px;background:var(--eade-wine)}
+.home-chart input::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;margin-top:-11px;border:4px solid var(--home-band);border-radius:50%;background:var(--eade-wine)}
+.home-chart input::-moz-range-track{height:2px;background:var(--eade-wine)}
+.home-chart input::-moz-range-thumb{width:16px;height:16px;border:4px solid var(--home-band);border-radius:50%;background:var(--eade-wine)}
+.home-chart-ticks{position:relative;height:26px;color:var(--eade-muted);font-size:14px}
+.home-chart-ticks span{position:absolute;transform:translateX(-50%)}
+.home-chart-ticks span:first-child{transform:none}
+.home-chart-ticks span:last-child{transform:translateX(-100%)}
+.home-chart ul{position:relative;display:grid;gap:6px;margin:0;padding:0;list-style:none}
+/* The chosen year, across every row. */
+.home-chart ul::after{content:"";position:absolute;z-index:1;top:0;bottom:0;left:calc(129px + (100% - 349px)*var(--chosen));width:2px;margin-left:-1px;background:var(--eade-ink);pointer-events:none}
+.home-chart-kingdom{font-size:16px;font-weight:600}
+.home-chart-bar{position:relative;height:32px;border-radius:4px;overflow:hidden;background:var(--home-track)}
+/* A name that does not fit in its bar wraps to a second line, which is cut off. */
+.home-chart-bar i{position:absolute;top:0;bottom:0;display:flex;flex-wrap:wrap;overflow:hidden;background:color-mix(in srgb,var(--house) var(--house-share),var(--home-band));color:var(--eade-ink);font-style:normal;font-size:14px;line-height:32px}
+.home-chart-bar i::before{content:"";width:0;height:32px}
+.home-chart-bar b{padding:0 6px 0 8px;font-weight:600;white-space:nowrap}
+.home-chart-ruler{min-width:0;padding-left:6px;font-size:15px;font-weight:700;line-height:1.15}
+.home-chart-ruler a{text-decoration:none}
+.home-chart-ruler a:hover{color:var(--eade-wine);text-decoration:underline;text-underline-offset:3px}
+.home-arms .dynasty-arms{display:block;width:100%;max-width:96px;height:auto;aspect-ratio:200/220;margin-bottom:12px;object-fit:contain;object-position:0 50%}
 
-/* 7.9.0: the wide map is its own box, the size of the image, feathered on every
-   edge with a mask. The page no longer shows the image's hard edges (Greenland
-   cut at the top, the left and right borders on wide screens, the bottom line
-   above the figures), and the islands under the title fade out. */
-@media (min-width:981px){
-  .home-atlas-map{background:none}
-  /* The mask already fades the map into the page: no band of paper of another tone. */
-  .home-atlas-map::before{display:none}
-  :root[data-eade-theme="dark"] .home-atlas-map{background-image:none}
-  .home-atlas-map::after{content:"";position:absolute;z-index:-1;top:-36px;bottom:0;left:72vw;aspect-ratio:2000/1524;transform:translateX(-50%);
-    background:var(--home-map-light,url(/home/mapa-1500-claro.webp)) center/100% 100% no-repeat;transition:background-image .35s ease;
-    -webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.18) 14%,rgba(0,0,0,.7) 30%,#000 42%,#000 90%,transparent 100%),linear-gradient(180deg,#000 0,#000 74%,transparent 98%);
-    -webkit-mask-composite:source-in;
-    mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.18) 14%,rgba(0,0,0,.7) 30%,#000 42%,#000 90%,transparent 100%),linear-gradient(180deg,#000 0,#000 74%,transparent 98%);
-    mask-composite:intersect}
-  :root[data-eade-theme="dark"] .home-atlas-map::after{background-image:var(--home-map-dark,url(/home/mapa-1500-oscuro.webp))}
-}
+/* The line of parents and children */
+.home-line .home-photo{margin-bottom:0}
+.home-line-dot{position:relative;display:block;height:28px}
+.home-line-dot::before{content:"";position:absolute;top:13px;left:0;right:-12px;height:2px;background:var(--eade-wine)}
+.home-line li:first-child .home-line-dot::before{left:50%}
+.home-line li:last-child .home-line-dot::before{right:50%}
+.home-line-dot::after{content:"";position:absolute;top:8px;left:calc(50% - 6px);width:12px;height:12px;border-radius:50%;background:var(--eade-wine)}
+.home-line-parent{display:block;margin-top:4px;color:var(--eade-wine);font-size:14px;font-weight:600}
 
-/* 7.9.0: skeletons for the person of the day and «Hoy en la Historia». They take
-   the size of the finished blocks, so the page does not grow when data arrive. */
-.public-home{--home-sk-fill:var(--eade-border,#e3d9c4);--home-sk-highlight:var(--eade-paper-bright,#fff9ec)}
-:root[data-eade-theme="dark"] .public-home{--home-sk-fill:#4a4238;--home-sk-highlight:#5d5447}
-.home-sk{display:block;border-radius:6px;background:linear-gradient(105deg,var(--home-sk-fill) 32%,var(--home-sk-highlight) 50%,var(--home-sk-fill) 68%) 0 0/280% 100%;animation:home-sk-shimmer 1.5s linear infinite}
+/* Stories */
+.home-stories{grid-template-columns:repeat(5,minmax(0,1fr))}
+.home-stories .home-photo{aspect-ratio:1}
+.home-stories strong{font-size:18px}
+.home-stories small{font-size:15px}
+
+/* The day: its person and its dates */
+.home-day{position:relative}
+.home-day::before{content:"";position:absolute;top:0;left:var(--home-side);right:var(--home-side);height:1px;background:var(--eade-border)}
+.home-day-body{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px 72px}
+.home-day h3{margin:0 0 16px;font:700 18px/1.3 var(--eade-title)}
+.home-daily{display:grid;grid-template-columns:248px minmax(0,1fr);column-gap:28px;align-content:start}
+.home-daily h3{grid-column:1/-1}
+.home-daily .home-photo{margin:0}
+.home-daily-copy strong{display:block;font:600 34px/1.05 var(--eade-display)}
+.home-daily-copy strong a{text-decoration:none}
+.home-daily-copy strong a:hover{color:var(--eade-wine)}
+.home-daily-meta{margin:8px 0 12px;color:var(--eade-muted);font-size:15px}
+.home-daily-text{margin:0 0 20px;font-size:17px;line-height:1.55}
+.home-daily-actions{display:flex;flex-wrap:wrap;gap:10px}
+
+/* What the project is */
+.home-about-body{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 56px;font-size:17px;line-height:1.55}
+.home-about-body>p{margin:0}
+.home-about-body ul{margin:8px 0 0;padding-left:20px}
+.home-about-body li{margin-bottom:8px}
+.home-atlas-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 24px;align-content:start;margin:0}
+.home-atlas-stats div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
+.home-atlas-stats dt{color:var(--eade-muted);font-size:16px}
+.home-atlas-stats dd{margin:0 0 4px;color:var(--eade-wine);font:600 48px/1 var(--eade-display);font-variant-numeric:lining-nums}
+
+/* Placeholders with the size of the finished blocks, so the page does not grow when the data arrive. */
+.home-sk{display:block;border-radius:var(--r-sm);background:linear-gradient(105deg,var(--home-track) 32%,var(--eade-paper-bright) 50%,var(--home-track) 68%) 0 0/280% 100%;animation:home-sk-shimmer 1.5s linear infinite}
 @keyframes home-sk-shimmer{from{background-position:150% 0}to{background-position:-150% 0}}
 :root[data-eade-motion="reduce"] .home-sk{animation:none}
 @media (prefers-reduced-motion:reduce){.home-sk{animation:none}}
-.home-daily-loading .home-daily-art.home-sk{border-radius:var(--r-md, 10px);background:linear-gradient(105deg,var(--home-sk-fill) 32%,var(--home-sk-highlight) 50%,var(--home-sk-fill) 68%) 0 0/280% 100%}
-.home-sk-title{width:min(420px,80%);height:46px;margin:14px 0 12px}
-.home-sk-meta{width:min(260px,60%);height:18px;margin:0 0 22px}
-.home-sk-lines{display:grid;gap:10px;max-width:640px}
+.home-sk-day{width:min(300px,60vw);height:47px}
+.home-sk-title{width:min(320px,80%);height:36px}
+.home-sk-meta{width:min(240px,60%);height:18px;margin:10px 0 16px}
+.home-sk-lines{display:grid;gap:12px;margin-bottom:24px}
 .home-sk-lines i{height:15px}
 .home-sk-lines i:last-child{width:62%}
-.home-daily-loading .home-daily-actions{display:flex;opacity:.6}
-.home-daily-loading .home-daily-art::after{display:none}
-.home-sk-day{width:min(300px,70vw);height:42px;margin-top:10px}
-.home-sk-picker{width:260px;height:44px;border-radius:999px}
-.home-onthisday-skeleton .home-onthisday-art.home-sk{border-radius:var(--r-sm, 6px)}
-.home-onthisday-skeleton .home-onthisday-copy{display:grid;gap:7px}
-.home-sk-kind{width:90px;height:10px}
-.home-sk-line{height:15px}
-.home-sk-line.short{width:55%}
-.home-onthisday-status{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-.home-sk-more{width:170px;height:40px;margin-top:6px;border-radius:999px}
+.home-sk-line{width:70%;height:18px}
 
-/* The colours of the previews are those of the Atlas; on the home page they step back behind the text. */
-.home-atlas-map{filter:saturate(.48) sepia(.14);opacity:.82}
-:root[data-eade-theme="dark"] .home-atlas-map{filter:saturate(.5) brightness(.8);opacity:.85}
+@media (max-width:1240px){
+  .home-panel-head{flex-wrap:wrap}
+  .home-panel-actions{flex:1;justify-content:flex-end}
+  .home-atlas-years{order:3;flex:1 1 100%;max-width:none}
+}
+/* Ten cards in a line stop fitting: they scroll. */
+@media (max-width:1100px){
+  .home-row{display:flex;margin-inline:calc(var(--home-strip,var(--home-pad))*-1);padding:0 var(--home-strip,var(--home-pad)) 8px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:var(--eade-border-strong) transparent}
+  .home-row>li{flex:0 0 124px;min-width:0}
+  .home-arms>li{flex-basis:112px}
+  .home-stories>li{flex-basis:220px}
+  .home-atlas{--home-pad:clamp(16px,5.5vw,80px)}
+  .home-atlas-panel{--home-strip:28px}
+  .home-chart{--chart-columns:92px minmax(0,1fr) 172px}
+  .home-chart ul::after{left:calc(104px + (100% - 288px)*var(--chosen))}
+  .home-chart-head label{font-size:28px}
+  .home-day-body{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:980px){
+  .public-home.home-atlas{--home-gap:60px}
+  .home-atlas-map{background-image:var(--home-map-light-small)}
+  html[data-eade-theme="dark"] .home-atlas-map{background-image:var(--home-map-dark-small)}
+  .home-about-body{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .home-about-body>p{grid-column:1/-1}
+}
+@media (max-width:760px){
+  /* The ruler goes over the bar, and six kingdoms are enough. */
+  .home-chart{margin-bottom:32px}
+  .home-chart-head{display:block}
+  .home-chart-head label{display:block;padding:0 0 8px}
+  .home-chart li:not([data-phone]){display:none}
+  .home-chart ul{gap:10px}
+  .home-chart ul::after{left:calc(100%*var(--chosen))}
+  .home-chart li{grid-template-columns:auto minmax(0,1fr);gap:4px 12px}
+  .home-chart :is(.home-chart-kingdom,.home-chart-ruler){position:relative;z-index:2;display:flex;align-items:center;min-height:24px;background:var(--home-band);font-size:14px}
+  .home-chart-ruler{grid-row:1;grid-column:2;justify-content:flex-end;padding:0;text-align:right}
+  .home-chart-ticks span:nth-child(even){display:none}
+  .home-chart-bar{grid-column:1/-1;height:28px}
+  .home-chart-bar i{font-size:13px;line-height:28px}
+  .home-chart-bar i::before{height:28px}
+}
+@media (max-width:650px){
+  /* 6.1.0: on phones the map was a decorative band and the slowest element of the first view. Hidden, it is not downloaded. */
+  .home-atlas-map{display:none}
+  .public-home.home-atlas{--home-gap:48px;--home-pad:16px;--home-side:16px}
+  .home-atlas-hero{padding-top:32px;padding-bottom:40px}
+  .home-atlas-copy{margin-bottom:28px}
+  .home-atlas-copy h1{font-size:44px}
+  .home-atlas-copy>p{margin:16px 0 20px;font-size:17px}
+  .home-atlas-copy .home-known{gap:0 16px;margin-top:8px}
+  .home-known>*{min-height:44px}
+  .home-atlas-copy .public-hero-actions{margin-top:8px}
+  .home-head{margin-bottom:18px}
+  .home-head h2{font-size:34px}
+  .home-row{scrollbar-width:none}
+  .home-atlas-panel{--home-strip:16px;padding:18px 16px}
+  /* The two buttons go under the portraits. */
+  .home-atlas-panel{display:flex;flex-direction:column}
+  .home-panel-head{display:contents}
+  .home-panel-actions{order:1;flex-direction:column;margin-top:12px}
+  .home-atlas-years,.home-atlas-panel .home-row{margin-top:12px}
+  .home-panel-head h2{font-size:32px}
+  .home-atlas-years{flex:none;order:0;margin-inline:-16px;padding:0 16px;overflow-x:auto;scrollbar-width:none}
+  .home-atlas-years>div{width:560px}
+  .home-daily{grid-template-columns:minmax(0,1fr);row-gap:18px}
+  .home-daily h3{margin:0}
+  .home-daily .home-photo{aspect-ratio:1}
+  .home-about-body{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:360px){.home-atlas-copy h1{font-size:40px}.home-head h2{font-size:32px}.home-panel-actions .home-atlas-open{padding-inline:12px}}

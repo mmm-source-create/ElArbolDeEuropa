@@ -82,7 +82,7 @@ test('home: typing does not resize the search box or the map, and the year butto
   assert.match(search, /\.home-search\.is-active \.home-search-hint\{visibility:hidden\}/);
   assert.doesNotMatch(search, /is-active \.home-search-hint\{visibility:hidden;height:0/);
   const atlas = read('src/features/public/home-atlas.css');
-  assert.match(atlas, /\/auto 800px no-repeat/);
+  assert.match(atlas, /\.home-atlas-map\{position:absolute;[^}]*height:640px/);
   assert.match(atlas, /\.home-atlas-open,[^{]*\{font-variant-numeric:tabular-nums\}/);
 });
 

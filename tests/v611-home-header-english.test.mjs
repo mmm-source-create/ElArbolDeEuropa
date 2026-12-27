@@ -17,8 +17,8 @@ test('every year of the home time line has a map in both themes', () => {
 
 test('the time line previews a year on the page; only the button opens the Atlas', () => {
   const home = read('src/features/public/HomePage.jsx');
-  assert.match(home, /<button key=\{y\} type="button" aria-pressed=\{y === year\}[^>]*onClick=\{\(\) => setYear\(y\)\}/);
-  assert.match(home, /<a className="home-atlas-open" href=\{atlasYear\(year\)\}>/);
+  assert.match(home, /<button key=\{y\} type="button" aria-pressed=\{y === year\}[^>]*onClick=\{\(\) => onYear\(y\)\}/);
+  assert.match(home, /<a className="home-atlas-open" href=\{`\/\$\{locale\}\?atlas=1&anio=\$\{year\}&panel=europa`\}>/);
   assert.match(home, /--home-map-light': `url\(\$\{mapImage\(year, false\)\}\)`/);
   assert.doesNotMatch(home, /Una vida lleva a otra|One life leads to another/);
 });
@@ -29,7 +29,7 @@ test('the faces of a story go to the person who appears in most chapters, ties g
   const story = {pasos: [pass('CARLOS5', 'CARLOS5', 'FEL2ESP'), pass('FEL2ESP', 'FEL2ESP', 'SIN-RETRATO'), pass('ISAB1CAST', 'CARLOS5', 'ISAB1CAST', 'SIN-RETRATO')]};
   assert.deepEqual(storyFaces(story, 4), ['CARLOS5', 'FEL2ESP', 'ISAB1CAST']);
   const home = JSON.parse(read('src/generated/home.json'));
-  assert.equal(Object.keys(home.gobernantesPorAnio).length, HOME_YEARS.length);
+  assert.equal(Object.keys(home.history.sovereigns).length, HOME_YEARS.length);
 });
 
 test('the home page shows each story with the cover of the stories index, in both languages', () => {

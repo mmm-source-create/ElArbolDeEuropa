@@ -16,8 +16,8 @@ const person = id => PERSONAS.find(p => p.id === id);
 
 test('the home search dropdown opens under the field and above the rest of the page', () => {
   const css = read('src/features/public/home-atlas.css');
-  assert.match(css, /\.home-atlas-hero\{z-index:2\}/);
-  assert.match(css, /\.home-atlas-copy\{position:relative;z-index:3\}/);
+  assert.match(css, /\.home-atlas-hero\{position:relative;z-index:2;/);
+  assert.match(css, /\.home-atlas-copy\{position:relative;z-index:3;/);
   assert.match(read('src/features/public/home-search.css'), /\.home-search\.is-active \.home-search-hint\{visibility:hidden/);
   assert.match(read('src/features/public/HomeSearch.jsx'), /home-search\$\{active \? ' is-active' : ''\}/);
 });

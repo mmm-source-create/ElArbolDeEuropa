@@ -78,10 +78,10 @@ test('the root, trailing slashes and /index.html redirect permanently; the home 
   const routes = json('routes.json');
   assert.deepEqual(routes.redirects[0], {source: '/', destination: '/es', permanent: true});
   const prerender = read('scripts/generate/prerender-ssg.mjs');
-  assert.match(prerender, /homeMapImage\(1500,dark,small\)/);
+  assert.match(prerender, /homeMapImage\(HOME_YEAR,dark,small\)/);
   assert.match(read('scripts/lib/ssg-utils.mjs'), /media="not all"/);
   // Phones do not show the home map, so it is neither preloaded nor downloaded there.
-  assert.match(read('src/features/public/home-atlas.css'), /@media \(max-width:650px\)\{\.home-atlas-map\{display:none\}\}/);
+  assert.match(read('src/features/public/home-atlas.css'), /@media \(max-width:650px\)\{[^@]*\.home-atlas-map\{display:none\}/);
   assert.match(prerender, /min-width: 651px\) and \(max-width: 980px/);
 });
 
@@ -95,7 +95,7 @@ test('portraits have a 576 px variant, which phones use on the home cards', () =
   }
   const key = Object.keys(IMAGE_VARIANTS).find(k => IMAGE_VARIANTS[k].variants.some(v => v.width === 768));
   assert.match(responsiveImage(key).srcSet, /576w/);
-  assert.match(read('src/features/public/HomeDiscovery.jsx'), /sizes = '\(max-width: 650px\) 76vw, 300px'/);
+  assert.match(read('src/features/public/Portrait.jsx'), /sizes = '\(max-width: 650px\) 76vw, 300px'/);
   for (const year of [1250, 1500, 1789]) for (const theme of ['claro', 'oscuro']) assert.ok(fs.existsSync(new URL(`../public/home/mapa-${year}-${theme}-800.webp`, import.meta.url)));
 });
 

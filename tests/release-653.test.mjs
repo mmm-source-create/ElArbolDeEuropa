@@ -21,9 +21,9 @@ test('6.5.3: the saved-items menu has a single outside-click handler, so its own
   assert.match(menu, /rootRef\.current\?\.contains\(event\.target\)/);
 });
 
-test('6.5.3: the home page shows fifteen houses', () => {
+test('6.5.3: the home page shows ten houses', () => {
   const home = JSON.parse(fs.readFileSync('public/catalogos/home.json', 'utf8'));
-  assert.equal(home.dinastiasCarrusel.length, 15);
+  assert.equal(home.dinastiasCarrusel.length, 10);
 });
 
 test('6.5.3: twenty-two portraits for relevant people without one, credited in both languages', () => {

@@ -7,7 +7,7 @@
 .wrap{--fs-2xs:10px;--fs-xs:11px;--fs-sm:12px;--fs-md:13px;--fs-lg:15px}
 
 /* Display lettering is reserved for headings; long-form text retains its reading face. */
-.public-site .public-main :is(h1, .public-section-heading h2, .home-discovery-heading h2, .story-reading h2),
+.public-site .public-main :is(h1, .public-section-heading h2, .story-reading h2),
 .public-site .public-main .public-person-hero-copy > h1 {
   font-family: var(--eade-display);
   font-weight: 600;
@@ -18,7 +18,6 @@
   font: 600 clamp(16px,2vw,21px)/1.2 var(--eade-title);
   color: var(--eade-wine);
 }
-.public-site .home-atlas-copy .home-eyebrow {color:var(--eade-wine)}
 html[data-eade-theme="dark"] .public-site .public-primary {
   background:#ffbfa9;
   color:#34201d;
@@ -33,23 +32,20 @@ html[data-eade-theme="dark"] .public-site .public-primary {
 :root:root:root .public-site .home-atlas-open{border:1px solid var(--eade-border-strong);background:var(--eade-paper-bright);color:var(--eade-wine)!important}
 :root:root:root .public-site .home-atlas-open:hover{border-color:var(--eade-wine);background:var(--ctl-tint)}
 :root:root:root[data-eade-theme="dark"] .public-site .public-primary:hover{background:#ffcfbd;border-color:#ffcfbd;color:#34201d}
-/* One filled button per screen: the chosen year is a tint, not a second wine block. */
-:root:root:root .public-site .home-atlas-years>div button[aria-pressed="true"]{border-color:var(--eade-wine);background:color-mix(in srgb,var(--eade-wine) 14%,var(--eade-paper-bright));color:var(--eade-wine)}
 .public-site :is(.public-primary,.public-secondary,.home-atlas-open,.public-section-heading>a) svg{flex:none;transition:transform .2s cubic-bezier(.22,1,.36,1)}
 .public-site :is(.public-primary,.public-secondary,.home-atlas-open,.public-section-heading>a):hover svg.lucide-arrow-right{transform:translateX(3px)}
 .public-site .home-atlas-open{transition:background .2s,border-color .2s,color .2s,transform .22s}
 .public-site .home-atlas-open:active{transform:translateY(1px) scale(.985)}
 
 /* Secondary controls */
-:root:root:root :is(.public-site,.site-footer) :is(.citation-trigger,.project-support-link,.preferred-source-link,.home-onthisday-page){box-sizing:border-box;border-radius:var(--r-sm);min-height:var(--ctl-small);padding-block:0;font-size:var(--fs-sm)}
-:root:root:root .public-site :is(.people-order button,.home-onthisday-filters button){min-height:var(--ctl-small);height:auto;padding:0 15px;font-size:var(--fs-sm)}
+:root:root:root :is(.public-site,.site-footer) :is(.citation-trigger,.project-support-link,.preferred-source-link){box-sizing:border-box;border-radius:var(--r-sm);min-height:var(--ctl-small);padding-block:0;font-size:var(--fs-sm)}
+:root:root:root .public-site .people-order button{min-height:var(--ctl-small);height:auto;padding:0 15px;font-size:var(--fs-sm)}
 :root:root:root .public-site :is(.people-facet button,.people-alphabet button,.people-facets-clear){min-height:var(--ctl-chip);font-size:var(--fs-sm)}
 :root:root:root .public-site .public-reigns-controls button{width:var(--ctl-small);height:var(--ctl-small)}
-:root:root:root .public-site .home-atlas-years>div button{min-height:var(--ctl-chip)}
 :root:root:root .site-header .settings-trigger{width:var(--ctl-small);height:var(--ctl-small);border-radius:var(--r-sm);transition:background .2s,color .2s}
 :root:root:root .site-header .settings-trigger:hover{background:var(--ctl-tint);color:var(--eade-wine)}
-:root:root:root .public-site :is(.people-order,.people-facet,.people-alphabet,.home-onthisday-filters,.home-atlas-years>div,.home-carousel-navigation,.public-reigns-controls) button{transition:background .18s,border-color .18s,color .18s,transform .18s}
-:root:root:root .public-site :is(.people-order,.people-facet,.people-alphabet,.home-onthisday-filters,.home-atlas-years>div,.home-carousel-navigation,.public-reigns-controls) button:active:not(:disabled){transform:scale(.95)}
+:root:root:root .public-site :is(.people-order,.people-facet,.people-alphabet,.public-reigns-controls) button{transition:background .18s,border-color .18s,color .18s,transform .18s}
+:root:root:root .public-site :is(.people-order,.people-facet,.people-alphabet,.public-reigns-controls) button:active:not(:disabled){transform:scale(.95)}
 :root:root:root .public-site :is(.people-order,.people-facet,.people-alphabet) button:not([aria-pressed="true"]):hover{color:var(--eade-wine);background:var(--ctl-tint)}
 :root:root:root .public-site :is(.public-entity-members a){display:inline-flex;align-items:center;min-height:28px;padding:0 10px;font-size:var(--fs-xs)}
 :root:root:root .public-site :is(.public-entity-members a,.public-event-chip){transition:background .18s,border-color .18s,color .18s}
@@ -72,7 +68,6 @@ html[data-eade-theme="dark"] .public-site .public-primary {
 
 :root:root:root .public-site .public-story-card :is(.public-primary,.public-secondary){min-height:var(--ctl-small);padding:0 12px;font-size:var(--fs-sm);white-space:nowrap}
 @media (min-width:651px){.public-site .people-facet{grid-template-columns:88px minmax(0,1fr)}}
-.public-site .home-atlas-stats>span:first-child{padding-left:0}
 
 /* The index of sections is the same in people, dynasties and territories. */
 :root:root:root .public-site :is(.dynasty-nav,.territory-nav,.public-person-nav){display:flex;flex-wrap:wrap;gap:0 22px;padding-block:5px}
@@ -113,12 +108,6 @@ html[data-eade-theme="dark"] .public-site .public-primary {
   /* On a phone the index is one line that scrolls sideways. */
   :root:root:root .public-site :is(.dynasty-nav,.territory-nav,.public-person-nav){flex-wrap:nowrap;margin-inline:-16px;padding-inline:16px;overflow-x:auto;scrollbar-width:none}
   :root:root:root .public-site :is(.dynasty-nav,.territory-nav,.public-person-nav)>a{flex:none;min-height:42px}
-  .public-site .home-atlas-stats>span:nth-child(odd){padding-left:0}
-  :root:root:root .public-site .home-atlas-copy .home-eyebrow{letter-spacing:.02em}
-  /* First the year, then what to do with it. */
-  :root:root:root .public-site .home-atlas-years{gap:14px}
-  :root:root:root .public-site .home-atlas-years>div{order:0}
-  :root:root:root .public-site .home-atlas-years>.home-atlas-open{order:1;flex:1 1 100%}
   :root:root:root .public-site .public-story-card{min-height:0}
   :root:root:root .public-site .public-hero-actions>*{width:auto;padding-inline:14px}
 }
@@ -131,7 +120,6 @@ html[data-eade-theme="dark"] .public-site .public-primary {
   :root{--ctl-small:44px;--ctl-chip:44px}
   :root:root:root .public-site :is(.public-entity-members a){min-height:44px}
   :root:root:root .public-site :is(.dynasty-nav,.territory-nav,.public-person-nav)>a{min-height:44px}
-  :root:root:root .public-site .home-carousel-navigation button{width:44px;height:44px}
   :root:root:root .public-site main summary{min-height:44px;align-content:center}
   :root:root:root .public-site .claim-link a{display:inline-flex;align-items:center;min-height:32px}
 }
