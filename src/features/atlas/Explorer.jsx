@@ -747,6 +747,8 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
       lineage.has(cid) && parentIds.some((pid) => lineage.has(pid))
     );
 
+    // While connecting people, only the path between them stands out.
+    if (connectionSet) return { stroke: "#B9AF98", strokeWidth: 1.05 };
     if (isImmediate) return { stroke: "#7A2E2E", strokeWidth: 2.05 };
     if (isLineage) return { stroke: "#A9724F", strokeWidth: 1.65 };
     return { stroke: "#B9AF98", strokeWidth: 1.05 };
