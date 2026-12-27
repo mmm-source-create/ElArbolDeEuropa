@@ -20,10 +20,8 @@ import {lifeDates} from '../../src/features/public/seoText.js';
 import {isNamedDynasty} from '../../src/data/dynastyNames.js';
 import {INFO_META} from '../../src/features/public/infoPages.js';
 import {isThinTerritory} from '../../src/features/public/thinPages.js';
-import {atlasStatistics} from '../lib/statistics.mjs';
-import {CLAIM_FIELD_EN} from '../../src/evidence/claimFormat.js';
-import {STATISTICS_META, STATISTICS_SLUG} from '../../src/features/public/statisticsRoutes.js';
-import {englishLabel} from '../../src/features/english/presentationLabels.js';
+import {statisticsPageData} from '../lib/statistics.mjs';
+import {STATISTICS_SLUG} from '../../src/features/public/statisticsRoutes.js';
 import {createIndexNowManifest} from '../lib/indexnow-manifest.mjs';
 
 const ROOT = process.cwd();
@@ -51,20 +49,8 @@ await write('catalogos/indice.json', {nombre: 'Índice de personas de la A a la 
 const enPeople = (await read('catalogos/people-en.json')).items;
 await write('catalogos/index-en.json', {nombre: 'People from A to Z', slug: 'index-en', items: enPeople.map(p => ({n: p.nombre, p: p.path, d: lifeDates(p, 'en'), c: isNamedDynasty(p.dinastia) ? p.dinastia : ''})).sort(compare('en'))});
 // The Statistics page: names and addresses in each language, figures from the whole database.
-const statistics = atlasStatistics();
 for (const [locale, people, houses, lands] of [['es', esPeople, 'dinastias', 'territorios'], ['en', enPeople, 'dynasties-en', 'territories-en']]) {
-  const en = locale === 'en', byKey = items => new Map(items.map(item => [item.id || item.key || item.nombre, item]));
-  const persons = byKey(people), dynasties = byKey((await read(`catalogos/${houses}.json`)).items), territories = byKey((await read(`catalogos/${lands}.json`)).items);
-  const link = (map, key, folder) => { const item = map.get(key); if (!item) throw Error(`Estadísticas: falta ${key}`); return {name: item.nombre, path: item.path || `/es/${folder}/${item.slug}`}; };
-  const {coverage} = statistics;
-  await write(`catalogos/${STATISTICS_SLUG[locale]}.json`, {
-    ...statistics, nombre: STATISTICS_META[locale].heading, slug: STATISTICS_SLUG[locale],
-    houses: statistics.houses.map(([key, total]) => ({...link(dynasties, key, 'dinastia'), total})),
-    lands: statistics.lands.map(([key, total]) => ({...link(territories, key, 'territorio'), total})),
-    longest: statistics.longest.map(({id, territory, ...reign}) => ({...link(persons, id, 'persona'), ...reign, territory: en ? territories.get(territory)?.nombre || englishLabel(territory) : territory})),
-    children: statistics.children.map(({id, total}) => ({...link(persons, id, 'persona'), total})),
-    coverage: {...coverage, fields: coverage.fields.map(([field, sourced, total]) => ({name: en ? CLAIM_FIELD_EN[field] : field, sourced, total}))},
-  });
+  await write(`catalogos/${STATISTICS_SLUG[locale]}.json`, statisticsPageData(locale, {people, dynasties: (await read(`catalogos/${houses}.json`)).items, territories: (await read(`catalogos/${lands}.json`)).items}));
 }
 
 // 2. lastmod per URL.

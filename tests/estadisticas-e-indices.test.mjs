@@ -8,15 +8,17 @@ import {STATIC_SCHEMA, validatePage} from '../src/features/public/staticData.js'
 import {STATISTICS_PATH, STATISTICS_SLUG} from '../src/features/public/statisticsRoutes.js';
 import {CLAIM_FIELD_EN} from '../src/evidence/claimFormat.js';
 import {VIEW_PARAM} from '../src/features/public/catalog/useCatalogList.js';
+import {statisticsPageData} from '../scripts/lib/statistics.mjs';
 import HouseLinks from '../src/features/public/HouseLinks.jsx';
 
-const catalogue = slug => JSON.parse(fs.readFileSync(`public/catalogos/${slug}.json`, 'utf8'));
+const catalogue = slug => JSON.parse(fs.readFileSync(`public/catalogos/${slug}.json`, 'utf8')).items;
 
 test('the statistics page has the same figures in both languages', () => {
-  const es = catalogue('estadisticas'), en = catalogue('statistics');
+  const es = statisticsPageData('es', {people: catalogue('personas'), dynasties: catalogue('dinastias'), territories: catalogue('territorios')});
+  const en = statisticsPageData('en', {people: catalogue('people-en'), dynasties: catalogue('dynasties-en'), territories: catalogue('territories-en')});
   for (const [locale, data] of [['es', es], ['en', en]]) assert.ok(validatePage({schema: STATIC_SCHEMA, kind: 'catalogo', slug: STATISTICS_SLUG[locale], path: STATISTICS_PATH[locale], data}), locale);
   for (const key of ['people', 'dynasties', 'territories', 'rulers', 'marriages', 'lovers', 'centuries']) assert.deepEqual(en[key], es[key], key);
-  assert.equal(es.people, catalogue('personas').items.length);
+  assert.equal(es.people, catalogue('personas').length);
   assert.deepEqual(en.coverage.fields.map(field => field.name), es.coverage.fields.map(field => CLAIM_FIELD_EN[field.name]));
   for (const key of ['houses', 'lands', 'longest', 'children']) {
     assert.equal(en[key].length, es[key].length, key);

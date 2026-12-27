@@ -7,6 +7,9 @@ import {HIJOS_POR_ID, listaAmantes, listaConyuges} from '../../src/domain/geneal
 import {territoriosDe} from '../../src/domain/genealogy/personAccessors.js';
 import {listaReinados, reinadoEsEfectivo} from '../../src/domain/government/reigns.js';
 import {coverageReport} from '../../src/evidence/claims.js';
+import {CLAIM_FIELD_EN} from '../../src/evidence/claimFormat.js';
+import {englishLabel} from '../../src/features/english/presentationLabels.js';
+import {STATISTICS_META, STATISTICS_SLUG} from '../../src/features/public/statisticsRoutes.js';
 
 const TOP = 10, RECORDS = 5;
 const centuryOf = year => Math.ceil(year / 100);
@@ -24,7 +27,7 @@ function count(values) {
 }
 const ranking = values => count(values).sort((a, b) => b[1] - a[1] || String(a[0]).localeCompare(String(b[0]), 'es')).slice(0, TOP);
 
-export function atlasStatistics() {
+function atlasStatistics() {
   const reigns = PERSONAS.flatMap(person => listaReinados(person).filter(reinadoEsEfectivo).map(reign => ({person, reign})));
   const dated = reigns.filter(({reign}) => Number.isFinite(reign.desde) && Number.isFinite(reign.hasta));
   const longest = dated.map(({person, reign}) => ({id: person.id, territory: reign.territorio, from: reign.desde, to: reign.hasta, years: reign.hasta - reign.desde}))
@@ -52,5 +55,26 @@ export function atlasStatistics() {
       withoutParents: coverage.withoutParents, incompleteDates: coverage.incompleteDates, territoryGaps: coverage.territoryGaps,
       fields: Object.entries(coverage.byField).map(([field, {sourced, total}]) => [field, sourced, total]).sort((a, b) => b[2] - a[2]),
     },
+  };
+}
+
+// The data of the page in one language: names and addresses come from the catalogues of that language.
+const byKey = items => new Map(items.map(item => [item.id || item.key || item.nombre, item]));
+let figures;
+export function statisticsPageData(locale, catalogues) {
+  const statistics = figures ??= atlasStatistics(), {coverage} = statistics, en = locale === 'en';
+  const persons = byKey(catalogues.people), dynasties = byKey(catalogues.dynasties), territories = byKey(catalogues.territories);
+  const link = (map, key, folder) => {
+    const item = map.get(key);
+    if (!item) throw Error(`Estadísticas: falta ${key}`);
+    return {name: item.nombre, path: item.path || `/es/${folder}/${item.slug}`};
+  };
+  return {
+    ...statistics, nombre: STATISTICS_META[locale].heading, slug: STATISTICS_SLUG[locale],
+    houses: statistics.houses.map(([key, total]) => ({...link(dynasties, key, 'dinastia'), total})),
+    lands: statistics.lands.map(([key, total]) => ({...link(territories, key, 'territorio'), total})),
+    longest: statistics.longest.map(({id, territory, ...reign}) => ({...link(persons, id, 'persona'), ...reign, territory: en ? territories.get(territory)?.nombre || englishLabel(territory) : territory})),
+    children: statistics.children.map(({id, total}) => ({...link(persons, id, 'persona'), total})),
+    coverage: {...coverage, fields: coverage.fields.map(([field, sourced, total]) => ({name: en ? CLAIM_FIELD_EN[field] : field, sourced, total}))},
   };
 }
