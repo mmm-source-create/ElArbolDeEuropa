@@ -1,6 +1,6 @@
 # Crowny
 
-Crowny es la corona del logo con ojos, brazos y piernas. El personaje es el de la lámina «The Crown Critter» que eligió Manuel, y sus objetos (mapa, brújula, lupa y red de personas) salen de la lámina «Crowny — Estudio de personaje». Las seis poses de la web están en `src/components/crowny/original/`. El logo y el icono de la pestaña siguen siendo la corona sin ojos.
+Crowny es la corona del logo con ojos, brazos y piernas. El personaje es el de la lámina «The Crown Critter» que eligió Manuel, y sus objetos (mapa, brújula, lupa y red de personas) salen de la lámina «Crowny — Estudio de personaje»; el ábaco, que no estaba en ella, se compuso para Estadísticas a petición suya. Las siete poses de la web están en `src/components/crowny/original/`. El logo y el icono de la pestaña siguen siendo la corona sin ojos.
 
 ## Dónde aparece
 
@@ -12,6 +12,7 @@ Crowny es la corona del logo con ojos, brazos y piernas. El personaje es el de l
 | `genealogia`, con la red de personas | Ayuda «Cómo conectar a dos personas», en el modo de conexiones |
 | `carrera` | Carga del Atlas, solo pasados tres segundos |
 | `gracias`, con el corazón | Agradecimientos |
+| `abaco`, haciendo cuentas | Estadísticas |
 
 No aparece en biografías, documentación, bibliografía, historias, acontecimientos ni sobre los mapas, ni flota en una esquina. Las dos ayudas (`CrownyTip`) se cierran con su botón y no vuelven a salir en ese navegador; las cerradas se guardan en `eade.crownyTips.v1`.
 
