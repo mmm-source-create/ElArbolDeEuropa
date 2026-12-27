@@ -8,6 +8,7 @@ import {governmentTableAt,protagonistsAt,europeMosaicAt} from '../src/cartograph
 import {atlasPoliticalMosaicAt} from '../src/cartography/atlasMosaic.js';
 import {COLLECTIVE_AUTHORITIES} from '../src/cartography/politicalMapIndex.js';
 import {colorTerritorioEnMapa} from '../src/cartography/kingdomMaps.js';
+import {TIMELINE_SCALES} from '../src/features/atlas/atlasModel.js';
 import {buildTimelineRows,layoutTimelineEvents,timelineYearAt} from '../src/features/atlas/timelineLayout.js';
 import {vidaEnAnio} from '../src/domain/time/europeYear.js';
 import {sanitizeSession,shouldResumeAtlas} from '../src/features/atlas/atlasSession.js';
@@ -82,8 +83,25 @@ test('packed timeline preserves every person exactly once and never collides acr
 });
 test('event packing and choosing an axis year stay bounded across narrow and wide scales',()=>{
  const events=[{id:'a',anio:1500,titulo:'Un acontecimiento largo'},{id:'b',desde:1500,hasta:1530,titulo:'Un periodo'},{id:'c',anio:1550,titulo:'Otro'}];
- for(const scale of [1.6,14]){const layout=layoutTimelineEvents(events,scale);for(const a of layout.items)for(const b of layout.items)if(a!==b&&a.lane===b.lane)assert(a.start+a.width+10<=b.start||b.start+b.width+10<=a.start);}
+ for(const scale of [1.6,14]){
+  const {periods,dots}=layoutTimelineEvents(events,scale);
+  assert.equal(periods.length+dots.reduce((n,dot)=>n+dot.events.length,0),events.length);
+ }
  assert.equal(timelineYearAt(-100,3.2,1200,1800),1200);assert.equal(timelineYearAt(99999,3.2,1200,1800),1800);assert.equal(timelineYearAt(960,3.2,1200,1800),1500);
+});
+test('the event band keeps every event, its dots apart and its titles legible at every scale',()=>{
+ for(const scale of TIMELINE_SCALES){
+  const {periods,dots,titleRows}=layoutTimelineEvents(EVENTOS_HISTORICOS,scale);
+  assert.equal(new Set([...periods.map(p=>p.event.id),...dots.flatMap(dot=>dot.events.map(e=>e.id))]).size,EVENTOS_HISTORICOS.length);
+  for(let i=1;i<dots.length;i++)assert(dots[i].x-dots[i-1].x>=20);
+  for(const a of periods)for(const b of periods)if(a!==b&&a.row===b.row)assert(a.x+a.width<=b.x||b.x+b.width<=a.x);
+  const titled=dots.filter(dot=>dot.row!==null);assert(titled.length>5);assert(titleRows<=2);
+  for(const a of titled)for(const b of titled){
+   if(a===b)continue;
+   if(a.row===b.row)assert(a.x+a.labelWidth<b.x||b.x+b.labelWidth<a.x);
+   else if(b.row>a.row)assert(b.x<a.x||b.x>a.x+a.labelWidth,'a stem crosses a title');
+  }
+ }
 });
 test('an explicit Europa scene cannot silently resume a different saved selection',()=>{
  assert.equal(sanitizeSession({version:1,atlasScene:'europa'}).atlasScene,'europa');
