@@ -1601,17 +1601,13 @@ export const SOURCE_GROUPS = [...new Set(SOURCE_PUBLICATIONS.map(source => sourc
   title, sources: SOURCE_PUBLICATIONS.filter(source => source.grupo === title),
 }));
 export const SOURCE_METHOD = [
-  'La bibliografía general reúne las obras, bases de datos e instituciones consultadas. Las referencias a artículos y biografías concretos se recogen en las fichas correspondientes.',
-  'La base es una síntesis en desarrollo: una referencia contextual no verifica por sí sola todos los datos de una ficha.',
-  'Las fechas se expresan normalmente por año; «c.» identifica las fechas aproximadas registradas como tales.',
-  'Cuando se conoce un intervalo o un límite, la ficha lo muestra como tal y añade una explicación documental. El filtro por año incluye los años compatibles con esos límites; las fechas aproximadas conservan su año convencional sin inventar un margen de error.',
-  'Las fichas dinásticas distinguen las ramas cadetes de las transmisiones por matrimonio o herencia. La coincidencia del nombre de una casa no demuestra por sí sola una filiación entre todos sus miembros.',
-  'Desde la V5.25, fechas, filiaciones, matrimonios y algunos cargos se contrastan con las fichas de autoridad de la Deutsche Nationalbibliothek (GND). Wikidata solo sirve para localizar la ficha correcta y no se cita. Una afirmación pasa a «Documentado» únicamente si la ficha registra el mismo año, enlaza a la misma persona o fecha el mismo cargo y territorio con los mismos años; las discrepancias no se dan por documentadas.',
-  'Wikipedia solo se utiliza como orientación auxiliar y no se cita como fuente de ningún dato: desde la 6.0.16, las referencias que remitían a ella se han sustituido por enciclopedias y diccionarios biográficos de referencia.',
-  'Los gobiernos distinguen territorio, título, clase y condición; una pretensión o un título nominal no equivale a gobierno efectivo.',
-  'Las sucesiones explicadas son una selección editorial: una fila posterior no prueba por sí sola un relevo directo. Las crisis muestran reclamaciones históricas; el parentesco se limita a las filiaciones registradas. Acceso al título, coronación y gobierno efectivo se distinguen cuando existe información específica.',
-  'Las etapas de títulos reúnen mandatos por año y distinguen gobierno efectivo, regencia y títulos nominales. Una coincidencia anual no demuestra simultaneidad diaria. Las uniones pueden contener rupturas y no suponen instituciones uniformes. Europa en este año resume solo los datos cargados compatibles con la selección; no prolonga vidas sin límites documentales suficientes.',
-  'La cartografía es una representación histórica simplificada. La ausencia de una relación significa que no está registrada en esta base.',
+  'Esta página reúne la bibliografía general. Las fuentes de cada persona, casa o territorio están en su ficha; una referencia general no verifica por sí sola todos sus datos.',
+  'Las fechas suelen darse por año y «c.» marca las aproximadas. Si solo se conoce un intervalo, la ficha lo muestra así y el filtro por año incluye los años compatibles.',
+  'Fechas, filiaciones, matrimonios y algunos cargos se contrastan con las fichas de autoridad de la Deutsche Nationalbibliothek (GND). Un dato solo se da por documentado si la ficha coincide con él.',
+  'Wikipedia y Wikidata sirven para orientarse y localizar fichas; no se citan como fuente.',
+  'Las ramas cadetes se distinguen de las herencias y los matrimonios. Compartir el nombre de una casa no demuestra una filiación.',
+  'Un título nominal o una pretensión no equivale a gobernar: cada gobierno indica territorio, título y condición. Dos gobiernos en el mismo año no tienen por qué coincidir en el mismo día.',
+  'El mapa es una representación simplificada. Si falta una relación, significa que no está registrada en esta base.',
 ];
 export const SOURCE_SECTIONS = [
   ...SOURCE_GROUPS.map(group => ({title: group.title, links: group.sources.map(source => [source.titulo, source.url])})),

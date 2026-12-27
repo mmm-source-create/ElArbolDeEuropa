@@ -17,10 +17,10 @@ const relationAt = (year, id) => {
 };
 const person = id => PERSONAS.find(p => p.id === id);
 
-test('el escudo del catálogo de dinastías se centra con el nombre', () => {
-  const css = read('src/features/public/public.css');
-  assert.match(css, /\.public-entity-heading \{ display: flex; align-items: center;/);
-  assert.doesNotMatch(css, /\.public-entity-heading > \.dynasty-arms \{[^}]*margin-top/);
+test('el escudo de las tarjetas de casas se centra con el nombre', () => {
+  const css = read('src/features/public/dynasty.css');
+  assert.match(css, /\.house-link > header \{ display:flex; align-items:center;/);
+  assert.doesNotMatch(css, /\.house-link > header \.dynasty-arms \{[^}]*margin-top/);
 });
 
 test('los escudos propuestos llegan a sus casas, con crédito y archivo', () => {

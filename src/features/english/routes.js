@@ -21,7 +21,7 @@ export const englishSkeletonKind=route=>route?.slug?.startsWith('person-')?'pers
 
 export function translatedEquivalent(pathname,locale) {
  const path=String(pathname).replace(/\/$/,'');
- for(const [es,en] of [['/es','/en/'],['/es/proyecto','/en/about'],['/es/fuentes','/en/methodology'],['/es/licencias','/en/licences'],['/es/agradecimientos','/en/acknowledgements'],['/es/historias','/en/stories'],['/es/personas','/en/people'],['/es/privacidad','/en/privacy'],['/es/dinastias','/en/dynasties'],['/es/territorios','/en/territories'],['/es/desafio','/en/challenge']]) {
+ for(const [es,en] of [['/es','/en/'],['/es/proyecto','/en/about'],['/es/fuentes','/en/methodology'],['/es/licencias','/en/licences'],['/es/agradecimientos','/en/acknowledgements'],['/es/historias','/en/stories'],['/es/personas','/en/people'],['/es/privacidad','/en/privacy'],['/es/dinastias','/en/dynasties'],['/es/territorios','/en/territories'],['/es/desafio','/en/challenge'],['/es/estadisticas','/en/statistics']]) {
   if(locale==='en'&&path===es)return en;
   if(locale==='es'&&path===en.replace(/\/$/,''))return es==='\/es'?'/es/':es;
  }

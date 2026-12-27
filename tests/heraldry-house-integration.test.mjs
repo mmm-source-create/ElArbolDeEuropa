@@ -80,10 +80,10 @@ test('all documented branches appear once inside the unified section, attached t
       assert.equal(nodes.length,1,`${p.nombre}: ${r.id}`);
       assert(nodes[0].closest('#casas'));
       assert.match(nodes[0].textContent,/Ver la conexión en el árbol/);
-      if(r.origen!==r.destino)assert(nodes[0].closest('.public-entity-card'));
+      if(r.origen!==r.destino)assert(nodes[0].closest('.house-link'));
     }
     const expected=[...p.casasOrigen,...p.casasDerivadas,...p.casasConectadas].map(h=>h.nombre);
-    const actual=[...doc.querySelectorAll('#casas .public-entity-card .public-entity-heading h3')].map(h=>h.textContent);
+    const actual=[...doc.querySelector('#casas .house-links').querySelectorAll('.house-link h3')].map(h=>h.textContent);
     assert.equal(new Set(actual).size,actual.length,p.nombre);
     assert.deepEqual(actual.sort(),expected.sort(),p.nombre);
     dom.window.close();

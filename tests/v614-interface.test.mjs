@@ -64,17 +64,6 @@ before(async()=>{
 });
 after(()=>{if(temp)fs.rmSync(temp,{recursive:true,force:true});});
 
-test('house record action stays last, after tree connections, in both languages',()=>{
-  for(const locale of ['es','en'])for(const connected of [false,true]){
-    const label=locale==='en'?'Read the record':'Ver ficha';
-    const node=React.createElement(components.DynastyCard,{locale,item:{nombre:'Anjou',key:'Anjou',slug:'anjou',path:locale==='en'?'/en/dynasty/anjou':'/es/dinastia/anjou',total:11},children:connected?React.createElement('a',{href:'/es/?atlas=1&conectar=A,B'},locale==='en'?'View the connection in the tree':'Ver la conexión en el árbol'):null});
-    const doc=new JSDOM(renderToStaticMarkup(node)).window.document;
-    const card=doc.querySelector('article'),last=card.lastElementChild;
-    assert.equal(last.tagName,'A');assert.ok(last.classList.contains('dynasty-card-record'));assert.ok(last.textContent.includes(label));
-    if(connected)assert.ok(card.querySelector('.dynasty-card-connections a'));
-  }
-});
-
 test('empty and populated Atlas search keep the same navigation controls in the DOM',()=>{
   for(const locale of ['es','en'])for(const query of ['','Galileo']){
     const vm={locale,query,queryTrim:query,searchMatchIds:query?['GALILEO']:[],currentSearchIndex:0,anioGlobal:1500,anioInput:'1500',atlasScene:'atlas',positions:{},gobernantesActivosEnAnio:[],personasVivasEnAnio:[]};

@@ -9,9 +9,7 @@ import { ArrowRight, BookOpen, ChevronDown, ChevronRight, ExternalLink, Flag, He
 import { PERSONAS } from "../../data/personas.js";
 import { HISTORIAS } from "../../data/historias.js";
 import StoryCollectionBrowser from "../stories/StoryCollectionBrowser.jsx";
-import { listaReinados, reinadoEsEfectivo } from "../../domain/government/reigns.js";
 import { CORRECTORES, CORREOS_CORRECCIONES } from "./atlasModel.js";
-import { HIJOS_POR_ID, listaAmantes, listaConyuges } from "../../domain/genealogy/relations.js";
 import { rutaEntidadLocalizada } from "./atlasRoutes.js";
 import { slugPublico } from "../../domain/people/personLabels.js";
 import {englishLabel,englishStoryRuntime,englishStoryContent} from '../english/v6/englishRuntime.js';
@@ -89,52 +87,9 @@ export const PersonBox = React.memo(function PersonBox({
 
 
 
-function calcularEstadisticas(personas) {
-  const lista = (personas || []).filter(Boolean);
-  const ids = new Set(lista.map((persona) => persona.id));
-  const paresUnicos = (getRelaciones) => {
-    const pares = new Set();
-    lista.forEach((persona) => {
-      getRelaciones(persona).forEach((otroId) => {
-        if (!ids.has(otroId)) return;
-        pares.add([persona.id, otroId].sort().join("|"));
-      });
-    });
-    return pares.size;
-  };
-  const contar = (valores) => Object.entries(valores.reduce((acc, valor) => {
-    if (valor) acc[valor] = (acc[valor] || 0) + 1;
-    return acc;
-  }, {})).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "es"));
-  const dinastias = contar(lista.map((persona) => persona.dinastia));
-  const territorios = contar(lista.flatMap((persona) => territoriosDe(persona)));
-  const gobernantes = lista.filter((persona) => listaReinados(persona).some(r=>reinadoEsEfectivo(r))).length;
-  const reinados = lista.flatMap((persona) => listaReinados(persona)
-    .filter((reinado) => reinadoEsEfectivo(reinado) && Number.isFinite(reinado.desde) && Number.isFinite(reinado.hasta))
-    .map((reinado) => ({ persona, reinado, duracion: reinado.hasta - reinado.desde })));
-  const reinadoMasLargo = reinados.sort((a, b) => b.duracion - a.duracion)[0] || null;
-  const descendencia = lista.map((persona) => ({
-    persona,
-    total: (HIJOS_POR_ID[persona.id] || []).filter((id) => ids.has(id)).length,
-  })).sort((a, b) => b.total - a.total)[0] || null;
-  return {
-    personas: lista.length,
-    dinastias: dinastias.length,
-    territorios: territorios.length,
-    matrimonios: paresUnicos(listaConyuges),
-    amantes: paresUnicos(listaAmantes),
-    gobernantes,
-    topDinastias: dinastias.slice(0, 8),
-    topTerritorios: territorios.slice(0, 8),
-    reinadoMasLargo,
-    descendencia,
-  };
-}
-
-export function ModalProyecto({ seccion, onClose, persona, personasVista = PERSONAS, onStartHistoria, onOpenCoverage, locale='es' }) {
-  const en=locale==='en',tr=(es,english)=>en?english:es,term=value=>en?englishLabel(value):value,figure=number=>number.toLocaleString(en?'en-GB':'es');
+export function ModalProyecto({ seccion, onClose, persona, onStartHistoria, locale='es' }) {
+  const en=locale==='en',tr=(es,english)=>en?english:es,term=value=>en?englishLabel(value):value;
   const storyCopy=story=>en?(englishStoryRuntime(story.id)?.content||englishStoryContent(story.id)||{}):{};
-  const [alcanceEstadisticas, setAlcanceEstadisticas] = useState("base");
   // 9.3: the bibliography travels with the evidence, downloaded apart.
   const evidence = useEvidence(seccion === "fuentes");
   if (!seccion) return null;
@@ -158,17 +113,15 @@ export function ModalProyecto({ seccion, onClose, persona, personasVista = PERSO
     : "";
 
   const titulo = (en?{
-    acerca:"About the project",agradecimientos:"Acknowledgements",fuentes:"Sources and methodology",licencias:"Licences",reportar:"Report an error",estadisticas:"Statistics",historias:"Stories",
+    acerca:"About the project",agradecimientos:"Acknowledgements",fuentes:"Sources and methodology",licencias:"Licences",reportar:"Report an error",historias:"Stories",
   }:{
     acerca: "Acerca del proyecto",
     agradecimientos: "Agradecimientos",
     fuentes: "Fuentes y metodología",
     licencias: "Licencias",
     reportar: "Reportar un error",
-    estadisticas: "Estadísticas",
     historias: "Historias",
   })[seccion] || tr("Información del proyecto","Project information");
-  const estadisticas = calcularEstadisticas(alcanceEstadisticas === "vista" ? personasVista : PERSONAS);
 
   return (
     <div className="project-modal-backdrop" role="presentation" onMouseDown={(event) => { if (event.target === event.currentTarget) onClose(); }}>
@@ -242,44 +195,6 @@ export function ModalProyecto({ seccion, onClose, persona, personasVista = PERSO
               <p>{tr('La base cartográfica utilizada en el mapa procede de','The map base used in the application comes from')} <a href="https://www.mapchart.net/" target="_blank" rel="noreferrer">MapChart <ExternalLink size={12} /></a> {tr('y ha sido modificada y adaptada para este proyecto.','and has been modified and adapted for this project.')}</p>
               <p>{tr('El material cartográfico de MapChart se publica bajo','MapChart cartographic material is published under')} <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) <ExternalLink size={12} /></a>. {tr('La atribución y la indicación de las modificaciones se mantienen aquí y en el pie de la aplicación.','Attribution and notice of modifications are provided here and in the application footer.')}</p>
               <div className="project-license-note">{tr('Esta licencia se refiere a la cartografía derivada de MapChart. No supone por sí sola que el código, los textos o la base genealógica completa del proyecto se publiquen bajo la misma licencia.','This licence applies to cartography derived from MapChart. It does not by itself mean that the code, text or complete genealogical database is released under the same licence.')}</div>
-            </>
-          )}
-
-          {seccion === "estadisticas" && (
-            <>
-              <p className="project-lead">{tr('Una lectura cuantitativa de la base genealógica. Puedes comparar el conjunto completo con las personas que permanecen visibles tras aplicar filtros.','A quantitative view of the genealogical database. Compare the complete collection with the people still visible after applying filters.')}</p>
-              <div className="stats-scope-toggle" role="group" aria-label={tr('Ámbito de las estadísticas','Statistics scope')}>
-                <button type="button" className={alcanceEstadisticas === "base" ? "active" : ""} aria-pressed={alcanceEstadisticas === "base"} onClick={() => setAlcanceEstadisticas("base")}>{tr('Base completa','Complete database')}</button>
-                <button type="button" className={alcanceEstadisticas === "vista" ? "active" : ""} aria-pressed={alcanceEstadisticas === "vista"} disabled={!personasVista.length} title={personasVista.length ? undefined : tr('Selecciona personas en el árbol para comparar', 'Select people in the tree to compare')} onClick={() => setAlcanceEstadisticas("vista")}>{tr('Vista actual','Current view')} · {personasVista.length}</button>
-              </div>
-              <div className="stats-summary-grid">
-                <div><strong>{figure(estadisticas.personas)}</strong><span>{tr('personas','people')}</span></div>
-                <div><strong>{figure(estadisticas.dinastias)}</strong><span>{tr('dinastías','dynasties')}</span></div>
-                <div><strong>{figure(estadisticas.territorios)}</strong><span>{tr('territorios','territories')}</span></div>
-                <div><strong>{figure(estadisticas.matrimonios)}</strong><span>{tr('matrimonios registrados','recorded marriages')}</span></div>
-                <div><strong>{figure(estadisticas.amantes)}</strong><span>{tr('relaciones de amantes','lover relationships')}</span></div>
-                <div><strong>{figure(estadisticas.gobernantes)}</strong><span>{tr('personas con gobierno efectivo','people with effective government')}</span></div>
-              </div>
-              <div className="stats-columns">
-                <div>
-                  <h3>{tr('Dinastías más representadas','Most represented dynasties')}</h3>
-                  <ol className="stats-ranking">{estadisticas.topDinastias.map(([nombre, total], _, list) => <li key={nombre} style={{'--share': `${total / list[0][1] * 100}%`}}><span>{term(nombre)}</span><strong>{total}</strong></li>)}</ol>
-                </div>
-                <div>
-                  <h3>{tr('Territorios más representados','Most represented territories')}</h3>
-                  <ol className="stats-ranking">{estadisticas.topTerritorios.map(([nombre, total], _, list) => <li key={nombre} style={{'--share': `${total / list[0][1] * 100}%`}}><span>{term(nombre)}</span><strong>{total}</strong></li>)}</ol>
-                </div>
-              </div>
-              <div className="stats-curiosities">
-                {estadisticas.reinadoMasLargo && (
-                  <div><span>{tr('Gobierno efectivo más largo registrado','Longest recorded effective government')}</span><strong>{estadisticas.reinadoMasLargo.persona.nombre}</strong><small>{term(estadisticas.reinadoMasLargo.reinado.territorio)} · {estadisticas.reinadoMasLargo.reinado.desde}–{estadisticas.reinadoMasLargo.reinado.hasta} · {estadisticas.reinadoMasLargo.duracion} {tr('años','years')}</small></div>
-                )}
-                {estadisticas.descendencia?.total > 0 && (
-                  <div><span>{tr('Más hijos registrados en este conjunto','Most recorded children in this set')}</span><strong>{estadisticas.descendencia.persona.nombre}</strong><small>{estadisticas.descendencia.total} {tr('hijos/as presentes en el ámbito seleccionado','children present in the selected scope')}</small></div>
-                )}
-              </div>
-              {/* 6.5.1 · La cobertura documental vive con las estadísticas, fuera de la barra del Atlas. */}
-              {onOpenCoverage && <div className="stats-coverage-link"><div><h3>{tr('Cobertura documental','Documentary coverage')}</h3><p>{tr('Qué datos de la base tienen ya una fuente precisa y cuáles no.','Which facts in the database already have a precise source and which do not.')}</p></div><button type="button" className="story-start-btn" onClick={onOpenCoverage}>{tr('Ver la cobertura','View coverage')}</button></div>}
             </>
           )}
 

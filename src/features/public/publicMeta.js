@@ -5,6 +5,7 @@ import {OG_DEFAULT_IMAGE, OG_DEFAULT_IMAGE_EN, OG_IMAGE_SIZE} from './ogImages.j
 import {dayTitle,dayDescription,dayPath} from './onThisDayDates.js';
 import {INFO_META} from './infoPages.js';
 import {eventFromCatalogSlug,eventPath,EVENT_INDEX,EVENT_INDEX_SLUG} from '../../content/eventos/rutas.js';
+import {STATISTICS_META,statisticsLocale} from './statisticsRoutes.js';
 import {withSeoOverride} from './seoOverrides.js';
 import {yearFromCatalogSlug,yearPath,YEAR_INDEX,YEAR_INDEX_SLUG} from '../../content/anios/rutas.js';
 import {personTitle,personDescription,dynastyTitle,territoryTitle,entityDescription,clip,limitTitle} from './seoText.js';
@@ -68,6 +69,7 @@ export const CATALOG_META={
 export function catalogMeta(slug,data) {
  if(slug==='inicio')return HOME_META;
  if(INFO_META[slug])return {title:`${INFO_META[slug].title} — ${SITE_NAME}`,description:INFO_META[slug].description,path:`/es/${slug}`};
+ if(statisticsLocale(slug))return STATISTICS_META[statisticsLocale(slug)];
  // 7.5.0: the page of one day of «Hoy en la Historia».
  if(/^(dia|day)-\d\d-\d\d$/.test(slug)){const en=slug.startsWith('day-'),date={month:Number(slug.slice(-5,-3)),day:Number(slug.slice(-2))},n=data?.items?.length||0;return {title:`${dayTitle(date,en?'en':'es')} — ${en?SITE_NAME_EN:SITE_NAME}`,description:dayDescription(date,n,en?'en':'es'),path:dayPath(date,en?'en':'es')};}
  // 8.1.0: the page of an event and the two indexes.
