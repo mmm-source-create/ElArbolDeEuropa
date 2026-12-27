@@ -1,21 +1,15 @@
-// The same editorial rule is published in both methodology pages.
+// The same editorial rule is published in both methodology pages. The full criteria are in docs/person-names.md.
 export const PERSON_NAMING_POLICY = {
  es:{title:'Nombres, títulos y sobrenombres',paragraphs:[
-  'Los duques Farnesio conservan Ranuccio en español y en inglés; el apellido es Farnesio en español y Farnese en inglés. Dorotea Sofía de Neoburgo conserva Neuburg como variante de búsqueda.',
-  'El encabezado usa el nombre habitual en la historiografía del idioma de la página. Para los soberanos, se conserva el ordinal histórico y se añade el reino cuando ayuda a distinguirlos: Pedro I de Rusia, Catalina II de Rusia o Luis IX de Francia. No se inventa un ordinal por simetría con otro idioma.',
-  'En Portugal se conservan los exónimos españoles Alfonso, Juan, Pedro, Eduardo y Sebastián. La edición inglesa usa Afonso, John y Peter, y las formas Denis of Portugal, Edward of Portugal, Henry of Portugal y Sebastian of Portugal, sin imponerles un ordinal por simetría. Duarte, Dinis y los otros ordinales documentados siguen como variantes. Boabdil se conserva como sobrenombre de Muhammad XII de Granada; las numeraciones nazaríes alternativas se identifican expresamente.',
-  'Los títulos oficiales, los distintos ordinales de una misma persona y sus fechas pertenecen a los cargos: Carlos V también fue Carlos I en las coronas hispánicas. El nombre de una persona no demuestra soberanía ni reúne automáticamente sus territorios.',
-  'El sobrenombre tiene su propio campo: Pedro I de Rusia, el Grande; Juana de Arco, la Doncella de Orleans. No sustituye a un ordinal establecido ni se repite en el encabezado. Los tratamientos de santidad se conservan como nombres alternativos; los papas usan su nombre pontificio.',
-  'Se admiten formas historiográficas consolidadas como Carlos V, Matías Corvino o Carlos de Durazzo, y epítetos necesarios para distinguir personas sin ordinal consolidado, como Enrique el Joven. Estas excepciones se documentan. No se traducen literalmente nombres personales, dinásticos o sobrenombres si existe una forma tradicional en el otro idioma.',
-  'Los nombres anteriores y las variantes conocidas permanecen disponibles en la búsqueda. Los identificadores y enlaces publicados se conservan cuando se revisa una denominación. Una ficha en inglés mantiene las mismas personas, fechas, vínculos y gobiernos que su original español.',
+  'Cada ficha usa el nombre habitual en la historiografía de su idioma: Alfonso, Juan o Pedro de Portugal en español son Afonso, John o Peter en inglés. No se traduce palabra por palabra si existe una forma tradicional.',
+  'Los soberanos conservan su ordinal histórico y, si ayuda a distinguirlos, el reino: Pedro I de Rusia, Luis IX de Francia. Carlos V también fue Carlos I en las coronas hispánicas; esos ordinales y sus fechas se indican en cada cargo.',
+  'El sobrenombre va aparte: Pedro I de Rusia, el Grande. Los papas usan su nombre pontificio.',
+  'El buscador también encuentra los nombres anteriores y las variantes conocidas.',
  ]},
  en:{title:'Names, titles and nicknames',paragraphs:[
-  'The Farnese dukes retain Ranuccio in both languages; the family name is Farnesio in Spanish and Farnese in English. Dorothea Sophie of Neuburg retains the Spanish form Neoburgo as a search variant.',
-  'The heading uses the name established in the historical literature of the page’s language. For rulers, retain the historical regnal number and add the kingdom when it helps distinguish them: Peter I of Russia, Catherine II of Russia or Louis IX of France. Do not invent a regnal number merely to match another language: John of England is not normally called John I in English.',
-  'Portuguese rulers use established English forms such as Afonso, John and Peter, and Denis of Portugal, Edward of Portugal, Henry of Portugal and Sebastian of Portugal without adding numbers merely to match Spanish. Duarte, Dinis and documented alternative regnal numbers remain searchable. Boabdil is retained as the nickname of Muhammad XII of Granada; alternative Nasrid numbering systems are explicitly identified.',
-  'Official titles, different regnal numbers held by one person and their dates belong to the offices: Charles V was also Charles I in the Spanish crowns. A person’s name neither proves sovereignty nor automatically merges their territories.',
-  'The nickname has its own field: Peter I of Russia, the Great; Joan of Arc, the Maid of Orléans. It does not replace an established regnal number and is not repeated in the heading. Saintly styles remain alternative names; popes use their papal names.',
-  'Established historical forms such as Charles V, Matthias Corvinus and Charles of Durazzo are allowed, as are bynames needed to distinguish people without an established regnal number, such as Henry the Young King. These exceptions are documented. Use established English names and nicknames rather than translating Spanish forms word for word.',
-  'Previous names and familiar variants remain searchable. Identifiers and published links survive a change of display name. An English profile retains the same people, dates, relationships and governments as its Spanish original.',
+  'Each profile uses the name established in the historical literature of its language: Alfonso, Juan or Pedro of Portugal in Spanish are Afonso, John or Peter in English. Names are not translated word for word when a traditional form exists.',
+  'Rulers keep their historical regnal number and, where it helps to distinguish them, their kingdom: Peter I of Russia, Louis IX of France. Charles V was also Charles I in the Spanish crowns; those numbers and their dates are given with each office.',
+  'The nickname is shown separately: Peter I of Russia, the Great. Popes use their papal names.',
+  'The search also finds previous names and familiar variants.',
  ]},
 };

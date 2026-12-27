@@ -2,7 +2,7 @@
 // Up to 1788 the bar moves by years; from January 1789 to December 1815 by
 // months (V7 proposal, §3–4). A month shows the situation on its last day.
 import {useEffect, useMemo, useRef} from 'react';
-import {MONTHLY_FROM, MONTHLY_THROUGH, isMonthlyYear, effectiveMonth, stepAtlasDate, formatMonth, formatAtlasDate} from '../../domain/time/atlasDate.js';
+import {MONTHLY_THROUGH, isMonthlyYear, effectiveMonth, stepAtlasDate, formatMonth, formatAtlasDate} from '../../domain/time/atlasDate.js';
 import {civilDate, civilRange, mandatosAlFinalDelMes} from '../../domain/time/dayModel.js';
 import {atlasChangeIndex, changesInMonth, monthsWithChanges} from '../../cartography/atlasChanges.js';
 import {NAPOLEONIC_TRANSFERS} from '../../cartography/napoleonic/transfers1815.js';
@@ -25,7 +25,8 @@ export function describeChange(change, locale) {
 
 // 7.0.4 · «Siguiente cambio» and the player live in the global year bar.
 // 7.0.5 · In a month the grey card holds only the twelve months: the title above already names the month.
-// The months answer the keyboard as the date did. Before 1789 the card states the year and how the bar moves.
+// The months answer the keyboard as the date did. Before 1789 there is no card: the title names the year
+// and the global year bar moves it.
 export function EuropeDateBar({year, month, onDateChange, locale = 'es'}) {
   const en = locale === 'en', tr = (es, english) => en ? english : es;
   const current = effectiveMonth(year, month);
@@ -58,17 +59,7 @@ export function EuropeDateBar({year, month, onDateChange, locale = 'es'}) {
       })}
     </div>
   </section>;
-  const label = String(year);
-  return <section className="europe-datebar" aria-label={tr('Fecha del panorama','Date of the overview')}>
-    <div className="europe-datebar-main">
-      <div className="europe-datebar-value" role="slider" tabIndex={0} onKeyDown={onKeyDown}
-        aria-label={tr('Fecha. Flechas: un mes desde 1789 (un año antes); Mayús + flechas: un año; Inicio: 1200; Fin: diciembre de 1815.','Date. Arrows: one month from 1789 (one year before); Shift + arrows: one year; Home: 1200; End: December 1815.')}
-        aria-valuemin={TL_MIN} aria-valuemax={TL_MAX} aria-valuenow={year} aria-valuetext={label}>
-        <strong>{label}</strong>
-        <small>{year < MONTHLY_FROM ? tr('Por años hasta 1788 · por meses de 1789 a 1815','By year until 1788 · by month from 1789 to 1815') : tr('Por años','By year')}</small>
-      </div>
-    </div>
-  </section>;
+  return null;
 }
 
 const calendarNote = (change, locale) => {
@@ -99,7 +90,7 @@ export function EuropeMonthChanges({year, month, locale = 'es', onSelect}) {
     ...[...byPerson.values()].map((change, i) => ({key: `g:${change.persona.id}:${i}`, sort: change.valor?.length === 10 ? change.valor : `${(change.valor || current).slice(0, 7)}-99`, change})),
   ].sort((a, b) => a.sort.localeCompare(b.sort));
   return <section className="europe-month-changes" aria-labelledby="europe-month-changes-title">
-    <div className="europe-section-heading"><div><span>{formatMonth(current, locale)}</span><h2 id="europe-month-changes-title">{tr('Cambios en este mes','Changes this month')}</h2></div><b>{items.length}</b></div>
+    <div className="europe-section-heading"><h2 id="europe-month-changes-title">{tr('Cambios en este mes','Changes this month')}</h2><b>{items.length}</b></div>
     <p className="europe-note">{tr('Relevos de gobierno y traspasos del mapa fechados dentro del mes, con su día y su calendario. El mapa muestra la situación al final del mes.','Changes of government and map transfers dated within the month, with their day and calendar. The map shows the situation at the end of the month.')}</p>
     {!items.length && <p className="europe-empty">{tr('No hay cambios fechados en este mes.','No dated changes in this month.')}</p>}
     {items.length > 0 && <ol>{items.map(({key, group, change}) => group

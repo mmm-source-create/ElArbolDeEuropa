@@ -8,7 +8,6 @@ import SiteHeader from '../../components/SiteHeader.jsx';
 import SiteFooter from '../../components/SiteFooter.jsx';
 import ProjectSupport from '../../components/ProjectSupport.jsx';
 import { PersonaMiniCard, useJson, usePublicMeta } from '../public/publicShared.jsx';
-import DynastyCard from '../public/DynastyCard.jsx';
 import AckPeople from '../public/AckPeople.jsx';
 import Crowny from '../../components/crowny/Crowny.jsx';
 import gracias from '../../components/crowny/poses/gracias.js';

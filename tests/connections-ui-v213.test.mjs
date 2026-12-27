@@ -180,8 +180,8 @@ test('Europa es una vista del Atlas: agrupa títulos, abre una persona y restaur
   assert.equal(document.querySelector('[aria-modal="true"]'),null);
   const search=document.querySelector('.europe-governments input');
   await act(async()=>{Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype,'value').set.call(search,'Carlos V');search.dispatchEvent(new window.Event('input',{bubbles:true}));});
-  assert.deepEqual([...document.querySelectorAll('.europe-ruler-grid h4')].map(n=>n.textContent),['Monarquía Hispánica','Sacro Imperio (Alemania)']);
-  await click(document.querySelector('.europe-ruler-grid .europe-ruler>button'));
+  assert.deepEqual([...document.querySelectorAll('.europe-ruler-grid h4')].map(n=>n.textContent),['Sacro Imperio (Alemania)','Monarquía Hispánica']);
+  await click(document.querySelector('.europe-ruler-grid .europe-ruler button'));
   // The scenes slide for 650ms; the outgoing one is removed when it settles.
   await act(async()=>{await new Promise(r=>setTimeout(r,700));});
   assert.equal(document.querySelector('.europe-heading'),null);assert.equal(document.querySelector('.atlas-traditional').hidden,false);

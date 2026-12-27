@@ -1,0 +1,8 @@
+[
+{"id":"GUILLAUME10AUVERNIA","reinos":["Auvernia"],"titulo":"Conde","gobiernos":[],"dinastia":"Auvernia","muer":1246,"padre":"GUY2AUVERNIA","conyuges":["ALEIDISBRABANTE"],"aliases":["Guillaume X d’Auvergne","William X of Auvergne"],"nombre":"Guillermo X de Auvernia"},
+{"id":"ALEIDISBRABANTE","reinos":["Auvernia"],"titulo":"Consorte","gobiernos":[],"dinastia":"Brabante","muer":1267,"muerAprox":true,"padre":"ENRIQ1BR","madre":"MATILDEBOUL","conyuges":["GUILLAUME10AUVERNIA"],"aliases":["Aleidis of Brabant","Adelaida de Brabante","Alix de Brabant"],"nombre":"Aleidis de Brabante"},
+{"id":"ELEONOREBAFFIE","reinos":["Auvernia","Boulogne"],"titulo":"Consorte","gobiernos":[],"muer":1285,"muerAprox":true,"conyuges":["ROBERTO5AUVERNIA"],"aliases":["Éléonore de Baffie","Eleanor of Baffie"],"nombre":"Leonor de Baffie"},
+{"id":"BEATRIXMONTGASCON","reinos":["Auvernia","Boulogne"],"titulo":"Consorte","gobiernos":[],"muer":1314,"muerAprox":true,"conyuges":["ROBERTO6AUVERNIA"],"aliases":["Béatrix de Montgascon","Beatrice of Montgascon"],"nombre":"Beatriz de Montgascon"},
+{"id":"BLANCHECLERMONT","reinos":["Auvernia","Boulogne"],"titulo":"Consorte","gobiernos":[],"dinastia":"Borbón","nac":1281,"muer":1304,"padre":"ROB1CLER","madre":"BEATBORG","conyuges":["ROBERTO7AUVERNIA"],"aliases":["Blanche de Clermont","Blanche of Clermont","Blanca de Borbón"],"nombre":"Blanca de Clermont"},
+{"id":"MARGUERITEEVREUX","reinos":["Auvernia","Boulogne"],"titulo":"Consorte","gobiernos":[],"dinastia":"Évreux","nac":1307,"muer":1350,"padre":"LUISEVREUX","madre":"MARGARTOIS","conyuges":["GUILLERMO11AUVERNIA"],"aliases":["Marguerite d’Évreux","Margaret of Évreux"],"nombre":"Margarita de Évreux"}
+]

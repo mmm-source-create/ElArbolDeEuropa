@@ -3,6 +3,8 @@
 import {HomePage} from './HomePage.jsx';
 import {CatalogPage, InfoPage} from './PublicSite.jsx';
 import {INFO_SLUGS} from './infoPages.js';
+import StatisticsPage from './StatisticsPage.jsx';
+import {statisticsLocale} from './statisticsRoutes.js';
 import PeopleIndexPage from './PeopleIndexPage.jsx';
 import DayPage from './DayPage.jsx';
 import EventPage, {EventsIndexPage} from './EventPage.jsx';
@@ -15,6 +17,7 @@ export default function CatalogStaticPage({page}) {
  if(page.slug==='inicio')return <HomePage prerendered/>;
  // 7.19.0: the Spanish information pages.
  if(INFO_SLUGS.includes(page.slug))return <InfoPage tipo={page.slug}/>;
+ if(statisticsLocale(page.slug))return <StatisticsPage data={page.data} locale={statisticsLocale(page.slug)}/>;
  if(page.slug==='indice')return <PeopleIndexPage data={page.data} locale="es"/>;
  if(page.slug==='index-en')return <PeopleIndexPage data={page.data} locale="en"/>;
  // 7.5.0: the page of each day of «Hoy en la Historia».

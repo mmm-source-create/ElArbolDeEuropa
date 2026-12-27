@@ -10,6 +10,11 @@ export const CERTAINTY = Object.freeze({
   inferred: 'Inferido', pending: 'Sin confirmar',
 });
 
+export const CLAIM_FIELD_EN = Object.freeze({
+  Nacimiento: 'Birth', Fallecimiento: 'Death', Padre: 'Father', Madre: 'Mother',
+  'Matrimonio o vínculo conyugal': 'Marriage or partnership', Gobierno: 'Government', Sucesión: 'Succession',
+});
+
 export function citationText(claim, personName, locale = 'es', personNameById = () => null) {
   const english = locale === 'en';
   const subject = personName || claim.subject.id;

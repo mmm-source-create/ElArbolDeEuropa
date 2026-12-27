@@ -9,10 +9,10 @@ import {centuryLabel} from '../centuries.js';
 import {useJson, usePublicMeta} from '../publicShared.jsx';
 import {personThumbnail} from '../personThumbnail.js';
 import useCatalogParams from '../useCatalogParams.js';
-import CatalogTools, {CatalogHeader, MoreCards} from './CatalogTools.jsx';
+import CatalogTools, {CatalogResults, FIRST_ROWS, CatalogHeader, MoreCards} from './CatalogTools.jsx';
 import EmptyCatalog from './EmptyCatalog.jsx';
 import {DYNASTY_ORDERS, dynastyFacets, dynastyTests, dynastyValues, orderDynasties} from './dynastyCatalog.js';
-import {facetCounts, useCatalogReturn, useCatalogView, useCompleteItems, useOpenCards, useSignature} from './useCatalogList.js';
+import {VIEW_PARAM, facetCounts, useCatalogReturn, useCatalogView, useCompleteItems, useOpenCards, useSignature} from './useCatalogList.js';
 
 const STEP = 36;
 const PARAMS = {
@@ -22,7 +22,7 @@ const PARAMS = {
   history: {param: 'historia', initial: '', valid: value => value === '1'},
   letter: {param: 'letra', initial: '', valid: value => /^[A-Z]$/.test(value)},
   order: {param: 'orden', initial: 'destacadas', valid: value => DYNASTY_ORDERS.includes(value)},
-  view: {param: 'vista', initial: 'gallery', valid: value => ['gallery', 'list'].includes(value)},
+  view: VIEW_PARAM,
 };
 
 // The arms of the house; without published arms, the portrait of its best known person.
@@ -62,7 +62,7 @@ export default function DynastyCatalog({locale = 'es', initialData = null, title
   const {data, loading, error} = useJson(en ? '/catalogos/dynasties-en.json' : '/catalogos/dinastias.json', initialData);
   const {items, partial} = useCompleteItems(data);
   const saved = useCatalogReturn(path);
-  const [filters, update, , ready] = useCatalogParams(PARAMS), [view, setView] = useCatalogView(filters, update, ready);
+  const [filters, update, , ready] = useCatalogParams(PARAMS), [view, setView] = useCatalogView(filters, update);
   const [limit, more] = useOpenCards({path, step: STEP, signature: useSignature(filters), ready: ready && !partial && !loading, saved});
   const tests = useMemo(() => dynastyTests(filters), [filters]);
   const found = useMemo(() => orderDynasties(items.filter(item => Object.values(tests).every(test => test(item))), filters.order, filters.query, locale), [items, tests, filters.order, filters.query, locale]);
@@ -84,9 +84,9 @@ export default function DynastyCatalog({locale = 'es', initialData = null, title
           {key: 'history', label: tr('Historia', 'History'), value: filters.history, options: options('history', all.historia, () => tr('Con historia desarrollada', 'With a developed history'))},
           {key: 'letter', label: tr('Inicial', 'First letter'), value: filters.letter, options: options('letter', all.letras)},
         ]}
-        view={view} onChange={update} onView={setView}
+        view={view} viewReady={ready} onChange={update} onView={setView}
         status={<>{total} {total === 1 ? tr('dinastía', 'dynasty') : tr('dinastías', 'dynasties')}</>}/>
-      <div className={view === 'list' ? 'catalog-rows' : 'catalog-houses'}>{found.slice(0, limit).map(item => <Card key={item.slug} item={item} locale={locale} list={view === 'list'}/>)}</div>
+      <CatalogResults ready={ready} view={view}>{list => <div className={list ? 'catalog-rows' : 'catalog-houses'}>{found.slice(0, list && !ready ? FIRST_ROWS : limit).map(item => <Card key={item.slug} item={item} locale={locale} list={list}/>)}</div>}</CatalogResults>
       {!!found.length && <MoreCards shown={Math.min(limit, found.length)} total={total} onMore={more} locale={locale}/>}
       {!found.length && <EmptyCatalog onClear={() => update({query: '', century: '', region: '', history: '', letter: ''})} locale={locale}>{tr('Ninguna dinastía coincide con estos filtros.', 'No dynasties match these filters.')}</EmptyCatalog>}
       <p className="public-catalog-note public-arms-note">{tr('Escudos: autores, procedencia y licencias en', 'Arms: authors, sources and licences in')} <a href={en ? '/en/licences#escudos' : '/es/licencias#escudos'}>{tr('Licencias', 'Licences')}</a>.</p>

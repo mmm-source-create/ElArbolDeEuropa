@@ -20,6 +20,8 @@ import {lifeDates} from '../../src/features/public/seoText.js';
 import {isNamedDynasty} from '../../src/data/dynastyNames.js';
 import {INFO_META} from '../../src/features/public/infoPages.js';
 import {isThinTerritory} from '../../src/features/public/thinPages.js';
+import {statisticsPageData} from '../lib/statistics.mjs';
+import {STATISTICS_SLUG} from '../../src/features/public/statisticsRoutes.js';
 import {createIndexNowManifest} from '../lib/indexnow-manifest.mjs';
 
 const ROOT = process.cwd();
@@ -32,7 +34,7 @@ const write = (file, data) => fs.writeFile(path.join(PUBLIC, file), JSON.stringi
 
 // 1. Static page data.
 const home = JSON.parse(await fs.readFile(path.join(ROOT, 'src/generated/home.json'), 'utf8'));
-await write('catalogos/inicio.json', {...home, nombre: 'Seis siglos de Europa, familia a familia', slug: 'inicio'});
+await write('catalogos/inicio.json', {...home, nombre: 'Árbol genealógico de la realeza europea', slug: 'inicio'});
 const names = {personas: 'Personas', dinastias: 'Dinastías', territorios: 'Territorios', historias: 'Historias'};
 for (const [slug, nombre] of Object.entries(names)) {
   const data = await read(`catalogos/${slug}.json`);
@@ -46,6 +48,10 @@ const esPeople = (await read('catalogos/personas.json')).items;
 await write('catalogos/indice.json', {nombre: 'Índice de personas de la A a la Z', slug: 'indice', items: esPeople.map(p => ({n: p.nombre, p: `/es/persona/${p.slug}`, d: lifeDates(p), c: isNamedDynasty(p.dinastia) ? p.dinastia : ''})).sort(compare('es'))});
 const enPeople = (await read('catalogos/people-en.json')).items;
 await write('catalogos/index-en.json', {nombre: 'People from A to Z', slug: 'index-en', items: enPeople.map(p => ({n: p.nombre, p: p.path, d: lifeDates(p, 'en'), c: isNamedDynasty(p.dinastia) ? p.dinastia : ''})).sort(compare('en'))});
+// The Statistics page: names and addresses in each language, figures from the whole database.
+for (const [locale, people, houses, lands] of [['es', esPeople, 'dinastias', 'territorios'], ['en', enPeople, 'dynasties-en', 'territories-en']]) {
+  await write(`catalogos/${STATISTICS_SLUG[locale]}.json`, statisticsPageData(locale, {people, dynasties: (await read(`catalogos/${houses}.json`)).items, territories: (await read(`catalogos/${lands}.json`)).items}));
+}
 
 // 2. lastmod per URL.
 const xml = await fs.readFile(path.join(PUBLIC, 'sitemap-full.xml'), 'utf8');

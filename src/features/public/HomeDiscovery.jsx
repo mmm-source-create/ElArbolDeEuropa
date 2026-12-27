@@ -108,7 +108,7 @@ export function DiscoveryCarousel({items, renderItem, label, locale = 'es', hint
       }}>{renderItem(item, index)}</div>))}
     </div>
     <div className="home-carousel-footer">
-      <span>{hint || (locale === 'en' ? 'Follow a life. Discover its connections.' : 'Sigue una vida. Descubre sus conexiones.')}</span>
+      {hint && <span>{hint}</span>}
       <div className="home-carousel-navigation">
         <span className="home-carousel-count" aria-live="polite" aria-atomic="true">{String(index + 1).padStart(2, '0')} <i aria-hidden="true">/</i> {String(count).padStart(2, '0')}</span>
         <button type="button" aria-label={locale === 'en' ? 'Previous cards' : 'Tarjetas anteriores'} aria-controls={id} disabled={!circular} onClick={() => move(-1)}><ArrowLeft size={18}/></button>

@@ -5,9 +5,8 @@ import {escudoDe,nombreEmblema} from '../../content/dinastias/escudos.js';
 import {HouseArms,Opening} from '../public/DynastyParts.jsx';
 import {HousePeople,initialFilter} from '../public/HouseReader.jsx';
 import {useHouseChoice,useHousePosition} from '../public/useHouseVisit.js';
-import {ArrowRight} from 'lucide-react';
 import LinkedText,{linkedParts} from '../public/LinkedText.jsx';
-import DynastyCard from '../public/DynastyCard.jsx';
+import HouseLinks from '../public/HouseLinks.jsx';
 import {HouseGovernments,SourcesCard} from '../public/ProfileLists.jsx';
 import {PersonaMiniCard,SectionHeading} from '../public/publicShared.jsx';
 import DynastyProfile from '../public/DynastyProfile.jsx';
@@ -15,23 +14,14 @@ import {dynastyTexts,splitProfileParts} from '../../domain/genealogy/dynastyText
 import {EntityLink} from './englishEntityLinks.jsx';
 import EnglishTerritory from './EnglishTerritory.jsx';
 
-import {connectionUrl} from '../connections/connectionTree.js';
 import '../public/dynasty.css';
-function EnglishDynastyConnection({branch:r,internal=false}) {
- return <section id={r.id} className="dynasty-connection" aria-label={`${r.etiqueta} · ${r.periodo}`}>
-  <span className="dynasty-connection-label">{r.etiqueta} · {r.periodo}</span>
-  {internal&&<h3>{r.fundador.nombre}</h3>}<p>{r.texto}</p>
-  <div className="public-entity-members">{r.personas.map(p=><a key={p.id} href={p.path}>{p.nombre}{p.path.startsWith('/es/')?' · ES':''}</a>)}</div>
-  <a className="public-entity-action" href={r.arbol?.ids?.length>1?connectionUrl(r.arbol.ids,r.arbol.criterion,'en'):`${r.fundador.path?.startsWith('/en/person/')?r.fundador.path:'/en'}?atlas=1&familia=${encodeURIComponent(r.fundador.id)}`}>View the connection in the tree <ArrowRight size={12}/></a>
- </section>;
-}
 export default function EnglishEntity({data}){
  return data.type==='dynasty'?<EnglishDynasty data={data}/>:<EnglishTerritory data={data}/>;
 }
 function EnglishDynasty({data:d}){
  const [filter,setFilter]=useHouseChoice('gallery',initialFilter, value =>
     typeof value?.query==='string' && typeof value.branch==='string' && Number.isInteger(value.limit));
-  useHousePosition(!!d);
+ useHousePosition(!!d);
   const showBranch=branch=>setFilter({...initialFilter,branch});
   const ficha=d.ficha;
  const internalBranches=d.ramas.filter(r=>r.origen===d.key&&r.destino===d.key);
@@ -49,9 +39,8 @@ function EnglishDynasty({data:d}){
   <Opening en d={d} house={d.key} href={d.path?`${d.path}?atlas=1`:`/en?atlas=1&dinastia=${encodeURIComponent(d.key)}`} relations={relationCount} history={history} summary={d.resumen?.trim()&&<LinkedText parts={resumenParts}/>}/>
    <DynastyProfile en ficha={ficha} house={d.key} name={d.nombre} parts={profileParts} history={history} onPeople={showBranch}
         arms={<HouseArms en house={d.key} blazon={d.arms?.blazon} note={d.armas?null:d.arms?.note} gallery={gallery} parts={profileParts.armas} credit={armsCredit}/>}/>
-      {relationCount>0&&<section id="houses" className="public-section"><SectionHeading eyebrow="Genealogy, inheritance and alliances">{ficha?'Links with other houses':'Parent houses and branches'}</SectionHeading><p className="dynasty-intro">Descent, marriage and inheritance connect houses in different ways. Each documented link retains its own explanation.</p>
-    {[['Parent house',d.casasOrigen],['Branches of this house',d.casasDerivadas],['Alliances and inheritances',d.casasConectadas]].filter(([,houses])=>houses.length).map(([title,houses])=><div key={title} className="dynasty-house-group"><h3>{title}</h3><div className="public-entity-grid">{houses.map(h=><DynastyCard key={h.slug} item={h} headingLevel={3} relationship={title} locale="en" showMembers={!d.ramas.some(r=>h.conexiones?.includes(r.id))}>{d.ramas.filter(r=>h.conexiones?.includes(r.id)).map(r=><EnglishDynastyConnection key={r.id} branch={r}/>)}</DynastyCard>)}</div></div>)}
-   {!!internalBranches.length&&<div className="dynasty-house-group"><h3>Branches and connections within the house</h3><div className="dynasty-branches">{internalBranches.map(r=><article key={r.id} className="public-content-card dynasty-branch"><EnglishDynastyConnection branch={r} internal/></article>)}</div></div>}
+      {relationCount>0&&<section id="houses" className="public-section"><SectionHeading eyebrow="Genealogy, inheritance and alliances">{ficha?'Links with other houses':'Parent houses and branches'}</SectionHeading>
+    <HouseLinks en data={d} internal={internalBranches}/>
    </section>}
    <EntityEvidence data={d} house en/>
    {!!d.protagonistas.length&&<section className="public-section"><SectionHeading eyebrow="People who connect the history">Protagonists and connections</SectionHeading><div className="public-person-grid">{d.protagonistas.map(p=><PersonaMiniCard key={p.id} persona={p} locale="en" compact/>)}</div></section>}

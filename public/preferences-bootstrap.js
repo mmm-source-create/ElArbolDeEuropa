@@ -19,6 +19,10 @@
   // replaces it, so the home page or a profile no longer flashes for an instant.
   try {
     const params = new URLSearchParams(location.search);
+    // The indexes open in the reader's last view, as a list or a gallery, from the first paint.
+    if ((params.get('vista') || localStorage.getItem('eade.catalog.view')) === 'list') root.dataset.eadeCatalog = 'list';
+    // The statistics left the Atlas for a page of their own.
+    if (['estadisticas', 'cobertura'].includes(params.get('panel'))) location.replace(/^\/en(\/|$)/.test(location.pathname) ? '/en/statistics' : '/es/estadisticas');
     const homePanel = /^\/(es|en)?\/?$/.test(location.pathname) && (params.has('panel') || params.has('persona'));
     if (params.get('atlas') === '1' || homePanel) {
       root.dataset.eadeBoot = 'atlas';

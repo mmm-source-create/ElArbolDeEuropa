@@ -40,13 +40,10 @@ const VIEW_KEY = 'eade.catalog.view';
 const read = (storage, key) => { try { return window[storage].getItem(key); } catch { return null; } };
 const write = (storage, key, value) => { try { window[storage].setItem(key, value); } catch { /* Private mode: the index works without it. */ } };
 
-// List or gallery is one choice for the three indexes. An address that names a view wins.
-export function useCatalogView(filters, update, ready) {
-  useEffect(() => {
-    if (ready && read('localStorage', VIEW_KEY) === 'list' && !new URLSearchParams(window.location.search).has('vista')) update({view: 'list'});
-  }, [ready, update]);
-  return [filters.view, view => { write('localStorage', VIEW_KEY, view); update({view}); }];
-}
+// List or gallery is one choice for every index. An address that names a view wins.
+// preferences-bootstrap.js reads the same two places before the page is painted.
+export const VIEW_PARAM = {param: 'vista', initial: 'gallery', valid: value => ['gallery', 'list'].includes(value), stored: () => read('localStorage', VIEW_KEY)};
+export const useCatalogView = (filters, update) => [filters.view, view => { write('localStorage', VIEW_KEY, view); update({view}); }];
 
 const returnKey = path => `eade.catalog.return:${path}`;
 const cameBack = () => window.performance?.getEntriesByType?.('navigation')?.[0]?.type === 'back_forward';

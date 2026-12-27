@@ -1,0 +1,405 @@
+{
+ "person:GUILLAUME10AUVERNIA:death": {
+  "reviewedAt": "2026-12-27",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Auvergne",
+    "url": "https://fmg.ac/Projects/MedLands/AUVERGNE.htm",
+    "locator": "MedLands: «GUILLAUME [X] d’Auvergne , son of GUY [II] Comte d'Auvergne & his wife Petronille de Chambon (-1246, bur Le Bouchet)» … «Comte d'Auvergne . Henry III King of England recorded a treaty» … «appoints \" Robertum filium nostrum…sub custodia…Hugonis…episcopi Claromontensis consanguinei nostri \" as his heir» … «Betrothed ([1210]) to [ ELEONORE ] de Forez» … «No record has been found which indicates that this betrothal was ever finalised into a marriage» … «Philippe II King of France had dispossessed Guy [II] of his county in 1210 in reprisal for his persecution of his brother Robert Bishop of Clermont»",
+    "locatorEn": "MedLands: “GUILLAUME [X] d’Auvergne , son of GUY [II] Comte d'Auvergne & his wife Petronille de Chambon (-1246, bur Le Bouchet)” … “Comte d'Auvergne . Henry III King of England recorded a treaty” … “appoints \" Robertum filium nostrum…sub custodia…Hugonis…episcopi Claromontensis consanguinei nostri \" as his heir” … “Betrothed ([1210]) to [ ELEONORE ] de Forez” … “No record has been found which indicates that this betrothal was ever finalised into a marriage” … “Philippe II King of France had dispossessed Guy [II] of his county in 1210 in reprisal for his persecution of his brother Robert Bishop of Clermont”"
+   }
+  ]
+ },
+ "person:GUILLAUME10AUVERNIA:father": {
+  "reviewedAt": "2026-12-27",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Auvergne",
+    "url": "https://fmg.ac/Projects/MedLands/AUVERGNE.htm",
+    "locator": "MedLands: «GUILLAUME [X] d’Auvergne , son of GUY [II] Comte d'Auvergne & his wife Petronille de Chambon (-1246, bur Le Bouchet)» … «Comte d'Auvergne . Henry III King of England recorded a treaty» … «appoints \" Robertum filium nostrum…sub custodia…Hugonis…episcopi Claromontensis consanguinei nostri \" as his heir» … «Betrothed ([1210]) to [ ELEONORE ] de Forez» … «No record has been found which indicates that this betrothal was ever finalised into a marriage» … «Philippe II King of France had dispossessed Guy [II] of his county in 1210 in reprisal for his persecution of his brother Robert Bishop of Clermont»",
+    "locatorEn": "MedLands: “GUILLAUME [X] d’Auvergne , son of GUY [II] Comte d'Auvergne & his wife Petronille de Chambon (-1246, bur Le Bouchet)” … “Comte d'Auvergne . Henry III King of England recorded a treaty” … “appoints \" Robertum filium nostrum…sub custodia…Hugonis…episcopi Claromontensis consanguinei nostri \" as his heir” … “Betrothed ([1210]) to [ ELEONORE ] de Forez” … “No record has been found which indicates that this betrothal was ever finalised into a marriage” … “Philippe II King of France had dispossessed Guy [II] of his county in 1210 in reprisal for his persecution of his brother Robert Bishop of Clermont”"
+   }
+  ]
+ },
+ "person:GUILLAUME10AUVERNIA:spouse:ALEIDISBRABANTE": {
+  "reviewedAt": "2026-12-27",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Auvergne",
+    "url": "https://fmg.ac/Projects/MedLands/AUVERGNE.htm",
+    "locator": "MedLands: «m (before 3 Feb 1225) as her second husband, ALEIDIS de Brabant , widow of ARNOLD [III] Graf van Looz en Rieneck , daughter of HENRI I Duke of Brabant & his first wife Mathilde de Flandre (-[5 Feb 1261/1267])» … «refers to the third of the four daughters of \" Henricus dux \" as the wife of \" comes de Alvernia \" and mother of \" Robertum comitem Bolonie et Alvernie et fratres eius et sorores \"»",
+    "locatorEn": "MedLands: “m (before 3 Feb 1225) as her second husband, ALEIDIS de Brabant , widow of ARNOLD [III] Graf van Looz en Rieneck , daughter of HENRI I Duke of Brabant & his first wife Mathilde de Flandre (-[5 Feb 1261/1267])” … “refers to the third of the four daughters of \" Henricus dux \" as the wife of \" comes de Alvernia \" and mother of \" Robertum comitem Bolonie et Alvernie et fratres eius et sorores \"”"
+   }
+  ]
+ },
+ "person:ALEIDISBRABANTE:death": {
+  "reviewedAt": "2026-12-27",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Auvergne",
+    "url": "https://fmg.ac/Projects/MedLands/AUVERGNE.htm",
+    "locator": "MedLands: «m (before 3 Feb 1225) as her second husband, ALEIDIS de Brabant , widow of ARNOLD [III] Graf van Looz en Rieneck , daughter of HENRI I Duke of Brabant & his first wife Mathilde de Flandre (-[5 Feb 1261/1267])» … «refers to the third of the four daughters of \" Henricus dux \" as the wife of \" comes de Alvernia \" and mother of \" Robertum comitem Bolonie et Alvernie et fratres eius et sorores \"»",
+    "locatorEn": "MedLands: “m (before 3 Feb 1225) as her second husband, ALEIDIS de Brabant , widow of ARNOLD [III] Graf van Looz en Rieneck , daughter of HENRI I Duke of Brabant & his first wife Mathilde de Flandre (-[5 Feb 1261/1267])” … “refers to the third of the four daughters of \" Henricus dux \" as the wife of \" comes de Alvernia \" and mother of \" Robertum comitem Bolonie et Alvernie et fratres eius et sorores \"”"
+   }
+  ]
+ },
+ "person:ALEIDISBRABANTE:father": {
+  "reviewedAt": "2026-12-27",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Auvergne",
+    "url": "https://fmg.ac/Projects/MedLands/AUVERGNE.htm",
+    "locator": "MedLands: «m (before 3 Feb 1225) as her second husband, ALEIDIS de Brabant , widow of ARNOLD [III] Graf van Looz en Rieneck , daughter of HENRI I Duke of Brabant & his first wife Mathilde de Flandre (-[5 Feb 1261/1267])» … «refers to the third of the four daughters of \" Henricus dux \" as the wife of \" comes de Alvernia \" and mother of \" Robertum comitem Bolonie et Alvernie et fratres eius et sorores \"»",
+    "locatorEn": "MedLands: “m (before 3 Feb 1225) as her second husband, ALEIDIS de Brabant , widow of ARNOLD [III] Graf van Looz en Rieneck , daughter of HENRI I Duke of Brabant & his first wife Mathilde de Flandre (-[5 Feb 1261/1267])” … “refers to the third of the four daughters of \" Henricus dux \" as the wife of \" comes de Alvernia \" and mother of \" Robertum comitem Bolonie et Alvernie et fratres eius et sorores \"”"
+   }
+  ]
+ },
+ "person:ALEIDISBRABANTE:mother": {
+  "reviewedAt": "2026-12-27",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Auvergne",
+    "url": "https://fmg.ac/Projects/MedLands/AUVERGNE.htm",
+    "locator": "MedLands: «m (before 3 Feb 1225) as her second husband, ALEIDIS de Brabant , widow of ARNOLD [III] Graf van Looz en Rieneck , daughter of HENRI I Duke of Brabant & his first wife Mathilde de Flandre (-[5 Feb 1261/1267])» … «refers to the third of the four daughters of \" Henricus dux \" as the wife of \" comes de Alvernia \" and mother of \" Robertum comitem Bolonie et Alvernie et fratres eius et sorores \"»",
+    "locatorEn": "MedLands: “m (before 3 Feb 1225) as her second husband, ALEIDIS de Brabant , widow of ARNOLD [III] Graf van Looz en Rieneck , daughter of HENRI I Duke of Brabant & his first wife Mathilde de Flandre (-[5 Feb 1261/1267])” … “refers to the third of the four daughters of \" Henricus dux \" as the wife of \" comes de Alvernia \" and mother of \" Robertum comitem Bolonie et Alvernie et fratres eius et sorores \"”"
+   }
+  ]
+ },
+ "person:ALEIDISBRABANTE:spouse:GUILLAUME10AUVERNIA": {
+  "reviewedAt": "2026-12-27",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Auvergne",
+    "url": "https://fmg.ac/Projects/MedLands/AUVERGNE.htm",
+    "locator": "MedLands: «m (before 3 Feb 1225) as her second husband, ALEIDIS de Brabant , widow of ARNOLD [III] Graf van Looz en Rieneck , daughter of HENRI I Duke of Brabant & his first wife Mathilde de Flandre (-[5 Feb 1261/1267])» … «refers to the third of the four daughters of \" Henricus dux \" as the wife of \" comes de Alvernia \" and mother of \" Robertum comitem Bolonie et Alvernie et fratres eius et sorores \"»",
+    "locatorEn": "MedLands: “m (before 3 Feb 1225) as her second husband, ALEIDIS de Brabant , widow of ARNOLD [III] Graf van Looz en Rieneck , daughter of HENRI I Duke of Brabant & his first wife Mathilde de Flandre (-[5 Feb 1261/1267])” … “refers to the third of the four daughters of \" Henricus dux \" as the wife of \" comes de Alvernia \" and mother of \" Robertum comitem Bolonie et Alvernie et fratres eius et sorores \"”"
+   }
+  ]
+ },
+ "person:ELEONOREBAFFIE:death": {
+  "reviewedAt": "2026-12-27",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Auvergne",
+    "url": "https://fmg.ac/Projects/MedLands/AUVERGNE.htm",
+    "locator": "MedLands: «m ([1245]) ELEONORE de Baffie , daughter of GUILLAUME [II] Seigneur de Baffie & his wife S--- de Forez (-12 Jan, 1285 or after)» … «grants \" castrum meum de Castronovo \" to \" Elionoræ uxori meæ \"» … «Dame d’Ambert et de Livradois. The testament of \" Alionora comitissa Boloniæ et Alverniæ domina Baffiæ \", dated Jan 1285, names \" Robertum filium meum Boloniæ et Alverniæ comitem…Godefridum filium meum…Guidonem filium meum»",
+    "locatorEn": "MedLands: “m ([1245]) ELEONORE de Baffie , daughter of GUILLAUME [II] Seigneur de Baffie & his wife S--- de Forez (-12 Jan, 1285 or after)” … “grants \" castrum meum de Castronovo \" to \" Elionoræ uxori meæ \"” … “Dame d’Ambert et de Livradois. The testament of \" Alionora comitissa Boloniæ et Alverniæ domina Baffiæ \", dated Jan 1285, names \" Robertum filium meum Boloniæ et Alverniæ comitem…Godefridum filium meum…Guidonem filium meum”"
+   }
+  ]
+ },
+ "person:ELEONOREBAFFIE:spouse:ROBERTO5AUVERNIA": {
+  "reviewedAt": "2026-12-27",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Auvergne",
+    "url": "https://fmg.ac/Projects/MedLands/AUVERGNE.htm",
+    "locator": "MedLands: «m ([1245]) ELEONORE de Baffie , daughter of GUILLAUME [II] Seigneur de Baffie & his wife S--- de Forez (-12 Jan, 1285 or after)» … «grants \" castrum meum de Castronovo \" to \" Elionoræ uxori meæ \"» … «Dame d’Ambert et de Livradois. The testament of \" Alionora comitissa Boloniæ et Alverniæ domina Baffiæ \", dated Jan 1285, names \" Robertum filium meum Boloniæ et Alverniæ comitem…Godefridum filium meum…Guidonem filium meum»",
+    "locatorEn": "MedLands: “m ([1245]) ELEONORE de Baffie , daughter of GUILLAUME [II] Seigneur de Baffie & his wife S--- de Forez (-12 Jan, 1285 or after)” … “grants \" castrum meum de Castronovo \" to \" Elionoræ uxori meæ \"” … “Dame d’Ambert et de Livradois. The testament of \" Alionora comitissa Boloniæ et Alverniæ domina Baffiæ \", dated Jan 1285, names \" Robertum filium meum Boloniæ et Alverniæ comitem…Godefridum filium meum…Guidonem filium meum”"
+   }
+  ]
+ },
+ "person:BEATRIXMONTGASCON:death": {
+  "reviewedAt": "2026-12-27",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Auvergne",
+    "url": "https://fmg.ac/Projects/MedLands/AUVERGNE.htm",
+    "locator": "MedLands: «m (contract 14 Jul 1276 & Jul 1278, confirmed 14 Jun 1279) BEATRIX de Montgascon , daughter of FAUCON [III] Seigneur de Montgascon & his wife Isabelle de Ventadour (-after 1314)» … «appoints \" Beatrici...uxori meæ \" as his heir» … «Dame de Montgascon et d’Espine» … «and \" dominæ Isabellis relictæ…Falconis domini quondam de Montegasconio…inpubescentes filias \" is dated Jul 1274»",
+    "locatorEn": "MedLands: “m (contract 14 Jul 1276 & Jul 1278, confirmed 14 Jun 1279) BEATRIX de Montgascon , daughter of FAUCON [III] Seigneur de Montgascon & his wife Isabelle de Ventadour (-after 1314)” … “appoints \" Beatrici...uxori meæ \" as his heir” … “Dame de Montgascon et d’Espine” … “and \" dominæ Isabellis relictæ…Falconis domini quondam de Montegasconio…inpubescentes filias \" is dated Jul 1274”"
+   }
+  ]
+ },
+ "person:BEATRIXMONTGASCON:spouse:ROBERTO6AUVERNIA": {
+  "reviewedAt": "2026-12-27",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Auvergne",
+    "url": "https://fmg.ac/Projects/MedLands/AUVERGNE.htm",
+    "locator": "MedLands: «m (contract 14 Jul 1276 & Jul 1278, confirmed 14 Jun 1279) BEATRIX de Montgascon , daughter of FAUCON [III] Seigneur de Montgascon & his wife Isabelle de Ventadour (-after 1314)» … «appoints \" Beatrici...uxori meæ \" as his heir» … «Dame de Montgascon et d’Espine» … «and \" dominæ Isabellis relictæ…Falconis domini quondam de Montegasconio…inpubescentes filias \" is dated Jul 1274»",
+    "locatorEn": "MedLands: “m (contract 14 Jul 1276 & Jul 1278, confirmed 14 Jun 1279) BEATRIX de Montgascon , daughter of FAUCON [III] Seigneur de Montgascon & his wife Isabelle de Ventadour (-after 1314)” … “appoints \" Beatrici...uxori meæ \" as his heir” … “Dame de Montgascon et d’Espine” … “and \" dominæ Isabellis relictæ…Falconis domini quondam de Montegasconio…inpubescentes filias \" is dated Jul 1274”"
+   }
+  ]
+ },
+ "person:BLANCHECLERMONT:birth": {
+  "reviewedAt": "2026-12-27",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Auvergne",
+    "url": "https://fmg.ac/Projects/MedLands/AUVERGNE.htm",
+    "locator": "MedLands: «m firstly (contract Paris 25 Jun 1303) BLANCHE de Clermont , daughter of ROBERT de France Comte de Clermont Seigneur de Bourbon & his wife Béatrix dame de Bourbon (1281-1304, bur Boulogne-sur-Mer, église de Notre-Dame)» … «had two children \" Ludovicus et Blanchiam \"»",
+    "locatorEn": "MedLands: “m firstly (contract Paris 25 Jun 1303) BLANCHE de Clermont , daughter of ROBERT de France Comte de Clermont Seigneur de Bourbon & his wife Béatrix dame de Bourbon (1281-1304, bur Boulogne-sur-Mer, église de Notre-Dame)” … “had two children \" Ludovicus et Blanchiam \"”"
+   }
+  ]
+ },
+ "person:BLANCHECLERMONT:death": {
+  "reviewedAt": "2026-12-27",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Auvergne",
+    "url": "https://fmg.ac/Projects/MedLands/AUVERGNE.htm",
+    "locator": "MedLands: «m firstly (contract Paris 25 Jun 1303) BLANCHE de Clermont , daughter of ROBERT de France Comte de Clermont Seigneur de Bourbon & his wife Béatrix dame de Bourbon (1281-1304, bur Boulogne-sur-Mer, église de Notre-Dame)» … «had two children \" Ludovicus et Blanchiam \"»",
+    "locatorEn": "MedLands: “m firstly (contract Paris 25 Jun 1303) BLANCHE de Clermont , daughter of ROBERT de France Comte de Clermont Seigneur de Bourbon & his wife Béatrix dame de Bourbon (1281-1304, bur Boulogne-sur-Mer, église de Notre-Dame)” … “had two children \" Ludovicus et Blanchiam \"”"
+   }
+  ]
+ },
+ "person:BLANCHECLERMONT:father": {
+  "reviewedAt": "2026-12-27",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Auvergne",
+    "url": "https://fmg.ac/Projects/MedLands/AUVERGNE.htm",
+    "locator": "MedLands: «m firstly (contract Paris 25 Jun 1303) BLANCHE de Clermont , daughter of ROBERT de France Comte de Clermont Seigneur de Bourbon & his wife Béatrix dame de Bourbon (1281-1304, bur Boulogne-sur-Mer, église de Notre-Dame)» … «had two children \" Ludovicus et Blanchiam \"»",
+    "locatorEn": "MedLands: “m firstly (contract Paris 25 Jun 1303) BLANCHE de Clermont , daughter of ROBERT de France Comte de Clermont Seigneur de Bourbon & his wife Béatrix dame de Bourbon (1281-1304, bur Boulogne-sur-Mer, église de Notre-Dame)” … “had two children \" Ludovicus et Blanchiam \"”"
+   }
+  ]
+ },
+ "person:BLANCHECLERMONT:mother": {
+  "reviewedAt": "2026-12-27",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Auvergne",
+    "url": "https://fmg.ac/Projects/MedLands/AUVERGNE.htm",
+    "locator": "MedLands: «m firstly (contract Paris 25 Jun 1303) BLANCHE de Clermont , daughter of ROBERT de France Comte de Clermont Seigneur de Bourbon & his wife Béatrix dame de Bourbon (1281-1304, bur Boulogne-sur-Mer, église de Notre-Dame)» … «had two children \" Ludovicus et Blanchiam \"»",
+    "locatorEn": "MedLands: “m firstly (contract Paris 25 Jun 1303) BLANCHE de Clermont , daughter of ROBERT de France Comte de Clermont Seigneur de Bourbon & his wife Béatrix dame de Bourbon (1281-1304, bur Boulogne-sur-Mer, église de Notre-Dame)” … “had two children \" Ludovicus et Blanchiam \"”"
+   }
+  ]
+ },
+ "person:BLANCHECLERMONT:spouse:ROBERTO7AUVERNIA": {
+  "reviewedAt": "2026-12-27",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Auvergne",
+    "url": "https://fmg.ac/Projects/MedLands/AUVERGNE.htm",
+    "locator": "MedLands: «m firstly (contract Paris 25 Jun 1303) BLANCHE de Clermont , daughter of ROBERT de France Comte de Clermont Seigneur de Bourbon & his wife Béatrix dame de Bourbon (1281-1304, bur Boulogne-sur-Mer, église de Notre-Dame)» … «had two children \" Ludovicus et Blanchiam \"»",
+    "locatorEn": "MedLands: “m firstly (contract Paris 25 Jun 1303) BLANCHE de Clermont , daughter of ROBERT de France Comte de Clermont Seigneur de Bourbon & his wife Béatrix dame de Bourbon (1281-1304, bur Boulogne-sur-Mer, église de Notre-Dame)” … “had two children \" Ludovicus et Blanchiam \"”"
+   }
+  ]
+ },
+ "person:MARGUERITEEVREUX:birth": {
+  "reviewedAt": "2026-12-27",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Auvergne",
+    "url": "https://fmg.ac/Projects/MedLands/AUVERGNE.htm",
+    "locator": "MedLands: «m (1325) MARGUERITE d’Evreux , daughter of LOUIS de France Comte d’Evreux & his wife Marguerite d’Artois (1307-1350, bur Notre-Dame de Boulogne-sur-Mer )» … «\" Domina Marguerita Ebroicensi Arverniæ et Boloniæ comitissa tutrice...Johannæ filiæ suæ et quondam...Guillelmi...comitis \" is named in a charter dated 1334»",
+    "locatorEn": "MedLands: “m (1325) MARGUERITE d’Evreux , daughter of LOUIS de France Comte d’Evreux & his wife Marguerite d’Artois (1307-1350, bur Notre-Dame de Boulogne-sur-Mer )” … “\" Domina Marguerita Ebroicensi Arverniæ et Boloniæ comitissa tutrice...Johannæ filiæ suæ et quondam...Guillelmi...comitis \" is named in a charter dated 1334”"
+   }
+  ]
+ },
+ "person:MARGUERITEEVREUX:death": {
+  "reviewedAt": "2026-12-27",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Auvergne",
+    "url": "https://fmg.ac/Projects/MedLands/AUVERGNE.htm",
+    "locator": "MedLands: «m (1325) MARGUERITE d’Evreux , daughter of LOUIS de France Comte d’Evreux & his wife Marguerite d’Artois (1307-1350, bur Notre-Dame de Boulogne-sur-Mer )» … «\" Domina Marguerita Ebroicensi Arverniæ et Boloniæ comitissa tutrice...Johannæ filiæ suæ et quondam...Guillelmi...comitis \" is named in a charter dated 1334»",
+    "locatorEn": "MedLands: “m (1325) MARGUERITE d’Evreux , daughter of LOUIS de France Comte d’Evreux & his wife Marguerite d’Artois (1307-1350, bur Notre-Dame de Boulogne-sur-Mer )” … “\" Domina Marguerita Ebroicensi Arverniæ et Boloniæ comitissa tutrice...Johannæ filiæ suæ et quondam...Guillelmi...comitis \" is named in a charter dated 1334”"
+   }
+  ]
+ },
+ "person:MARGUERITEEVREUX:father": {
+  "reviewedAt": "2026-12-27",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Auvergne",
+    "url": "https://fmg.ac/Projects/MedLands/AUVERGNE.htm",
+    "locator": "MedLands: «m (1325) MARGUERITE d’Evreux , daughter of LOUIS de France Comte d’Evreux & his wife Marguerite d’Artois (1307-1350, bur Notre-Dame de Boulogne-sur-Mer )» … «\" Domina Marguerita Ebroicensi Arverniæ et Boloniæ comitissa tutrice...Johannæ filiæ suæ et quondam...Guillelmi...comitis \" is named in a charter dated 1334»",
+    "locatorEn": "MedLands: “m (1325) MARGUERITE d’Evreux , daughter of LOUIS de France Comte d’Evreux & his wife Marguerite d’Artois (1307-1350, bur Notre-Dame de Boulogne-sur-Mer )” … “\" Domina Marguerita Ebroicensi Arverniæ et Boloniæ comitissa tutrice...Johannæ filiæ suæ et quondam...Guillelmi...comitis \" is named in a charter dated 1334”"
+   }
+  ]
+ },
+ "person:MARGUERITEEVREUX:mother": {
+  "reviewedAt": "2026-12-27",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Auvergne",
+    "url": "https://fmg.ac/Projects/MedLands/AUVERGNE.htm",
+    "locator": "MedLands: «m (1325) MARGUERITE d’Evreux , daughter of LOUIS de France Comte d’Evreux & his wife Marguerite d’Artois (1307-1350, bur Notre-Dame de Boulogne-sur-Mer )» … «\" Domina Marguerita Ebroicensi Arverniæ et Boloniæ comitissa tutrice...Johannæ filiæ suæ et quondam...Guillelmi...comitis \" is named in a charter dated 1334»",
+    "locatorEn": "MedLands: “m (1325) MARGUERITE d’Evreux , daughter of LOUIS de France Comte d’Evreux & his wife Marguerite d’Artois (1307-1350, bur Notre-Dame de Boulogne-sur-Mer )” … “\" Domina Marguerita Ebroicensi Arverniæ et Boloniæ comitissa tutrice...Johannæ filiæ suæ et quondam...Guillelmi...comitis \" is named in a charter dated 1334”"
+   }
+  ]
+ },
+ "person:MARGUERITEEVREUX:spouse:GUILLERMO11AUVERNIA": {
+  "reviewedAt": "2026-12-27",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Auvergne",
+    "url": "https://fmg.ac/Projects/MedLands/AUVERGNE.htm",
+    "locator": "MedLands: «m (1325) MARGUERITE d’Evreux , daughter of LOUIS de France Comte d’Evreux & his wife Marguerite d’Artois (1307-1350, bur Notre-Dame de Boulogne-sur-Mer )» … «\" Domina Marguerita Ebroicensi Arverniæ et Boloniæ comitissa tutrice...Johannæ filiæ suæ et quondam...Guillelmi...comitis \" is named in a charter dated 1334»",
+    "locatorEn": "MedLands: “m (1325) MARGUERITE d’Evreux , daughter of LOUIS de France Comte d’Evreux & his wife Marguerite d’Artois (1307-1350, bur Notre-Dame de Boulogne-sur-Mer )” … “\" Domina Marguerita Ebroicensi Arverniæ et Boloniæ comitissa tutrice...Johannæ filiæ suæ et quondam...Guillelmi...comitis \" is named in a charter dated 1334”"
+   }
+  ]
+ },
+ "person:ROBERTO5AUVERNIA:father": {
+  "reviewedAt": "2026-12-27",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Auvergne",
+    "url": "https://fmg.ac/Projects/MedLands/AUVERGNE.htm",
+    "locator": "MedLands: «ROBERT [V] Comte d’Auvergne , son of GUILLAUME [X] Comte d’Auvergne & his wife Aleidis de Brabant (-11 Jan 1277)»",
+    "locatorEn": "MedLands: “ROBERT [V] Comte d’Auvergne , son of GUILLAUME [X] Comte d’Auvergne & his wife Aleidis de Brabant (-11 Jan 1277)”"
+   }
+  ]
+ },
+ "person:ROBERTO5AUVERNIA:mother": {
+  "reviewedAt": "2026-12-27",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Auvergne",
+    "url": "https://fmg.ac/Projects/MedLands/AUVERGNE.htm",
+    "locator": "MedLands: «ROBERT [V] Comte d’Auvergne , son of GUILLAUME [X] Comte d’Auvergne & his wife Aleidis de Brabant (-11 Jan 1277)»",
+    "locatorEn": "MedLands: “ROBERT [V] Comte d’Auvergne , son of GUILLAUME [X] Comte d’Auvergne & his wife Aleidis de Brabant (-11 Jan 1277)”"
+   }
+  ]
+ },
+ "person:ROBERTO5AUVERNIA:spouse:ELEONOREBAFFIE": {
+  "reviewedAt": "2026-12-27",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Auvergne",
+    "url": "https://fmg.ac/Projects/MedLands/AUVERGNE.htm",
+    "locator": "MedLands: «m ([1245]) ELEONORE de Baffie , daughter of GUILLAUME [II] Seigneur de Baffie & his wife S--- de Forez (-12 Jan, 1285 or after)» … «grants \" castrum meum de Castronovo \" to \" Elionoræ uxori meæ \"» … «Dame d’Ambert et de Livradois. The testament of \" Alionora comitissa Boloniæ et Alverniæ domina Baffiæ \", dated Jan 1285, names \" Robertum filium meum Boloniæ et Alverniæ comitem…Godefridum filium meum…Guidonem filium meum»",
+    "locatorEn": "MedLands: “m ([1245]) ELEONORE de Baffie , daughter of GUILLAUME [II] Seigneur de Baffie & his wife S--- de Forez (-12 Jan, 1285 or after)” … “grants \" castrum meum de Castronovo \" to \" Elionoræ uxori meæ \"” … “Dame d’Ambert et de Livradois. The testament of \" Alionora comitissa Boloniæ et Alverniæ domina Baffiæ \", dated Jan 1285, names \" Robertum filium meum Boloniæ et Alverniæ comitem…Godefridum filium meum…Guidonem filium meum”"
+   }
+  ]
+ },
+ "person:ROBERTO6AUVERNIA:mother": {
+  "reviewedAt": "2026-12-27",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Auvergne",
+    "url": "https://fmg.ac/Projects/MedLands/AUVERGNE.htm",
+    "locator": "MedLands: «ROBERT [VI] d’Auvergne , son of ROBERT [V] Comte d’Auvergne & his wife Eléonore de Baffie (-1317)»",
+    "locatorEn": "MedLands: “ROBERT [VI] d’Auvergne , son of ROBERT [V] Comte d’Auvergne & his wife Eléonore de Baffie (-1317)”"
+   }
+  ]
+ },
+ "person:ROBERTO6AUVERNIA:spouse:BEATRIXMONTGASCON": {
+  "reviewedAt": "2026-12-27",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Auvergne",
+    "url": "https://fmg.ac/Projects/MedLands/AUVERGNE.htm",
+    "locator": "MedLands: «m (contract 14 Jul 1276 & Jul 1278, confirmed 14 Jun 1279) BEATRIX de Montgascon , daughter of FAUCON [III] Seigneur de Montgascon & his wife Isabelle de Ventadour (-after 1314)» … «appoints \" Beatrici...uxori meæ \" as his heir» … «Dame de Montgascon et d’Espine» … «and \" dominæ Isabellis relictæ…Falconis domini quondam de Montegasconio…inpubescentes filias \" is dated Jul 1274»",
+    "locatorEn": "MedLands: “m (contract 14 Jul 1276 & Jul 1278, confirmed 14 Jun 1279) BEATRIX de Montgascon , daughter of FAUCON [III] Seigneur de Montgascon & his wife Isabelle de Ventadour (-after 1314)” … “appoints \" Beatrici...uxori meæ \" as his heir” … “Dame de Montgascon et d’Espine” … “and \" dominæ Isabellis relictæ…Falconis domini quondam de Montegasconio…inpubescentes filias \" is dated Jul 1274”"
+   }
+  ]
+ },
+ "person:ROBERTO7AUVERNIA:mother": {
+  "reviewedAt": "2026-12-27",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Auvergne",
+    "url": "https://fmg.ac/Projects/MedLands/AUVERGNE.htm",
+    "locator": "MedLands: «ROBERT [VII] \"le Grand\" (-St Geraldus 13 Oct 1325, bur Le Bouchet) . The undated testament of \" Beatrix comitissa Boloniæ et Arverniæ uxor...Rotberti comitis Boloniæ et Arverniæ \" appoints \" dominum Rotbertum de Bolonia militem filium meum procreatum de domino meo...prædicto \" as her heir»",
+    "locatorEn": "MedLands: “ROBERT [VII] \"le Grand\" (-St Geraldus 13 Oct 1325, bur Le Bouchet) . The undated testament of \" Beatrix comitissa Boloniæ et Arverniæ uxor...Rotberti comitis Boloniæ et Arverniæ \" appoints \" dominum Rotbertum de Bolonia militem filium meum procreatum de domino meo...prædicto \" as her heir”"
+   }
+  ]
+ },
+ "person:ROBERTO7AUVERNIA:spouse:BLANCHECLERMONT": {
+  "reviewedAt": "2026-12-27",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Auvergne",
+    "url": "https://fmg.ac/Projects/MedLands/AUVERGNE.htm",
+    "locator": "MedLands: «m firstly (contract Paris 25 Jun 1303) BLANCHE de Clermont , daughter of ROBERT de France Comte de Clermont Seigneur de Bourbon & his wife Béatrix dame de Bourbon (1281-1304, bur Boulogne-sur-Mer, église de Notre-Dame)» … «had two children \" Ludovicus et Blanchiam \"»",
+    "locatorEn": "MedLands: “m firstly (contract Paris 25 Jun 1303) BLANCHE de Clermont , daughter of ROBERT de France Comte de Clermont Seigneur de Bourbon & his wife Béatrix dame de Bourbon (1281-1304, bur Boulogne-sur-Mer, église de Notre-Dame)” … “had two children \" Ludovicus et Blanchiam \"”"
+   }
+  ]
+ },
+ "person:GUILLERMO11AUVERNIA:mother": {
+  "reviewedAt": "2026-12-27",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Auvergne",
+    "url": "https://fmg.ac/Projects/MedLands/AUVERGNE.htm",
+    "locator": "MedLands: «names \" Guillaume aisné fil dudit Robert que il eut de Blanche sa premiere femme \"»",
+    "locatorEn": "MedLands: “names \" Guillaume aisné fil dudit Robert que il eut de Blanche sa premiere femme \"”"
+   }
+  ]
+ },
+ "person:GUILLERMO11AUVERNIA:spouse:MARGUERITEEVREUX": {
+  "reviewedAt": "2026-12-27",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Auvergne",
+    "url": "https://fmg.ac/Projects/MedLands/AUVERGNE.htm",
+    "locator": "MedLands: «m (1325) MARGUERITE d’Evreux , daughter of LOUIS de France Comte d’Evreux & his wife Marguerite d’Artois (1307-1350, bur Notre-Dame de Boulogne-sur-Mer )» … «\" Domina Marguerita Ebroicensi Arverniæ et Boloniæ comitissa tutrice...Johannæ filiæ suæ et quondam...Guillelmi...comitis \" is named in a charter dated 1334»",
+    "locatorEn": "MedLands: “m (1325) MARGUERITE d’Evreux , daughter of LOUIS de France Comte d’Evreux & his wife Marguerite d’Artois (1307-1350, bur Notre-Dame de Boulogne-sur-Mer )” … “\" Domina Marguerita Ebroicensi Arverniæ et Boloniæ comitissa tutrice...Johannæ filiæ suæ et quondam...Guillelmi...comitis \" is named in a charter dated 1334”"
+   }
+  ]
+ },
+ "person:JUANAAUVERNIA:mother": {
+  "reviewedAt": "2026-12-27",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Auvergne",
+    "url": "https://fmg.ac/Projects/MedLands/AUVERGNE.htm",
+    "locator": "MedLands: «Guillaume [XI] & his wife had [two] children» … «b) JEANNE (8 May 1326-Château d’Arzilly de Vadans 29 Sep 1360)»",
+    "locatorEn": "MedLands: “Guillaume [XI] & his wife had [two] children” … “b) JEANNE (8 May 1326-Château d’Arzilly de Vadans 29 Sep 1360)”"
+   }
+  ]
+ }
+}

@@ -11,7 +11,7 @@ import {REINO_COLOR,colorTerritorioEnMapa} from '../src/cartography/kingdomMaps.
 import {escudoDe} from '../src/content/dinastias/escudos.js';
 import {personClaims} from '../src/evidence/claims.js';
 import {DYNASTY_MAP_REVIEWS} from '../src/evidence/dynastyMapReviews.js';
-import DynastyCard from '../src/features/public/DynastyCard.jsx';
+import HouseLinks from '../src/features/public/HouseLinks.jsx';
 import {ArmsCredit} from '../src/components/DynastyArms.jsx';
 
 const by=new Map(PERSONAS.map(p=>[p.id,p]));
@@ -49,8 +49,8 @@ test('house pages link parents and direct branches with catalogue cards, excludi
   assert(names(pages.get('Valois-Orleans').casasDerivadas).includes('Valois-Angulema'));
   assert.deepEqual(names(pages.get('Saboya-Carignano').casasOrigen),['Saboya']);
   assert(!names(pages.get('Avesnes').casasOrigen).some(n=>n.startsWith('Casas ')));
-  const html=renderToStaticMarkup(React.createElement(DynastyCard,{item:pages.get('Borbón').casasDerivadas.find(r=>r.nombre==='Borbón-Orleans'),headingLevel:3}));
-  assert.match(html,/<h3>Borbón-Orleans<\/h3>/);assert.match(html,/public-entity-members/);assert.match(html,/\/es\/dinastia\/borbon-orleans/);
+  const html=renderToStaticMarkup(React.createElement(HouseLinks,{data:pages.get('Borbón')}));
+  assert.match(html,/<h3><a href="\/es\/dinastia\/borbon-orleans">Borbón-Orleans<\/a><\/h3>/);
 });
 test('Ascania keeps a documented family umbrella and gains five family members and its Orange connection',()=>{
   for(const id of['MAGNUS1SAJLAU','JOHANNGEORG2ANHALT','LEOPOLD1ANHALT','JOHANNLUDWIG1ANHALT','FRIEDRICHAUGUSTANHALT'])assert.equal(by.get(id).dinastia,'Ascania');

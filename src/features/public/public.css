@@ -76,26 +76,14 @@ button.public-door-card { width: 100%; font: inherit; }
 .public-search span { color: var(--eade-gold); font-size: var(--fs-2xs, 10px); font-weight: 800; }
 .public-person-list { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 8px; }
 .public-entity-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 11px; }
-.public-entity-card { min-width: 0; overflow-wrap: anywhere; min-height: 190px; padding: 17px; display: flex; flex-direction: column; border: 1px solid #d4c8ae; border-radius: var(--r-sm, 6px); background: var(--eade-paper-bright); }
-.public-entity-card-head { display: flex; justify-content: space-between; gap: 12px; }
-/* The shield is centred on the label and name block, so every card lines up
-   whatever the proportions of its Commons drawing. */
-.public-entity-heading { display: flex; align-items: center; gap: 10px; min-width: 0; }
-.public-entity-heading > div { min-width: 0; }
-.public-entity-heading > .dynasty-arms { flex: none; align-self: center; }
 .dynasty-arms-image { object-fit: contain; object-position: center; }
 .dynasty-arms-credit { display: block; color: var(--eade-muted); font: var(--fs-2xs, 10px)/1.45 var(--eade-sans); opacity: .85; }
 .dynasty-arms-credit a { color: inherit; text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 40%, transparent); text-underline-offset: 2px; }
 .dynasty-page-credit { margin: 28px 0 0; text-align: center; }
 .public-catalog-note.public-arms-note { margin: 18px auto 0; padding-inline: 12px; }
 .public-arms-note a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
-.public-entity-card-head span { color: var(--eade-muted); font-size: var(--fs-sm); font-weight: 600;   }
-.public-entity-card-head :is(h2,h3) { margin: 4px 0 0; font: 600 var(--fs-title)/1.2 var(--eade-title); }
-.public-entity-card-head > strong { display: grid; justify-items: end; gap: 3px; color: var(--eade-wine); font: 600 var(--fs-title)/1.2 var(--eade-title); }
-.public-entity-card-head > strong small { color: var(--eade-muted); font: 600 var(--fs-2xs, 10px)/1 var(--eade-sans); letter-spacing: .04em; }
 .public-entity-members { margin: 14px 0; display: flex; flex-wrap: wrap; gap: 5px; }
 .public-entity-members a { padding: 4px 6px; border-radius: 999px; background: #f1eadc; color: #6f6250; font-size: var(--fs-2xs, 10px); text-decoration: none; }
-.public-entity-action { margin-top: auto; display: inline-flex; align-items: center; gap: 4px; color: var(--eade-wine); font-size: var(--fs-2xs, 10px); font-weight: 800; text-decoration: none; }
 .public-person-page > article { max-width: 1040px; margin: 0 auto; }
 .public-person-actions { justify-content: flex-start; }
 .public-content-card { padding: 18px; border: 1px solid #d6cab2; border-radius: var(--r-sm, 6px); background: var(--eade-paper-bright); }
@@ -212,11 +200,6 @@ html[data-eade-theme="dark"] .public-gnonai-dots { fill: #12151d; }
 }
 
 /* Tres líneas reservadas para resumir una casa; el texto completo vive en su ficha. */
-.public-entity-card .public-dynasty-summary {
-  margin: 14px 0; font-size: var(--fs-sm, 12px); line-height: 1.55;
-  height: 4.65em; overflow: hidden; display: -webkit-box;
-  -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3;
-}
 
 .public-home-year { display:inline-flex; align-items:center; justify-content:center; gap:6px; min-height:39px; padding:9px 8px; color:var(--eade-wine); font-size:var(--fs-xs, 11px); font-weight:650; text-decoration:none; }
 .public-home-year:hover { text-decoration:underline; text-underline-offset:3px; }

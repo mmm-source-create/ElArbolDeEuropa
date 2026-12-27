@@ -63,7 +63,7 @@ html[data-eade-theme="dark"] .public-site .public-primary {
 
 /* Cards that are links answer all in the same way. */
 :root:root:root .public-site :is(.public-person-card,.public-story-card,.public-door-card){border-radius:var(--r-md);transition:border-color .18s,background .18s,box-shadow .18s,transform .18s}
-:root:root:root .public-site :is(.public-content-card,.public-entity-card,.public-follow-grid>div,.public-info-card){border-radius:var(--r-md)}
+:root:root:root .public-site :is(.public-content-card,.public-follow-grid>div,.public-info-card){border-radius:var(--r-md)}
 :root:root:root .public-site a:is(.public-person-card,.public-story-card,.public-door-card):hover{border-color:var(--eade-wine);box-shadow:0 4px 14px color-mix(in srgb,var(--eade-ink) 9%,transparent)}
 :root:root:root .public-site a:is(.public-person-card,.public-story-card,.public-door-card):hover :is(strong,h2,h3){color:var(--eade-wine)}
 :root:root:root .public-site a:is(.public-person-card,.public-story-card,.public-door-card):active{transform:scale(.99);box-shadow:none}
@@ -86,7 +86,7 @@ html[data-eade-theme="dark"] .public-site .public-primary {
 /* Margins */
 :root:root:root .public-site :is(.public-person-grid,.public-story-grid,.public-entity-grid,.public-follow-grid,.public-door-grid,.public-info-grid){gap:var(--gap-card)}
 :root:root:root .public-site .public-person-list{gap:12px}
-:root:root:root .public-site :is(.public-content-card,.public-story-card,.public-entity-card,.public-door-card){padding:20px}
+:root:root:root .public-site :is(.public-content-card,.public-story-card,.public-door-card){padding:20px}
 .public-section-heading{margin-bottom:22px}
 
 /* Small print inside a heading or a line never falls under 12 px. */
