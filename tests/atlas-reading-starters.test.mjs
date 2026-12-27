@@ -11,13 +11,11 @@ import {HISTORIAS} from '../src/data/historias.js';
 import {TREE_BOX_W,TREE_BOX_H} from '../src/domain/genealogy/treeMetrics.js';
 import {selectionLayout} from '../src/features/connections/selectionLayout.js';
 
-test('las personas más conocidas existen, tienen retrato y frase ES/EN y salen en las dos portadas',()=>{
+test('las personas más conocidas existen, tienen retrato y frase ES/EN',()=>{
  const byId=new Map(PERSONAS.map(p=>[p.id,p]));
- const home=JSON.parse(fs.readFileSync('src/generated/home.json','utf8')),english=JSON.parse(fs.readFileSync('public/english-meta/home.json','utf8'));
  assert.equal(KNOWN_IDS.length,6);assert.equal(new Set(KNOWN_PEOPLE.map(p=>p.id)).size,15);
  for(const {id,es,en} of KNOWN_PEOPLE){
   assert.ok(byId.has(id)&&IMAGENES_PERSONAS[id]&&es&&en,id);
-  for(const list of [home.personasDestacadas,english.people])assert.ok(list.some(p=>p.id===id),id);
  }
 });
 test('las frases de esas personas coinciden con el árbol',()=>{

@@ -1307,6 +1307,8 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     const params = new URLSearchParams(window.location.search);
     const connection = connectionFromSearch(params, BY_ID);
     if (connection.ids.length) { setConnectionIds(connection.ids); setConnectionCriterion(connection.criterion); setMode("conexion"); if (connection.ids.length < 2) centerOn(connection.ids[0]); }
+    // `?conectar=` with nobody yet (the link of the home page) opens the choice of the two people.
+    else if (params.has('conectar')) { setMode("conexion"); setVistasActivas({ arbol: true, mapa: false }); }
     const incomingStory = resolveStoryNavigation(window.location.pathname, window.location.search, HISTORIAS);
     if (incomingStory) {
       iniciarHistoria(incomingStory.story.id, incomingStory.index, {returnPath:incomingStory.returnPath,replace:true});

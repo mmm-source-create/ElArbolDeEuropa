@@ -9,7 +9,6 @@ import {COLLECTIVE_AUTHORITIES} from '../src/cartography/politicalMapIndex.js';
 import {governmentRegion, governmentTier} from '../src/features/atlas/EuropeGovernments.jsx';
 import SiteHeader from '../src/components/SiteHeader.jsx';
 import fs from 'node:fs';
-import HomeDiscovery from '../src/features/public/HomeDiscovery.jsx';
 
 test('Europa: cada entidad de gobierno tiene región y las coronas encabezan su región', () => {
   for (let year = 1200; year <= 1800; year += 10) {
@@ -43,21 +42,13 @@ test('la cabecera ofrece el otro idioma y un acceso directo al tema en ambas edi
 });
 
 // src/generated is produced by the build and is not in the repository.
-const homeLists = () => ({
-  people: [{id: 'FED2HOH', nombre: 'Federico II Hohenstaufen', slug: 'federico-ii-hohenstaufen', sobrenombre: '', aliases: [], documentacion: null, resumen: 'Emperador.', dinastia: 'Hohenstaufen', titulo: 'Emperador', nac: 1194, muer: 1250, nacAprox: false, muerAprox: false, reinos: ['Sacro Imperio']}],
-  stories: [{id: 'borgona', titulo: 'Borgoña: el reino que no fue', subtitulo: '', descripcion: 'Un recorrido.', slug: 'borgona-el-reino-que-no-fue', disponible: true, pasos: 11, minutos: 8}],
-});
-
-test('portada 6.0.10: mapa, persona del día y carruseles de personas, dinastías e historias', () => {
+test('portada: mapa y buscador, soberanos del año, dinastías, línea de padres a hijos, historias y el día', () => {
   // HomePage.jsx needs the bundler (JSON imports), so the order is checked on its source.
   const source = fs.readFileSync(new URL('../src/features/public/HomePage.jsx', import.meta.url), 'utf8');
   const home = source.slice(source.indexOf('export function HomeContent'));
-  const order = ['home-atlas-map', 'home-atlas-years', '<DailyPerson ', '<KnownPeople ', 'renderItem={dynastyCard}', '<Stories initial', '<OnThisDay '].map(token => home.indexOf(token));
+  const order = ['home-atlas-map', '<HomeSearch ', '<YearPanel ', '<Dynasties ', '<FamilyLine ', '<Stories ', '<OnThisDay ', 'home-about'].map(token => home.indexOf(token));
   assert.ok(order.every(i => i > 0), order.join(','));
   assert.deepEqual([...order].sort((a, b) => a - b), order);
   assert.match(home, /tutorial=1/);
   assert.doesNotMatch(source, /DynastyMarquee/);
-  const doc = new JSDOM(renderToString(React.createElement(HomeDiscovery, {...homeLists(), peoplePath: '/es/personas', storiesPath: '/es/historias'}))).window.document;
-  assert.match(doc.body.textContent, /Personas/);
-  assert.doesNotMatch(doc.body.textContent, /Personajes/);
 });

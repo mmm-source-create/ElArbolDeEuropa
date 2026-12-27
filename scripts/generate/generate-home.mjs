@@ -1,6 +1,6 @@
-// 6.0.10: data for the redesigned home page, in both languages.
-// - Rulers in 1500 for the panel beside the map.
-// - Carousels: people, dynasties (with arms) and stories.
+// Data of the home page, in both languages:
+// - Ten sovereigns of each year of the time line, and the houses and sovereigns of twelve kingdoms.
+// - The line from Isabella I of Castile to Marie Antoinette, the great dynasties and the stories.
 // - The pool for the person of the day: people with a painted portrait and an
 //   extended biography in Spanish and English (public/catalogos/recomendaciones.json).
 // Runs after generate-english, before generate-seo.
@@ -10,12 +10,16 @@ import {IMAGENES_PERSONAS} from '../../src/data/imagenesPersonas.js';
 import {escudoDe} from '../../src/content/dinastias/escudos.js';
 import {isNamedDynasty} from '../../src/data/dynastyNames.js';
 import {ENGLISH_DYNASTIES, ENGLISH_TERRITORIES} from '../../src/features/english/entityTranslations.js';
+import {IBERIAN_LABELS} from '../../src/features/english/iberianVocabulary.js';
 import {biografiaExtensaPersona} from '../../src/content/biografias-extensas.js';
 import {HOME_YEARS} from '../../src/features/public/homeYears.js';
+import {LINE, kingdomRows, sovereignsOf} from './home-history.mjs';
+
+const KNOWN = ['ISAB1CAST', 'CARLOS5', 'ENRIQ8ING', 'LUIS14FRA'];
+const HOUSES = ['Capeto', 'Wittelsbach', 'Habsburgo', 'Wettin', 'Piast', 'Nassau', 'Hohenzollern', 'Borbón', 'Oldemburgo', 'Valois'];
 
 const readJson = async file => JSON.parse(await fs.readFile(file, 'utf8'));
 const writeJson = (file, data) => fs.writeFile(file, JSON.stringify(data));
-export const HOME_YEAR = 1500;
 // Paintings and manuscript miniatures; prints, coins, statues and disputed
 // identifications are left out of the daily pick.
 export const PAINTED = /^(Retrato|Copia de un retrato|Autorretrato|Miniatura|Representación)/;
@@ -30,48 +34,60 @@ const enPeople = (await readJson('public/catalogos/people-en.json')).items;
 const enDynasties = (await readJson('public/catalogos/dynasties-en.json')).items;
 const enById = new Map(enPeople.map(p => [p.id, p]));
 const esById = new Map(esPeople.map(p => [p.id, p]));
-const enDynastyBySlug = new Map(enDynasties.map(d => [d.slug, d]));
 const enHouse = Object.fromEntries(Object.values(ENGLISH_DYNASTIES).filter(d => d?.key).map(d => [d.key, d.name]));
 const enTerritory = Object.fromEntries(Object.values(ENGLISH_TERRITORIES).filter(t => t?.key).map(t => [t.key, t.name]));
 const life = p => ({nac: p.nac ?? null, muer: p.muer ?? null, nacAprox: Boolean(p.nacAprox), muerAprox: Boolean(p.muerAprox)});
 
-// Rulers with an effective reign in each year of the time line, with a
-// portrait, most relevant first. 6.0.11: one panel per previewed year.
-function rulersOf(year) {
-  const holding = PERSONAS
-    // 7.5.2: among several reigns, the one the person is named after (Fernando II de Aragón → Aragón).
-    .map(p => { const reigns = (p.gobiernos || []).filter(g => g.clase === 'reinado' && g.condicion === 'efectivo' && g.desde <= year && g.hasta >= year); return [p, reigns.find(g => p.nombre.endsWith(` de ${g.territorio}`) || p.nombre.endsWith(` del ${g.territorio}`)) || reigns[0]]; })
-    .filter(([p, g]) => g && IMAGENES_PERSONAS[p.id] && esById.has(p.id) && enById.has(p.id))
-    .sort(([a], [b]) => (esById.get(b.id).relevancia || 0) - (esById.get(a.id).relevancia || 0))
-    .slice(0, 5);
-  const total = PERSONAS.filter(p => (p.gobiernos || []).some(g => g.desde <= year && g.hasta >= year && g.condicion === 'efectivo')).length;
-  return {
-    es: {anio: year, total, personas: holding.map(([p, g]) => ({id: p.id, nombre: esById.get(p.id).nombre, slug: esById.get(p.id).slug, territorio: g.territorio, desde: g.desde, hasta: g.hasta}))},
-    en: {year, total, people: holding.map(([p, g]) => ({id: p.id, nombre: enById.get(p.id).nombre, path: enById.get(p.id).path, territory: enTerritory[g.territorio] || g.territorio, from: g.desde, to: g.hasta}))},
-  };
+const EDITIONS = {
+  es: {name: id => esById.get(id)?.nombre, path: id => `/es/persona/${esById.get(id).slug}`, base: '/es/persona/', territory: name => name, house: name => name},
+  en: {name: id => enById.get(id)?.nombre, path: id => enById.get(id).path, base: '/en/person/', territory: name => enTerritory[name] || name, house: name => enHouse[name] || IBERIAN_LABELS[name] || name},
+};
+// «Juan III», not «Juan III de Portugal»: the card already names the kingdom.
+const REALMS = {
+  es: / (?:de|del) (?:Portugal|Castilla|Aragón|España|Francia|Inglaterra|Gran Bretaña|Sacro Imperio|Dinamarca|Polonia|Hungría|Bohemia|Suecia|Escocia|Rusia|Navarra|Nápoles|Prusia|Kartli)$/,
+  en: /(?: of (?:Portugal|Castile|Aragon|Spain|France|England|Great Britain|Denmark|Poland|Hungary|Bohemia|Sweden|Scotland|Scots|Russia|Navarre|Naples|Prussia|Kartli)|,? (?:of the )?Holy Roman Emp(?:eror|ire))$/,
+};
+const LINE_NAMES = {FRAN1HRE: {es: 'Francisco I Esteban', en: 'Francis I Stephen'}};
+const personById = new Map(PERSONAS.map(person => [person.id, person]));
+for (const [index, id] of LINE.slice(1).entries()) {
+  const {padre, madre} = personById.get(id);
+  if (![padre, madre].includes(LINE[index])) throw new Error(`Portada: ${LINE[index]} no es padre ni madre de ${id}`);
 }
-const byYear = Object.fromEntries(HOME_YEARS.map(year => [year, rulersOf(year)]));
-home.gobernantesAnio = byYear[HOME_YEAR].es;
-englishHome.rulersOfYear = byYear[HOME_YEAR].en;
-home.gobernantesPorAnio = Object.fromEntries(HOME_YEARS.map(year => [year, byYear[year].es]));
-englishHome.rulersByYear = Object.fromEntries(HOME_YEARS.map(year => [year, byYear[year].en]));
-const rulers = byYear[HOME_YEAR].es.personas;
+const kingdoms = kingdomRows();
+// The years are the same in both editions: the names go apart, once each.
+const history = locale => {
+  const edition = EDITIONS[locale], ids = [...new Set(kingdoms.flatMap(row => row.rulers.map(([, , id]) => id)))], position = new Map(ids.map((id, i) => [id, i]));
+  return {
+    sovereigns: Object.fromEntries(HOME_YEARS.map(year => [year, sovereignsOf(year).map(({id, territory, from, to}) => ({
+      id, name: edition.name(id).replace(REALMS[locale], ''), fullName: edition.name(id), path: edition.path(id), territory: edition.territory(territory), from, to}))])),
+    kingdoms: {base: edition.base, people: ids.map(id => [edition.name(id), edition.path(id).slice(edition.base.length)]), rows: kingdoms.map(({kingdom, rulers, houses}) => ({
+      name: edition.territory(kingdom), rulers: rulers.map(([from, to, id]) => [from, to, position.get(id)]), houses: houses.map(([from, to, house, color]) => [from, to, edition.house(house), color])}))},
+    line: LINE.map((id, i) => ({id, name: LINE_NAMES[id]?.[locale] || edition.name(id), path: edition.path(id), born: personById.get(id).nac, died: personById.get(id).muer,
+      ...(LINE[i + 1] && {parent: personById.get(LINE[i + 1]).madre === id ? 'mother' : 'father'})})),
+    known: KNOWN.map((id, i) => ({name: i ? edition.name(id).replace(REALMS[locale], '') : edition.name(id), path: edition.path(id)})),
+  };
+};
+home.history = history('es');
+englishHome.history = history('en');
 
-// Dynasty carousel: houses with arms and a written history, largest first.
-const dynasties = esDynasties.filter(d => escudoDe(d.nombre) && d.editorial).slice(0, 15);
-home.dinastiasCarrusel = dynasties.map(d => ({nombre: d.nombre, slug: d.slug, total: d.total, resumen: d.resumen || ''}));
-englishHome.dynasties = dynasties.map(d => enDynastyBySlug.get(d.slug)).filter(Boolean).map(d => ({key: d.key, nombre: d.nombre, path: d.path, total: d.total, description: d.description || ''}));
+// Ten of the largest and best-known houses, with their arms, in the order of the page.
+home.dinastiasCarrusel = HOUSES.map(name => esDynasties.find(d => d.nombre === name)).map(d => ({key: d.nombre, nombre: d.nombre, path: `/es/dinastia/${encodeURIComponent(d.slug)}`, total: d.total}));
+englishHome.dynasties = home.dinastiasCarrusel.map(({key}) => enDynasties.find(d => d.key === key)).map(d => ({key: d.key, nombre: d.nombre, path: d.path, total: d.total}));
+if ([...HOUSES].some(name => !escudoDe(name))) throw new Error('Portada: falta el escudo de una dinastía');
 // Each story shows the cover it has in the stories index (`portada`).
-home.historiasCarrusel = esStories.filter(s => s.disponible).slice(0, 12).map(({retratos, ...s}) => s);
-englishHome.stories = (englishHome.stories || []).slice(0, 12).map(({retratos, ...s}) => s);
+home.historiasCarrusel = esStories.filter(s => s.disponible).slice(0, 6).map(({retratos, ...s}) => s);
+englishHome.stories = (englishHome.stories || []).slice(0, 6).map(({retratos, ...s}) => s);
 
-// Every story, with only what its card needs: the home page shows twelve of them each day.
+// Every story, with only what its card needs: the home page shows a few of them each day.
 const dayCard = ({id, slug, path, titulo, nombre, subtitulo, pasos, desde, hasta, portada}) => ({id, slug, path, titulo, nombre, subtitulo, pasos, desde, hasta, portada: portada && {tono: portada.tono, tipo: portada.tipo, obra: {src: portada.obra.src, srcSet: portada.obra.srcSet, width: portada.obra.width, height: portada.obra.height, foco: portada.obra.foco}}});
 await writeJson('public/catalogos/historias-del-dia.json', {es: esStories.filter(s => s.disponible).map(dayCard), en: enStories.filter(s => s.disponible).map(dayCard)});
 
 // 7.9.1: the «most searched» shortcuts under the search box were removed.
 delete home.masBuscados;
 delete englishHome.mostSearched;
+// Lists of the first home page, in full records: the page is lighter without them.
+for (const key of ['dinastiasDestacadas', 'territoriosDestacados', 'historiasDestacadas']) delete home[key];
+delete englishHome.people;
 
 // Person of the day.
 const firstSection = sections => {
@@ -107,7 +123,7 @@ englishHome.nombre = 'The family tree of European royalty';
 await writeJson('src/generated/home.json', home);
 await writeJson('public/catalogos/home.json', home);
 await writeJson('public/english-meta/home.json', englishHome);
-console.log(`Portada: ${HOME_YEARS.length} años con gobernantes (${rulers.length} en ${HOME_YEAR}), ${dynasties.length} casas, ${home.historiasCarrusel.length} historias y ${pool.length} personas para la recomendación diaria.`);
+console.log(`Portada: ${HOME_YEARS.length} años con sus soberanos, ${kingdoms.length} reinos, ${HOUSES.length} casas, ${home.historiasCarrusel.length} historias y ${pool.length} personas para la recomendación diaria.`);
 
 // 7.1.0 · «Hoy en la Historia»: one light file per month with the anniversaries of each day, read in the
 // browser for the chosen day (public/catalogos/efemerides/MM.json).
