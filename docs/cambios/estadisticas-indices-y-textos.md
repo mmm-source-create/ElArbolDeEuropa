@@ -10,6 +10,7 @@ titulo: Estadísticas con página propia, índices en lista sin saltos y casas m
 - En «Vínculos con otras casas», cada casa ocupa una tarjeta pequeña, con lo que las une y el enlace para verlo en el árbol. Todas forman una sola cuadrícula.
 - En Agradecimientos, Crowny vuelve a estar centrado.
 - Los textos de las páginas del proyecto son más cortos.
+- El índice A–Z sale del pie de página; se abre desde Personas.
 
 ## English
 
@@ -18,3 +19,4 @@ titulo: Estadísticas con página propia, índices en lista sin saltos y casas m
 - In “Links with other houses”, each house has one small card with what joins them and the link to see it in the tree. All of them share a single grid.
 - Crowny is centred again on the Acknowledgements page.
 - The texts of the project pages are shorter.
+- The A–Z index leaves the footer; it opens from People.
