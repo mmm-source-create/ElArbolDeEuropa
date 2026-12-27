@@ -102,7 +102,7 @@ await writeJson('public/catalogos/recomendaciones.json', {items: pool});
 // depend on the day it was built.
 delete home.recomendacion;
 delete englishHome.recommendation;
-englishHome.nombre = 'Six centuries of Europe, family by family';
+englishHome.nombre = 'The family tree of European royalty';
 
 await writeJson('src/generated/home.json', home);
 await writeJson('public/catalogos/home.json', home);

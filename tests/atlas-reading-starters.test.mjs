@@ -3,7 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {PERSONAS} from '../src/data/personas.js';
 import fs from 'node:fs';
-import {KNOWN_PEOPLE} from '../src/content/knownPeople.js';
+import {KNOWN_IDS,KNOWN_PEOPLE} from '../src/content/knownPeople.js';
 import {IMAGENES_PERSONAS} from '../src/data/imagenesPersonas.js';
 import {catalogStoryAtlasUrl} from '../src/features/stories/storyModel.js';
 import {resolveStoryNavigation} from '../src/features/atlas/storyNavigation.js';
@@ -11,21 +11,23 @@ import {HISTORIAS} from '../src/data/historias.js';
 import {TREE_BOX_W,TREE_BOX_H} from '../src/domain/genealogy/treeMetrics.js';
 import {selectionLayout} from '../src/features/connections/selectionLayout.js';
 
-test('las seis personas para empezar existen, tienen retrato y frase ES/EN y salen en las dos portadas',()=>{
+test('las personas más conocidas existen, tienen retrato y frase ES/EN y salen en las dos portadas',()=>{
  const byId=new Map(PERSONAS.map(p=>[p.id,p]));
  const home=JSON.parse(fs.readFileSync('src/generated/home.json','utf8')),english=JSON.parse(fs.readFileSync('public/english-meta/home.json','utf8'));
- assert.equal(KNOWN_PEOPLE.length,6);
+ assert.equal(KNOWN_IDS.length,6);assert.equal(new Set(KNOWN_PEOPLE.map(p=>p.id)).size,15);
  for(const {id,es,en} of KNOWN_PEOPLE){
   assert.ok(byId.has(id)&&IMAGENES_PERSONAS[id]&&es&&en,id);
   for(const list of [home.personasDestacadas,english.people])assert.ok(list.some(p=>p.id===id),id);
  }
 });
-test('las frases de esas seis personas coinciden con el árbol',()=>{
+test('las frases de esas personas coinciden con el árbol',()=>{
  const p=Object.fromEntries(PERSONAS.map(person=>[person.id,person]));
  assert.equal(p[p.CARLOS5.madre].madre,'ISAB1CAST');
  assert.ok(p.ENRIQ8ING.conyuges.some(id=>p[id]?.madre==='ISAB1CAST'));
  assert.equal(p.ISABEL1ING.padre,'ENRIQ8ING');assert.equal(p.ISABEL1ING.madre,'ANABOLENA');
  assert.equal(p[p[p[p.LUIS14FRA.madre].padre].padre].padre,'CARLOS5');
+ assert.equal(p.FEL2ESP.padre,'CARLOS5');assert.equal(p.FEL2ESP.conyuges.length,4);assert.equal(p.LORENZOMEDICI.id,p[PERSONAS.find(x=>x.nombre==='León X').id].padre);
+ assert.equal(p[p.FED2HOH.padre].padre,PERSONAS.find(x=>x.nombre==='Federico I del Sacro Imperio').id);assert.equal(PERSONAS.find(x=>x.nombre==='Jacobo I de Inglaterra').madre,'MARIAESTUARDO');
  assert.equal(p.MARIAANTONIETA.madre,'MARIATERESAHAB');assert.ok(p.MARIAANTONIETA.conyuges.includes('LUIS16FRA'));
 });
 test('quien ya reinaba con su predecesor empieza a gobernar solo el año en que este muere',()=>{
