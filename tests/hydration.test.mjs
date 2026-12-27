@@ -230,12 +230,19 @@ test('el acceso al tema y Configuración comparten la preferencia y respetan los
       assert.equal(shortcut.getAttribute('aria-label'), 'Cambiar al modo claro');
       assert.deepEqual(JSON.parse(window.localStorage.getItem(key)), {...original, theme: 'dark'});
       await act(async () => node.querySelector('.settings-trigger').click());
-      const theme = node.querySelector('.settings-field select');
-      assert.equal(theme.value, 'dark');
+      // The theme only has the button in the header; the panel starts with the size of the text.
+      const text = node.querySelector('.settings-field select');
+      assert.equal(text.value, 'large');
       await act(async () => {
-        theme.value = 'light';
-        theme.dispatchEvent(new window.Event('change', {bubbles: true}));
+        text.value = 'normal';
+        text.dispatchEvent(new window.Event('change', {bubbles: true}));
       });
+      assert.deepEqual(JSON.parse(window.localStorage.getItem(key)), {...original, theme: 'dark', textSize: 'normal'});
+      await act(async () => {
+        text.value = 'large';
+        text.dispatchEvent(new window.Event('change', {bubbles: true}));
+      });
+      await act(async () => shortcut.click());
       assert.equal(shortcut.getAttribute('aria-label'), 'Cambiar al modo oscuro');
       assert.deepEqual(JSON.parse(window.localStorage.getItem(key)), original);
     });
