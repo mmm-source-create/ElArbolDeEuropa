@@ -4,6 +4,7 @@
 import fs from 'node:fs/promises';
 import {PORTADAS} from '../../src/content/historias/portadas.js';
 import {CUADROS} from '../../src/content/historias/cuadros.js';
+import {storyTone} from '../../src/features/stories/storyThemes.js';
 import {HISTORIAS} from '../../src/data/historias.js';
 import {EVENT_ARTWORKS_831} from '../../src/content/eventos/artworks831.js';
 import {EVENT_ARTWORKS_841} from '../../src/content/eventos/artworks841.js';
@@ -49,7 +50,7 @@ const covers = {};
 for (const story of HISTORIAS.filter(h => h.disponible && h.pasos?.length)) {
   const cover = PORTADAS[story.id];
   if (!cover) throw Error(`La historia ${story.id} no tiene portada (src/content/historias/portadas.js)`);
-  covers[story.id] = {tono: cover.tono, ...RESOLVE[cover.tipo](story.id, cover)};
+  covers[story.id] = {tono: storyTone(story.id), ...RESOLVE[cover.tipo](story.id, cover)};
 }
 await fs.writeFile('src/generated/storyCovers.json', JSON.stringify(covers));
 const file = 'public/catalogos/historias.json', catalogue = JSON.parse(await fs.readFile(file, 'utf8'));

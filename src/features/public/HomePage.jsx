@@ -93,7 +93,7 @@ function DailyPerson({locale}) {
       <span className="home-sk home-sk-title"/>
       <span className="home-sk home-sk-meta"/>
       <span className="home-sk-lines"><i className="home-sk"/><i className="home-sk"/><i className="home-sk"/><i className="home-sk"/></span>
-      <span className="home-daily-actions"><i className="home-sk home-sk-button"/><i className="home-sk home-sk-button"/></span>
+      <span className="home-daily-actions"><span className="public-primary">{copy.readBio} <ArrowRight size={16}/></span><span className="public-secondary"><MapIcon size={16}/> {copy.seeAtlas}</span></span>
     </div>
   </section>;
   const text = en ? person.en : person.es;

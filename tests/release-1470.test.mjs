@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {HISTORIAS} from '../src/data/historias.js';
-import {STORY_COLLECTIONS, storyCollections} from '../src/features/stories/storyThemes.js';
+import {STORY_COLLECTIONS, mainCollection, storyCollections} from '../src/features/stories/storyThemes.js';
 import {startedStories} from '../src/features/stories/storyCatalogModel.js';
 import {STORY_PROGRESS_KEY, readStoryProgress, saveStoryProgress} from '../src/features/stories/storyModel.js';
 
@@ -32,6 +32,15 @@ test('the works on the covers carry their author, source and licence', () => {
     assert.match(obra.source, /^https:\/\//, id);
     assert.match(obra.licenseUrl, /^https:\/\//, id);
     for (const copy of [obra.es, obra.en]) assert.ok(copy.title && copy.artist && copy.license, id);
+  }
+});
+
+test('the colour of a story is the one of its collection, and no two collections share a colour', () => {
+  assert.equal(new Set(STORY_COLLECTIONS.map(c => c.tono)).size, STORY_COLLECTIONS.length);
+  for (const [id, {tono}] of Object.entries(covers)) {
+    const main = mainCollection({id});
+    assert.ok(storyCollections(id).includes(main.id), id);
+    assert.equal(tono, main.tono, id);
   }
 });
 

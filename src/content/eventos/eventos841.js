@@ -524,7 +524,7 @@ export const EVENTOS_841 = [
     ],
     es: {
       slug: 'batalla-de-lutzen-1632',
-      nombre: 'Batalla de Lützen (1632)',
+      nombre: 'Batalla de Lützen',
       lugar: 'Lützen, Sajonia',
       resumen: 'Los suecos vencieron a Wallenstein, pero Gustavo II Adolfo murió en la batalla.',
       secciones: [
@@ -547,7 +547,7 @@ export const EVENTOS_841 = [
     },
     en: {
       slug: 'battle-of-lutzen-1632',
-      nombre: 'Battle of Lützen (1632)',
+      nombre: 'Battle of Lützen',
       lugar: 'Lützen, Saxony',
       resumen: 'The Swedes defeated Wallenstein, but Gustavus II Adolphus was killed in the battle.',
       secciones: [

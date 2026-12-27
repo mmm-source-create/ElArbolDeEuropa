@@ -24,10 +24,17 @@ function Select({label, value, onChange, children}) {
   </span>;
 }
 
-// 7.9.0: the filters and the first six rows of the list, as placeholders.
-function ListSkeleton({filters}) {
+const groupLabels = tr => ({acontecimientos: tr('Acontecimientos', 'Events'), vidas: tr('Nacimientos y muertes', 'Births and deaths'), gobiernos: tr('Gobiernos', 'Reigns')});
+
+function Note({tr}) {
+  return <p className="home-onthisday-note">{tr('Nacimientos, muertes, reinados y acontecimientos de esta fecha.', 'Births, deaths, reigns and events on this date.')} <a href={tr('/es/eventos', '/en/events')}>{tr('Ver todos los acontecimientos', 'Browse all events')}&nbsp;→</a></p>;
+}
+
+// 7.9.0: the first six rows of the list, as placeholders. The filters already show their names; only the
+// counts are missing.
+function ListSkeleton({tr}) {
   return <div className="home-onthisday-skeleton" aria-hidden="true">
-    {filters && <div className="home-onthisday-filters">{[64, 128, 152, 92].map((width, i) => <i key={i} className="home-sk home-sk-chip" style={{width}}/>)}</div>}
+    <div className="home-onthisday-filters">{[tr('Todo', 'All'), ...Object.values(groupLabels(tr))].map(label => <button key={label} type="button" disabled>{label}</button>)}</div>
     <ol className="home-onthisday-list">{Array.from({length: SHOWN}, (_, i) => <li key={i}>
       <span className="home-onthisday-art home-sk"/>
       <span className="home-onthisday-copy"><i className="home-sk home-sk-kind"/><i className="home-sk home-sk-line"/><i className="home-sk home-sk-line short"/></span>
@@ -51,10 +58,10 @@ export default function OnThisDay({locale = 'es'}) {
   if (!date) return <section className="home-onthisday public-section" aria-busy="true" aria-label={title}>
     <div className="home-onthisday-head" aria-hidden="true">
       <div className="home-onthisday-heading"><span className="home-eyebrow"><CalendarDays size={13}/> {title}</span><span className="home-sk home-sk-day"/></div>
-      <div className="home-onthisday-controls"><span className="home-sk home-sk-picker"/><span className="home-sk home-sk-link"/></div>
+      <div className="home-onthisday-controls"><span className="home-sk home-sk-picker"/><span className="home-onthisday-page">{tr('Página del día', 'Page of the day')}</span></div>
     </div>
-    <span className="home-sk home-sk-note" aria-hidden="true"/>
-    <ListSkeleton filters/>
+    <Note tr={tr}/>
+    <ListSkeleton tr={tr}/>
   </section>;
   const choose = next => { setDate(next); setExpanded(false); setFilter('all'); };
   const isToday = today && date.month === today.month && date.day === today.day;
@@ -62,7 +69,7 @@ export default function OnThisDay({locale = 'es'}) {
   const counts = Object.fromEntries(GROUPS.map(group => [group, entries.filter(e => groupOf(e.k) === group).length]));
   const visible = filter === 'all' ? entries : entries.filter(e => groupOf(e.k) === filter);
   const shown = expanded ? visible : visible.slice(0, SHOWN);
-  const GROUP_LABEL = {acontecimientos: tr('Acontecimientos', 'Events'), vidas: tr('Nacimientos y muertes', 'Births and deaths'), gobiernos: tr('Gobiernos', 'Reigns')};
+  const GROUP_LABEL = groupLabels(tr);
   return <section className="home-onthisday public-section" aria-labelledby="home-onthisday-title">
     <div className="home-onthisday-head">
       <div className="home-onthisday-heading">
@@ -85,13 +92,13 @@ export default function OnThisDay({locale = 'es'}) {
         <a className="home-onthisday-page" href={dayPath(date, locale)}>{tr('Página del día', 'Page of the day')}</a>
       </div>
     </div>
-    <p className="home-onthisday-note">{tr('Nacimientos, muertes, reinados y acontecimientos de esta fecha.', 'Births, deaths, reigns and events on this date.')} <a href={en ? '/en/events' : '/es/eventos'}>{tr('Ver todos los acontecimientos', 'Browse all events')}&nbsp;→</a></p>
+    <Note tr={tr}/>
     {GROUPS.filter(group => counts[group]).length > 1 && <div className="home-onthisday-filters" role="group" aria-label={tr('Filtrar por tipo', 'Filter by kind')}>
       <button type="button" aria-pressed={filter === 'all'} onClick={() => { setFilter('all'); setExpanded(false); }}>{tr('Todo', 'All')} <span>{entries.length}</span></button>
       {GROUPS.filter(group => counts[group]).map(group => <button type="button" key={group} data-group={group} aria-pressed={filter === group} onClick={() => { setFilter(group); setExpanded(false); }}>
         {GROUP_LABEL[group]} <span>{counts[group]}</span></button>)}
     </div>}
-    {!data && <><span className="home-onthisday-status" role="status">{tr('Cargando…', 'Loading…')}</span><ListSkeleton filters/></>}
+    {!data && <><span className="home-onthisday-status" role="status">{tr('Cargando…', 'Loading…')}</span><ListSkeleton tr={tr}/></>}
     {data && !entries.length && <p className="home-onthisday-empty">{tr('No hay ninguna fecha documentada para este día. Prueba con otro.', 'No date is documented for this day. Try another.')}</p>}
     {shown.length > 0 && <ol className={`home-onthisday-list${expanded ? ' is-expanded' : ''}`}>{shown.map(entry => {
       const text = entry[lang], note = calendarNote(entry, locale);
