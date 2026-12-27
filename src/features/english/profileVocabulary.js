@@ -104,6 +104,7 @@ export const PROFILE_LABELS = {
   "Vizconde de Thouars": "Viscount of Thouars",
   "Vizcondesa de Thouars y condesa de Dreux": "Viscountess of Thouars and Countess of Dreux",
   "Conde de Montbéliard": "Count of Montbéliard",
+  "Stuttgart": "Stuttgart",
   "Duque del Archipiélago": "Duke of the Archipelago",
   "Señor de Lesbos": "Lord of Lesbos",
   "Almirante genovés y señor de Quíos": "Genoese admiral and Lord of Chios",

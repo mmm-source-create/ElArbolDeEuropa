@@ -1,0 +1,192 @@
+{
+ "EBERHARD3WURTT": {
+  "conyuges": [
+   "ANTONIAVISCWURTT",
+   "ISABELNURWURTT"
+  ]
+ },
+ "EBERHARD4WURTT": {
+  "madre": "ANTONIAVISCWURTT"
+ },
+ "EBERHARD1WURTT": {
+  "conyuges": [
+   "BARBARAGONZWURTT"
+  ]
+ },
+ "HENRYWURTT": {
+  "conyuges": [
+   "ISABELBITSCHWURTT",
+   "EVASALMWURTT"
+  ]
+ },
+ "ULRICHWURTT": {
+  "madre": "ISABELBITSCHWURTT",
+  "conyuges": [
+   "SABINABAVWURTT"
+  ]
+ },
+ "GEORG1WURTT": {
+  "madre": "EVASALMWURTT",
+  "conyuges": [
+   "BARBARAHESSEWURTT"
+  ]
+ },
+ "CHRISTOPHWURTT": {
+  "madre": "SABINABAVWURTT",
+  "conyuges": [
+   "ANAMARIAANSBWURTT"
+  ]
+ },
+ "FRED1WURTT": {
+  "madre": "BARBARAHESSEWURTT",
+  "conyuges": [
+   "SIBILAANHWURTT"
+  ]
+ },
+ "LUDWIG3WURTT": {
+  "madre": "ANAMARIAANSBWURTT",
+  "conyuges": [
+   "DOROTEAURSBADWURTT",
+   "URSULAVELDENZWURTT"
+  ]
+ },
+ "JOHNFREDWURTT": {
+  "madre": "SIBILAANHWURTT",
+  "conyuges": [
+   "BARBARASOFBRANDWURTT"
+  ]
+ },
+ "EBERHARD3DUKEWURTT": {
+  "madre": "BARBARASOFBRANDWURTT",
+  "conyuges": [
+   "ANACATSALMWURTT",
+   "MARIADOROETTWURTT"
+  ]
+ },
+ "WILHELMLUDWURTT": {
+  "madre": "ANACATSALMWURTT",
+  "conyuges": [
+   "MAGSIBHESSEWURTT"
+  ]
+ },
+ "SOFIALUISAWURBAY": {
+  "madre": "ANACATSALMWURTT",
+  "padre": "EBERHARD3DUKEWURTT"
+ },
+ "EBERHARDLUDWURTT": {
+  "madre": "MAGSIBHESSEWURTT",
+  "conyuges": [
+   "JUANAISABBADWURTT"
+  ]
+ },
+ "KARLALEXWURTT": {
+  "padre": "FEDCARLOSWINN",
+  "madre": "LEONORJULANSB",
+  "conyuges": [
+   "MARIAAUGTAXIS"
+  ]
+ },
+ "CRISTIANACARWUR": {
+  "padre": "FEDCARLOSWINN",
+  "madre": "LEONORJULANSB"
+ },
+ "KARLEUGENWURTT": {
+  "madre": "MARIAAUGTAXIS",
+  "conyuges": [
+   "FEDERICABAYWURTT",
+   "FRANCISCAHOHENHEIM"
+  ]
+ },
+ "LUDWIGEUGENWURTT": {
+  "madre": "MARIAAUGTAXIS",
+  "conyuges": [
+   "SOFIAALBBEICH"
+  ]
+ },
+ "FREDEUGENWURTT": {
+  "madre": "MARIAAUGTAXIS",
+  "conyuges": [
+   "FEDDOROTEASCHWEDT"
+  ]
+ },
+ "FREDERIC1WURTTKING": {
+  "madre": "FEDDOROTEASCHWEDT",
+  "conyuges": [
+   "AUGUSTABRUNWURTT",
+   "CARLOTAREALWURTT"
+  ]
+ },
+ "SOPHIADOROTHEAWURTT": {
+  "madre": "FEDDOROTEASCHWEDT"
+ },
+ "FRIEDERIKEWURTTOLD": {
+  "madre": "FEDDOROTEASCHWEDT"
+ },
+ "ISABWURTTAUST": {
+  "madre": "FEDDOROTEASCHWEDT"
+ },
+ "CATALINAWURTTBONAPARTE": {
+  "madre": "AUGUSTABRUNWURTT"
+ },
+ "MARGCLEVESBAV": {
+  "documentacion": {
+   "fechas": {
+    "nac": {
+     "tipo": "precisa",
+     "valor": "1416-02-23",
+     "calendario": "juliano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Foundation for Medieval Genealogy · MedLands, Württemberg",
+       "url": "https://fmg.ac/Projects/MedLands/WURTTEMBERG.htm",
+       "locator": "«m firstly (Stuttgart 29 Jan 1441) as her second husband, MARGARETA von Kleve, widow of WILHELM III Duke of Bavaria-Munich, daughter of ADOLF II Duke of Kleve & his second wife Marie de Bourgogne [Valois-Capet] (23 Feb 1416-Stuttgart 20 May 1444, bur Stuttgart Stiftskirche)» «1. KATHARINA (7 Dec 1441-Würzburg 28 Jun 1497, bur Adelberg)»",
+       "locatorEn": "“m firstly (Stuttgart 29 Jan 1441) as her second husband, MARGARETA von Kleve, widow of WILHELM III Duke of Bavaria-Munich, daughter of ADOLF II Duke of Kleve & his second wife Marie de Bourgogne [Valois-Capet] (23 Feb 1416-Stuttgart 20 May 1444, bur Stuttgart Stiftskirche)” “1. KATHARINA (7 Dec 1441-Würzburg 28 Jun 1497, bur Adelberg)”"
+      }
+     ]
+    },
+    "muer": {
+     "tipo": "precisa",
+     "valor": "1444-05-20",
+     "calendario": "juliano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Foundation for Medieval Genealogy · MedLands, Württemberg",
+       "url": "https://fmg.ac/Projects/MedLands/WURTTEMBERG.htm",
+       "locator": "«m firstly (Stuttgart 29 Jan 1441) as her second husband, MARGARETA von Kleve, widow of WILHELM III Duke of Bavaria-Munich, daughter of ADOLF II Duke of Kleve & his second wife Marie de Bourgogne [Valois-Capet] (23 Feb 1416-Stuttgart 20 May 1444, bur Stuttgart Stiftskirche)» «1. KATHARINA (7 Dec 1441-Würzburg 28 Jun 1497, bur Adelberg)»",
+       "locatorEn": "“m firstly (Stuttgart 29 Jan 1441) as her second husband, MARGARETA von Kleve, widow of WILHELM III Duke of Bavaria-Munich, daughter of ADOLF II Duke of Kleve & his second wife Marie de Bourgogne [Valois-Capet] (23 Feb 1416-Stuttgart 20 May 1444, bur Stuttgart Stiftskirche)” “1. KATHARINA (7 Dec 1441-Würzburg 28 Jun 1497, bur Adelberg)”"
+      }
+     ]
+    }
+   }
+  },
+  "nac": 1416,
+  "muer": 1444,
+  "reinos": [
+   "Baviera",
+   "Württemberg"
+  ],
+  "padre": "ADOLF1CLEV",
+  "madre": "MARIABORGCLEV",
+  "conyuges": [
+   "GUILLERMO3BAV",
+   "ULRICH5WURTT"
+  ],
+  "aliases": [
+   "Margarita de Cléveris",
+   "Margarete von Kleve"
+  ]
+ },
+ "ULRICH5WURTT": {
+  "conyuges": [
+   "MARGCLEVESBAV",
+   "ISABELBAVWURTT",
+   "MARGSABANJOU"
+  ]
+ }
+}
