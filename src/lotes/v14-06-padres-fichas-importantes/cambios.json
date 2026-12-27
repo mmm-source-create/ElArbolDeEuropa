@@ -1,0 +1,30 @@
+{
+ "ROBERTO5AUVERNIA": {
+  "padre": "GUILLAUME10AUVERNIA",
+  "madre": "ALEIDISBRABANTE",
+  "conyuges": [
+   "ELEONOREBAFFIE"
+  ]
+ },
+ "ROBERTO6AUVERNIA": {
+  "madre": "ELEONOREBAFFIE",
+  "conyuges": [
+   "BEATRIXMONTGASCON"
+  ]
+ },
+ "ROBERTO7AUVERNIA": {
+  "madre": "BEATRIXMONTGASCON",
+  "conyuges": [
+   "BLANCHECLERMONT"
+  ]
+ },
+ "GUILLERMO11AUVERNIA": {
+  "madre": "BLANCHECLERMONT",
+  "conyuges": [
+   "MARGUERITEEVREUX"
+  ]
+ },
+ "JUANAAUVERNIA": {
+  "madre": "MARGUERITEEVREUX"
+ }
+}
