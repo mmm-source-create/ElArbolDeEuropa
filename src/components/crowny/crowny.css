@@ -4,7 +4,7 @@
 html[data-eade-theme="dark"] .crowny>svg{color:#ffefd0}
 .crowny-empty{display:flex;align-items:center;gap:12px}
 .crowny-empty>:not(.crowny){min-width:0}
-.public-page-title>.crowny{margin:0 auto 6px}
+:is(.public-page-title,.stats-page>header)>.crowny{margin:0 auto 6px}
 .public-not-found-mark>.crowny{margin:0 -12px}
 .home-search-results>.crowny-empty{padding:8px 14px}
 .catalog-empty{flex-direction:column;gap:6px;margin:28px auto 8px;text-align:center}

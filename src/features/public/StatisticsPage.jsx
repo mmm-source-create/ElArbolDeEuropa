@@ -2,6 +2,8 @@
 import {Breadcrumbs, usePublicMeta} from './publicShared.jsx';
 import SiteHeader from '../../components/SiteHeader.jsx';
 import SiteFooter from '../../components/SiteFooter.jsx';
+import Crowny from '../../components/crowny/Crowny.jsx';
+import abaco from '../../components/crowny/poses/abaco.js';
 import {centuryLabel} from './centuries.js';
 import {STATISTICS_META} from './statisticsRoutes.js';
 import './statistics.css';
@@ -46,7 +48,7 @@ export default function StatisticsPage({data, locale = 'es'}) {
     <SiteHeader locale={locale} pathname={meta.path} prerendered/>
     <main className="public-main stats-page">
       <Breadcrumbs locale={locale} items={[{label: tr('Inicio', 'Home'), href: tr('/es', '/en')}, {label: meta.heading}]}/>
-      <header><h1>{meta.heading}</h1><p>{tr('Lo que contiene hoy el Atlas, contado sobre la base completa.', 'What the Atlas holds today, counted over the whole database.')}</p></header>
+      <header><Crowny pose={abaco} size={150}/><h1>{meta.heading}</h1><p>{tr('Lo que contiene hoy el Atlas, contado sobre la base completa.', 'What the Atlas holds today, counted over the whole database.')}</p></header>
       <dl className="stats-figures">{figures.map(([value, label, href]) => <div key={label}><dt>{href ? <a href={href}>{label}</a> : label}</dt><dd>{number(value)}</dd></div>)}</dl>
 
       <section className="stats-block"><h2>{tr('Personas por siglo', 'People by century')}</h2>
