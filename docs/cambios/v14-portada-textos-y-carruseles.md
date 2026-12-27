@@ -5,7 +5,7 @@ titulo: Portada con textos nuevos, el mapa despejado y tarjetas iguales
 
 ## Español
 
-- **Cabecera.** El nombre de la web es más pequeño y va centrado con el cuadrado de la corona. En los ajustes ya no está «Apariencia», que tiene su botón al lado.
+- **Ajustes.** Ya no está «Apariencia», que tiene su botón al lado en la cabecera.
 - **Textos.** El título es «Árbol genealógico de la realeza europea» y la presentación, los rótulos y el resumen final dicen de forma directa qué hay en la web.
 - **Mapa.** La lista de quienes gobernaban pasa debajo, junto a los años, y ya no tapa el este de Europa. Los colores son más apagados.
 - **Personas.** «Los personajes más conocidos» es un carrusel con quince nombres, cada uno con un enlace a su familia. Sustituye a los seis nombres fijos y a «Figuras de seis siglos».
@@ -14,7 +14,7 @@ titulo: Portada con textos nuevos, el mapa despejado y tarjetas iguales
 
 ## English
 
-- **Header.** The name of the site is smaller and centred on the square with the crown. The settings no longer include “Appearance”, which has its own button beside them.
+- **Settings.** They no longer include “Appearance”, which has its own button beside them in the header.
 - **Texts.** The title is “The family tree of European royalty”, and the introduction, the labels and the closing summary say plainly what the site holds.
 - **Map.** The list of rulers moves below it, next to the years, and no longer covers eastern Europe. The colours are quieter.
 - **People.** “The best-known figures” is a carousel of fifteen names, each with a link to the family. It replaces the six fixed names and “Figures from six centuries”.
