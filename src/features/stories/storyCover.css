@@ -1,19 +1,24 @@
-/* 14.7.0 · The covers of the stories. Every story has one tone; the text on it is always light. */
+/* 14.7.0 · The covers of the stories. Every collection has one tone and its stories share it (storyThemes.js);
+   the text on it is always light. */
 :root {
   --story-vino: #7a2e2e;
-  --story-azul: #2f4d68;
-  --story-verde: #3a5a45;
-  --story-ciruela: #5f3b58;
-  --story-teja: #8a4a30;
-  --story-pizarra: #4b545f;
+  --story-azul: #2b4777;
+  --story-verde: #35603a;
+  --story-violeta: #54407c;
+  --story-teja: #8f4a24;
+  --story-pizarra: #4f4f54;
+  --story-mora: #7a3060;
+  --story-petroleo: #1f5b5e;
   --story-light: #fff8ef;
 }
 [data-tono] { --story-tone: var(--story-vino); }
 [data-tono="azul"] { --story-tone: var(--story-azul); }
 [data-tono="verde"] { --story-tone: var(--story-verde); }
-[data-tono="ciruela"] { --story-tone: var(--story-ciruela); }
+[data-tono="violeta"] { --story-tone: var(--story-violeta); }
 [data-tono="teja"] { --story-tone: var(--story-teja); }
 [data-tono="pizarra"] { --story-tone: var(--story-pizarra); }
+[data-tono="mora"] { --story-tone: var(--story-mora); }
+[data-tono="petroleo"] { --story-tone: var(--story-petroleo); }
 
 .story-cover { position:relative; display:flex; width:100%; height:100%; overflow:hidden; background:var(--story-tone,var(--story-vino)); }
 .story-cover > img { display:block; width:100%; height:100%; object-fit:cover; }

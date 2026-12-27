@@ -28,11 +28,16 @@
 .atlas-bootstrap-surface .sk{display:block;border-radius:var(--r-sm,6px)}
 .atlas-bs-bar{display:flex;align-items:center;gap:14px}
 .atlas-bs-bar i{height:40px}
-.atlas-bs-search{flex:0 1 320px}
-.atlas-bootstrap-surface .atlas-bs-pills{width:280px;border-radius:999px}
+/* What the bar says is known before the Atlas arrives: its texts show at once, muted until they answer. */
+.atlas-bs-bar>span{box-sizing:border-box;height:40px;color:var(--eade-muted);font:400 var(--fs-md,14px)/1 var(--eade-sans)}
+.atlas-bs-search{display:flex;align-items:center;gap:8px;flex:0 1 320px;min-width:0;padding:0 12px;border:1px solid var(--eade-border);border-radius:var(--r-sm,6px);white-space:nowrap;overflow:hidden}
+.atlas-bs-search>svg{flex:none}
+.atlas-bs-pills{display:flex;align-items:center;padding:3px;border:1px solid var(--eade-border);border-radius:999px}
+.atlas-bs-pills>span{padding:0 12px;font-weight:600}
 .atlas-bs-actions{display:flex;gap:6px;margin-left:auto}
 .atlas-bs-actions i{width:40px}
-.atlas-bs-actions i:first-child{width:92px}
+.atlas-bs-actions>span{display:inline-flex;align-items:center;gap:7px;box-sizing:border-box;height:40px;padding:0 14px;border:1px solid var(--eade-border);border-radius:var(--r-sm,6px)}
+.atlas-bs-actions b{font-weight:600}
 .atlas-bs-grid{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:20px;min-height:0}
 .atlas-bs-tree{position:relative;display:grid;place-items:center;min-height:0;overflow:hidden;border-radius:var(--r-md,10px);background:var(--eade-paper-soft)}
 .atlas-bs-tree>svg{width:754px;height:396px;max-width:none;animation:atlas-sk-breathe 2.4s ease-in-out infinite}
@@ -43,25 +48,31 @@
 .atlas-bs-map{position:absolute;right:12px;bottom:12px;width:clamp(250px,38%,440px);height:clamp(180px,40%,320px);box-sizing:border-box;border:1px solid var(--eade-border);border-radius:var(--r-md,10px);background:var(--eade-paper-bright)}
 .atlas-bs-panel{display:flex;flex-direction:column;gap:14px;padding:12px 14px 0 28px;border-left:1px solid var(--eade-border);overflow:hidden}
 .atlas-bs-panel>i{flex:none;height:12px}
-.atlas-bootstrap-surface .atlas-bs-panel>i:first-child{height:44px;margin:0 0 20px -14px;border-radius:999px}
-.atlas-bs-panel>b{flex:none;width:70%;height:24px}
+.atlas-bs-tabs{display:flex;flex:none;align-items:center;justify-content:space-around;box-sizing:border-box;height:48px;margin:0 0 30px -14px;border:1px solid var(--eade-border);border-radius:999px;color:var(--eade-muted);font:600 var(--fs-xs,11px)/1 var(--eade-sans)}
+.atlas-bs-panel>b.sk{flex:none;width:70%;height:24px}
+.atlas-bs-panel>b:not(.sk){margin-top:4px;color:var(--eade-ink);font:600 14px/1.2 var(--eade-sans)}
+.atlas-bs-panel>strong{color:var(--eade-ink);font:600 20px/1.15 var(--eade-title)}
+.atlas-bs-panel img{flex:none;width:118px;height:156px;object-fit:cover;border-radius:var(--r-sm,6px)}
+.atlas-bs-panel em{margin-top:-7px;color:var(--eade-wine);font:600 var(--fs-xs,11px)/1.4 var(--eade-sans)}
 .atlas-bs-panel>div{display:flex;gap:12px;margin:8px 0}
 .atlas-bs-panel>div>i{flex:none;width:118px;height:156px}
 .atlas-bs-panel>div>span{flex:1;display:grid;align-content:start;gap:10px}
 .atlas-bs-panel>div>span>i{height:10px}
 .atlas-bs-panel>i:last-child{width:60%}
 .atlas-bs-year{display:flex;align-items:center;gap:16px}
+.atlas-bs-year>span{color:var(--eade-muted);font:600 var(--fs-xs,11px)/1 var(--eade-sans)}
 .atlas-bs-year>i{width:110px;height:26px}
 .atlas-bs-year>b{flex:1;height:6px}
 @media(max-width:1000px){.atlas-bs-grid{grid-template-columns:minmax(0,1fr)}.atlas-bs-panel{display:none}}
 @media(max-width:700px){
  .atlas-bootstrap-surface{grid-template-rows:112px minmax(0,1fr) 56px;padding:0 0 62px}
  .atlas-bs-bar{flex-wrap:wrap;gap:8px;padding:8px 12px;align-content:start}
- .atlas-bs-bar i{height:44px}
+ .atlas-bs-bar i,.atlas-bs-bar>span,.atlas-bs-actions>span{height:44px}
  .atlas-bs-search{flex:1 0 100%}
- .atlas-bootstrap-surface .atlas-bs-pills{flex:1;width:auto}
+ .atlas-bs-pills{flex:1;justify-content:space-around}
+ .atlas-bs-pills>span:nth-child(3),.atlas-bs-actions b{display:none}
  .atlas-bs-actions{gap:4px;margin-left:0}
- .atlas-bs-actions i,.atlas-bs-actions i:first-child{width:44px}
+ .atlas-bs-actions i,.atlas-bs-actions>span{width:44px;justify-content:center;padding:0}
  .atlas-bs-tree{border-radius:0}
  .atlas-bs-map{display:none}
  .atlas-bs-year{padding:0 12px}

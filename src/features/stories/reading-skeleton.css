@@ -35,3 +35,10 @@
 .reading-skeleton .skeleton-story-shelf{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;background:transparent}
 .skeleton-story-shelf i{display:block;height:206px;border-radius:var(--r-sm);background:var(--skeleton-fill)}
 @media(max-width:760px){.reading-skeleton .skeleton-story-shelf{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* A title the reader already had in front stays as text; the bars are for what is still on its way. */
+.reading-skeleton .known-title{margin:11px 0 18px;color:var(--eade-ink);font:600 clamp(30px,4.5vw,52px)/1.05 var(--eade-title)}
+.reading-skeleton :is(.skeleton-home-hero,.skeleton-catalog-heading) .known-title{text-align:center}
+.reading-skeleton .skeleton-story-band.is-titled{display:flex;align-items:center;justify-content:flex-end}
+.reading-skeleton .is-titled>.known-title{box-sizing:border-box;width:52%;padding:0 36px}
+@media(max-width:860px){.reading-skeleton .is-titled>.known-title{width:100%}}

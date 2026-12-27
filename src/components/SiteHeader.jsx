@@ -47,7 +47,7 @@ export default function SiteHeader({
     <header className="site-header">
       <a className="skip-link" href="#contenido">{locale === "en" ? "Skip to content" : "Saltar al contenido"}</a>
       <a className="site-brand" href={locale === "en" ? "/en" : "/es"} aria-label={locale === "en" ? `${SITE_NAME_EN} — home` : `${SITE_NAME} — inicio`}>
-        {isAtlas ? <span className="sk dim"><SiteLogo locale={locale}/></span> : <SiteLogo locale={locale}/>}
+        <SiteLogo locale={locale}/>
       </a>
 
       <nav className="site-nav" aria-label={locale === "en" ? "Main navigation" : "Navegación principal"}>

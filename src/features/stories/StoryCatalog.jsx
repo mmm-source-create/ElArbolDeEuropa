@@ -7,7 +7,7 @@ import EmptyCatalog from '../public/catalog/EmptyCatalog.jsx';
 import {VIEW_PARAM,useCatalogReturn,useCatalogView,useOpenCards,useSignature} from '../public/catalog/useCatalogList.js';
 import StoryCover from './StoryCover.jsx';
 import {catalogStoryAtlasUrl} from './storyModel.js';
-import {STORY_COLLECTIONS} from './storyThemes.js';
+import {STORY_COLLECTIONS,mainCollection} from './storyThemes.js';
 import {STORY_ORDERS,STORY_STATES,filterStories,inCollection,orderStories,startedStories,storyFacets,storyPeriod,storyReading,storySummary,storyTitle} from './storyCatalogModel.js';
 import './stories.css';
 import './storyLibrary.css';
@@ -37,7 +37,7 @@ function Progress({reading,en}) {
 }
 
 function StoryBook({story,reading,hidden,en,locale,list,eager}) {
-  const {count,last,state}=reading,period=storyPeriod(story);
+  const {count,last,state}=reading,period=storyPeriod(story),collection=mainCollection(story);
   const status=state==='finished'?en?'Finished':'Terminada':state==='started'?en?`Chapter ${last} of ${count}`:`Capítulo ${last} de ${count}`:extent(story,count,en);
   if(list)return <a className="catalog-row is-story" href={storyHref(story,reading,en)} hidden={hidden} data-tono={story.portada?.tono}>
     <span className="story-row-cover"><StoryCover cover={story.portada} sizes="72px"/></span>
@@ -49,7 +49,7 @@ function StoryBook({story,reading,hidden,en,locale,list,eager}) {
   return <article className="story-book" hidden={hidden} data-tono={story.portada?.tono||'vino'}>
     <a className="story-book-cover" href={storyHref(story,reading,en)}>
       <StoryCover cover={story.portada} eager={eager}/>
-      <span className="story-book-plate"><strong>{storyTitle(story)}</strong><small>{period}</small></span>
+      <span className="story-book-plate"><strong>{storyTitle(story)}</strong><small>{collection&&<span>{en?collection.en:collection.es}</span>}<span>{period}</span></small></span>
     </a>
     <p className="story-book-summary">{storySummary(story)}</p>
     <p className="story-book-meta"><span>{status}</span><a href={catalogStoryAtlasUrl(story,state==='started'?last:1,locale)} aria-label={`${en?'Read in the Atlas':'Leer en el Atlas'}: ${storyTitle(story)}`}>{en?'In the Atlas':'En el Atlas'}</a></p>
@@ -79,7 +79,7 @@ function Opening({story,reading,en,locale}) {
 function Collections({groups,en,onOpen}) {
   return <section className="story-shelves" aria-labelledby="story-shelves-title">
     <h2 id="story-shelves-title">{en?'Collections':'Colecciones'}</h2>
-    <ul>{groups.map(({id,label,total,cover})=><li key={id}><a href={`?coleccion=${id}`} data-tono={cover?.tono||'vino'} onClick={event=>{if(event.metaKey||event.ctrlKey||event.shiftKey||event.button)return;event.preventDefault();onOpen(id);}}>
+    <ul>{groups.map(({id,label,total,tono,cover})=><li key={id}><a href={`?coleccion=${id}`} data-tono={tono} onClick={event=>{if(event.metaKey||event.ctrlKey||event.shiftKey||event.button)return;event.preventDefault();onOpen(id);}}>
       <span className="story-shelf-cover"><StoryCover cover={cover} sizes="(max-width: 700px) 240px, 280px"/></span>
       <span className="story-shelf-label"><strong>{label}</strong><small>{total} {total===1?en?'story':'historia':en?'stories':'historias'}</small></span>
     </a></li>)}</ul>
@@ -96,7 +96,7 @@ export default function StoryCatalog({items,progress={},locale='es'}) {
   const facets=useMemo(()=>storyFacets(available,progress),[available,progress]);
   const found=useMemo(()=>orderStories(filterStories(available,filters,progress,locale),filters.order,locale),[available,filters,progress,locale]);
   const started=useMemo(()=>startedStories(available,progress),[available,progress]);
-  const groups=useMemo(()=>STORY_COLLECTIONS.map(c=>{const stories=available.filter(story=>inCollection(story,c.id));return {id:c.id,label:en?c.en:c.es,total:stories.length,cover:(stories.find(story=>story.id===c.portada)||stories[0])?.portada};}).filter(c=>c.total),[available,en]);
+  const groups=useMemo(()=>STORY_COLLECTIONS.map(c=>{const stories=available.filter(story=>inCollection(story,c.id));return {id:c.id,label:en?c.en:c.es,total:stories.length,tono:c.tono,cover:(stories.find(story=>story.id===c.portada)||stories[0])?.portada};}).filter(c=>c.total),[available,en]);
   const active=Object.keys(NO_FILTERS).some(key=>filters[key]);
   const opening=started[0]||available.find(story=>story.id===FEATURED)||available[0];
   // A filter hides the opening and the collections above: the controls stay where the reader was using them.

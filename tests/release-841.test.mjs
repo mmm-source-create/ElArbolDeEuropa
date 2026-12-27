@@ -2,6 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {EVENTOS} from '../src/content/eventos/index.js';
+import {HISTORIAS} from '../src/data/historias.js';
+import {eventMentions} from '../src/domain/events/eventMentions.js';
 import {EVENTOS_841} from '../src/content/eventos/eventos841.js';
 import {EVENT_ARTWORKS_841} from '../src/content/eventos/artworks841.js';
 import {EVENT_ROUTES, eventRouteById, eventCatalogSlug} from '../src/content/eventos/rutas.js';
@@ -37,10 +39,13 @@ test('8.4.1: Hispanic events cite the Royal Academy of History or PARES first', 
   }
 });
 
-test('8.4.1: names that could match another battle are kept unambiguous', () => {
+test('8.4.1: a page about a battle says which one it is, and Napoleon’s Lützen does not link to the one of 1632', () => {
   const lutzen = EVENTOS_841.find(e=>e.id==='lutzen-1632');
-  assert.equal(lutzen.es.nombre,'Batalla de Lützen (1632)');
-  assert.equal(lutzen.en.nombre,'Battle of Lützen (1632)');
+  assert.equal(lutzen.es.nombre,'Batalla de Lützen');
+  assert.equal(lutzen.en.nombre,'Battle of Lützen');
+  const napoleon = HISTORIAS.find(story=>story.id==='bastilla-waterloo').pasos.map(step=>step.texto);
+  assert.ok(napoleon.some(text=>text.includes('Lützen')));
+  assert.deepEqual(eventMentions(napoleon,[{id:lutzen.id,path:'/es/evento/batalla-de-lutzen-1632',names:[lutzen.es.nombre]}]),[]);
   const cerinola = page('cerinola-1503','es');
   assert.match(cerinola.secciones[1].texto,/28 de abril.*26/);
   assert.equal(page('granada-1492','es').atlas !== undefined || eventRouteById('granada-1492').atlas === 'GRANADA_1492',true);
