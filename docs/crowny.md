@@ -20,5 +20,5 @@ No aparece en biografías, documentación, bibliografía, historias, acontecimie
 
 - `<Crowny pose={duda} size={112}/>`, con la pose importada de `src/components/crowny/poses/`.
 - Es decorativo: el texto de al lado debe entenderse sin él.
-- Una tinta: burdeos en modo claro y crema en modo oscuro. Los ojos son huecos y dejan ver el fondo. La boca es el hueco entre la corona y su base; no se le añade otra. En `gracias` y `abaco`, los ojos van sin pupila.
+- Una tinta: burdeos en modo claro y crema en modo oscuro. Los ojos son huecos y dejan ver el fondo. La boca es el hueco entre la corona y su base; no se le añade otra. Los ojos van siempre lisos, sin pupila ni brillo: redondos de frente y ovalados en acción.
 - Para usar otra pose, guarda su SVG en `original/`, añádela a `USED` en `scripts/assets/crowny-poses.mjs` y ejecuta el script. `tests/crowny.test.mjs` comprueba que los trazos son los originales.
