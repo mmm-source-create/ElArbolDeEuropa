@@ -1,0 +1,84 @@
+{
+ "JOHANNLUDWIGOTTWEILER": {
+  "gobiernos": [
+   {
+    "territorio": "Nassau",
+    "desde": 1640,
+    "hasta": 1659,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "rama",
+    "ambito": "Nassau-Saarbrücken, con sus hermanos",
+    "nota": "Sucede a su padre en 1640 junto con sus hermanos, bajo la tutela de la madre; desde 1651 es él el tutor de los menores. Gobiernan juntos hasta el reparto del 31 de marzo de 1659."
+   },
+   {
+    "territorio": "Nassau",
+    "desde": 1659,
+    "hasta": 1680,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "rama",
+    "ambito": "Nassau-Ottweiler",
+    "nota": "Recibe Ottweiler en el reparto de 1659 con sus hermanos; abdica en su hijo en 1680."
+   }
+  ]
+ },
+ "GUSTAVADOLFSAARBR": {
+  "gobiernos": [
+   {
+    "territorio": "Nassau",
+    "desde": 1640,
+    "hasta": 1659,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "rama",
+    "ambito": "Nassau-Saarbrücken, con sus hermanos",
+    "nota": "Sucede a su padre en 1640, a los ocho años, junto con sus hermanos; tutela de la madre hasta 1651 y después de Juan Luis. Gobiernan juntos hasta el reparto del 31 de marzo de 1659."
+   },
+   {
+    "territorio": "Nassau",
+    "desde": 1659,
+    "hasta": 1677,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "rama",
+    "ambito": "Nassau-Saarbrücken",
+    "nota": "Recibe Saarbrücken en el reparto de 1659 con sus hermanos; muere en Estrasburgo en octubre de 1677, herido en el combate de Kochersberg."
+   }
+  ]
+ },
+ "WALRADUSINGEN": {
+  "gobiernos": [
+   {
+    "territorio": "Nassau",
+    "desde": 1640,
+    "hasta": 1659,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "rama",
+    "ambito": "Nassau-Saarbrücken, con sus hermanos",
+    "nota": "Sucede a su padre en 1640, a los cinco años, junto con sus hermanos; tutela de la madre hasta 1651 y después de Juan Luis. Gobiernan juntos hasta el reparto del 31 de marzo de 1659."
+   },
+   {
+    "territorio": "Nassau",
+    "desde": 1659,
+    "hasta": 1688,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "rama",
+    "ambito": "Nassau-Usingen",
+    "nota": "Recibe Usingen en el reparto de 1659 con sus hermanos."
+   },
+   {
+    "territorio": "Nassau",
+    "desde": 1688,
+    "hasta": 1702,
+    "titulo": "Príncipe",
+    "clase": "principado",
+    "condicion": "rama",
+    "ambito": "Nassau-Usingen",
+    "nota": "Príncipe del Imperio desde agosto de 1688; muere en Roermond el 17 de octubre de 1702, en campaña."
+   }
+  ]
+ }
+}
