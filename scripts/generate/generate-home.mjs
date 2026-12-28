@@ -59,6 +59,8 @@ const SHORT_NAMES = {
   'Carlos III de Nápoles y II de Hungría': 'Carlos II', 'Federico II Hohenstaufen': 'Federico II',
   'Estanislao I Leszczyński': 'Estanislao I', 'Stanisław I Leszczyński': 'Stanisław I',
   'Segismundo de Luxemburgo': 'Segismundo', 'Sigismund of Luxembourg': 'Sigismund',
+  // Two queens called Mary I reigned in 1556, one row above the other.
+  'María I de Escocia': 'María Estuardo', 'Mary I of Scotland': 'Mary Stuart',
   'María Teresa de Austria': 'María Teresa', 'Maria Theresa of Austria': 'Maria Theresa',
 };
 // «Fernando I», not «Fernando I de Habsburgo»: with a number and the kingdom beside it, the rest is not needed.

@@ -94,7 +94,13 @@ html[data-eade-theme="dark"] .home-atlas-copy .home-search-field{box-shadow:none
 .home-chart-bar i{position:absolute;top:0;bottom:0;display:flex;flex-wrap:wrap;overflow:hidden;background:color-mix(in srgb,var(--house) var(--house-share),var(--home-band));color:var(--eade-ink);font-style:normal;font-size:14px;line-height:32px}
 .home-chart-bar i::before{content:"";width:0;height:32px}
 .home-chart-bar b{padding:0 6px 0 8px;font-weight:600;white-space:nowrap}
-.home-chart-ruler{min-width:0;padding-left:6px;font-size:15px;font-weight:700;line-height:32px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.home-chart-ruler{min-width:0;padding-left:6px;font-size:15px;font-weight:700;line-height:32px;white-space:nowrap}
+.home-chart-ruler a{display:inline-block;max-width:100%;overflow:hidden;text-overflow:ellipsis;vertical-align:top}
+@media (min-width:761px){
+  .home-chart-ruler[data-repeated]{visibility:hidden}
+  .home-chart-ruler[data-shared]{--tall:calc(38px*var(--rows) - 6px);position:relative;z-index:2;align-self:start;height:var(--tall);margin-bottom:calc(32px - var(--tall));line-height:var(--tall)}
+  .home-chart-ruler[data-shared]::before{content:"";position:absolute;top:0;bottom:0;left:-4px;width:2px;border-radius:1px;background:var(--eade-wine)}
+}
 .home-chart-ruler a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;text-decoration-color:color-mix(in srgb,currentColor 55%,transparent)}
 .home-chart-ruler a:hover{color:var(--eade-wine);text-decoration-color:currentColor}
 .home-arms .dynasty-arms{display:block;width:100%;max-width:96px;height:auto;aspect-ratio:200/220;margin-bottom:12px;object-fit:contain;object-position:0 50%}
@@ -167,7 +173,7 @@ html[data-eade-theme="dark"] .home-atlas-copy .home-search-field{box-shadow:none
   .home-atlas-panel{--home-strip:28px}
   .home-chart{--chart-columns:92px minmax(0,1fr) 184px}
   .home-chart ul::after{left:calc(104px + (100% - 300px)*var(--chosen))}
-  .home-chart-head label{font-size:28px}
+  .home-chart-head label{font-size:26px}
   .home-day-body{grid-template-columns:minmax(0,1fr)}
 }
 @media (max-width:980px){
