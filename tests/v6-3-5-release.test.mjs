@@ -104,7 +104,7 @@ test('las notas del mapa común se quedan con lo que importa en el año elegido'
 test('Google encuentra un favicon de lado múltiplo de 48 px y /favicon.ico', () => {
   const shell = fs.readFileSync('index.html', 'utf8');
   for (const size of [48, 96, 192]) {
-    assert.match(shell, new RegExp(`rel="icon" type="image/png" sizes="${size}x${size}" href="/brand/favicon-${size}.png"`));
+    assert.match(shell, new RegExp(`rel="icon" type="image/png" sizes="${size}x${size}" href="/brand/favicon-${size}\\.png\\?v=\\d+"`));
     const png = fs.readFileSync(`public/brand/favicon-${size}.png`);
     assert.equal(png.readUInt32BE(16), size);
     assert.equal(png.readUInt32BE(20), size);

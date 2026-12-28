@@ -19,8 +19,11 @@ El cuadrado con la corona, el nombre y el subtítulo son una sola pieza, en los 
 - En inglés, la H de «Historical» entra un poco respecto a la T: pegada al borde parece salirse.
 - Al compartir un enlace sale el logotipo solo sobre burdeos, sin cuadrado (`tarjeta-es.png` y `tarjeta-en.png`).
   La corona va algo más alta que las letras, porque su base pesa más que las puntas.
-- El icono de la pestaña (`favicon*.png` y `favicon.ico`) lleva las esquinas redondeadas, con un radio
-  del 22 % del lado. `apple-touch-icon.png` sigue cuadrado: el teléfono recorta sus propias esquinas.
+- El cuadrado lleva las esquinas redondeadas con curvatura continua (G2): la recta pasa a la curva poco a
+  poco, sin el salto de un arco de círculo. Es la misma forma en la cabecera y en el icono de la pestaña
+  (`favicon*.png` y `favicon.ico`, que dibuja `scripts/assets/favicons.mjs`). Si cambia el icono, hay que
+  subir la `v` de sus enlaces en `index.html`, porque los navegadores lo guardan por su dirección.
+  `apple-touch-icon.png` sigue cuadrado: el teléfono recorta sus propias esquinas.
 - Los dibuja `scripts/assets/brand_lockup.py`; `scripts/assets/og-card.mjs` convierte la tarjeta en imagen.
 
 ## Letra
