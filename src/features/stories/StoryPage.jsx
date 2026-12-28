@@ -3,6 +3,8 @@ import {uniqueSources} from '../../content/uniqueSources.js';
 import {ENGLISH_STORY_CONTEXTS} from '../english/storyContexts622.js';
 import {eventRouteById,eventPath} from '../../content/eventos/rutas.js';
 import StoryCollectionTags from './StoryCollectionTags.jsx';
+import StoryMap from './StoryMap.jsx';
+import {STORY_MAPS} from '../../domain/genealogy/animatedHouses.js';
 import StoryArtworks from './StoryArtworks.jsx';
 import { useEffect, useRef, useState } from 'react';
 import { ArrowLeft, ArrowRight, Check, GitBranch } from 'lucide-react';
@@ -99,6 +101,7 @@ export function StoryReader({ data, prerendered = false, locale = 'es' }) {
             {next && <a className="story-next" rel="next" href={chapterPath(chapter + 1)} data-tono={data.portada?.tono || 'vino'}><small>{en ? 'Next chapter' : 'Siguiente capítulo'}, {stepDateLabel(next, locale)}{elapsed(step, next, en)}</small><strong>{next.titulo}</strong><ArrowRight size={20} aria-hidden="true"/></a>}
             <a className="story-previous" href={chapterPath(chapter > 1 ? chapter - 1 : null)} rel={chapter > 1 ? 'prev' : undefined}><ArrowLeft size={14} aria-hidden="true"/>{chapter > 1 ? `${en ? 'Previous' : 'Anterior'}: ${pasos[chapter - 2].titulo}` : en ? 'About this story' : 'Presentación de la historia'}</a>
             {!next && <a className="story-previous" href={chapterPath()}>{en ? 'Back to the start of the story' : 'Volver al principio de la historia'}</a>}</nav></> : <div className="story-introduction"><p>{en ? data.description : data.descripcion}</p><StoryCollectionTags story={data} locale={locale}/><CoverCredit cover={data.portada} locale={locale}/></div>}
+        {!chapter && STORY_MAPS[data.id] && <StoryMap map={STORY_MAPS[data.id]} data={data} locale={locale}/>}
         {chapter === count && <StoryRecommendations items={data.recommendations} locale={locale}/>}
         <section className="story-cast"><h2>{step ? en ? 'People in this chapter' : 'Personajes de este capítulo' : en ? 'People in the story' : 'Protagonistas'}</h2><div className="story-people">{people.map(p => <details key={p.id}><summary>{p.nombre}</summary>{en ? <>{p.summary ? <p>{p.summary}</p> : <p>A translation of this profile is not yet available.</p>}{p.enPath && <a href={p.enPath} target="_blank" rel="noreferrer">English profile ↗</a>}<a href={`/es/persona/${p.slug}`} target="_blank" rel="noreferrer">Full profile and sources in Spanish ↗</a></> : <><p>{p.resumen || p.biografia || 'Consulta la ficha para conocer los datos registrados.'}</p><a href={`/es/persona/${p.slug}`} target="_blank" rel="noreferrer">Ficha completa (otra pestaña) ↗</a></>}</details>)}</div></section>
         {!chapter && <StoryRecommendations items={data.recommendations} locale={locale} ending={false}/>}

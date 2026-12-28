@@ -15,10 +15,21 @@ const TEXT = {
     before: year => `The animated map starts in ${year}.`, title: name => `Animated map of the house of ${name}`},
 };
 
+// All the years in one line, like the scale of a player. On a narrow screen the line scrolls and keeps the chosen year in sight.
+export function YearScale({years, year, max, onYear, en}) {
+  const scale = useRef(null);
+  useEffect(() => {
+    const line = scale.current, chosen = line?.querySelector('[aria-pressed="true"]');
+    if (chosen && line.scrollWidth > line.clientWidth) line.scrollTo({left: chosen.offsetLeft - (line.clientWidth - chosen.offsetWidth) / 2, behavior: 'smooth'});
+  }, [year]);
+  return <div ref={scale} className="house-years" role="group" aria-label={en ? 'Year' : 'Año'}>{years.map(anio => <button key={anio} type="button" aria-pressed={anio === year} title={anio === max ? (en ? 'Largest extent' : 'Mayor extensión') : undefined} onClick={() => onYear(anio)}>{anio}</button>)}</div>;
+}
+
 // `children` is the scale of years: it shares one bar with the play button, right under the map.
 // The map loads only when asked, once: later years travel as messages and do not load it again.
-export default function AnimatedHouseMap({map, name, year, years, onYear, en = false, children}) {
-  const t = TEXT[en ? 'en' : 'es'], theme = useSiteTheme();
+// `rulers`: the page lists the rulers of the year under the map.
+export default function AnimatedHouseMap({map, name, year, years, onYear, en = false, rulers = false, children}) {
+  const t = TEXT[en ? 'en' : 'es'], title = map.title ? map.title[en ? 'en' : 'es'] : t.title(name), theme = useSiteTheme();
   const frame = useRef(null), sent = useRef(null);
   const [src, setSrc] = useState(null);
   const [attempt, setAttempt] = useState(0);
@@ -83,10 +94,10 @@ export default function AnimatedHouseMap({map, name, year, years, onYear, en = f
 
   return <figure className="house-animated">
     <div className="house-animated-frame">
-      {src ? <iframe key={attempt} ref={frame} src={src} title={`${t.title(name)} — Moving Polygons`} allow="fullscreen" referrerPolicy="strict-origin-when-cross-origin"/>
+      {src ? <iframe key={attempt} ref={frame} src={src} title={`${title} — Moving Polygons`} allow="fullscreen" referrerPolicy="strict-origin-when-cross-origin"/>
         : <div className="house-animated-poster">
           <svg viewBox="330 330 560 350" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="/mapas/europa-silueta.svg#tierra"/></svg>
-          <div><span>Moving Polygons · {map.from}–{map.to}</span><strong>{t.title(name)}</strong>
+          <div><span>Moving Polygons · {map.from}–{map.to}</span><strong>{title}</strong>
             <button type="button" onClick={load}><Play size={18} aria-hidden="true"/>{t.load}</button><small>{t.privacy}</small></div>
         </div>}
     </div>
@@ -98,9 +109,10 @@ export default function AnimatedHouseMap({map, name, year, years, onYear, en = f
     <figcaption>
       {year < map.from && <span role="status">{t.before(map.from)}</span>}
       {src && link.ready && !link.playing && frameYear && frameYear < year &&
-        <span role="status">{en?`Rulers in ${year} · Last mapped change in ${frameYear}`:`Gobernantes de ${year} · Último cambio en el mapa en ${frameYear}`}</span>}
+        <span role="status">{rulers && `${en ? 'Rulers in' : 'Gobernantes de'} ${year} · `}{en ? 'Last mapped change in' : 'Último cambio en el mapa en'} {frameYear}</span>}
       {slow && !link.ready && <span role="status">{t.slow} <button type="button" onClick={load}>{t.retry}</button></span>}
       <span>{t.by} <a href="https://www.movingpolygons.com/" target="_blank" rel="noopener">Moving Polygons</a> · {t.data}</span>
+      {map.onlyEnglish && !en && <span>Los textos del mapa están en inglés</span>}
       <a href={houseMapUrl(map)} target="_blank" rel="noopener">{t.full} <ExternalLink size={12} aria-hidden="true"/></a>
       {src && <button type="button" onClick={() => setSrc(null)}>{t.close}</button>}
     </figcaption>

@@ -667,10 +667,14 @@ export function crearPreguntaRacha(personas, campeonId = null, { evitarFirmas = 
 
   const campeon = indice.byId[campeonId] || elegir(elegibles, rng);
   const rivales = barajar(candidatosPlausibles(campeon, elegibles, indice, new Set([campeon.id])).slice(0, 140), rng);
+  // The rival of the last duel goes to the end: the same two people do not meet twice in a row.
+  const pareja = (rival) => [campeon.id, rival.id].sort().join("|");
+  const ultima = evitarFirmas?.at?.(-1);
+  rivales.sort((x, y) => Number(Boolean(ultima?.endsWith(`|${pareja(x)}`))) - Number(Boolean(ultima?.endsWith(`|${pareja(y)}`))));
   for (const rival of rivales) {
     const comparaciones = barajar(comparacionesRacha(campeon, rival), rng);
     for (const comparacion of comparaciones) {
-      const firma = `racha|${comparacion.id}|${[campeon.id, rival.id].sort().join("|")}`;
+      const firma = `racha|${comparacion.id}|${pareja(rival)}`;
       if (recientes.has(firma)) continue;
       return {
         id: `racha-${fnv1a(`${firma}|${rng()}`).toString(36)}`,

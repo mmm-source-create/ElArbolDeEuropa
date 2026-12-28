@@ -1,6 +1,6 @@
 // V13 · The branches of a house. A branch starts in one or more people (`raices`); everyone who descends from
 // them in the male line belongs to it, until another branch starts lower down. `miembros` places the people whose
-// father is not in the database.
+// father is not in the database, and `soberanos` adds rulers whose own page is that of another house.
 import {HOUSE_MAPS} from './animatedHouses.js';
 import {armsGallery} from '../../content/dinastias/armasGalerias.js';
 import {canonicalDynasty} from '../../data/dynastyAliases.js';
@@ -13,12 +13,13 @@ export const effectiveGovernments = person => gobiernosDe(person).filter(g => !W
 
 export function lineageMembers(profile, personas) {
   const houses = new Set(profile.linaje);
-  return personas.filter(p => houses.has(canonicalDynasty(p.dinastia)));
+  const guests = new Set(profile.ramas.flatMap(branch => branch.soberanos || []));
+  return personas.filter(p => houses.has(canonicalDynasty(p.dinastia)) || guests.has(p.id));
 }
 
 export function branchByPerson(profile, personas) {
   const byId = new Map(personas.map(p => [p.id, p]));
-  const roots = new Map(profile.ramas.flatMap(branch => [...branch.raices, ...(branch.miembros || [])].map(id => [id, branch.id])));
+  const roots = new Map(profile.ramas.flatMap(branch => [...branch.raices, ...(branch.miembros || []), ...(branch.soberanos || [])].map(id => [id, branch.id])));
   const found = new Map();
   for (const person of lineageMembers(profile, personas)) {
     const seen = new Set();
@@ -60,7 +61,7 @@ export const mapYears = profile => profile.cortes.filter(year => year >= 1200 &&
 export function auditDynastyProfile(profile, personas) {
   const issues = [], ids = new Set(personas.map(p => p.id)), add = message => issues.push(`${profile.casa}: ${message}`);
   const known = list => { for (const id of list) if (!ids.has(id)) add(`persona inexistente ${id}`); };
-  known([...(profile.fundador ? [profile.fundador.id] : []), ...(profile.matrimonios || []).flatMap(m => m.personas), ...(profile.conEnlace || []), ...profile.ramas.flatMap(b => [...b.raices, ...(b.miembros || [])])]);
+  known([...(profile.fundador ? [profile.fundador.id] : []), ...(profile.matrimonios || []).flatMap(m => m.personas), ...(profile.conEnlace || []), ...profile.ramas.flatMap(b => [...b.raices, ...(b.miembros || []), ...(b.soberanos || [])])]);
   const branchIds = profile.ramas.map(b => b.id), seen = new Set();
   if (new Set(branchIds).size !== branchIds.length) add('rama repetida');
   // A branch comes after the one it leaves, so the tree has no cycles.
