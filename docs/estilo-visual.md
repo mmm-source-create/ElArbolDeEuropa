@@ -8,7 +8,8 @@ Una página nueva usa estas variables y no declara letras ni colores propios.
 El cuadrado con la corona, el nombre y el subtítulo son una sola pieza, en los dos idiomas:
 
 - El nombre y el subtítulo tienen el mismo ancho y juntos ocupan el alto del cuadrado, desde las letras
-  altas del nombre hasta la parte más baja de la «g». Solo la tilde de «Árbol» sale por arriba, para que
+  altas del nombre hasta la parte más baja de la «g». El bloque va algo más bajo que el cuadrado, para que
+  quede el mismo espacio sobre las mayúsculas que bajo la última línea de texto: así se ve centrado. Solo la tilde de «Árbol» sale por arriba, para que
   el logotipo mida casi lo mismo en los dos idiomas.
 - Las letras son DM Sans convertida en trazos: 700 el nombre y 400 el subtítulo. No se escribe el
   logotipo con texto ni se cambian por separado el tamaño, el color o la separación de sus partes.
