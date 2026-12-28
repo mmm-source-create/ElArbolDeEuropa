@@ -1263,17 +1263,17 @@
       "ENRIQ4FRA"
     ],
     "inicio": {
-      "valor": "1595-06-06",
+      "valor": "1595-06-05",
       "calendario": "gregoriano",
       "precision": "dia",
       "certeza": "documentada"
     },
     "fuentes": [
       {
-        "title": "History of War · Battle Index: F",
-        "url": "https://www.historyofwar.org/battleindex_f.html",
-        "locator": "Entrada del índice: «Fontaine-Française, battle of, 6 June 1595».",
-        "locatorEn": "Index entry: “Fontaine-Française, battle of, 6 June 1595”."
+        "title": "Persée · Bibliothèque de l’École des chartes, 168 (2010): reseña de Paul Delsalle",
+        "url": "https://www.persee.fr/doc/bec_0373-6237_2010_num_168_1_464026_t16_0261_0000_1",
+        "locator": "«la victoire de Fontaine-Française, remportée le 5 juin sur l’armée du duc de Mayenne, chef de la Ligue, et du connétable de Castille» (1595).",
+        "locatorEn": "“la victoire de Fontaine-Française, remportée le 5 juin sur l’armée du duc de Mayenne, chef de la Ligue, et du connétable de Castille” (1595)."
       }
     ],
     "destino": {

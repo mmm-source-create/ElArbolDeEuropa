@@ -44,7 +44,7 @@ test('7.2.1: 162 new dates with their source, and more days covered', () => {
   assert.equal(KEY_EVENTS_721.length, 162);
   assert.deepEqual(auditHistoricalDates(), []);
   for (const e of KEY_EVENTS_721) {
-    assert(/historyofwar\.org|britannica\.com/.test(e.fuentes[0].url), e.id);
+    assert(/historyofwar\.org|britannica\.com|persee\.fr/.test(e.fuentes[0].url), e.id);
     assert(e.fuentes[0].locator && e.fuentes[0].locatorEn && e.titulo.es && e.titulo.en, e.id);
     if (e.inicio.valor < '1582-10-15') assert.equal(e.inicio.calendario, 'juliano', e.id);
     if (['nacimiento', 'fallecimiento'].includes(e.tipo)) assert.equal(+e.inicio.valor.slice(0, 4), byId.get(e.personas[0])[e.tipo === 'nacimiento' ? 'nac' : 'muer'], e.id);

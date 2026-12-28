@@ -46,13 +46,18 @@ test('Holstein-Gottorp keeps its Kiel core and the whole duchy passes to Denmark
  for(const id of ['Kiel','Pinneberg','Plon','Rendsburg'])assert.deepEqual(holders(id,1780),['CHRISTIAN7DEN'],id);
 });
 
-test('Philip V is sovereign of the Spanish Netherlands until 1711, with the allied conquest as contested control',()=>{
+test('The Spanish Netherlands pass from Philip V to Charles and Maximilian Emanuel province by province',()=>{
  for(const id of ['Brussels','Namur','Luxembourg'])
   assert(inspect(id,1705).some(e=>e.person?.id==='FEL5ESP'),id);
- assert(inspect('Brussels',1710).some(e=>e.person?.id==='FEL5ESP'&&e.kind==='disputed'));
- assert(!inspect('Brussels',1712).some(e=>e.person?.id==='FEL5ESP'));
- const provinces=gobiernosDe(by.get('FEL5ESP')).filter(g=>g.desde===1700&&g.hasta===1711).map(g=>g.territorio).sort();
- assert.deepEqual(provinces,['Brabante','Flandes','Güeldres','Henao','Limburgo','Luxemburgo','Namur','Señorío de Malinas']);
+ const spans=(id,from,to)=>gobiernosDe(by.get(id)).filter(g=>from(g)&&to(g)).map(g=>`${g.territorio} ${g.desde}–${g.hasta}`).sort();
+ const provinces=new Set(['Brabante','Flandes','Güeldres','Henao','Limburgo','Luxemburgo','Namur','Señorío de Malinas']);
+ const low=g=>provinces.has(g.territorio);
+ assert.deepEqual(spans('FEL5ESP',low,g=>g.desde===1700),['Brabante 1700–1706','Flandes 1700–1706','Güeldres 1700–1703','Henao 1700–1709','Limburgo 1700–1703','Luxemburgo 1700–1711','Namur 1700–1711','Señorío de Malinas 1700–1706']);
+ assert.deepEqual(spans('CARLOS6HRE',low,g=>g.hasta===1740),['Brabante 1706–1740','Flandes 1706–1740','Güeldres 1703–1740','Henao 1709–1740','Limburgo 1703–1740','Luxemburgo 1714–1740','Namur 1714–1740','Señorío de Malinas 1706–1740']);
+ assert.deepEqual(spans('MAX2EMANBAV',low,()=>true),['Luxemburgo 1711–1714','Namur 1711–1714']);
+ assert(inspect('Brussels',1710).some(e=>e.person?.id==='CARLOS6HRE'));
+ assert(!inspect('Brussels',1710).some(e=>e.person?.id==='FEL5ESP'));
+ for(const id of ['Namur','Luxembourg'])assert(inspect(id,1712).some(e=>e.person?.id==='MAX2EMANBAV'),id);
 });
 
 test('every added mandate, date and parent has a documented source',()=>{
