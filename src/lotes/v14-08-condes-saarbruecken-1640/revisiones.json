@@ -1,0 +1,160 @@
+{
+ "person:KRAFTSAARBR:government:Nassau:1640:1642:Conde": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his father in 1640 as KRAFT Joint Graf von Nassau-Saarbrücken, jointly with his brothers».",
+    "locatorEn": "MedLands: “He succeeded his father in 1640 as KRAFT Joint Graf von Nassau-Saarbrücken, jointly with his brothers”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Walrad, Fürst zu Nassau-Usingen",
+    "url": "https://www.deutsche-biographie.de/sfz84394.html#adbcontent",
+    "locator": "ADB: «Die Vormundschaft über die minderjährigen Kinder führte zunächst die Mutter und nach deren am 11. November 1651 erfolgten Tode der zweitälteste Sohn Graf Johann Ludwig, da der älteste Sohn Graf Kraft bereits 1642 im holländischen Dienste bei Stralen gefallen war».",
+    "locatorEn": "ADB: “Die Vormundschaft über die minderjährigen Kinder führte zunächst die Mutter und nach deren am 11. November 1651 erfolgten Tode der zweitälteste Sohn Graf Johann Ludwig, da der älteste Sohn Graf Kraft bereits 1642 im holländischen Dienste bei Stralen gefallen war”."
+   }
+  ]
+ },
+ "person:KRAFTSAARBR:father": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «Wilhelm Ludwig & his wife had twelve children: 4. KRAFT Erbgraf von Nassau-Saarbrücken».",
+    "locatorEn": "MedLands: “Wilhelm Ludwig & his wife had twelve children: 4. KRAFT Erbgraf von Nassau-Saarbrücken”."
+   }
+  ]
+ },
+ "person:KRAFTSAARBR:mother": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «Wilhelm Ludwig & his wife had twelve children: 4. KRAFT Erbgraf von Nassau-Saarbrücken».",
+    "locatorEn": "MedLands: “Wilhelm Ludwig & his wife had twelve children: 4. KRAFT Erbgraf von Nassau-Saarbrücken”."
+   }
+  ]
+ },
+ "person:KRAFTSAARBR:birth": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Saarbrücken 7 Apr 1621-Rheinberg 14/24 Jul 1642)».",
+    "locatorEn": "MedLands: “(Saarbrücken 7 Apr 1621-Rheinberg 14/24 Jul 1642)”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Walrad, Fürst zu Nassau-Usingen",
+    "url": "https://www.deutsche-biographie.de/sfz84394.html#adbcontent",
+    "locator": "ADB: «Die Vormundschaft über die minderjährigen Kinder führte zunächst die Mutter und nach deren am 11. November 1651 erfolgten Tode der zweitälteste Sohn Graf Johann Ludwig, da der älteste Sohn Graf Kraft bereits 1642 im holländischen Dienste bei Stralen gefallen war».",
+    "locatorEn": "ADB: “Die Vormundschaft über die minderjährigen Kinder führte zunächst die Mutter und nach deren am 11. November 1651 erfolgten Tode der zweitälteste Sohn Graf Johann Ludwig, da der älteste Sohn Graf Kraft bereits 1642 im holländischen Dienste bei Stralen gefallen war”."
+   }
+  ]
+ },
+ "person:KRAFTSAARBR:death": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «(Saarbrücken 7 Apr 1621-Rheinberg 14/24 Jul 1642)».",
+    "locatorEn": "MedLands: “(Saarbrücken 7 Apr 1621-Rheinberg 14/24 Jul 1642)”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Walrad, Fürst zu Nassau-Usingen",
+    "url": "https://www.deutsche-biographie.de/sfz84394.html#adbcontent",
+    "locator": "ADB: «Die Vormundschaft über die minderjährigen Kinder führte zunächst die Mutter und nach deren am 11. November 1651 erfolgten Tode der zweitälteste Sohn Graf Johann Ludwig, da der älteste Sohn Graf Kraft bereits 1642 im holländischen Dienste bei Stralen gefallen war».",
+    "locatorEn": "ADB: “Die Vormundschaft über die minderjährigen Kinder führte zunächst die Mutter und nach deren am 11. November 1651 erfolgten Tode der zweitälteste Sohn Graf Johann Ludwig, da der älteste Sohn Graf Kraft bereits 1642 im holländischen Dienste bei Stralen gefallen war”."
+   }
+  ]
+ },
+ "person:JOHANNLUDWIGOTTWEILER:government:Nassau:1640:1659:Conde": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his father in 1640 as JOHANN LUDWIG Joint Graf von Nassau-Saarbrücken, jointly with his brothers».",
+    "locatorEn": "MedLands: “He succeeded his father in 1640 as JOHANN LUDWIG Joint Graf von Nassau-Saarbrücken, jointly with his brothers”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Walrad, Fürst zu Nassau-Usingen",
+    "url": "https://www.deutsche-biographie.de/sfz84394.html#adbcontent",
+    "locator": "ADB: «Die Vormundschaft über die minderjährigen Kinder führte zunächst die Mutter und nach deren am 11. November 1651 erfolgten Tode der zweitälteste Sohn Graf Johann Ludwig, da der älteste Sohn Graf Kraft bereits 1642 im holländischen Dienste bei Stralen gefallen war».",
+    "locatorEn": "ADB: “Die Vormundschaft über die minderjährigen Kinder führte zunächst die Mutter und nach deren am 11. November 1651 erfolgten Tode der zweitälteste Sohn Graf Johann Ludwig, da der älteste Sohn Graf Kraft bereits 1642 im holländischen Dienste bei Stralen gefallen war”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Walrad, Fürst zu Nassau-Usingen",
+    "url": "https://www.deutsche-biographie.de/sfz84394.html#adbcontent",
+    "locator": "ADB: «Erst die weitere Theilung dieser Brüder vom 31. März 1659».",
+    "locatorEn": "ADB: “Erst die weitere Theilung dieser Brüder vom 31. März 1659”."
+   }
+  ]
+ },
+ "person:GUSTAVADOLFSAARBR:government:Nassau:1640:1659:Conde": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his father in 1640 as GUSTAV ADOLF Joint Graf von Nassau-Saarbrücken, jointly with his brothers».",
+    "locatorEn": "MedLands: “He succeeded his father in 1640 as GUSTAV ADOLF Joint Graf von Nassau-Saarbrücken, jointly with his brothers”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Walrad, Fürst zu Nassau-Usingen",
+    "url": "https://www.deutsche-biographie.de/sfz84394.html#adbcontent",
+    "locator": "ADB: «Die Vormundschaft über die minderjährigen Kinder führte zunächst die Mutter und nach deren am 11. November 1651 erfolgten Tode der zweitälteste Sohn Graf Johann Ludwig, da der älteste Sohn Graf Kraft bereits 1642 im holländischen Dienste bei Stralen gefallen war».",
+    "locatorEn": "ADB: “Die Vormundschaft über die minderjährigen Kinder führte zunächst die Mutter und nach deren am 11. November 1651 erfolgten Tode der zweitälteste Sohn Graf Johann Ludwig, da der älteste Sohn Graf Kraft bereits 1642 im holländischen Dienste bei Stralen gefallen war”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Walrad, Fürst zu Nassau-Usingen",
+    "url": "https://www.deutsche-biographie.de/sfz84394.html#adbcontent",
+    "locator": "ADB: «Erst die weitere Theilung dieser Brüder vom 31. März 1659».",
+    "locatorEn": "ADB: “Erst die weitere Theilung dieser Brüder vom 31. März 1659”."
+   }
+  ]
+ },
+ "person:WALRADUSINGEN:government:Nassau:1640:1659:Conde": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Nassau",
+    "url": "https://fmg.ac/Projects/MedLands/NASSAU.htm",
+    "locator": "MedLands: «He succeeded his father in 1640 as WALRAD Joint Graf von Nassau-Saarbrücken, jointly with his brothers».",
+    "locatorEn": "MedLands: “He succeeded his father in 1640 as WALRAD Joint Graf von Nassau-Saarbrücken, jointly with his brothers”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Walrad, Fürst zu Nassau-Usingen",
+    "url": "https://www.deutsche-biographie.de/sfz84394.html#adbcontent",
+    "locator": "ADB: «Die Vormundschaft über die minderjährigen Kinder führte zunächst die Mutter und nach deren am 11. November 1651 erfolgten Tode der zweitälteste Sohn Graf Johann Ludwig, da der älteste Sohn Graf Kraft bereits 1642 im holländischen Dienste bei Stralen gefallen war».",
+    "locatorEn": "ADB: “Die Vormundschaft über die minderjährigen Kinder führte zunächst die Mutter und nach deren am 11. November 1651 erfolgten Tode der zweitälteste Sohn Graf Johann Ludwig, da der älteste Sohn Graf Kraft bereits 1642 im holländischen Dienste bei Stralen gefallen war”."
+   },
+   {
+    "title": "Allgemeine Deutsche Biographie · Walrad, Fürst zu Nassau-Usingen",
+    "url": "https://www.deutsche-biographie.de/sfz84394.html#adbcontent",
+    "locator": "ADB: «Erst die weitere Theilung dieser Brüder vom 31. März 1659».",
+    "locatorEn": "ADB: “Erst die weitere Theilung dieser Brüder vom 31. März 1659”."
+   }
+  ]
+ }
+}
