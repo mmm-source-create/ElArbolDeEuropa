@@ -1,8 +1,9 @@
 """Draws the site's lockup: the crown in its square with the name and the subtitle beside it.
 
 The name and the subtitle form a block: both have the same width, and the block has the height of the
-square, from the top of the letters to the lowest descender. Only the accent of the name rises above it,
-so the lockup has almost the same size in both languages. The letters are DM Sans turned into outlines,
+square, from the top of the letters to the lowest descender. Descenders weigh little, so the block stands
+lower than the square: there is the same space above the capitals as below the last baseline. Only the
+accent of the name rises above the square, so the lockup has almost the same size in both languages. The letters are DM Sans turned into outlines,
 so the lockup never depends on a font being loaded.
 
     pip install fonttools brotli uharfbuzz potracer pillow numpy
@@ -119,7 +120,8 @@ def unaccented(text):
     return "".join(letter for letter in unicodedata.normalize("NFD", text) if not unicodedata.combining(letter))
 
 
-def lockup(locale):
+def lockup(locale, drop=0):
+    """The block of letters, `drop` units below the top of the square."""
     title, subtitle = (Line(line, *style) for line, style in zip(TEXT[locale], (TITLE, SUBTITLE)))
     inset, top = INSET[locale], Line(unaccented(TEXT[locale][0]), *TITLE).top
     slope = (subtitle.top - subtitle.bottom) / subtitle.width
@@ -128,8 +130,8 @@ def lockup(locale):
     x = SIDE + SPACE
     return {
         "width": round(x + size * title.width, 2),
-        "title": title.path(size, x, size * top),
-        "subtitle": subtitle.path(small, x + inset, SIDE + small * subtitle.bottom),
+        "title": title.path(size, x, drop + size * top),
+        "subtitle": subtitle.path(small, x + inset, drop + SIDE + small * subtitle.bottom),
         "baseline": SIDE + small * subtitle.bottom,
     }
 
@@ -152,12 +154,13 @@ def main():
     mark = crown()
     for locale, text in TEXT.items():
         shape = lockup(locale)
+        beside = lockup(locale, drop=(SIDE - shape["baseline"]) / 2)
         for theme, (wine, figure, ink, muted) in THEMES.items():
             (ROOT / f"public/brand/lockup-{locale}-{theme}.svg").write_text(
                 f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 {-AIR} {shape["width"]} {SIDE + 2 * AIR}"><title>{text[0]}</title>'
                 f'<g id="mark"><path fill="{wine}" d="{square()}"/><path fill="{figure}" d="{mark}"/></g>'
-                f'<g fill="{ink}"><path id="name" d="{shape["title"]}"/></g>'
-                f'<g fill="{muted}"><path id="subtitle" d="{shape["subtitle"]}"/></g></svg>\n')
+                f'<g fill="{ink}"><path id="name" d="{beside["title"]}"/></g>'
+                f'<g fill="{muted}"><path id="subtitle" d="{beside["subtitle"]}"/></g></svg>\n')
         (ROOT / f"scripts/assets/tarjeta-{locale}.svg").write_text(card(shape, mark))
         print(locale, shape["width"])
 
