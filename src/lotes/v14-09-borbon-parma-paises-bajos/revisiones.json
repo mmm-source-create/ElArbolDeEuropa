@@ -1,0 +1,774 @@
+{
+ "person:FELIPEPARMA:government:Parma:1748:1765:Duque": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani · Luisa Elisabetta di Borbone, duchessa di Parma, Piacenza e Guastalla",
+    "url": "https://www.treccani.it/enciclopedia/luisa-elisabetta-di-borbone-duchessa-di-parma-piacenza-e-guastalla_(Dizionario-Biografico)/",
+    "locator": "Stefano Tabacchi, vol. 66 (2006): «Con la pace di Aquisgrana (18 ott. 1748) gli fu riconosciuto il possesso del Ducato di Parma, Piacenza e Guastalla».",
+    "locatorEn": "Stefano Tabacchi, vol. 66 (2006): “Con la pace di Aquisgrana (18 ott. 1748) gli fu riconosciuto il possesso del Ducato di Parma, Piacenza e Guastalla”."
+   },
+   {
+    "title": "Dizionario Biografico degli Italiani · Filippo di Borbone, duca di Parma, Piacenza e Guastalla",
+    "url": "https://www.treccani.it/enciclopedia/filippo-di-borbone-duca-di-parma-piacenza-e-guastalla_(Dizionario-Biografico)/",
+    "locator": "Marina Romanello, vol. 47 (1997): «gli furono assegnate Parma, Piacenza e Guastalla».",
+    "locatorEn": "Marina Romanello, vol. 47 (1997): “gli furono assegnate Parma, Piacenza e Guastalla”."
+   },
+   {
+    "title": "Dizionario Biografico degli Italiani · Filippo di Borbone, duca di Parma, Piacenza e Guastalla",
+    "url": "https://www.treccani.it/enciclopedia/filippo-di-borbone-duca-di-parma-piacenza-e-guastalla_(Dizionario-Biografico)/",
+    "locator": "Marina Romanello, vol. 47 (1997): «raggiungere la sua definitiva destinazione l'8 marzo 1749».",
+    "locatorEn": "Marina Romanello, vol. 47 (1997): “raggiungere la sua definitiva destinazione l'8 marzo 1749”."
+   },
+   {
+    "title": "Dizionario Biografico degli Italiani · Filippo di Borbone, duca di Parma, Piacenza e Guastalla",
+    "url": "https://www.treccani.it/enciclopedia/filippo-di-borbone-duca-di-parma-piacenza-e-guastalla_(Dizionario-Biografico)/",
+    "locator": "Marina Romanello, vol. 47 (1997): «Il 18 luglio vi moriva e le sue spoglie erano trasportate, per esservi sepolte nella chiesa dei cappuccini, a Parma».",
+    "locatorEn": "Marina Romanello, vol. 47 (1997): “Il 18 luglio vi moriva e le sue spoglie erano trasportate, per esservi sepolte nella chiesa dei cappuccini, a Parma”."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Dizionario Biografico degli Italiani · Luisa Elisabetta di Borbone, duchessa di Parma, Piacenza e Guastalla",
+     "url": "https://www.treccani.it/enciclopedia/luisa-elisabetta-di-borbone-duchessa-di-parma-piacenza-e-guastalla_(Dizionario-Biografico)/",
+     "locator": "Stefano Tabacchi, vol. 66 (2006): «Con la pace di Aquisgrana (18 ott. 1748) gli fu riconosciuto il possesso del Ducato di Parma, Piacenza e Guastalla».",
+     "locatorEn": "Stefano Tabacchi, vol. 66 (2006): “Con la pace di Aquisgrana (18 ott. 1748) gli fu riconosciuto il possesso del Ducato di Parma, Piacenza e Guastalla”."
+    },
+    {
+     "title": "Dizionario Biografico degli Italiani · Filippo di Borbone, duca di Parma, Piacenza e Guastalla",
+     "url": "https://www.treccani.it/enciclopedia/filippo-di-borbone-duca-di-parma-piacenza-e-guastalla_(Dizionario-Biografico)/",
+     "locator": "Marina Romanello, vol. 47 (1997): «gli furono assegnate Parma, Piacenza e Guastalla».",
+     "locatorEn": "Marina Romanello, vol. 47 (1997): “gli furono assegnate Parma, Piacenza e Guastalla”."
+    },
+    {
+     "title": "Dizionario Biografico degli Italiani · Filippo di Borbone, duca di Parma, Piacenza e Guastalla",
+     "url": "https://www.treccani.it/enciclopedia/filippo-di-borbone-duca-di-parma-piacenza-e-guastalla_(Dizionario-Biografico)/",
+     "locator": "Marina Romanello, vol. 47 (1997): «raggiungere la sua definitiva destinazione l'8 marzo 1749».",
+     "locatorEn": "Marina Romanello, vol. 47 (1997): “raggiungere la sua definitiva destinazione l'8 marzo 1749”."
+    },
+    {
+     "title": "Dizionario Biografico degli Italiani · Filippo di Borbone, duca di Parma, Piacenza e Guastalla",
+     "url": "https://www.treccani.it/enciclopedia/filippo-di-borbone-duca-di-parma-piacenza-e-guastalla_(Dizionario-Biografico)/",
+     "locator": "Marina Romanello, vol. 47 (1997): «Il 18 luglio vi moriva e le sue spoglie erano trasportate, per esservi sepolte nella chiesa dei cappuccini, a Parma».",
+     "locatorEn": "Marina Romanello, vol. 47 (1997): “Il 18 luglio vi moriva e le sue spoglie erano trasportate, per esservi sepolte nella chiesa dei cappuccini, a Parma”."
+    }
+   ],
+   "hastaFecha": [
+    {
+     "title": "Dizionario Biografico degli Italiani · Luisa Elisabetta di Borbone, duchessa di Parma, Piacenza e Guastalla",
+     "url": "https://www.treccani.it/enciclopedia/luisa-elisabetta-di-borbone-duchessa-di-parma-piacenza-e-guastalla_(Dizionario-Biografico)/",
+     "locator": "Stefano Tabacchi, vol. 66 (2006): «Con la pace di Aquisgrana (18 ott. 1748) gli fu riconosciuto il possesso del Ducato di Parma, Piacenza e Guastalla».",
+     "locatorEn": "Stefano Tabacchi, vol. 66 (2006): “Con la pace di Aquisgrana (18 ott. 1748) gli fu riconosciuto il possesso del Ducato di Parma, Piacenza e Guastalla”."
+    },
+    {
+     "title": "Dizionario Biografico degli Italiani · Filippo di Borbone, duca di Parma, Piacenza e Guastalla",
+     "url": "https://www.treccani.it/enciclopedia/filippo-di-borbone-duca-di-parma-piacenza-e-guastalla_(Dizionario-Biografico)/",
+     "locator": "Marina Romanello, vol. 47 (1997): «gli furono assegnate Parma, Piacenza e Guastalla».",
+     "locatorEn": "Marina Romanello, vol. 47 (1997): “gli furono assegnate Parma, Piacenza e Guastalla”."
+    },
+    {
+     "title": "Dizionario Biografico degli Italiani · Filippo di Borbone, duca di Parma, Piacenza e Guastalla",
+     "url": "https://www.treccani.it/enciclopedia/filippo-di-borbone-duca-di-parma-piacenza-e-guastalla_(Dizionario-Biografico)/",
+     "locator": "Marina Romanello, vol. 47 (1997): «raggiungere la sua definitiva destinazione l'8 marzo 1749».",
+     "locatorEn": "Marina Romanello, vol. 47 (1997): “raggiungere la sua definitiva destinazione l'8 marzo 1749”."
+    },
+    {
+     "title": "Dizionario Biografico degli Italiani · Filippo di Borbone, duca di Parma, Piacenza e Guastalla",
+     "url": "https://www.treccani.it/enciclopedia/filippo-di-borbone-duca-di-parma-piacenza-e-guastalla_(Dizionario-Biografico)/",
+     "locator": "Marina Romanello, vol. 47 (1997): «Il 18 luglio vi moriva e le sue spoglie erano trasportate, per esservi sepolte nella chiesa dei cappuccini, a Parma».",
+     "locatorEn": "Marina Romanello, vol. 47 (1997): “Il 18 luglio vi moriva e le sue spoglie erano trasportate, per esservi sepolte nella chiesa dei cappuccini, a Parma”."
+    }
+   ]
+  }
+ },
+ "person:FELIPEPARMA:birth": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani · Filippo di Borbone, duca di Parma, Piacenza e Guastalla",
+    "url": "https://www.treccani.it/enciclopedia/filippo-di-borbone-duca-di-parma-piacenza-e-guastalla_(Dizionario-Biografico)/",
+    "locator": "Marina Romanello, vol. 47 (1997): «Nacque il 15 marzo 1720, secondogenito di Filippo V re di Spagna e di Elisabetta Farnese, seconda moglie del sovrano».",
+    "locatorEn": "Marina Romanello, vol. 47 (1997): “Nacque il 15 marzo 1720, secondogenito di Filippo V re di Spagna e di Elisabetta Farnese, seconda moglie del sovrano”."
+   }
+  ]
+ },
+ "person:FELIPEPARMA:death": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani · Filippo di Borbone, duca di Parma, Piacenza e Guastalla",
+    "url": "https://www.treccani.it/enciclopedia/filippo-di-borbone-duca-di-parma-piacenza-e-guastalla_(Dizionario-Biografico)/",
+    "locator": "Marina Romanello, vol. 47 (1997): «Il 18 luglio vi moriva e le sue spoglie erano trasportate, per esservi sepolte nella chiesa dei cappuccini, a Parma».",
+    "locatorEn": "Marina Romanello, vol. 47 (1997): “Il 18 luglio vi moriva e le sue spoglie erano trasportate, per esservi sepolte nella chiesa dei cappuccini, a Parma”."
+   }
+  ]
+ },
+ "person:FELIPEPARMA:father": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani · Filippo di Borbone, duca di Parma, Piacenza e Guastalla",
+    "url": "https://www.treccani.it/enciclopedia/filippo-di-borbone-duca-di-parma-piacenza-e-guastalla_(Dizionario-Biografico)/",
+    "locator": "Marina Romanello, vol. 47 (1997): «Nacque il 15 marzo 1720, secondogenito di Filippo V re di Spagna e di Elisabetta Farnese, seconda moglie del sovrano».",
+    "locatorEn": "Marina Romanello, vol. 47 (1997): “Nacque il 15 marzo 1720, secondogenito di Filippo V re di Spagna e di Elisabetta Farnese, seconda moglie del sovrano”."
+   }
+  ]
+ },
+ "person:FELIPEPARMA:mother": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani · Filippo di Borbone, duca di Parma, Piacenza e Guastalla",
+    "url": "https://www.treccani.it/enciclopedia/filippo-di-borbone-duca-di-parma-piacenza-e-guastalla_(Dizionario-Biografico)/",
+    "locator": "Marina Romanello, vol. 47 (1997): «Nacque il 15 marzo 1720, secondogenito di Filippo V re di Spagna e di Elisabetta Farnese, seconda moglie del sovrano».",
+    "locatorEn": "Marina Romanello, vol. 47 (1997): “Nacque il 15 marzo 1720, secondogenito di Filippo V re di Spagna e di Elisabetta Farnese, seconda moglie del sovrano”."
+   }
+  ]
+ },
+ "person:FELIPEPARMA:spouse:LUISAISABELPARMA": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani · Luisa Elisabetta di Borbone, duchessa di Parma, Piacenza e Guastalla",
+    "url": "https://www.treccani.it/enciclopedia/luisa-elisabetta-di-borbone-duchessa-di-parma-piacenza-e-guastalla_(Dizionario-Biografico)/",
+    "locator": "Stefano Tabacchi, vol. 66 (2006): «il 25 ott. 1739, fu celebrato il matrimonio con Filippo di Borbone».",
+    "locatorEn": "Stefano Tabacchi, vol. 66 (2006): “il 25 ott. 1739, fu celebrato il matrimonio con Filippo di Borbone”."
+   }
+  ]
+ },
+ "person:LUISAISABELPARMA:birth": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani · Luisa Elisabetta di Borbone, duchessa di Parma, Piacenza e Guastalla",
+    "url": "https://www.treccani.it/enciclopedia/luisa-elisabetta-di-borbone-duchessa-di-parma-piacenza-e-guastalla_(Dizionario-Biografico)/",
+    "locator": "Stefano Tabacchi, vol. 66 (2006): «Louise-Élisabeth nacque il 14 ag. 1727 dal re di Francia Luigi XV e dalla regina Maria Leszczynska».",
+    "locatorEn": "Stefano Tabacchi, vol. 66 (2006): “Louise-Élisabeth nacque il 14 ag. 1727 dal re di Francia Luigi XV e dalla regina Maria Leszczynska”."
+   }
+  ]
+ },
+ "person:LUISAISABELPARMA:father": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani · Luisa Elisabetta di Borbone, duchessa di Parma, Piacenza e Guastalla",
+    "url": "https://www.treccani.it/enciclopedia/luisa-elisabetta-di-borbone-duchessa-di-parma-piacenza-e-guastalla_(Dizionario-Biografico)/",
+    "locator": "Stefano Tabacchi, vol. 66 (2006): «Louise-Élisabeth nacque il 14 ag. 1727 dal re di Francia Luigi XV e dalla regina Maria Leszczynska».",
+    "locatorEn": "Stefano Tabacchi, vol. 66 (2006): “Louise-Élisabeth nacque il 14 ag. 1727 dal re di Francia Luigi XV e dalla regina Maria Leszczynska”."
+   }
+  ]
+ },
+ "person:LUISAISABELPARMA:mother": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani · Luisa Elisabetta di Borbone, duchessa di Parma, Piacenza e Guastalla",
+    "url": "https://www.treccani.it/enciclopedia/luisa-elisabetta-di-borbone-duchessa-di-parma-piacenza-e-guastalla_(Dizionario-Biografico)/",
+    "locator": "Stefano Tabacchi, vol. 66 (2006): «Louise-Élisabeth nacque il 14 ag. 1727 dal re di Francia Luigi XV e dalla regina Maria Leszczynska».",
+    "locatorEn": "Stefano Tabacchi, vol. 66 (2006): “Louise-Élisabeth nacque il 14 ag. 1727 dal re di Francia Luigi XV e dalla regina Maria Leszczynska”."
+   }
+  ]
+ },
+ "person:LUISAISABELPARMA:death": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani · Luisa Elisabetta di Borbone, duchessa di Parma, Piacenza e Guastalla",
+    "url": "https://www.treccani.it/enciclopedia/luisa-elisabetta-di-borbone-duchessa-di-parma-piacenza-e-guastalla_(Dizionario-Biografico)/",
+    "locator": "Stefano Tabacchi, vol. 66 (2006): «L. si ammalò di vaiolo, all'inizio di dicembre del 1759. Morì il 6 dicembre, dopo una breve agonia».",
+    "locatorEn": "Stefano Tabacchi, vol. 66 (2006): “L. si ammalò di vaiolo, all'inizio di dicembre del 1759. Morì il 6 dicembre, dopo una breve agonia”."
+   }
+  ]
+ },
+ "person:LUISAISABELPARMA:spouse:FELIPEPARMA": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani · Luisa Elisabetta di Borbone, duchessa di Parma, Piacenza e Guastalla",
+    "url": "https://www.treccani.it/enciclopedia/luisa-elisabetta-di-borbone-duchessa-di-parma-piacenza-e-guastalla_(Dizionario-Biografico)/",
+    "locator": "Stefano Tabacchi, vol. 66 (2006): «il 25 ott. 1739, fu celebrato il matrimonio con Filippo di Borbone».",
+    "locatorEn": "Stefano Tabacchi, vol. 66 (2006): “il 25 ott. 1739, fu celebrato il matrimonio con Filippo di Borbone”."
+   }
+  ]
+ },
+ "person:FERNPARMA:father": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani · Ferdinando di Borbone, duca di Parma, Piacenza e Guastalla",
+    "url": "https://www.treccani.it/enciclopedia/ferdinando-di-borbone-duca-di-parma-piacenza-e-guastalla_(Dizionario-Biografico)/",
+    "locator": "Marina Romanello, vol. 46 (1996): «Nacque a Parma il 20 genn. 1751, secondogenito e primo maschio del duca di Parma Filippo di Borbone e di Luisa Elisabetta di Francia».",
+    "locatorEn": "Marina Romanello, vol. 46 (1996): “Nacque a Parma il 20 genn. 1751, secondogenito e primo maschio del duca di Parma Filippo di Borbone e di Luisa Elisabetta di Francia”."
+   }
+  ]
+ },
+ "person:FERNPARMA:mother": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani · Ferdinando di Borbone, duca di Parma, Piacenza e Guastalla",
+    "url": "https://www.treccani.it/enciclopedia/ferdinando-di-borbone-duca-di-parma-piacenza-e-guastalla_(Dizionario-Biografico)/",
+    "locator": "Marina Romanello, vol. 46 (1996): «Nacque a Parma il 20 genn. 1751, secondogenito e primo maschio del duca di Parma Filippo di Borbone e di Luisa Elisabetta di Francia».",
+    "locatorEn": "Marina Romanello, vol. 46 (1996): “Nacque a Parma il 20 genn. 1751, secondogenito e primo maschio del duca di Parma Filippo di Borbone e di Luisa Elisabetta di Francia”."
+   }
+  ]
+ },
+ "person:MARIALUISAPARMA:father": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani · Luisa Elisabetta di Borbone, duchessa di Parma, Piacenza e Guastalla",
+    "url": "https://www.treccani.it/enciclopedia/luisa-elisabetta-di-borbone-duchessa-di-parma-piacenza-e-guastalla_(Dizionario-Biografico)/",
+    "locator": "Stefano Tabacchi, vol. 66 (2006): «In dicembre la famiglia ducale si accrebbe anche di una figlia femmina, Maria Luisa, che in seguito sposò Carlo IV di Spagna».",
+    "locatorEn": "Stefano Tabacchi, vol. 66 (2006): “In dicembre la famiglia ducale si accrebbe anche di una figlia femmina, Maria Luisa, che in seguito sposò Carlo IV di Spagna”."
+   }
+  ]
+ },
+ "person:MARIALUISAPARMA:mother": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani · Luisa Elisabetta di Borbone, duchessa di Parma, Piacenza e Guastalla",
+    "url": "https://www.treccani.it/enciclopedia/luisa-elisabetta-di-borbone-duchessa-di-parma-piacenza-e-guastalla_(Dizionario-Biografico)/",
+    "locator": "Stefano Tabacchi, vol. 66 (2006): «In dicembre la famiglia ducale si accrebbe anche di una figlia femmina, Maria Luisa, che in seguito sposò Carlo IV di Spagna».",
+    "locatorEn": "Stefano Tabacchi, vol. 66 (2006): “In dicembre la famiglia ducale si accrebbe anche di una figlia femmina, Maria Luisa, che in seguito sposò Carlo IV di Spagna”."
+   }
+  ]
+ },
+ "person:ISABPARMAAUST:father": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani · Luisa Elisabetta di Borbone, duchessa di Parma, Piacenza e Guastalla",
+    "url": "https://www.treccani.it/enciclopedia/luisa-elisabetta-di-borbone-duchessa-di-parma-piacenza-e-guastalla_(Dizionario-Biografico)/",
+    "locator": "Stefano Tabacchi, vol. 66 (2006): «già il 31 dic. 1741 nacque la prima figlia, Isabella».",
+    "locatorEn": "Stefano Tabacchi, vol. 66 (2006): “già il 31 dic. 1741 nacque la prima figlia, Isabella”."
+   }
+  ]
+ },
+ "person:ISABPARMAAUST:mother": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani · Luisa Elisabetta di Borbone, duchessa di Parma, Piacenza e Guastalla",
+    "url": "https://www.treccani.it/enciclopedia/luisa-elisabetta-di-borbone-duchessa-di-parma-piacenza-e-guastalla_(Dizionario-Biografico)/",
+    "locator": "Stefano Tabacchi, vol. 66 (2006): «già il 31 dic. 1741 nacque la prima figlia, Isabella».",
+    "locatorEn": "Stefano Tabacchi, vol. 66 (2006): “già il 31 dic. 1741 nacque la prima figlia, Isabella”."
+   }
+  ]
+ },
+ "person:LUIS1BOR:government:Borbón:1327:1342:Duque": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bourbon",
+    "url": "https://fmg.ac/Projects/MedLands/BOURBON.htm",
+    "locator": "MedLands: «by Charles IV \"le Bel\" King of France 27 Dec 1327».",
+    "locatorEn": "MedLands: “by Charles IV \"le Bel\" King of France 27 Dec 1327”."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Bourbon",
+     "url": "https://fmg.ac/Projects/MedLands/BOURBON.htm",
+     "locator": "MedLands: «by Charles IV \"le Bel\" King of France 27 Dec 1327».",
+     "locatorEn": "MedLands: “by Charles IV \"le Bel\" King of France 27 Dec 1327”."
+    }
+   ]
+  }
+ },
+ "person:LUIS1BOR:government:Borbón:1310:1327:Señor": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bourbon",
+    "url": "https://fmg.ac/Projects/MedLands/BOURBON.htm",
+    "locator": "MedLands: «He succeeded his mother in 1310 as Seigneur de Bourbon».",
+    "locatorEn": "MedLands: “He succeeded his mother in 1310 as Seigneur de Bourbon”."
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bourbon",
+    "url": "https://fmg.ac/Projects/MedLands/BOURBON.htm",
+    "locator": "MedLands: «château de Murat-en-Bourbonnais, near Souvigny 1 Oct 1310».",
+    "locatorEn": "MedLands: “château de Murat-en-Bourbonnais, near Souvigny 1 Oct 1310”."
+   },
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Bourbon",
+    "url": "https://fmg.ac/Projects/MedLands/BOURBON.htm",
+    "locator": "MedLands: «King of France 27 Dec 1327».",
+    "locatorEn": "MedLands: “King of France 27 Dec 1327”."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Bourbon",
+     "url": "https://fmg.ac/Projects/MedLands/BOURBON.htm",
+     "locator": "MedLands: «He succeeded his mother in 1310 as Seigneur de Bourbon».",
+     "locatorEn": "MedLands: “He succeeded his mother in 1310 as Seigneur de Bourbon”."
+    },
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Bourbon",
+     "url": "https://fmg.ac/Projects/MedLands/BOURBON.htm",
+     "locator": "MedLands: «château de Murat-en-Bourbonnais, near Souvigny 1 Oct 1310».",
+     "locatorEn": "MedLands: “château de Murat-en-Bourbonnais, near Souvigny 1 Oct 1310”."
+    },
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Bourbon",
+     "url": "https://fmg.ac/Projects/MedLands/BOURBON.htm",
+     "locator": "MedLands: «King of France 27 Dec 1327».",
+     "locatorEn": "MedLands: “King of France 27 Dec 1327”."
+    }
+   ],
+   "hastaFecha": [
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Bourbon",
+     "url": "https://fmg.ac/Projects/MedLands/BOURBON.htm",
+     "locator": "MedLands: «He succeeded his mother in 1310 as Seigneur de Bourbon».",
+     "locatorEn": "MedLands: “He succeeded his mother in 1310 as Seigneur de Bourbon”."
+    },
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Bourbon",
+     "url": "https://fmg.ac/Projects/MedLands/BOURBON.htm",
+     "locator": "MedLands: «château de Murat-en-Bourbonnais, near Souvigny 1 Oct 1310».",
+     "locatorEn": "MedLands: “château de Murat-en-Bourbonnais, near Souvigny 1 Oct 1310”."
+    },
+    {
+     "title": "Foundation for Medieval Genealogy · MedLands, Bourbon",
+     "url": "https://fmg.ac/Projects/MedLands/BOURBON.htm",
+     "locator": "MedLands: «King of France 27 Dec 1327».",
+     "locatorEn": "MedLands: “King of France 27 Dec 1327”."
+    }
+   ]
+  }
+ },
+ "person:MARIATERESAHAB:government:Parma:1740:1748:Duquesa": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Dizionario Biografico degli Italiani · Luisa Elisabetta di Borbone, duchessa di Parma, Piacenza e Guastalla",
+    "url": "https://www.treccani.it/enciclopedia/luisa-elisabetta-di-borbone-duchessa-di-parma-piacenza-e-guastalla_(Dizionario-Biografico)/",
+    "locator": "Stefano Tabacchi, vol. 66 (2006): «Con la pace di Aquisgrana (18 ott. 1748) gli fu riconosciuto il possesso del Ducato di Parma, Piacenza e Guastalla».",
+    "locatorEn": "Stefano Tabacchi, vol. 66 (2006): “Con la pace di Aquisgrana (18 ott. 1748) gli fu riconosciuto il possesso del Ducato di Parma, Piacenza e Guastalla”."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Dizionario Biografico degli Italiani · Luisa Elisabetta di Borbone, duchessa di Parma, Piacenza e Guastalla",
+     "url": "https://www.treccani.it/enciclopedia/luisa-elisabetta-di-borbone-duchessa-di-parma-piacenza-e-guastalla_(Dizionario-Biografico)/",
+     "locator": "Stefano Tabacchi, vol. 66 (2006): «Con la pace di Aquisgrana (18 ott. 1748) gli fu riconosciuto il possesso del Ducato di Parma, Piacenza e Guastalla».",
+     "locatorEn": "Stefano Tabacchi, vol. 66 (2006): “Con la pace di Aquisgrana (18 ott. 1748) gli fu riconosciuto il possesso del Ducato di Parma, Piacenza e Guastalla”."
+    }
+   ],
+   "hastaFecha": [
+    {
+     "title": "Dizionario Biografico degli Italiani · Luisa Elisabetta di Borbone, duchessa di Parma, Piacenza e Guastalla",
+     "url": "https://www.treccani.it/enciclopedia/luisa-elisabetta-di-borbone-duchessa-di-parma-piacenza-e-guastalla_(Dizionario-Biografico)/",
+     "locator": "Stefano Tabacchi, vol. 66 (2006): «Con la pace di Aquisgrana (18 ott. 1748) gli fu riconosciuto il possesso del Ducato di Parma, Piacenza e Guastalla».",
+     "locatorEn": "Stefano Tabacchi, vol. 66 (2006): “Con la pace di Aquisgrana (18 ott. 1748) gli fu riconosciuto il possesso del Ducato di Parma, Piacenza e Guastalla”."
+    }
+   ]
+  }
+ },
+ "person:FEL5ESP:government:Brabante:1700:1706:Duque": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Henri Pirenne, Geschiedenis van België, vol. 5",
+    "url": "https://www.dbnl.org/tekst/pire002gesc05_01/pire002gesc05_01_0006.php",
+    "locator": "Pirenne: «Den 5n Juni verklaarden de Staten van Brabant zich ‘goede en trouwe onderdanen’ van Karel III, en die van Vlaanderen deden ’s anderen daags hetzelfde».",
+    "locatorEn": "Pirenne: “Den 5n Juni verklaarden de Staten van Brabant zich ‘goede en trouwe onderdanen’ van Karel III, en die van Vlaanderen deden ’s anderen daags hetzelfde”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Henri Pirenne, Geschiedenis van België, vol. 5",
+     "url": "https://www.dbnl.org/tekst/pire002gesc05_01/pire002gesc05_01_0006.php",
+     "locator": "Pirenne: «Den 5n Juni verklaarden de Staten van Brabant zich ‘goede en trouwe onderdanen’ van Karel III, en die van Vlaanderen deden ’s anderen daags hetzelfde».",
+     "locatorEn": "Pirenne: “Den 5n Juni verklaarden de Staten van Brabant zich ‘goede en trouwe onderdanen’ van Karel III, en die van Vlaanderen deden ’s anderen daags hetzelfde”."
+    }
+   ]
+  }
+ },
+ "person:FEL5ESP:government:Limburgo:1700:1703:Duque": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Henri Pirenne, Geschiedenis van België, vol. 5",
+    "url": "https://www.dbnl.org/tekst/pire002gesc05_01/pire002gesc05_01_0006.php",
+    "locator": "Pirenne: «de bezetting van Gelderland en Limburg in 1703 […] de burgerlijke regeering in de handen van Karel III, en de militaire regeering bij ‘Hun Hoogmogenden’ zou berusten».",
+    "locatorEn": "Pirenne: “de bezetting van Gelderland en Limburg in 1703 […] de burgerlijke regeering in de handen van Karel III, en de militaire regeering bij ‘Hun Hoogmogenden’ zou berusten”."
+   }
+  ]
+ },
+ "person:FEL5ESP:government:Luxemburgo:1700:1711:Duque": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Maximilian II. Emanuel, Kurfürst von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz59368.html#ndbcontent",
+    "locator": "Ludwig Hüttl, NDB 16 (1990): «Im Juni 1711 ernannte ihn Philipp V. auf Vermittlung Ludwigs XIV. zum Souverän der Span. Niederlande».",
+    "locatorEn": "Ludwig Hüttl, NDB 16 (1990): “Im Juni 1711 ernannte ihn Philipp V. auf Vermittlung Ludwigs XIV. zum Souverän der Span. Niederlande”."
+   }
+  ]
+ },
+ "person:FEL5ESP:government:Güeldres:1700:1703:Duque": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Henri Pirenne, Geschiedenis van België, vol. 5",
+    "url": "https://www.dbnl.org/tekst/pire002gesc05_01/pire002gesc05_01_0006.php",
+    "locator": "Pirenne: «de bezetting van Gelderland en Limburg in 1703 […] de burgerlijke regeering in de handen van Karel III, en de militaire regeering bij ‘Hun Hoogmogenden’ zou berusten».",
+    "locatorEn": "Pirenne: “de bezetting van Gelderland en Limburg in 1703 […] de burgerlijke regeering in de handen van Karel III, en de militaire regeering bij ‘Hun Hoogmogenden’ zou berusten”."
+   }
+  ]
+ },
+ "person:FEL5ESP:government:Flandes:1700:1706:Conde": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Henri Pirenne, Geschiedenis van België, vol. 5",
+    "url": "https://www.dbnl.org/tekst/pire002gesc05_01/pire002gesc05_01_0006.php",
+    "locator": "Pirenne: «Den 5n Juni verklaarden de Staten van Brabant zich ‘goede en trouwe onderdanen’ van Karel III, en die van Vlaanderen deden ’s anderen daags hetzelfde».",
+    "locatorEn": "Pirenne: “Den 5n Juni verklaarden de Staten van Brabant zich ‘goede en trouwe onderdanen’ van Karel III, en die van Vlaanderen deden ’s anderen daags hetzelfde”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Henri Pirenne, Geschiedenis van België, vol. 5",
+     "url": "https://www.dbnl.org/tekst/pire002gesc05_01/pire002gesc05_01_0006.php",
+     "locator": "Pirenne: «Den 5n Juni verklaarden de Staten van Brabant zich ‘goede en trouwe onderdanen’ van Karel III, en die van Vlaanderen deden ’s anderen daags hetzelfde».",
+     "locatorEn": "Pirenne: “Den 5n Juni verklaarden de Staten van Brabant zich ‘goede en trouwe onderdanen’ van Karel III, en die van Vlaanderen deden ’s anderen daags hetzelfde”."
+    }
+   ]
+  }
+ },
+ "person:FEL5ESP:government:Henao:1700:1709:Conde": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Henri Pirenne, Geschiedenis van België, vol. 5",
+    "url": "https://www.dbnl.org/tekst/pire002gesc05_01/pire002gesc05_01_0006.php",
+    "locator": "Pirenne: «Na den slag van Ramillies had Maximiliaan-Emanuel naar Bergen de wijk genomen, en, vóór 1709, hadden de mogendheden […] er hem niet ernstig ontrust».",
+    "locatorEn": "Pirenne: “Na den slag van Ramillies had Maximiliaan-Emanuel naar Bergen de wijk genomen, en, vóór 1709, hadden de mogendheden […] er hem niet ernstig ontrust”."
+   },
+   {
+    "title": "Neue Deutsche Biographie · Maximilian II. Emanuel, Kurfürst von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz59368.html#ndbcontent",
+    "locator": "Ludwig Hüttl, NDB 16 (1990): «Als der Großteil der Span. Niederlande infolge der Schlacht bei Malplaquet vom 11.9.1709 an die Alliierten verlorenging».",
+    "locatorEn": "Ludwig Hüttl, NDB 16 (1990): “Als der Großteil der Span. Niederlande infolge der Schlacht bei Malplaquet vom 11.9.1709 an die Alliierten verlorenging”."
+   },
+   {
+    "title": "Henri Pirenne, Geschiedenis van België, vol. 5",
+    "url": "https://www.dbnl.org/tekst/pire002gesc05_01/pire002gesc05_01_0006.php",
+    "locator": "Pirenne: «De bloedige slag van Malplaquet (11 September) belet den val niet van de stad, die zich den 20n October overgeeft».",
+    "locatorEn": "Pirenne: “De bloedige slag van Malplaquet (11 September) belet den val niet van de stad, die zich den 20n October overgeeft”."
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "Henri Pirenne, Geschiedenis van België, vol. 5",
+     "url": "https://www.dbnl.org/tekst/pire002gesc05_01/pire002gesc05_01_0006.php",
+     "locator": "Pirenne: «Na den slag van Ramillies had Maximiliaan-Emanuel naar Bergen de wijk genomen, en, vóór 1709, hadden de mogendheden […] er hem niet ernstig ontrust».",
+     "locatorEn": "Pirenne: “Na den slag van Ramillies had Maximiliaan-Emanuel naar Bergen de wijk genomen, en, vóór 1709, hadden de mogendheden […] er hem niet ernstig ontrust”."
+    },
+    {
+     "title": "Neue Deutsche Biographie · Maximilian II. Emanuel, Kurfürst von Bayern",
+     "url": "https://www.deutsche-biographie.de/sfz59368.html#ndbcontent",
+     "locator": "Ludwig Hüttl, NDB 16 (1990): «Als der Großteil der Span. Niederlande infolge der Schlacht bei Malplaquet vom 11.9.1709 an die Alliierten verlorenging».",
+     "locatorEn": "Ludwig Hüttl, NDB 16 (1990): “Als der Großteil der Span. Niederlande infolge der Schlacht bei Malplaquet vom 11.9.1709 an die Alliierten verlorenging”."
+    },
+    {
+     "title": "Henri Pirenne, Geschiedenis van België, vol. 5",
+     "url": "https://www.dbnl.org/tekst/pire002gesc05_01/pire002gesc05_01_0006.php",
+     "locator": "Pirenne: «De bloedige slag van Malplaquet (11 September) belet den val niet van de stad, die zich den 20n October overgeeft».",
+     "locatorEn": "Pirenne: “De bloedige slag van Malplaquet (11 September) belet den val niet van de stad, die zich den 20n October overgeeft”."
+    }
+   ]
+  }
+ },
+ "person:FEL5ESP:government:Namur:1700:1711:Conde": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Maximilian II. Emanuel, Kurfürst von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz59368.html#ndbcontent",
+    "locator": "Ludwig Hüttl, NDB 16 (1990): «Im Juni 1711 ernannte ihn Philipp V. auf Vermittlung Ludwigs XIV. zum Souverän der Span. Niederlande».",
+    "locatorEn": "Ludwig Hüttl, NDB 16 (1990): “Im Juni 1711 ernannte ihn Philipp V. auf Vermittlung Ludwigs XIV. zum Souverän der Span. Niederlande”."
+   }
+  ]
+ },
+ "person:FEL5ESP:government:Señorío de Malinas:1700:1706:Señor": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Henri Pirenne, Geschiedenis van België, vol. 5",
+    "url": "https://www.dbnl.org/tekst/pire002gesc05_01/pire002gesc05_01_0006.php",
+    "locator": "Pirenne: «Een verordening van 21 Juli 1706 belastte hem met de regeering in naam des Konings en benoemde, benevens den aartsbisschop van Mechelen, de grootste heeren des lands».",
+    "locatorEn": "Pirenne: “Een verordening van 21 Juli 1706 belastte hem met de regeering in naam des Konings en benoemde, benevens den aartsbisschop van Mechelen, de grootste heeren des lands”."
+   }
+  ]
+ },
+ "person:CARLOS6HRE:government:Brabante:1706:1740:Duque": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Henri Pirenne, Geschiedenis van België, vol. 5",
+    "url": "https://www.dbnl.org/tekst/pire002gesc05_01/pire002gesc05_01_0006.php",
+    "locator": "Pirenne: «Den 5n Juni verklaarden de Staten van Brabant zich ‘goede en trouwe onderdanen’ van Karel III, en die van Vlaanderen deden ’s anderen daags hetzelfde».",
+    "locatorEn": "Pirenne: “Den 5n Juni verklaarden de Staten van Brabant zich ‘goede en trouwe onderdanen’ van Karel III, en die van Vlaanderen deden ’s anderen daags hetzelfde”."
+   },
+   {
+    "title": "Henri Pirenne, Geschiedenis van België, vol. 5",
+    "url": "https://www.dbnl.org/tekst/pire002gesc05_01/pire002gesc05_01_0006.php",
+    "locator": "Pirenne: «het bestuur der zaken voorloopig zou toevertrouwd worden aan een ‘conferentie’ der Engelsche en Hollandsche ministers».",
+    "locatorEn": "Pirenne: “het bestuur der zaken voorloopig zou toevertrouwd worden aan een ‘conferentie’ der Engelsche en Hollandsche ministers”."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Henri Pirenne, Geschiedenis van België, vol. 5",
+     "url": "https://www.dbnl.org/tekst/pire002gesc05_01/pire002gesc05_01_0006.php",
+     "locator": "Pirenne: «Den 5n Juni verklaarden de Staten van Brabant zich ‘goede en trouwe onderdanen’ van Karel III, en die van Vlaanderen deden ’s anderen daags hetzelfde».",
+     "locatorEn": "Pirenne: “Den 5n Juni verklaarden de Staten van Brabant zich ‘goede en trouwe onderdanen’ van Karel III, en die van Vlaanderen deden ’s anderen daags hetzelfde”."
+    },
+    {
+     "title": "Henri Pirenne, Geschiedenis van België, vol. 5",
+     "url": "https://www.dbnl.org/tekst/pire002gesc05_01/pire002gesc05_01_0006.php",
+     "locator": "Pirenne: «het bestuur der zaken voorloopig zou toevertrouwd worden aan een ‘conferentie’ der Engelsche en Hollandsche ministers».",
+     "locatorEn": "Pirenne: “het bestuur der zaken voorloopig zou toevertrouwd worden aan een ‘conferentie’ der Engelsche en Hollandsche ministers”."
+    }
+   ]
+  }
+ },
+ "person:CARLOS6HRE:government:Limburgo:1703:1740:Duque": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Henri Pirenne, Geschiedenis van België, vol. 5",
+    "url": "https://www.dbnl.org/tekst/pire002gesc05_01/pire002gesc05_01_0006.php",
+    "locator": "Pirenne: «de bezetting van Gelderland en Limburg in 1703 […] de burgerlijke regeering in de handen van Karel III, en de militaire regeering bij ‘Hun Hoogmogenden’ zou berusten».",
+    "locatorEn": "Pirenne: “de bezetting van Gelderland en Limburg in 1703 […] de burgerlijke regeering in de handen van Karel III, en de militaire regeering bij ‘Hun Hoogmogenden’ zou berusten”."
+   }
+  ]
+ },
+ "person:CARLOS6HRE:government:Flandes:1706:1740:Conde": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Henri Pirenne, Geschiedenis van België, vol. 5",
+    "url": "https://www.dbnl.org/tekst/pire002gesc05_01/pire002gesc05_01_0006.php",
+    "locator": "Pirenne: «Den 5n Juni verklaarden de Staten van Brabant zich ‘goede en trouwe onderdanen’ van Karel III, en die van Vlaanderen deden ’s anderen daags hetzelfde».",
+    "locatorEn": "Pirenne: “Den 5n Juni verklaarden de Staten van Brabant zich ‘goede en trouwe onderdanen’ van Karel III, en die van Vlaanderen deden ’s anderen daags hetzelfde”."
+   },
+   {
+    "title": "Henri Pirenne, Geschiedenis van België, vol. 5",
+    "url": "https://www.dbnl.org/tekst/pire002gesc05_01/pire002gesc05_01_0006.php",
+    "locator": "Pirenne: «het bestuur der zaken voorloopig zou toevertrouwd worden aan een ‘conferentie’ der Engelsche en Hollandsche ministers».",
+    "locatorEn": "Pirenne: “het bestuur der zaken voorloopig zou toevertrouwd worden aan een ‘conferentie’ der Engelsche en Hollandsche ministers”."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Henri Pirenne, Geschiedenis van België, vol. 5",
+     "url": "https://www.dbnl.org/tekst/pire002gesc05_01/pire002gesc05_01_0006.php",
+     "locator": "Pirenne: «Den 5n Juni verklaarden de Staten van Brabant zich ‘goede en trouwe onderdanen’ van Karel III, en die van Vlaanderen deden ’s anderen daags hetzelfde».",
+     "locatorEn": "Pirenne: “Den 5n Juni verklaarden de Staten van Brabant zich ‘goede en trouwe onderdanen’ van Karel III, en die van Vlaanderen deden ’s anderen daags hetzelfde”."
+    },
+    {
+     "title": "Henri Pirenne, Geschiedenis van België, vol. 5",
+     "url": "https://www.dbnl.org/tekst/pire002gesc05_01/pire002gesc05_01_0006.php",
+     "locator": "Pirenne: «het bestuur der zaken voorloopig zou toevertrouwd worden aan een ‘conferentie’ der Engelsche en Hollandsche ministers».",
+     "locatorEn": "Pirenne: “het bestuur der zaken voorloopig zou toevertrouwd worden aan een ‘conferentie’ der Engelsche en Hollandsche ministers”."
+    }
+   ]
+  }
+ },
+ "person:CARLOS6HRE:government:Henao:1709:1740:Conde": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Maximilian II. Emanuel, Kurfürst von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz59368.html#ndbcontent",
+    "locator": "Ludwig Hüttl, NDB 16 (1990): «Als der Großteil der Span. Niederlande infolge der Schlacht bei Malplaquet vom 11.9.1709 an die Alliierten verlorenging».",
+    "locatorEn": "Ludwig Hüttl, NDB 16 (1990): “Als der Großteil der Span. Niederlande infolge der Schlacht bei Malplaquet vom 11.9.1709 an die Alliierten verlorenging”."
+   },
+   {
+    "title": "Henri Pirenne, Geschiedenis van België, vol. 5",
+    "url": "https://www.dbnl.org/tekst/pire002gesc05_01/pire002gesc05_01_0006.php",
+    "locator": "Pirenne: «De bloedige slag van Malplaquet (11 September) belet den val niet van de stad, die zich den 20n October overgeeft».",
+    "locatorEn": "Pirenne: “De bloedige slag van Malplaquet (11 September) belet den val niet van de stad, die zich den 20n October overgeeft”."
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Neue Deutsche Biographie · Maximilian II. Emanuel, Kurfürst von Bayern",
+     "url": "https://www.deutsche-biographie.de/sfz59368.html#ndbcontent",
+     "locator": "Ludwig Hüttl, NDB 16 (1990): «Als der Großteil der Span. Niederlande infolge der Schlacht bei Malplaquet vom 11.9.1709 an die Alliierten verlorenging».",
+     "locatorEn": "Ludwig Hüttl, NDB 16 (1990): “Als der Großteil der Span. Niederlande infolge der Schlacht bei Malplaquet vom 11.9.1709 an die Alliierten verlorenging”."
+    },
+    {
+     "title": "Henri Pirenne, Geschiedenis van België, vol. 5",
+     "url": "https://www.dbnl.org/tekst/pire002gesc05_01/pire002gesc05_01_0006.php",
+     "locator": "Pirenne: «De bloedige slag van Malplaquet (11 September) belet den val niet van de stad, die zich den 20n October overgeeft».",
+     "locatorEn": "Pirenne: “De bloedige slag van Malplaquet (11 September) belet den val niet van de stad, die zich den 20n October overgeeft”."
+    }
+   ]
+  }
+ },
+ "person:CARLOS6HRE:government:Señorío de Malinas:1706:1740:Señor": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Henri Pirenne, Geschiedenis van België, vol. 5",
+    "url": "https://www.dbnl.org/tekst/pire002gesc05_01/pire002gesc05_01_0006.php",
+    "locator": "Pirenne: «Een verordening van 21 Juli 1706 belastte hem met de regeering in naam des Konings en benoemde, benevens den aartsbisschop van Mechelen, de grootste heeren des lands».",
+    "locatorEn": "Pirenne: “Een verordening van 21 Juli 1706 belastte hem met de regeering in naam des Konings en benoemde, benevens den aartsbisschop van Mechelen, de grootste heeren des lands”."
+   },
+   {
+    "title": "Henri Pirenne, Geschiedenis van België, vol. 5",
+    "url": "https://www.dbnl.org/tekst/pire002gesc05_01/pire002gesc05_01_0006.php",
+    "locator": "Pirenne: «het bestuur der zaken voorloopig zou toevertrouwd worden aan een ‘conferentie’ der Engelsche en Hollandsche ministers».",
+    "locatorEn": "Pirenne: “het bestuur der zaken voorloopig zou toevertrouwd worden aan een ‘conferentie’ der Engelsche en Hollandsche ministers”."
+   }
+  ]
+ },
+ "person:CARLOS6HRE:government:Güeldres:1703:1740:Duque": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Henri Pirenne, Geschiedenis van België, vol. 5",
+    "url": "https://www.dbnl.org/tekst/pire002gesc05_01/pire002gesc05_01_0006.php",
+    "locator": "Pirenne: «de bezetting van Gelderland en Limburg in 1703 […] de burgerlijke regeering in de handen van Karel III, en de militaire regeering bij ‘Hun Hoogmogenden’ zou berusten».",
+    "locatorEn": "Pirenne: “de bezetting van Gelderland en Limburg in 1703 […] de burgerlijke regeering in de handen van Karel III, en de militaire regeering bij ‘Hun Hoogmogenden’ zou berusten”."
+   }
+  ]
+ },
+ "person:MAX2EMANBAV:government:Namur:1711:1714:Conde": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Maximilian II. Emanuel, Kurfürst von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz59368.html#ndbcontent",
+    "locator": "Ludwig Hüttl, NDB 16 (1990): «Im Juni 1711 ernannte ihn Philipp V. auf Vermittlung Ludwigs XIV. zum Souverän der Span. Niederlande».",
+    "locatorEn": "Ludwig Hüttl, NDB 16 (1990): “Im Juni 1711 ernannte ihn Philipp V. auf Vermittlung Ludwigs XIV. zum Souverän der Span. Niederlande”."
+   },
+   {
+    "title": "Henri Pirenne, Geschiedenis van België, vol. 5",
+    "url": "https://www.dbnl.org/tekst/pire002gesc05_01/pire002gesc05_01_0006.php",
+    "locator": "Pirenne: «Hij hield zijn blijde inkomst in Luxemburg en vervolgens in Namen, waar hij zijn hof inrichtte, een Raad van State en een Financieraad schiep en munt liet slaan».",
+    "locatorEn": "Pirenne: “Hij hield zijn blijde inkomst in Luxemburg en vervolgens in Namen, waar hij zijn hof inrichtte, een Raad van State en een Financieraad schiep en munt liet slaan”."
+   },
+   {
+    "title": "Neue Deutsche Biographie · Maximilian II. Emanuel, Kurfürst von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz59368.html#ndbcontent",
+    "locator": "Ludwig Hüttl, NDB 16 (1990): «die Friedensverträge von Rastatt (7.3.1714) und Baden i. d. Schweiz (17.9.1714)».",
+    "locatorEn": "Ludwig Hüttl, NDB 16 (1990): “die Friedensverträge von Rastatt (7.3.1714) und Baden i. d. Schweiz (17.9.1714)”."
+   }
+  ]
+ },
+ "person:MAX2EMANBAV:government:Luxemburgo:1711:1714:Duque": {
+  "reviewedAt": "2026-12-28",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Neue Deutsche Biographie · Maximilian II. Emanuel, Kurfürst von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz59368.html#ndbcontent",
+    "locator": "Ludwig Hüttl, NDB 16 (1990): «Im Juni 1711 ernannte ihn Philipp V. auf Vermittlung Ludwigs XIV. zum Souverän der Span. Niederlande».",
+    "locatorEn": "Ludwig Hüttl, NDB 16 (1990): “Im Juni 1711 ernannte ihn Philipp V. auf Vermittlung Ludwigs XIV. zum Souverän der Span. Niederlande”."
+   },
+   {
+    "title": "Henri Pirenne, Geschiedenis van België, vol. 5",
+    "url": "https://www.dbnl.org/tekst/pire002gesc05_01/pire002gesc05_01_0006.php",
+    "locator": "Pirenne: «Hij hield zijn blijde inkomst in Luxemburg en vervolgens in Namen, waar hij zijn hof inrichtte, een Raad van State en een Financieraad schiep en munt liet slaan».",
+    "locatorEn": "Pirenne: “Hij hield zijn blijde inkomst in Luxemburg en vervolgens in Namen, waar hij zijn hof inrichtte, een Raad van State en een Financieraad schiep en munt liet slaan”."
+   },
+   {
+    "title": "Neue Deutsche Biographie · Maximilian II. Emanuel, Kurfürst von Bayern",
+    "url": "https://www.deutsche-biographie.de/sfz59368.html#ndbcontent",
+    "locator": "Ludwig Hüttl, NDB 16 (1990): «die Friedensverträge von Rastatt (7.3.1714) und Baden i. d. Schweiz (17.9.1714)».",
+    "locatorEn": "Ludwig Hüttl, NDB 16 (1990): “die Friedensverträge von Rastatt (7.3.1714) und Baden i. d. Schweiz (17.9.1714)”."
+   }
+  ]
+ }
+}

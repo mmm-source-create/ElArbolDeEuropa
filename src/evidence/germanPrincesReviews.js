@@ -37,15 +37,11 @@ const SOURCES = Object.freeze({
   peter3Adb: adb('Peter, Herzog von Holstein-Gottorp', '118740180', 'ADB 25 (1887), pp. 469–473 (Ferdinand von Krogh). Su padre, el duque Carlos Federico, muere en junio de 1739 y el hijo, de once años, le sucede como duque de Gottorp bajo tutela; gobierna la parte gottorpiana de Holstein desde San Petersburgo.'),
   saldern: {title: 'Dansk Biografisk Leksikon · Caspar von Saldern', url: 'https://biografiskleksikon.lex.dk/Caspar_von_Saldern', locator: 'Negociación del canje (mageskifte) de la parte gottorpiana de Holstein, que Catalina II aplaza hasta la mayoría de edad del gran duque Pablo; la entrega se hace en el castillo de Kiel el 16.11.1773, con Saldern como representante de Pablo.'},
   mageskiftet: {title: 'Lex · Caspar von Saldern', url: 'https://lex.dk/Caspar_von_Saldern', locator: 'Por el canje de 1773 el rey danés pasa a ser duque de todo Holstein y cede Oldemburgo-Delmenhorst a la casa gottorpiana.'},
-  maxEmanuel: ndb('Maximilian II. Emanuel', '11857941X', 'NDB 16 (1990), pp. 480–485 (Ludwig Hüttl). Gobernador general de los Países Bajos españoles desde 1691; reconoce a Felipe V como heredero y en febrero de 1701 abre las plazas a las tropas francesas; tras Ramillies (23.5.1706) la mayor parte de los Países Bajos y Bruselas pasan a los aliados; en junio de 1711 Felipe V lo nombra soberano de los Países Bajos españoles, donde solo retiene Namur, Luxemburgo, Charleroi y Nieuport.'),
 });
 
 const REVIEWED_AT = '2026-10-20';
 const review = (keys, note, extra = {}) => ({certainty: 'documented', sources: keys.map(key => SOURCES[key]), note, reviewedAt: REVIEWED_AT, editor: 'El Árbol de Europa', ...extra});
 const born = (keys, date, note) => review(keys, note, date ? {exactDate: date} : {});
-
-const netherlands = review(['maxEmanuel'], 'Soberano de la provincia como rey de España desde la muerte de Carlos II hasta que en junio de 1711 transfiere los Países Bajos españoles a Maximiliano II Manuel; desde 1706 los aliados ocupan la mayor parte del territorio, como recogen las fases del mapa.');
-const bourbonNetherlands = review(['maxEmanuel'], 'Soberano de la provincia como rey de España hasta la transferencia de junio de 1711; Namur y Luxemburgo siguen en manos borbónicas y pasan entonces a Maximiliano II Manuel.');
 
 export const GERMAN_PRINCES_REVIEWS = Object.freeze({
   // Baviera y Palatinado
@@ -155,14 +151,4 @@ export const GERMAN_PRINCES_REVIEWS = Object.freeze({
   'person:PETER3RUS:government:Holstein:1739:1762:Duque': review(['peter3', 'peter3Adb'], 'Duque de la parte gottorpiana de Holstein desde junio de 1739 hasta su muerte en 1762.'),
   'person:PAUL1RUS:government:Holstein:1762:1773:Duque': review(['peter3', 'saldern'], 'Heredero de la parte ducal de Holstein, administrada por Catalina II, hasta su entrega a Dinamarca en Kiel el 16 de noviembre de 1773.'),
   'person:CHRISTIAN7DEN:government:Holstein:1773:1808:Duque': review(['mageskiftet', 'saldern'], 'Duque de todo Holstein desde el canje de 1773 hasta su muerte en 1808.'),
-
-  // Países Bajos españoles
-  'person:FEL5ESP:government:Brabante:1700:1711:Duque': netherlands,
-  'person:FEL5ESP:government:Limburgo:1700:1711:Duque': netherlands,
-  'person:FEL5ESP:government:Güeldres:1700:1711:Duque': netherlands,
-  'person:FEL5ESP:government:Flandes:1700:1711:Conde': netherlands,
-  'person:FEL5ESP:government:Henao:1700:1711:Conde': netherlands,
-  'person:FEL5ESP:government:Señorío de Malinas:1700:1711:Señor': netherlands,
-  'person:FEL5ESP:government:Luxemburgo:1700:1711:Duque': bourbonNetherlands,
-  'person:FEL5ESP:government:Namur:1700:1711:Conde': bourbonNetherlands,
 });

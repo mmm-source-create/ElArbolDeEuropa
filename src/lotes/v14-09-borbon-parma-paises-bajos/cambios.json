@@ -1,0 +1,948 @@
+{
+ "FERNPARMA": {
+  "padre": "FELIPEPARMA",
+  "madre": "LUISAISABELPARMA"
+ },
+ "MARIALUISAPARMA": {
+  "padre": "FELIPEPARMA",
+  "madre": "LUISAISABELPARMA"
+ },
+ "ISABPARMAAUST": {
+  "padre": "FELIPEPARMA",
+  "madre": "LUISAISABELPARMA"
+ },
+ "LUIS1BOR": {
+  "gobiernos": [
+   {
+    "territorio": "Borbón",
+    "desde": 1310,
+    "hasta": 1327,
+    "titulo": "Señor",
+    "clase": "señorío",
+    "condicion": "efectivo",
+    "nota": "Sucede a su madre, Beatriz de Borgoña, muerta el 1 de octubre de 1310, como señor de Borbón; el señorío pasa a ser ducado el 27 de diciembre de 1327.",
+    "desdeFecha": "1310-10-01",
+    "hastaFecha": "1327-12-27",
+    "calendarioFechas": "juliano"
+   },
+   {
+    "territorio": "Borbón",
+    "desde": 1327,
+    "hasta": 1342,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "desdeFecha": "1327-12-27",
+    "calendarioFechas": "juliano",
+    "nota": "Carlos IV de Francia erige el señorío en ducado, con dignidad de par, el 27 de diciembre de 1327."
+   }
+  ]
+ },
+ "MARIATERESAHAB": {
+  "gobiernos": [
+   {
+    "territorio": "Austria",
+    "desde": 1740,
+    "hasta": 1780,
+    "titulo": "Archiduquesa",
+    "clase": "archiducado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Hungría",
+    "desde": 1740,
+    "hasta": 1780,
+    "titulo": "Reina",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Bohemia",
+    "desde": 1740,
+    "hasta": 1780,
+    "titulo": "Reina",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Croacia",
+    "desde": 1740,
+    "hasta": 1780,
+    "titulo": "Reina",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Moravia",
+    "desde": 1740,
+    "hasta": 1780,
+    "titulo": "Margrave",
+    "clase": "margraviato",
+    "condicion": "efectivo",
+    "ambito": "Núcleos reales de Brno y Olomouc; autoridad regional del margraviato, distinta de toda la geografía del título bohemio",
+    "nota": "Brno y Olomouc son núcleos urbanos regionales; no se equiparan con propiedad exclusiva del monarca sobre Moravia ni eliminan jurisdicciones señoriales o episcopales. Olomouc comienza con el privilegio de 1378 y se excluye durante las ocupaciones sueca y prusiana documentadas."
+   },
+   {
+    "territorio": "Silesia",
+    "desde": 1740,
+    "hasta": 1740,
+    "titulo": "Soberano",
+    "clase": "gobierno",
+    "condicion": "efectivo",
+    "ambito": "Soberanía superior de la Corona de Bohemia sobre los ducados silesianos; no propiedad ducal directa",
+    "nota": "Los príncipes feudatarios y el obispo de Nysa conservan gobiernos propios. La superficie representa soberanía superior; Schweidnitz-Jauer se incorpora en 1392. Gran Polonia, Lusacia y Glatz quedan fuera. No se deriva del cargo imperial."
+   },
+   {
+    "territorio": "Silesia",
+    "desde": 1742,
+    "hasta": 1780,
+    "titulo": "Soberano",
+    "clase": "gobierno",
+    "condicion": "efectivo",
+    "ambito": "Remanente de los ducados silesianos conservado por la monarquía habsbúrgica desde 1742; no toda Silesia",
+    "nota": "Teschen/Bielsko y partes meridionales de Opava, Krnov y Nysa/Jeseník. Los duques feudatarios conservan su jurisdicción. Las celdas fronterizas aproximan los sectores austríacos y no un deslinde fluvial exacto."
+   },
+   {
+    "territorio": "Austria Interior",
+    "desde": 1740,
+    "hasta": 1780,
+    "titulo": "Soberano",
+    "clase": "gobierno",
+    "condicion": "efectivo",
+    "nota": "Provincias hereditarias interiores reunidas con la línea austríaca desde 1619; conserva administraciones y autonomías provinciales. El vínculo no se deriva del título imperial."
+   },
+   {
+    "territorio": "Tirol",
+    "desde": 1740,
+    "hasta": 1780,
+    "titulo": "Condesa",
+    "clase": "condado",
+    "condicion": "efectivo",
+    "nota": "Sucesión territorial de Tirol tras la reunificación de 1665; no incluye obispados de Trento o Brixen."
+   },
+   {
+    "territorio": "Transilvania habsbúrgica",
+    "desde": 1740,
+    "hasta": 1780,
+    "titulo": "Soberano",
+    "clase": "gobierno",
+    "condicion": "efectivo",
+    "nota": "Intervalo personal inferido de la sucesión hereditaria austríaca y del corte territorial del tratado; provincia administrativamente separada."
+   },
+   {
+    "territorio": "Banato de Temes",
+    "desde": 1740,
+    "hasta": 1778,
+    "titulo": "Archiduquesa",
+    "clase": "gobierno",
+    "condicion": "efectivo",
+    "nota": "Autoridad hereditaria sobre la provincia imperial, hasta su reincorporación administrativa a Hungría; el título es personal, no una corona propia del Banato."
+   },
+   {
+    "territorio": "Reino de Galicia y Lodomeria",
+    "desde": 1772,
+    "hasta": 1780,
+    "titulo": "Reina",
+    "clase": "reinado",
+    "condicion": "efectivo",
+    "nota": "Título territorial conservado bajo la monarquía de los Habsburgo; no se deriva del cargo imperial. La adquisición de1772 no se anticipa a reinados anteriores."
+   },
+   {
+    "territorio": "Brabante",
+    "desde": 1740,
+    "hasta": 1780,
+    "titulo": "Duquesa",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Soberanía territorial austríaca de la provincia, distinta del cargo imperial. La extensión sigue las pérdidas, ocupaciones y restituciones locales; no incorpora las provincias de la República ni una guarnición de la Barrera.",
+    "controlDisputado": [
+     {
+      "desde": 1746,
+      "hasta": 1748
+     }
+    ]
+   },
+   {
+    "territorio": "Limburgo",
+    "desde": 1740,
+    "hasta": 1780,
+    "titulo": "Duquesa",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Soberanía territorial austríaca de la provincia, distinta del cargo imperial. La extensión sigue las pérdidas, ocupaciones y restituciones locales; no incorpora las provincias de la República ni una guarnición de la Barrera.",
+    "controlDisputado": [
+     {
+      "desde": 1746,
+      "hasta": 1748
+     }
+    ]
+   },
+   {
+    "territorio": "Luxemburgo",
+    "desde": 1740,
+    "hasta": 1780,
+    "titulo": "Duquesa",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Soberanía territorial austríaca de la provincia, distinta del cargo imperial. La extensión sigue las pérdidas, ocupaciones y restituciones locales; no incorpora las provincias de la República ni una guarnición de la Barrera."
+   },
+   {
+    "territorio": "Flandes",
+    "desde": 1740,
+    "hasta": 1780,
+    "titulo": "Condesa",
+    "clase": "condado",
+    "condicion": "efectivo",
+    "nota": "Soberanía territorial austríaca de la provincia, distinta del cargo imperial. La extensión sigue las pérdidas, ocupaciones y restituciones locales; no incorpora las provincias de la República ni una guarnición de la Barrera.",
+    "controlDisputado": [
+     {
+      "desde": 1746,
+      "hasta": 1748
+     }
+    ]
+   },
+   {
+    "territorio": "Henao",
+    "desde": 1740,
+    "hasta": 1780,
+    "titulo": "Condesa",
+    "clase": "condado",
+    "condicion": "efectivo",
+    "nota": "Soberanía territorial austríaca de la provincia, distinta del cargo imperial. La extensión sigue las pérdidas, ocupaciones y restituciones locales; no incorpora las provincias de la República ni una guarnición de la Barrera.",
+    "controlDisputado": [
+     {
+      "desde": 1746,
+      "hasta": 1748
+     }
+    ]
+   },
+   {
+    "territorio": "Namur",
+    "desde": 1740,
+    "hasta": 1780,
+    "titulo": "Condesa",
+    "clase": "condado",
+    "condicion": "efectivo",
+    "nota": "Soberanía territorial austríaca de la provincia, distinta del cargo imperial. La extensión sigue las pérdidas, ocupaciones y restituciones locales; no incorpora las provincias de la República ni una guarnición de la Barrera.",
+    "controlDisputado": [
+     {
+      "desde": 1746,
+      "hasta": 1748
+     }
+    ]
+   },
+   {
+    "territorio": "Señorío de Malinas",
+    "desde": 1740,
+    "hasta": 1780,
+    "titulo": "Señora",
+    "clase": "señorío",
+    "condicion": "efectivo",
+    "nota": "Soberanía territorial austríaca de la provincia, distinta del cargo imperial. La extensión sigue las pérdidas, ocupaciones y restituciones locales; no incorpora las provincias de la República ni una guarnición de la Barrera.",
+    "controlDisputado": [
+     {
+      "desde": 1746,
+      "hasta": 1748
+     }
+    ]
+   },
+   {
+    "territorio": "Tournai",
+    "desde": 1740,
+    "hasta": 1780,
+    "titulo": "Señora",
+    "clase": "señorío",
+    "condicion": "efectivo",
+    "nota": "Soberanía territorial austríaca de la provincia, distinta del cargo imperial. La extensión sigue las pérdidas, ocupaciones y restituciones locales; no incorpora las provincias de la República ni una guarnición de la Barrera.",
+    "controlDisputado": [
+     {
+      "desde": 1746,
+      "hasta": 1748
+     }
+    ]
+   },
+   {
+    "territorio": "Güeldres",
+    "desde": 1740,
+    "hasta": 1780,
+    "titulo": "Duquesa",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Soberanía territorial austríaca de la provincia, distinta del cargo imperial. La extensión sigue las pérdidas, ocupaciones y restituciones locales; no incorpora las provincias de la República ni una guarnición de la Barrera.",
+    "controlDisputado": [
+     {
+      "desde": 1746,
+      "hasta": 1748
+     }
+    ]
+   },
+   {
+    "territorio": "Eslavonia",
+    "desde": 1740,
+    "hasta": 1780,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "nota": "Reino de Eslavonia, unido a Croacia bajo los banes dentro de la Corona húngara; banes y duques se registran aparte.",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Austria Anterior",
+    "desde": 1740,
+    "hasta": 1780,
+    "titulo": "Archiduquesa",
+    "clase": "gobierno",
+    "condicion": "efectivo",
+    "nota": "Gobierno de las tierras anteriores austríacas vinculado a la soberanía de Tirol."
+   },
+   {
+    "territorio": "Milán",
+    "desde": 1740,
+    "hasta": 1780,
+    "titulo": "Duquesa",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Duque de Milán como soberano hereditario de la casa de Austria, desde la muerte de su padre, Carlos VI, el 20 de octubre de 1740, hasta la suya. El gobierno lo ejercían en Milán un gobernador y un ministro plenipotenciario.",
+    "desdeFecha": "1740-10-20",
+    "hastaFecha": "1780-11-29",
+    "calendarioFechas": "gregoriano"
+   },
+   {
+    "territorio": "Mantua",
+    "desde": 1740,
+    "hasta": 1780,
+    "titulo": "Duquesa",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Ducado confiscado a los Gonzaga en 1708, declarado hereditario en la casa de Austria en 1710 y unido al de Milán en 1745; conservó su título ducal.",
+    "desdeFecha": "1740-10-20",
+    "hastaFecha": "1780-11-29",
+    "calendarioFechas": "gregoriano"
+   },
+   {
+    "territorio": "Parma",
+    "desde": 1740,
+    "hasta": 1748,
+    "titulo": "Duquesa",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Heredó Parma y Piacenza de su padre. La paz de Aquisgrana de 1748 los dio, con Guastalla, al infante don Felipe de Borbón.",
+    "desdeFecha": "1740-10-20",
+    "calendarioFechas": "gregoriano",
+    "hastaFecha": "1748-10-18"
+   }
+  ]
+ },
+ "FEL5ESP": {
+  "gobiernos": [
+   {
+    "territorio": "Anjou",
+    "desde": 1683,
+    "hasta": 1700,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "titular",
+    "nota": "Llevó desde su nacimiento, el 19 de diciembre de 1683, el título de duque de Anjou, hasta que el testamento de Carlos II lo hizo rey de España en 1700. Desde 1480 el ducado pertenecía a la Corona francesa y el título era puramente honorífico: no gobernó Anjou.",
+    "desdeFecha": "1683-12-19",
+    "calendarioFechas": "gregoriano"
+   },
+   {
+    "territorio": "Castilla",
+    "desde": 1700,
+    "hasta": 1724,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "León",
+    "desde": 1700,
+    "hasta": 1724,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Aragón",
+    "desde": 1700,
+    "hasta": 1724,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Navarra",
+    "desde": 1700,
+    "hasta": 1724,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "rama",
+    "ambito": "Alta Navarra tras la conquista",
+    "nota": "Desde 1512, las dos líneas no gobernaron de forma efectiva todo el antiguo reino."
+   },
+   {
+    "territorio": "Castilla",
+    "desde": 1724,
+    "hasta": 1746,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "León",
+    "desde": 1724,
+    "hasta": 1746,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Aragón",
+    "desde": 1724,
+    "hasta": 1746,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Navarra",
+    "desde": 1724,
+    "hasta": 1746,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "rama",
+    "ambito": "Alta Navarra tras la conquista",
+    "nota": "Desde 1512, las dos líneas no gobernaron de forma efectiva todo el antiguo reino."
+   },
+   {
+    "territorio": "Condado de Barcelona",
+    "desde": 1700,
+    "hasta": 1724,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Valencia",
+    "desde": 1700,
+    "hasta": 1724,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Mallorca",
+    "desde": 1700,
+    "hasta": 1724,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Cerdeña",
+    "desde": 1700,
+    "hasta": 1708,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo",
+    "nota": "Obediencia borbónica hasta la ocupación austracista de 1708; recuperada en 1717 y cedida a Saboya en 1720."
+   },
+   {
+    "territorio": "Condado de Barcelona",
+    "desde": 1724,
+    "hasta": 1746,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Valencia",
+    "desde": 1724,
+    "hasta": 1746,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Mallorca",
+    "desde": 1724,
+    "hasta": 1746,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Cerdeña",
+    "desde": 1717,
+    "hasta": 1720,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo",
+    "nota": "Reconquista de 1717; evacuación y transferencia a Saboya en 1720."
+   },
+   {
+    "territorio": "Milán",
+    "desde": 1700,
+    "hasta": 1706,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "La ocupación austríaca de 1706 puso fin al gobierno borbónico en el Milanesado."
+   },
+   {
+    "territorio": "Nápoles",
+    "desde": 1700,
+    "hasta": 1707,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo",
+    "nota": "Nápoles pasó a la obediencia austríaca en 1707."
+   },
+   {
+    "territorio": "Trinacria",
+    "desde": 1700,
+    "hasta": 1713,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo",
+    "nota": "Sicilia fue entregada a Víctor Amadeo II por Utrecht en 1713."
+   },
+   {
+    "territorio": "Brabante",
+    "desde": 1700,
+    "hasta": 1706,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Reconocido desde finales de 1700. Tras la derrota de Ramillies, los Estados de Brabante reconocieron a su rival, el archiduque Carlos, el 5 de junio de 1706.",
+    "hastaFecha": "1706-06-05",
+    "calendarioFechas": "gregoriano"
+   },
+   {
+    "territorio": "Limburgo",
+    "desde": 1700,
+    "hasta": 1703,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Reconocido desde finales de 1700. Los aliados ocuparon la provincia en 1703 y sus habitantes juraron fidelidad al archiduque Carlos."
+   },
+   {
+    "territorio": "Luxemburgo",
+    "desde": 1700,
+    "hasta": 1711,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Reconocido desde finales de 1700. La provincia siguió en manos borbónicas hasta que en junio de 1711 cedió la soberanía a Maximiliano II Emanuel de Baviera."
+   },
+   {
+    "territorio": "Güeldres",
+    "desde": 1700,
+    "hasta": 1703,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Reconocido desde finales de 1700. Los aliados ocuparon la provincia en 1703 y sus habitantes juraron fidelidad al archiduque Carlos."
+   },
+   {
+    "territorio": "Flandes",
+    "desde": 1700,
+    "hasta": 1706,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "efectivo",
+    "nota": "Reconocido desde finales de 1700. Tras la derrota de Ramillies, los Estados de Flandes reconocieron a su rival, el archiduque Carlos, el 6 de junio de 1706.",
+    "hastaFecha": "1706-06-06",
+    "calendarioFechas": "gregoriano"
+   },
+   {
+    "territorio": "Henao",
+    "desde": 1700,
+    "hasta": 1709,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "efectivo",
+    "nota": "Reconocido desde finales de 1700. Maximiliano II Emanuel de Baviera gobernó la provincia en su nombre desde Mons hasta que la ciudad se rindió a los aliados el 20 de octubre de 1709.",
+    "hastaFecha": "1709-10-20",
+    "calendarioFechas": "gregoriano"
+   },
+   {
+    "territorio": "Namur",
+    "desde": 1700,
+    "hasta": 1711,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "efectivo",
+    "nota": "Reconocido desde finales de 1700. La provincia siguió en manos borbónicas hasta que en junio de 1711 cedió la soberanía a Maximiliano II Emanuel de Baviera."
+   },
+   {
+    "territorio": "Señorío de Malinas",
+    "desde": 1700,
+    "hasta": 1706,
+    "titulo": "Señor",
+    "clase": "señorío",
+    "condicion": "efectivo",
+    "nota": "Reconocido desde finales de 1700. Perdió el señorío en 1706, tras la derrota de Ramillies, junto con Brabante."
+   }
+  ]
+ },
+ "CARLOS6HRE": {
+  "gobiernos": [
+   {
+    "territorio": "Alemania",
+    "desde": 1711,
+    "hasta": 1740,
+    "titulo": "Rey de Romanos",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Austria",
+    "desde": 1711,
+    "hasta": 1740,
+    "titulo": "Archiduque",
+    "clase": "archiducado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Bohemia",
+    "desde": 1711,
+    "hasta": 1740,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Hungría",
+    "desde": 1711,
+    "hasta": 1740,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Sacro Imperio",
+    "desde": 1711,
+    "hasta": 1740,
+    "titulo": "Emperador",
+    "clase": "imperio",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Croacia",
+    "desde": 1711,
+    "hasta": 1740,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Milán",
+    "desde": 1706,
+    "hasta": 1733,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Control austríaco desde 1706 hasta la ocupación franco-sarda de 1733."
+   },
+   {
+    "territorio": "Milán",
+    "desde": 1736,
+    "hasta": 1740,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Austria recuperó Milán tras la ocupación franco-sarda de 1733–1736; el mapa registra años completos."
+   },
+   {
+    "territorio": "Nápoles",
+    "desde": 1707,
+    "hasta": 1734,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo",
+    "nota": "El control comenzó en 1707 y concluyó con la conquista borbónica de 1734."
+   },
+   {
+    "territorio": "Cerdeña",
+    "desde": 1708,
+    "hasta": 1717,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo",
+    "nota": "La isla pasó a la obediencia austracista en 1708 y fue tomada por los españoles en 1717."
+   },
+   {
+    "territorio": "Trinacria",
+    "desde": 1720,
+    "hasta": 1734,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "condicion": "efectivo",
+    "nota": "Recibió Sicilia en el intercambio de 1720 y la perdió ante las fuerzas borbónicas en 1734."
+   },
+   {
+    "territorio": "Moravia",
+    "desde": 1711,
+    "hasta": 1740,
+    "titulo": "Margrave",
+    "clase": "margraviato",
+    "condicion": "efectivo",
+    "ambito": "Núcleos reales de Brno y Olomouc; autoridad regional del margraviato, distinta de toda la geografía del título bohemio",
+    "nota": "Brno y Olomouc son núcleos urbanos regionales; no se equiparan con propiedad exclusiva del monarca sobre Moravia ni eliminan jurisdicciones señoriales o episcopales. Olomouc comienza con el privilegio de 1378 y se excluye durante las ocupaciones sueca y prusiana documentadas."
+   },
+   {
+    "territorio": "Silesia",
+    "desde": 1711,
+    "hasta": 1740,
+    "titulo": "Soberano",
+    "clase": "gobierno",
+    "condicion": "efectivo",
+    "ambito": "Soberanía superior de la Corona de Bohemia sobre los ducados silesianos; no propiedad ducal directa",
+    "nota": "Los príncipes feudatarios y el obispo de Nysa conservan gobiernos propios. La superficie representa soberanía superior; Schweidnitz-Jauer se incorpora en 1392. Gran Polonia, Lusacia y Glatz quedan fuera. No se deriva del cargo imperial."
+   },
+   {
+    "territorio": "Austria Interior",
+    "desde": 1711,
+    "hasta": 1740,
+    "titulo": "Soberano",
+    "clase": "gobierno",
+    "condicion": "efectivo",
+    "nota": "Provincias hereditarias interiores reunidas con la línea austríaca desde 1619; conserva administraciones y autonomías provinciales. El vínculo no se deriva del título imperial."
+   },
+   {
+    "territorio": "Tirol",
+    "desde": 1711,
+    "hasta": 1740,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "efectivo",
+    "nota": "Sucesión territorial de Tirol tras la reunificación de 1665; no incluye obispados de Trento o Brixen."
+   },
+   {
+    "territorio": "Transilvania habsbúrgica",
+    "desde": 1711,
+    "hasta": 1740,
+    "titulo": "Soberano",
+    "clase": "gobierno",
+    "condicion": "efectivo",
+    "nota": "Intervalo personal inferido de la sucesión hereditaria austríaca y del corte territorial del tratado; provincia administrativamente separada."
+   },
+   {
+    "territorio": "Norte de Serbia habsbúrgico",
+    "desde": 1718,
+    "hasta": 1739,
+    "titulo": "Soberano",
+    "clase": "gobierno",
+    "condicion": "efectivo",
+    "nota": "Provincia cedida por el tratado de Passarowitz (21 de julio de 1718) y devuelta al Imperio otomano por la paz de Belgrado (18 de septiembre de 1739); provincia administrativamente separada.",
+    "hastaFecha": "1739-09-18",
+    "calendarioFechas": "gregoriano"
+   },
+   {
+    "territorio": "Oltenia habsbúrgica",
+    "desde": 1718,
+    "hasta": 1739,
+    "titulo": "Soberano",
+    "clase": "gobierno",
+    "condicion": "efectivo",
+    "nota": "Provincia cedida por el tratado de Passarowitz (21 de julio de 1718) y devuelta al Imperio otomano por la paz de Belgrado (18 de septiembre de 1739); provincia administrativamente separada.",
+    "hastaFecha": "1739-09-18",
+    "calendarioFechas": "gregoriano"
+   },
+   {
+    "territorio": "Banato de Temes",
+    "desde": 1716,
+    "hasta": 1740,
+    "titulo": "Emperador",
+    "clase": "gobierno",
+    "condicion": "efectivo",
+    "nota": "Autoridad del monarca habsbúrgico sobre la provincia imperial conquistada en 1716; reconocimiento en 1718. No se deriva de una autoridad universal sobre el Sacro Imperio."
+   },
+   {
+    "territorio": "Brabante",
+    "desde": 1706,
+    "hasta": 1740,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Los Estados de Brabante lo reconocieron como Carlos III de España el 5 de junio de 1706, tras la batalla de Ramillies. Hasta la paz, ingleses y holandeses gobernaron en su nombre mediante una Conferencia de ministros. Desde 1714, soberanía territorial austríaca de la provincia, distinta del cargo imperial.",
+    "desdeFecha": "1706-06-05",
+    "calendarioFechas": "gregoriano"
+   },
+   {
+    "territorio": "Limburgo",
+    "desde": 1703,
+    "hasta": 1740,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Los aliados ocuparon la provincia en 1703: el gobierno civil quedó en sus manos, como Carlos III de España, y el militar en las de los holandeses. Desde 1714, soberanía territorial austríaca de la provincia, distinta del cargo imperial."
+   },
+   {
+    "territorio": "Luxemburgo",
+    "desde": 1714,
+    "hasta": 1740,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Soberanía territorial austríaca de la provincia, distinta del cargo imperial. La extensión sigue las pérdidas, ocupaciones y restituciones locales; no incorpora las provincias de la República ni una guarnición de la Barrera."
+   },
+   {
+    "territorio": "Flandes",
+    "desde": 1706,
+    "hasta": 1740,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "efectivo",
+    "nota": "Los Estados de Flandes lo reconocieron como Carlos III de España el 6 de junio de 1706, tras la batalla de Ramillies. Hasta la paz, ingleses y holandeses gobernaron en su nombre mediante una Conferencia de ministros. Desde 1714, soberanía territorial austríaca de la provincia, distinta del cargo imperial.",
+    "desdeFecha": "1706-06-06",
+    "calendarioFechas": "gregoriano"
+   },
+   {
+    "territorio": "Henao",
+    "desde": 1709,
+    "hasta": 1740,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "efectivo",
+    "nota": "Mons, la capital, se rindió a los aliados el 20 de octubre de 1709. Desde 1714, soberanía territorial austríaca de la provincia, distinta del cargo imperial.",
+    "desdeFecha": "1709-10-20",
+    "calendarioFechas": "gregoriano"
+   },
+   {
+    "territorio": "Namur",
+    "desde": 1714,
+    "hasta": 1740,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "efectivo",
+    "nota": "Soberanía territorial austríaca de la provincia, distinta del cargo imperial. La extensión sigue las pérdidas, ocupaciones y restituciones locales; no incorpora las provincias de la República ni una guarnición de la Barrera."
+   },
+   {
+    "territorio": "Señorío de Malinas",
+    "desde": 1706,
+    "hasta": 1740,
+    "titulo": "Señor",
+    "clase": "señorío",
+    "condicion": "efectivo",
+    "nota": "Reconocido como Carlos III de España en 1706, tras la batalla de Ramillies. Hasta la paz, ingleses y holandeses gobernaron en su nombre mediante una Conferencia de ministros. Desde 1714, soberanía territorial austríaca de la provincia, distinta del cargo imperial."
+   },
+   {
+    "territorio": "Tournai",
+    "desde": 1714,
+    "hasta": 1740,
+    "titulo": "Señor",
+    "clase": "señorío",
+    "condicion": "efectivo",
+    "nota": "Soberanía territorial austríaca de la provincia, distinta del cargo imperial. La extensión sigue las pérdidas, ocupaciones y restituciones locales; no incorpora las provincias de la República ni una guarnición de la Barrera."
+   },
+   {
+    "territorio": "Güeldres",
+    "desde": 1703,
+    "hasta": 1740,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Los aliados ocuparon la provincia en 1703: el gobierno civil quedó en sus manos, como Carlos III de España, y el militar en las de los holandeses. Desde 1714, soberanía territorial austríaca de la provincia, distinta del cargo imperial."
+   },
+   {
+    "territorio": "Eslavonia",
+    "desde": 1711,
+    "hasta": 1740,
+    "titulo": "Rey",
+    "clase": "reinado",
+    "nota": "Reino de Eslavonia, unido a Croacia bajo los banes dentro de la Corona húngara; banes y duques se registran aparte.",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Austria Anterior",
+    "desde": 1711,
+    "hasta": 1740,
+    "titulo": "Archiduque",
+    "clase": "gobierno",
+    "condicion": "efectivo",
+    "nota": "Gobierno de las tierras anteriores austríacas vinculado a la soberanía de Tirol."
+   },
+   {
+    "territorio": "Mantua",
+    "desde": 1711,
+    "hasta": 1740,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Ducado confiscado a los Gonzaga en 1708, declarado hereditario en la casa de Austria en 1710 y unido al de Milán en 1745; conservó su título ducal.",
+    "desdeFecha": "1711-04-17",
+    "hastaFecha": "1740-10-20",
+    "calendarioFechas": "gregoriano"
+   },
+   {
+    "territorio": "Parma",
+    "desde": 1736,
+    "hasta": 1740,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Carlos de Borbón le cedió Parma y Piacenza en 1736, a cambio de Nápoles y Sicilia; el tratado de Viena del 13 de noviembre de 1738 lo confirmó.",
+    "hastaFecha": "1740-10-20",
+    "calendarioFechas": "gregoriano"
+   }
+  ]
+ },
+ "MAX2EMANBAV": {
+  "gobiernos": [
+   {
+    "territorio": "Baviera",
+    "desde": 1679,
+    "hasta": 1726,
+    "titulo": "Elector",
+    "clase": "electorado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Países Bajos",
+    "desde": 1692,
+    "hasta": 1700,
+    "titulo": "Gobernador",
+    "clase": "gobierno",
+    "condicion": "gobierno delegado",
+    "soberano": "CARLOS2ESP",
+    "nota": "Gobernador general de los Países Bajos españoles por nombramiento de Carlos II."
+   },
+   {
+    "territorio": "Países Bajos",
+    "desde": 1701,
+    "hasta": 1706,
+    "titulo": "Gobernador",
+    "clase": "gobierno",
+    "condicion": "gobierno delegado",
+    "soberano": "FEL5ESP",
+    "nota": "Gobernador general bajo Felipe V; el marqués de Bedmar gobernó interinamente durante sus ausencias de 1701–1704. El mandato termina tras la derrota de Ramillies (1706)."
+   },
+   {
+    "territorio": "Namur",
+    "desde": 1711,
+    "hasta": 1714,
+    "clase": "condado",
+    "titulo": "Conde",
+    "condicion": "efectivo",
+    "nota": "Felipe V le cedió en junio de 1711 la soberanía de los Países Bajos españoles, de los que solo conservaba Namur, Luxemburgo y algunas plazas. Puso su corte en Namur, creó un Consejo de Estado y acuñó moneda. Los tratados de 1714 devolvieron la provincia a la casa de Austria."
+   },
+   {
+    "territorio": "Luxemburgo",
+    "desde": 1711,
+    "hasta": 1714,
+    "clase": "ducado",
+    "titulo": "Duque",
+    "condicion": "efectivo",
+    "nota": "Felipe V le cedió en junio de 1711 la soberanía de los Países Bajos españoles, de los que solo conservaba Namur, Luxemburgo y algunas plazas. Hizo su entrada solemne en Luxemburgo antes de instalarse en Namur. Los tratados de 1714 devolvieron la provincia a la casa de Austria."
+   }
+  ],
+  "reinos": [
+   "Baviera",
+   "Países Bajos",
+   "Namur",
+   "Luxemburgo"
+  ]
+ }
+}

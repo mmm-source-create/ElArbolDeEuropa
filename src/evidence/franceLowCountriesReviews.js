@@ -80,79 +80,7 @@ export const FRANCE_LOW_COUNTRIES_REVIEWS = Object.freeze({
     "reviewedAt": "2026-10-13",
     "editor": "El Árbol de Europa"
   },
-  "person:CARLOS6HRE:government:Brabante:1714:1740:Duque": {
-    "certainty": "documented",
-    "sources": [
-      {
-        "title": "Archives de l’État · Marie-Thérèse et les Pays-Bas",
-        "url": "https://www.arch.be/index.php?e=marie-therese-et-les-pays-bas-autrichiens-la-souverainete-a-distance&l=fr&m=actualites&r=journees-d-etude",
-        "locator": "Soberanía de María Teresa en 1740–1780 desde Viena; representación por Carlos de Lorena como gobernador general. No se convierte al consorte Francisco en propietario de las provincias de ella."
-      },
-      {
-        "title": "Archives de l’État en Belgique · Archives générales du Royaume",
-        "url": "https://www.arch.be/index.php?d=agr&l=fr&m=en-pratique&r=nos-salles-de-lecture",
-        "locator": "Fondos institucionales: épocas borgoñona, española y austríaca hasta 1795, seguidas de la administración francesa; no se denomina Bélgica a un Estado soberano medieval."
-      }
-    ],
-    "note": "Soberanía territorial austríaca de la provincia, distinta del cargo imperial. La extensión sigue las pérdidas, ocupaciones y restituciones locales; no incorpora las provincias de la República ni una guarnición de la Barrera.",
-    "reviewedAt": "2026-10-13",
-    "editor": "El Árbol de Europa"
-  },
-  "person:CARLOS6HRE:government:Limburgo:1714:1740:Duque": {
-    "certainty": "documented",
-    "sources": [
-      {
-        "title": "Archives de l’État · Marie-Thérèse et les Pays-Bas",
-        "url": "https://www.arch.be/index.php?e=marie-therese-et-les-pays-bas-autrichiens-la-souverainete-a-distance&l=fr&m=actualites&r=journees-d-etude",
-        "locator": "Soberanía de María Teresa en 1740–1780 desde Viena; representación por Carlos de Lorena como gobernador general. No se convierte al consorte Francisco en propietario de las provincias de ella."
-      },
-      {
-        "title": "Archives de l’État en Belgique · Archives générales du Royaume",
-        "url": "https://www.arch.be/index.php?d=agr&l=fr&m=en-pratique&r=nos-salles-de-lecture",
-        "locator": "Fondos institucionales: épocas borgoñona, española y austríaca hasta 1795, seguidas de la administración francesa; no se denomina Bélgica a un Estado soberano medieval."
-      }
-    ],
-    "note": "Soberanía territorial austríaca de la provincia, distinta del cargo imperial. La extensión sigue las pérdidas, ocupaciones y restituciones locales; no incorpora las provincias de la República ni una guarnición de la Barrera.",
-    "reviewedAt": "2026-10-13",
-    "editor": "El Árbol de Europa"
-  },
   "person:CARLOS6HRE:government:Luxemburgo:1714:1740:Duque": {
-    "certainty": "documented",
-    "sources": [
-      {
-        "title": "Archives de l’État · Marie-Thérèse et les Pays-Bas",
-        "url": "https://www.arch.be/index.php?e=marie-therese-et-les-pays-bas-autrichiens-la-souverainete-a-distance&l=fr&m=actualites&r=journees-d-etude",
-        "locator": "Soberanía de María Teresa en 1740–1780 desde Viena; representación por Carlos de Lorena como gobernador general. No se convierte al consorte Francisco en propietario de las provincias de ella."
-      },
-      {
-        "title": "Archives de l’État en Belgique · Archives générales du Royaume",
-        "url": "https://www.arch.be/index.php?d=agr&l=fr&m=en-pratique&r=nos-salles-de-lecture",
-        "locator": "Fondos institucionales: épocas borgoñona, española y austríaca hasta 1795, seguidas de la administración francesa; no se denomina Bélgica a un Estado soberano medieval."
-      }
-    ],
-    "note": "Soberanía territorial austríaca de la provincia, distinta del cargo imperial. La extensión sigue las pérdidas, ocupaciones y restituciones locales; no incorpora las provincias de la República ni una guarnición de la Barrera.",
-    "reviewedAt": "2026-10-13",
-    "editor": "El Árbol de Europa"
-  },
-  "person:CARLOS6HRE:government:Flandes:1714:1740:Conde": {
-    "certainty": "documented",
-    "sources": [
-      {
-        "title": "Archives de l’État · Marie-Thérèse et les Pays-Bas",
-        "url": "https://www.arch.be/index.php?e=marie-therese-et-les-pays-bas-autrichiens-la-souverainete-a-distance&l=fr&m=actualites&r=journees-d-etude",
-        "locator": "Soberanía de María Teresa en 1740–1780 desde Viena; representación por Carlos de Lorena como gobernador general. No se convierte al consorte Francisco en propietario de las provincias de ella."
-      },
-      {
-        "title": "Archives de l’État en Belgique · Archives générales du Royaume",
-        "url": "https://www.arch.be/index.php?d=agr&l=fr&m=en-pratique&r=nos-salles-de-lecture",
-        "locator": "Fondos institucionales: épocas borgoñona, española y austríaca hasta 1795, seguidas de la administración francesa; no se denomina Bélgica a un Estado soberano medieval."
-      }
-    ],
-    "note": "Soberanía territorial austríaca de la provincia, distinta del cargo imperial. La extensión sigue las pérdidas, ocupaciones y restituciones locales; no incorpora las provincias de la República ni una guarnición de la Barrera.",
-    "reviewedAt": "2026-10-13",
-    "editor": "El Árbol de Europa"
-  },
-  "person:CARLOS6HRE:government:Henao:1714:1740:Conde": {
     "certainty": "documented",
     "sources": [
       {
@@ -188,43 +116,7 @@ export const FRANCE_LOW_COUNTRIES_REVIEWS = Object.freeze({
     "reviewedAt": "2026-10-13",
     "editor": "El Árbol de Europa"
   },
-  "person:CARLOS6HRE:government:Señorío de Malinas:1714:1740:Señor": {
-    "certainty": "documented",
-    "sources": [
-      {
-        "title": "Archives de l’État · Marie-Thérèse et les Pays-Bas",
-        "url": "https://www.arch.be/index.php?e=marie-therese-et-les-pays-bas-autrichiens-la-souverainete-a-distance&l=fr&m=actualites&r=journees-d-etude",
-        "locator": "Soberanía de María Teresa en 1740–1780 desde Viena; representación por Carlos de Lorena como gobernador general. No se convierte al consorte Francisco en propietario de las provincias de ella."
-      },
-      {
-        "title": "Archives de l’État en Belgique · Archives générales du Royaume",
-        "url": "https://www.arch.be/index.php?d=agr&l=fr&m=en-pratique&r=nos-salles-de-lecture",
-        "locator": "Fondos institucionales: épocas borgoñona, española y austríaca hasta 1795, seguidas de la administración francesa; no se denomina Bélgica a un Estado soberano medieval."
-      }
-    ],
-    "note": "Soberanía territorial austríaca de la provincia, distinta del cargo imperial. La extensión sigue las pérdidas, ocupaciones y restituciones locales; no incorpora las provincias de la República ni una guarnición de la Barrera.",
-    "reviewedAt": "2026-10-13",
-    "editor": "El Árbol de Europa"
-  },
   "person:CARLOS6HRE:government:Tournai:1714:1740:Señor": {
-    "certainty": "documented",
-    "sources": [
-      {
-        "title": "Archives de l’État · Marie-Thérèse et les Pays-Bas",
-        "url": "https://www.arch.be/index.php?e=marie-therese-et-les-pays-bas-autrichiens-la-souverainete-a-distance&l=fr&m=actualites&r=journees-d-etude",
-        "locator": "Soberanía de María Teresa en 1740–1780 desde Viena; representación por Carlos de Lorena como gobernador general. No se convierte al consorte Francisco en propietario de las provincias de ella."
-      },
-      {
-        "title": "Archives de l’État en Belgique · Archives générales du Royaume",
-        "url": "https://www.arch.be/index.php?d=agr&l=fr&m=en-pratique&r=nos-salles-de-lecture",
-        "locator": "Fondos institucionales: épocas borgoñona, española y austríaca hasta 1795, seguidas de la administración francesa; no se denomina Bélgica a un Estado soberano medieval."
-      }
-    ],
-    "note": "Soberanía territorial austríaca de la provincia, distinta del cargo imperial. La extensión sigue las pérdidas, ocupaciones y restituciones locales; no incorpora las provincias de la República ni una guarnición de la Barrera.",
-    "reviewedAt": "2026-10-13",
-    "editor": "El Árbol de Europa"
-  },
-  "person:CARLOS6HRE:government:Güeldres:1714:1740:Duque": {
     "certainty": "documented",
     "sources": [
       {
