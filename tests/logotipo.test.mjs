@@ -20,16 +20,18 @@ function bounds(path) {
   return box;
 }
 
-test('the name and the subtitle of the logo share their width and fill the height of the square', () => {
+test('the name and the subtitle of the logo share their width and stand centred beside the square', () => {
   for (const locale of ['es', 'en']) for (const theme of ['claro', 'oscuro']) {
     const svg = read(`public/brand/lockup-${locale}-${theme}.svg`);
     const name = bounds(svg.match(/id="name" d="([^"]+)"/)[1]), subtitle = bounds(svg.match(/id="subtitle" d="([^"]+)"/)[1]);
     const near = (a, b, what) => assert.ok(Math.abs(a - b) < 0.6, `${locale} ${theme}, ${what}: ${a} and ${b}`);
     // Under the arm of the T, the H of «Historical» goes a little to the right.
     near(name.left + (locale === 'en' ? 7 : 0), subtitle.left, 'left'); near(name.right, subtitle.right, 'right');
-    near(subtitle.bottom, 100, 'bottom');
+    // As tall as the square, but lower: the descenders weigh little, so the last baseline counts as the bottom.
+    const drop = subtitle.bottom - 100;
+    assert.ok(drop > 3.5 && drop < 5.5, `${locale} ${theme}, the letters start ${drop} below the top`);
     // The accent of «Árbol» is the only thing above the square.
-    if (locale === 'es') assert.ok(name.top < 0 && name.top > -16, `accent at ${name.top}`); else near(name.top, 0, 'top');
+    if (locale === 'es') assert.ok(name.top < 0 && name.top > -16, `accent at ${name.top}`); else near(name.top, drop, 'top');
     const width = svg.match(/viewBox="0 -16 ([\d.]+) 132"/)[1];
     near(name.right, Number(width), 'width');
     assert.ok(component.includes(`${locale}: ${width}`), `SiteLogo.jsx has the width of ${locale}`);
