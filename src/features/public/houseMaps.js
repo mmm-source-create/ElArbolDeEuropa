@@ -9,7 +9,7 @@ export function houseEmbedUrl(map, {en = false, theme = 'light', year = map.star
     year: String(Math.min(map.to, Math.max(year, map.from))), autoplay: '0', controls: '0', languages: '0', autoload: 'true'});
   return `${MP_ORIGIN}/embed/${map.author}/${map.slug}?${params}`;
 }
-export const houseMapUrl = map => `${MP_ORIGIN}/map/${map.author}/${map.slug}`;
+export const houseMapUrl = (map, en = false) => `${MP_ORIGIN}/map/${map.author}/${encodeURIComponent(!en && map.slugEs || map.slug)}`;
 
 // The year of the list that matches a date of the map: the last one reached.
 export const cutAt = (years, date) => {

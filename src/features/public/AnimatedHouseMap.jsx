@@ -113,7 +113,7 @@ export default function AnimatedHouseMap({map, name, year, years, onYear, en = f
       {slow && !link.ready && <span role="status">{t.slow} <button type="button" onClick={load}>{t.retry}</button></span>}
       <span>{t.by} <a href="https://www.movingpolygons.com/" target="_blank" rel="noopener">Moving Polygons</a> · {t.data}</span>
       {map.onlyEnglish && !en && <span>Los textos del mapa están en inglés</span>}
-      <a href={houseMapUrl(map)} target="_blank" rel="noopener">{t.full} <ExternalLink size={12} aria-hidden="true"/></a>
+      <a href={houseMapUrl(map, en)} target="_blank" rel="noopener">{t.full} <ExternalLink size={12} aria-hidden="true"/></a>
       {src && <button type="button" onClick={() => setSrc(null)}>{t.close}</button>}
     </figcaption>
   </figure>;

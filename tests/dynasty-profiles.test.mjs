@@ -11,6 +11,7 @@ import {escudoDe} from '../src/content/dinastias/escudos.js';
 import {ARMAS_GALERIAS} from '../src/content/dinastias/armasGalerias.js';
 import {HISTORIC_ARMS} from '../src/content/dinastias/escudosHistoricos.js';
 import {STORY_MAPS} from '../src/domain/genealogy/animatedHouses.js';
+import {houseMapUrl} from '../src/features/public/houseMaps.js';
 import {HOUSE_MAPS, cutAt, houseEmbedUrl} from '../src/features/public/houseMaps.js';
 import {PERSONAS} from '../src/data/personas.js';
 import {slugPublico} from '../src/domain/people/personLabels.js';
@@ -182,6 +183,10 @@ test('the animated maps carry the years of their page', () => {
     // The scale of years ends where the map stops.
     assert.equal(years.at(-1), map.to);
     if (map.years) assert.equal(years[0], map.from);
+    // Each language opens the page of the full map in its own version.
+    assert.ok(Boolean(map.slugEs) !== Boolean(map.onlyEnglish), house);
+    assert.ok(houseMapUrl(map, true).endsWith(`/${map.slug}`));
+    assert.ok(decodeURIComponent(houseMapUrl(map)).endsWith(`/${map.slugEs || map.slug}`));
     const url = new URL(houseEmbedUrl(map, {en: true, theme: 'dark', year: 900}));
     assert.equal(url.origin, 'https://www.movingpolygons.com');
     assert.deepEqual(['lang', 'theme', 'year', 'controls', 'languages'].map(key => url.searchParams.get(key)), ['en', 'dark', String(map.from), '0', '0']);
