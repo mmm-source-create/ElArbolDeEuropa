@@ -15,6 +15,9 @@ export default function KingdomChart({kingdoms, year, locale = 'es'}) {
   const copy = COPY[locale], id = useId();
   const [chosen, setChosen] = useState(year);
   useEffect(() => { setChosen(year); }, [year]);
+  // Neighbouring kingdoms with the same sovereign share one name, beside a line as tall as their rows.
+  const reigning = kingdoms.rows.map(row => row.rulers.find(([from, to]) => from <= chosen && chosen <= to)?.[2]);
+  const shared = index => { let end = index + 1; while (reigning[index] !== undefined && reigning[end] === reigning[index]) end++; return end - index; };
   return <div className="home-chart" style={{'--chosen': (chosen - FROM) / SPAN}}>
     <div className="home-chart-head">
       <label htmlFor={id}>{copy.reigned} <span className="home-year">{chosen}</span></label>
@@ -24,12 +27,12 @@ export default function KingdomChart({kingdoms, year, locale = 'es'}) {
       </div>
     </div>
     <ul>{kingdoms.rows.map((row, index) => {
-      const reign = row.rulers.find(([from, to]) => from <= chosen && chosen <= to), [name, slug] = reign ? kingdoms.people[reign[2]] : [];
+      const ruler = reigning[index], [name, slug] = kingdoms.people[ruler] || [], repeated = name && reigning[index - 1] === ruler, rows = repeated ? 1 : shared(index);
       return <li key={row.name} data-phone={ON_PHONE.has(index) || undefined}>
         <span className="home-chart-kingdom">{row.name}</span>
         <span className="home-chart-bar" aria-hidden="true">{row.houses.map(([from, to, house, color]) =>
           <i key={from} title={`${house}, ${from}–${to}`} style={{left: left(from), width: `calc(${(Math.min(to + 1, TO) - from) / SPAN * 100}% - 2px)`, '--house': color}}><b>{house}</b></i>)}</span>
-        <span className="home-chart-ruler">{name ? <a href={kingdoms.base + slug}>{name}</a> : copy.none}</span>
+        <span className="home-chart-ruler" data-repeated={repeated || undefined} data-shared={rows > 1 || undefined} style={rows > 1 ? {'--rows': rows} : undefined}>{name ? <a href={kingdoms.base + slug}>{name}</a> : copy.none}</span>
       </li>;
     })}</ul>
   </div>;

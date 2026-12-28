@@ -1,9 +1,11 @@
 /* Home page. One column of 1280 px, ten columns inside it and one card: an image, a name and a line. */
-.public-home.home-atlas{--home-band:color-mix(in srgb,var(--eade-border) 30%,var(--eade-paper));--home-track:color-mix(in srgb,var(--eade-border) 60%,var(--eade-paper));--house-share:50%;--home-gap:80px;--home-side:max(clamp(16px,5.5vw,80px),calc((100% - 1280px)/2));width:100%;max-width:none;padding:0;overflow-x:clip;line-height:1.35}
+.public-home.home-atlas{--home-band:color-mix(in srgb,var(--eade-border) 30%,var(--eade-paper));--home-track:color-mix(in srgb,var(--eade-border) 60%,var(--eade-paper));--house-share:50%;--home-gap:52px;--home-side:max(clamp(16px,5.5vw,80px),calc((100% - 1280px)/2));width:100%;max-width:none;padding:0;overflow-x:clip;line-height:1.35}
 html[data-eade-theme="dark"] .public-home.home-atlas{--home-band:var(--eade-paper-soft);--home-track:color-mix(in srgb,var(--eade-border) 50%,var(--eade-paper-soft));--house-share:42%}
 .home-section{padding:var(--home-gap) var(--home-side)}
+/* Two sections on the same ground, with no line between them, share one gap. */
+.home-section:not(.home-band)+.home-section:not(.home-band,.home-day){padding-top:0}
 .home-band{--home-ground:var(--home-band);background:var(--home-band)}
-.home-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:4px 32px;margin-bottom:28px}
+.home-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:4px 32px;margin-bottom:20px}
 .home-head h2{margin:0;font:600 44px/1.08 var(--eade-display);letter-spacing:0;text-wrap:balance}
 .home-atlas .home-link{display:inline-flex;align-items:center;min-height:44px;padding:0;border:0;background:none;color:var(--eade-wine);font:700 16px/1.3 var(--eade-sans);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;cursor:pointer}
 .home-atlas .home-link:hover{color:var(--eade-ink)}
@@ -23,7 +25,7 @@ html[data-eade-theme="dark"] .public-home.home-atlas{--home-band:var(--eade-pape
 @media (prefers-reduced-motion:reduce){.home-photo img{transition:none}}
 
 /* Opening: the title and the search over the map, and the panel of the chosen year. */
-.home-atlas-hero{position:relative;z-index:2;isolation:isolate;padding-top:40px;padding-bottom:72px}
+.home-atlas-hero{position:relative;z-index:2;isolation:isolate;padding-top:40px;padding-bottom:48px}
 .home-atlas-map{position:absolute;z-index:-1;top:0;left:max(540px,calc(100% - 900px));width:900px;height:640px;background:var(--home-map-light) 60% 40%/cover no-repeat;filter:saturate(.48) sepia(.14);opacity:.82;transition:background-image .35s ease;
   -webkit-mask-image:linear-gradient(90deg,transparent 4%,#000 46%),linear-gradient(#000 70%,transparent);-webkit-mask-composite:source-in;
   mask-image:linear-gradient(90deg,transparent 4%,#000 46%),linear-gradient(#000 70%,transparent);mask-composite:intersect}
@@ -47,7 +49,10 @@ html[data-eade-theme="dark"] .home-atlas-copy .home-search-field{box-shadow:none
 .public-site .home-known a{color:var(--eade-ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
 .public-site .home-known a:hover{color:var(--eade-wine)}
 .home-atlas-copy .public-hero-actions{justify-content:flex-start;gap:10px;margin-top:14px}
-.home-atlas-panel{position:relative;padding:22px 28px 26px;border:1px solid var(--eade-border);border-radius:12px;background:var(--eade-paper-bright)}
+.home-atlas-panel{position:relative;padding:22px 28px 18px;border:1px solid var(--eade-border);border-radius:12px;background:var(--eade-paper-bright)}
+/* Room for a name of two lines, so that every year has the same height. */
+.home-atlas-panel .home-tile{min-height:calc(100cqi*4/3 + 94px)}
+.home-atlas-panel li{container-type:inline-size}
 .home-panel-head{display:flex;align-items:center;justify-content:space-between;gap:16px 32px;margin-bottom:20px}
 .home-panel-head h2{margin:0;font:600 36px/1 var(--eade-display);white-space:nowrap}
 .home-panel-head .home-year{display:inline-block;min-width:2.1em}
@@ -67,7 +72,7 @@ html[data-eade-theme="dark"] .home-atlas-copy .home-search-field{box-shadow:none
 .home-atlas-open,.home-atlas-years button{font-variant-numeric:tabular-nums}
 
 /* Twelve kingdoms, 1200–1800. The colours are those of the houses, mixed with the ground. */
-.home-chart{--chart-columns:117px minmax(0,1fr) 208px;position:relative;margin-bottom:52px}
+.home-chart{--chart-columns:117px minmax(0,1fr) 208px;position:relative;margin-bottom:36px}
 .home-chart-head,.home-chart li{display:grid;grid-template-columns:var(--chart-columns);gap:12px;align-items:center}
 .home-chart-head label{grid-column:3;grid-row:1;padding-left:6px;font:600 30px/1 var(--eade-display);white-space:nowrap}
 .home-chart-scale{grid-column:2;grid-row:1;min-width:0}
@@ -89,9 +94,15 @@ html[data-eade-theme="dark"] .home-atlas-copy .home-search-field{box-shadow:none
 .home-chart-bar i{position:absolute;top:0;bottom:0;display:flex;flex-wrap:wrap;overflow:hidden;background:color-mix(in srgb,var(--house) var(--house-share),var(--home-band));color:var(--eade-ink);font-style:normal;font-size:14px;line-height:32px}
 .home-chart-bar i::before{content:"";width:0;height:32px}
 .home-chart-bar b{padding:0 6px 0 8px;font-weight:600;white-space:nowrap}
-.home-chart-ruler{min-width:0;padding-left:6px;font-size:15px;font-weight:700;line-height:1.15}
-.home-chart-ruler a{text-decoration:none}
-.home-chart-ruler a:hover{color:var(--eade-wine);text-decoration:underline;text-underline-offset:3px}
+.home-chart-ruler{min-width:0;padding-left:6px;font-size:15px;font-weight:700;line-height:32px;white-space:nowrap}
+.home-chart-ruler a{display:inline-block;max-width:100%;overflow:hidden;text-overflow:ellipsis;vertical-align:top}
+@media (min-width:761px){
+  .home-chart-ruler[data-repeated]{visibility:hidden}
+  .home-chart-ruler[data-shared]{--tall:calc(38px*var(--rows) - 6px);position:relative;z-index:2;align-self:start;height:var(--tall);margin-bottom:calc(32px - var(--tall));line-height:var(--tall)}
+  .home-chart-ruler[data-shared]::before{content:"";position:absolute;top:0;bottom:0;left:-4px;width:2px;border-radius:1px;background:var(--eade-wine)}
+}
+.home-chart-ruler a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;text-decoration-color:color-mix(in srgb,currentColor 55%,transparent)}
+.home-chart-ruler a:hover{color:var(--eade-wine);text-decoration-color:currentColor}
 .home-arms .dynasty-arms{display:block;width:100%;max-width:96px;height:auto;aspect-ratio:200/220;margin-bottom:12px;object-fit:contain;object-position:0 50%}
 
 /* The line of parents and children */
@@ -160,13 +171,13 @@ html[data-eade-theme="dark"] .home-atlas-copy .home-search-field{box-shadow:none
   .home-stories>li{flex-basis:220px}
   .home-atlas{--home-pad:clamp(16px,5.5vw,80px)}
   .home-atlas-panel{--home-strip:28px}
-  .home-chart{--chart-columns:92px minmax(0,1fr) 172px}
-  .home-chart ul::after{left:calc(104px + (100% - 288px)*var(--chosen))}
-  .home-chart-head label{font-size:28px}
+  .home-chart{--chart-columns:92px minmax(0,1fr) 184px}
+  .home-chart ul::after{left:calc(104px + (100% - 300px)*var(--chosen))}
+  .home-chart-head label{font-size:26px}
   .home-day-body{grid-template-columns:minmax(0,1fr)}
 }
 @media (max-width:980px){
-  .public-home.home-atlas{--home-gap:60px}
+  .public-home.home-atlas{--home-gap:44px}
   .home-atlas-map{background-image:var(--home-map-light-small)}
   html[data-eade-theme="dark"] .home-atlas-map{background-image:var(--home-map-dark-small)}
   .home-about-body{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -174,7 +185,7 @@ html[data-eade-theme="dark"] .home-atlas-copy .home-search-field{box-shadow:none
 }
 @media (max-width:760px){
   /* The ruler goes over the bar, and six kingdoms are enough. */
-  .home-chart{margin-bottom:32px}
+  .home-chart{margin-bottom:28px}
   .home-chart-head{display:block}
   .home-chart-head label{display:block;padding:0 0 8px}
   .home-chart li:not([data-phone]){display:none}
@@ -191,8 +202,8 @@ html[data-eade-theme="dark"] .home-atlas-copy .home-search-field{box-shadow:none
 @media (max-width:650px){
   /* 6.1.0: on phones the map was a decorative band and the slowest element of the first view. Hidden, it is not downloaded. */
   .home-atlas-map{display:none}
-  .public-home.home-atlas{--home-gap:48px;--home-pad:16px;--home-side:16px}
-  .home-atlas-hero{padding-top:32px;padding-bottom:40px}
+  .public-home.home-atlas{--home-gap:36px;--home-pad:16px;--home-side:16px}
+  .home-atlas-hero{padding-top:32px;padding-bottom:32px}
   .home-atlas-copy{margin-bottom:28px}
   .home-atlas-copy h1{font-size:44px}
   .home-atlas-copy>p{margin:16px 0 20px;font-size:17px}
