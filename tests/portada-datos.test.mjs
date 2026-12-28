@@ -59,3 +59,12 @@ test('las cinco fechas del día se reparten por los siglos y prefieren las que t
   // The first and the last date of the day are always there.
   assert.equal(datesToShow(entries).at(0), entries[0]); assert.equal(datesToShow(entries).at(-1), entries[10]);
 });
+
+test('los nombres de los soberanos caben en su sitio en cualquier año', () => {
+  for (const file of ['../src/generated/home.json', '../public/english-meta/home.json']) {
+    const {history} = JSON.parse(fs.readFileSync(new URL(file, import.meta.url), 'utf8'));
+    // One line in the chart, two in the panel: a longer name would be cut or would move the page.
+    for (const [name] of history.kingdoms.people) assert.ok(name && name.length <= 23, name);
+    for (const {name} of Object.values(history.sovereigns).flat()) assert.ok(name && name.length <= 22, name);
+  }
+});

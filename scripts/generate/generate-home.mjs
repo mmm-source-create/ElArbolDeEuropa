@@ -47,7 +47,22 @@ const REALMS = {
   es: / (?:de|del) (?:Portugal|Castilla|Aragón|España|Francia|Inglaterra|Gran Bretaña|Sacro Imperio|Dinamarca|Polonia|Hungría|Bohemia|Suecia|Escocia|Rusia|Navarra|Nápoles|Prusia|Kartli)$/,
   en: /(?: of (?:Portugal|Castile|Aragon|Spain|France|England|Great Britain|Denmark|Poland|Hungary|Bohemia|Sweden|Scotland|Scots|Russia|Navarre|Naples|Prussia|Kartli)|,? (?:of the )?Holy Roman Emp(?:eror|ire))$/,
 };
-const LINE_NAMES = {FRAN1HRE: {es: 'Francisco I Esteban', en: 'Francis I Stephen'}};
+const LINE_NAMES = {
+  FRAN1HRE: {es: 'Francisco I Esteban', en: 'Francis I Stephen'}, MARIAANTONIETA: {es: 'María Antonieta', en: 'Marie Antoinette'},
+  FELIPE1ORLEANS: {en: 'Philippe of Orléans'}, ISABELCARLOTAORL: {en: 'Elizabeth Charlotte'},
+};
+// Names too long for a card (two lines) or for a row of the chart (one).
+const SHORT_NAMES = {
+  'Estanislao II Augusto Poniatowski': 'Estanislao II Augusto', 'Stanisław II August Poniatowski': 'Stanisław II August',
+  'Juan II Casimiro Vasa': 'Juan II Casimiro', 'John II Casimir Vasa': 'John II Casimir',
+  'Miguel Korybut Wiśniowiecki': 'Miguel Korybut', 'Michał Korybut Wiśniowiecki': 'Michał Korybut',
+  'Carlos III de Nápoles y II de Hungría': 'Carlos II', 'Federico II Hohenstaufen': 'Federico II',
+  'Estanislao I Leszczyński': 'Estanislao I', 'Stanisław I Leszczyński': 'Stanisław I',
+  'Segismundo de Luxemburgo': 'Segismundo', 'Sigismund of Luxembourg': 'Sigismund',
+  'María Teresa de Austria': 'María Teresa', 'Maria Theresa of Austria': 'Maria Theresa',
+};
+// «Fernando I», not «Fernando I de Habsburgo»: with a number and the kingdom beside it, the rest is not needed.
+const shortName = (name, locale) => SHORT_NAMES[name] || name.replace(/^(.*? [IVX]+(?: \p{Lu}\p{L}+)*),? (?:del?|of|Holy) .*$/u, '$1').replace(REALMS[locale], '');
 const personById = new Map(PERSONAS.map(person => [person.id, person]));
 for (const [index, id] of LINE.slice(1).entries()) {
   const {padre, madre} = personById.get(id);
@@ -59,8 +74,8 @@ const history = locale => {
   const edition = EDITIONS[locale], ids = [...new Set(kingdoms.flatMap(row => row.rulers.map(([, , id]) => id)))], position = new Map(ids.map((id, i) => [id, i]));
   return {
     sovereigns: Object.fromEntries(HOME_YEARS.map(year => [year, sovereignsOf(year).map(({id, territory, from, to}) => ({
-      id, name: edition.name(id).replace(REALMS[locale], ''), fullName: edition.name(id), path: edition.path(id), territory: edition.territory(territory), from, to}))])),
-    kingdoms: {base: edition.base, people: ids.map(id => [edition.name(id), edition.path(id).slice(edition.base.length)]), rows: kingdoms.map(({kingdom, rulers, houses}) => ({
+      id, name: shortName(edition.name(id), locale), fullName: edition.name(id), path: edition.path(id), territory: edition.territory(territory), from, to}))])),
+    kingdoms: {base: edition.base, people: ids.map(id => [shortName(edition.name(id), locale), edition.path(id).slice(edition.base.length)]), rows: kingdoms.map(({kingdom, rulers, houses}) => ({
       name: edition.territory(kingdom), rulers: rulers.map(([from, to, id]) => [from, to, position.get(id)]), houses: houses.map(([from, to, house, color]) => [from, to, edition.house(house), color])}))},
     line: LINE.map((id, i) => ({id, name: LINE_NAMES[id]?.[locale] || edition.name(id), path: edition.path(id), born: personById.get(id).nac, died: personById.get(id).muer,
       ...(LINE[i + 1] && {parent: personById.get(LINE[i + 1]).madre === id ? 'mother' : 'father'})})),
