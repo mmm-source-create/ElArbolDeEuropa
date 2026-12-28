@@ -10,6 +10,7 @@ import {dynastyTexts, splitProfileParts} from '../src/domain/genealogy/dynastyTe
 import {escudoDe} from '../src/content/dinastias/escudos.js';
 import {ARMAS_GALERIAS} from '../src/content/dinastias/armasGalerias.js';
 import {HISTORIC_ARMS} from '../src/content/dinastias/escudosHistoricos.js';
+import {STORY_MAPS} from '../src/domain/genealogy/animatedHouses.js';
 import {HOUSE_MAPS, cutAt, houseEmbedUrl} from '../src/features/public/houseMaps.js';
 import {PERSONAS} from '../src/data/personas.js';
 import {slugPublico} from '../src/domain/people/personLabels.js';
@@ -155,12 +156,32 @@ test('every shield of the site is a published image, never a drawing of the Atla
   assert.deepEqual([...used].sort(), Object.keys(HISTORIC_ARMS).sort());
 });
 
-test('the animated maps stand on the pages of Habsburg and Nassau, with the years of the page', () => {
-  assert.deepEqual(Object.keys(HOUSE_MAPS), ['Habsburgo', 'Nassau']);
+test('the emperors of Russia after 1762 stand in the last branch of the Romanov page', () => {
+  const profile = FICHAS_DINASTIAS.Romanov, branchOf = branchByPerson(profile, PERSONAS);
+  for (const id of ['PETER3RUS', 'CATHERINE2RUS', 'PAUL1RUS', 'ALEXANDER1RUS', 'NICHOLAS1RUS']) assert.equal(branchOf.get(id), 'holstein', id);
+  assert.deepEqual(landsIn(profile, PERSONAS, 1783).flatMap(b => b.gobernantes.map(g => g.id)), ['CATHERINE2RUS']);
+});
+
+test('the map of a story covers its chapters', async () => {
+  const {HISTORIAS: stories} = await import('../src/data/historias.js');
+  for (const [id, map] of Object.entries(STORY_MAPS)) {
+    const story = stories.find(s => s.id === id);
+    assert.ok(story, id);
+    const years = new Set(story.pasos.map(p => p.anio).filter(y => y >= map.from && y <= map.to));
+    assert.ok(years.size >= 5, `${id}: ${years.size}`);
+  }
+});
+
+test('the animated maps carry the years of their page', () => {
+  assert.deepEqual(Object.keys(HOUSE_MAPS), ['Habsburgo', 'Nassau', 'Romanov', 'Valois-Borgoña', 'Vasa', 'Plantagenet-York', 'Plantagenet-Lancaster']);
   for (const [house, map] of Object.entries(HOUSE_MAPS)) {
-    assert.ok(FICHAS_DINASTIAS[house].cortes.includes(map.start), house);
+    // A house with a full profile gives its own years; the others need them in the map.
+    assert.notEqual(Boolean(FICHAS_DINASTIAS[house]), Boolean(map.years), house);
+    const years = FICHAS_DINASTIAS[house]?.cortes || map.years;
+    assert.ok(years.includes(map.start) && years.every((y, i) => !i || y > years[i - 1]), house);
     // The scale of years ends where the map stops.
-    assert.equal(FICHAS_DINASTIAS[house].cortes.at(-1), map.to);
+    assert.equal(years.at(-1), map.to);
+    if (map.years) assert.equal(years[0], map.from);
     const url = new URL(houseEmbedUrl(map, {en: true, theme: 'dark', year: 900}));
     assert.equal(url.origin, 'https://www.movingpolygons.com');
     assert.deepEqual(['lang', 'theme', 'year', 'controls', 'languages'].map(key => url.searchParams.get(key)), ['en', 'dark', String(map.from), '0', '0']);

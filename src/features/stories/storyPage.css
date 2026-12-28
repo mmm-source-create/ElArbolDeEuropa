@@ -108,3 +108,9 @@
   .story-next-reading:not([data-ending]) .story-follow-card > .story-cover,.story-follow-card:not(:first-child) > .story-cover { height:100%; aspect-ratio:auto; }
 }
 @media (prefers-reduced-motion:reduce) { .story-done svg,.story-next svg,.story-progress li { transition:none; } }
+/* The animated map of a story, with the chapters of the chosen year under it. */
+.story-map { margin-top:32px; }
+.story-map-chapters { display:flex; flex-wrap:wrap; gap:4px 22px; margin:0; padding:0; list-style:none; }
+.story-map-chapters a { display:inline-flex; align-items:center; gap:10px; min-height:44px; color:var(--eade-ink); font:600 var(--fs-md,13px)/1.4 var(--eade-sans); text-decoration:none; }
+.story-map-chapters a:hover { color:var(--eade-wine); text-decoration:underline; text-underline-offset:3px; }
+.story-map-chapters span { color:var(--eade-wine); font-variant-numeric:tabular-nums; }

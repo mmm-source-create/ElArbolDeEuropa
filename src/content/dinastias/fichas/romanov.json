@@ -114,7 +114,14 @@
    ],
    "de": "pedro",
    "texto": "Descendientes de Ana Petrovna y de Pedro III. En el Atlas sus soberanos figuran con la casa de Oldemburgo.",
-   "text": "Descendants of Anna Petrovna and Peter III. In the Atlas their sovereigns appear under the house of Oldenburg."
+   "text": "Descendants of Anna Petrovna and Peter III. In the Atlas their sovereigns appear under the house of Oldenburg.",
+   "soberanos": [
+    "PETER3RUS",
+    "CATHERINE2RUS",
+    "PAUL1RUS",
+    "ALEXANDER1RUS",
+    "NICHOLAS1RUS"
+   ]
   }
  ],
  "matrimonios": [
@@ -164,7 +171,7 @@
    "text": "The second line of the Romanovs descends from this wedding."
   }
  ],
- "maximo": 1743,
+ "maximo": 1815,
  "cortes": [
   1613,
   1630,
@@ -178,7 +185,14 @@
   1735,
   1741,
   1743,
-  1755
+  1755,
+  1772,
+  1783,
+  1795,
+  1809,
+  1815,
+  1828,
+  1855
  ],
  "cronologia": [
   {

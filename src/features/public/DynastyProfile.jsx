@@ -6,7 +6,7 @@ import {Pager, Portrait, Viewer, personPath} from './HouseReader.jsx';
 import {HouseSummary} from './DynastyParts.jsx';
 import {personThumbnail} from './personThumbnail.js';
 import {personaDates} from './publicShared.jsx';
-import AnimatedHouseMap from './AnimatedHouseMap.jsx';
+import AnimatedHouseMap, {YearScale} from './AnimatedHouseMap.jsx';
 import {useHouseChoice} from './useHouseVisit.js';
 import {HOUSE_MAPS, branchTreeLink, houseYearLink, rulersInYear} from './houseMaps.js';
 import {slugPublico} from '../../domain/people/personLabels.js';
@@ -73,17 +73,6 @@ function DynastyMap({ficha, year, en}) {
   </figure>;
 }
 
-// All the years in one line, like the scale of a player. On a narrow screen the line scrolls and keeps the chosen year in sight.
-function YearScale({years, year, max, onYear, en}) {
-  const scale = useRef(null);
-  useEffect(() => {
-    const line = scale.current, chosen = line?.querySelector('[aria-pressed="true"]');
-    if (chosen && line.scrollWidth > line.clientWidth) line.scrollTo({left: chosen.offsetLeft - (line.clientWidth - chosen.offsetWidth) / 2, behavior: 'smooth'});
-  }, [year]);
-  return <div ref={scale} className="house-years" role="group" aria-label={en ? 'Year' : 'Año'}>{years.map(anio => <button key={anio} type="button" aria-pressed={anio === year} title={anio === max ? (en ? 'Largest extent' : 'Mayor extensión') : undefined} onClick={() => onYear(anio)}>{anio}</button>)}</div>;
-}
-
-
 function Lands({ficha,house,name,en,year,setYear}) {
   const animated=HOUSE_MAPS[house];
   const years=useMemo(()=>ficha.cortes.map(c=>c.anio),[ficha]);
@@ -122,7 +111,7 @@ function Lands({ficha,house,name,en,year,setYear}) {
   </div>;
   return <section id={en?'lands':'tierras'} className="hr-block hr-lands">
     <header className="hr-heading"><div><small>{en?'Dynastic atlas':'Atlas dinástico'}</small><h2>{en?'Lands of the house':'Los dominios de la casa'}</h2></div></header>
-    {animated?<><AnimatedHouseMap map={animated} name={name} year={year} years={years} onYear={setYear} en={en}>
+    {animated?<><AnimatedHouseMap rulers map={animated} name={name} year={year} years={years} onYear={setYear} en={en}>
       <YearScale years={scale} year={year} max={ficha.mapa.maximo} onYear={setYear} en={en}/>
     </AnimatedHouseMap>{maximum}{rulerList}</>:<div className="hr-land-grid">
       {ficha.mapa.anios.includes(year)?<DynastyMap {...{ficha,year,en}}/>:<p className="house-no-map">{en?'The map covers the years 1200 to 1815.':'El mapa cubre los años 1200 a 1815.'}</p>}
@@ -136,6 +125,15 @@ function Lands({ficha,house,name,en,year,setYear}) {
     </div>}
     <p className="public-muted house-note">{en?'The list shows effective rule, excluding regencies, delegated powers and disputed titles. ':'La lista recoge el gobierno efectivo y excluye regencias, poderes delegados y títulos disputados. '}
     {animated?(en?'The animated map also shows lands held by other titles.':'El mapa animado incluye también tierras poseídas por otros títulos.'):(en?'The map groups areas by branch. Borders are approximate and some lands appear only in the list.':'El mapa agrupa las tierras por rama. Las fronteras son aproximadas y algunos territorios solo figuran en la lista.')}</p>
+  </section>;
+}
+
+// A house without a full profile: the animated map with its own years.
+function MapOnly({map,name,en,year,setYear}) {
+  const scale=map.years.includes(year)?map.years:[...map.years,year].sort((a,b)=>a-b);
+  return <section id={en?'lands':'tierras'} className="hr-block hr-lands">
+    <header className="hr-heading"><div><small>{en?'Dynastic atlas':'Atlas dinástico'}</small><h2>{en?'Lands of the house':'Los dominios de la casa'}</h2></div></header>
+    <AnimatedHouseMap map={map} name={name} year={year} years={map.years} onYear={setYear} en={en}><YearScale years={scale} year={year} onYear={setYear} en={en}/></AnimatedHouseMap>
   </section>;
 }
 
@@ -250,7 +248,7 @@ export default function DynastyProfile({ficha,house,name=house,parts,history,arm
     const requested=Number(new URLSearchParams(window.location.search).get('anio'));
     if(Number.isInteger(requested)&&requested>=map.from&&requested<=map.to)setYear(requested);
   },[map]);
-  if(!ficha)return <>{arms}{history}</>;
+  if(!ficha)return <>{map&&<MapOnly {...{map,name,en,year,setYear}}/>}{arms}{history}</>;
   return <>
     <Lands {...{ficha,house,name,en,year,setYear}}/>
     {arms}

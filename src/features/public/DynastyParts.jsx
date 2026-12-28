@@ -8,6 +8,7 @@ import DynastyArms, {ArmsCredit, ArmsSources} from '../../components/DynastyArms
 import {escudoDe, esEmblemaNoHeraldico, nombreEmblema} from '../../content/dinastias/escudos.js';
 import {HISTORIC_ARMS} from '../../content/dinastias/escudosHistoricos.js';
 import {englishCredit, englishReference} from '../english/imageCredits.js';
+import {HOUSE_MAPS} from '../../domain/genealogy/animatedHouses.js';
 
 function ShieldCredit({image, en}) {
   const say = text => en ? englishCredit(text) : text, author = en && image.en?.autor || say(image.autor);
@@ -51,7 +52,7 @@ export function Opening({d,house,href,relations,summary,history,en=false}) {
   const f=d.ficha, gallery=f?.armas||d.armas, shield=escudoDe(house);
   const links=[];
   const add=(when,es,english)=>{if(when)links.push(en?english:es);};
-  add(f?.cortes?.length,['#tierras','Mapa y tierras'],['#lands','Map and lands']);
+  add(f?.cortes?.length||HOUSE_MAPS[house],['#tierras','Mapa y tierras'],['#lands','Map and lands']);
   add(shield?.imagen||gallery?.length,['#escudo',esEmblemaNoHeraldico(shield)?'Emblema':'Heráldica'],['#arms-of-the-house',esEmblemaNoHeraldico(shield)?'Emblem':'Heraldry']);
   add(f?.ramas?.length,['#ramas-casa','Ramas'],['#branches','Branches']);
   add(f?.matrimonios?.length,['#matrimonios','Matrimonios'],['#marriages','Marriages']);

@@ -11,6 +11,7 @@ import {textoBusquedaPersona} from '../src/domain/people/personLabels.js';
 import {buildDynastyPages,auditDynasties} from '../src/domain/genealogy/dynastyModel.js';
 import {escudoDe} from '../src/content/dinastias/escudos.js';
 import {ArmsCredit} from '../src/components/DynastyArms.jsx';
+import {HOUSE_MAPS} from '../src/domain/genealogy/animatedHouses.js';
 
 // CI runs unit tests before site metadata is generated. Only the unrelated
 // cache version is a fixture; the dynasty data and page component remain real.
@@ -110,12 +111,12 @@ test('the requested drawings keep their authors, modifications and distinct lice
   assert.match(credit,/Arms_of_County_of_Burgundy/);assert.match(credit,/Parair/);assert.equal(escudoDe('Nassau').imagen.archivo,escudoDe('Ivrea').imagen.archivo);
 });
 
-test('house reader keeps the two animated maps opt-in and uses local cuts for the other houses',()=>{
-  for(const name of ['Habsburgo','Nassau','Borbón','Barberini']){
+test('house reader keeps the animated maps opt-in and uses local cuts for the other houses',()=>{
+  for(const name of ['Habsburgo','Nassau','Romanov','Vasa','Valois-Borgoña','Borbón','Barberini']){
     const p=house(name);
     const dom=new JSDOM(renderToStaticMarkup(React.createElement(DynastyPage,{slug:p.slug,initialData:p})));
     const doc=dom.window.document;
-    const animated=['Habsburgo','Nassau'].includes(name);
+    const animated=Boolean(HOUSE_MAPS[name]);
     assert.equal(Boolean(doc.querySelector('.house-animated-poster button')),animated,name);
     assert.equal(doc.querySelectorAll('iframe').length,0,name);
     assert.equal(Boolean(doc.querySelector('#tierras input[type=range]')),Boolean(p.ficha&&!animated),name);

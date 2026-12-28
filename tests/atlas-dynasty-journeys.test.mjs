@@ -38,7 +38,7 @@ for (const [house, profile] of Object.entries(FICHAS_DINASTIAS)) {
   });
 }
 
-for (const house of Object.keys(HOUSE_MAPS)) test(house+' · the year of an event and the annual rulers agree', () => {
+for (const house of Object.keys(HOUSE_MAPS).filter(house => FICHAS_DINASTIAS[house])) test(house+' · the year of an event and the annual rulers agree', () => {
   const profile=FICHAS_DINASTIAS[house], es=buildDynastyProfile(profile,PERSONAS,id=>({id}));
   const en=englishDynastyProfile(es,profile,p=>p,key=>'EN '+key,name=>name);
   const years=new Set([...profile.cortes, ...profile.matrimonios.map(m=>m.anio), ...profile.cronologia.map(c=>c.anio)]);
