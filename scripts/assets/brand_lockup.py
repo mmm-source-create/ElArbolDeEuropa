@@ -10,7 +10,7 @@ so the lockup never depends on a font being loaded.
 
 Writes public/brand/lockup-<language>-<theme>.svg and the drawing of the card for shared links,
 scripts/assets/tarjeta-<language>.svg, which og-card.mjs turns into an image. The header takes its shapes from the light ones
-(SiteLogo.jsx), so its widths there must match the ones printed here.
+(SiteLogo.jsx), so its widths there must match the ones printed here. favicons.mjs draws the icons from them.
 """
 import io
 import unicodedata
@@ -30,6 +30,7 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parents[2]
 FONT = "src/styles/fonts/dm-sans-latin-{}-normal.woff2"
 SIDE = 100       # the square
+CORNER = 24      # its corners, as round as a circle of this radius
 AIR = 16         # above and below, in the files: the accent needs it
 SPACE = 24       # between the square and the letters
 GAP = 0.27       # between the baseline of the name and the top of the subtitle, in ems of the name
@@ -98,6 +99,22 @@ def crown():
     return "".join(path)
 
 
+def square():
+    """The square, with corners of continuous curvature (G2).
+
+    Each corner is two mirrored cubic curves that meet on the diagonal. The first three points of each one lie
+    on the side, so the curve starts with no curvature, like the straight line it leaves.
+    """
+    start, handle, bend = 1.5 * CORNER, 0.95 * CORNER, CORNER * (1 - 0.5 ** 0.5)
+    corner = [(start, 0), (handle, 0), (2 * bend, 0), (bend, bend), (0, 2 * bend), (0, handle), (0, start)]
+    turns = (lambda x, y: (x, y), lambda x, y: (y, SIDE - x), lambda x, y: (SIDE - x, SIDE - y), lambda x, y: (SIDE - y, x))
+    path = []
+    for turn in turns:
+        points = [f"{x:.2f} {y:.2f}" for x, y in (turn(*point) for point in corner)]
+        path.append(("L" if path else "M") + points[0] + "C" + " ".join(points[1:4]) + "C" + " ".join(points[4:]))
+    return "".join(path) + "Z"
+
+
 def unaccented(text):
     return "".join(letter for letter in unicodedata.normalize("NFD", text) if not unicodedata.combining(letter))
 
@@ -135,10 +152,10 @@ def main():
     mark = crown()
     for locale, text in TEXT.items():
         shape = lockup(locale)
-        for theme, (square, figure, ink, muted) in THEMES.items():
+        for theme, (wine, figure, ink, muted) in THEMES.items():
             (ROOT / f"public/brand/lockup-{locale}-{theme}.svg").write_text(
                 f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 {-AIR} {shape["width"]} {SIDE + 2 * AIR}"><title>{text[0]}</title>'
-                f'<g id="mark"><path fill="{square}" d="M0 0h{SIDE}v{SIDE}H0z"/><path fill="{figure}" d="{mark}"/></g>'
+                f'<g id="mark"><path fill="{wine}" d="{square()}"/><path fill="{figure}" d="{mark}"/></g>'
                 f'<g fill="{ink}"><path id="name" d="{shape["title"]}"/></g>'
                 f'<g fill="{muted}"><path id="subtitle" d="{shape["subtitle"]}"/></g></svg>\n')
         (ROOT / f"scripts/assets/tarjeta-{locale}.svg").write_text(card(shape, mark))
