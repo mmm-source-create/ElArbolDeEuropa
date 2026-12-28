@@ -173,7 +173,7 @@ test('the map of a story covers its chapters', async () => {
 });
 
 test('the animated maps carry the years of their page', () => {
-  assert.deepEqual(Object.keys(HOUSE_MAPS), ['Habsburgo', 'Nassau', 'Romanov', 'Valois-Borgoña', 'Vasa', 'Plantagenet-York', 'Plantagenet-Lancaster']);
+  assert.deepEqual(Object.keys(HOUSE_MAPS), ['Habsburgo', 'Nassau', 'Romanov', 'Borbón', 'Valois-Borgoña', 'Vasa', 'Plantagenet-York', 'Plantagenet-Lancaster']);
   for (const [house, map] of Object.entries(HOUSE_MAPS)) {
     // A house with a full profile gives its own years; the others need them in the map.
     assert.notEqual(Boolean(FICHAS_DINASTIAS[house]), Boolean(map.years), house);

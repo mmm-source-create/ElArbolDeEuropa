@@ -112,7 +112,7 @@ test('the requested drawings keep their authors, modifications and distinct lice
 });
 
 test('house reader keeps the animated maps opt-in and uses local cuts for the other houses',()=>{
-  for(const name of ['Habsburgo','Nassau','Romanov','Vasa','Valois-Borgoña','Borbón','Barberini']){
+  for(const name of ['Habsburgo','Nassau','Romanov','Vasa','Valois-Borgoña','Borbón','Valois','Barberini']){
     const p=house(name);
     const dom=new JSDOM(renderToStaticMarkup(React.createElement(DynastyPage,{slug:p.slug,initialData:p})));
     const doc=dom.window.document;
