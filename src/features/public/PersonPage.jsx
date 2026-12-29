@@ -1,4 +1,5 @@
 import {uniqueSources} from '../../content/uniqueSources.js';
+import {armsImage} from '../../components/armsImage.js';
 import SectionNav from '../../components/SectionNav.jsx';
 import Institutions from '../../components/Institutions.jsx';
 // 6.3.2: la ficha de una persona vive en su propio módulo. Al hidratar una
@@ -64,7 +65,7 @@ function HouseArms({persona, locale}) {
   const en = locale === 'en', arms = persona.escudo, work = en && arms.en ? {...arms, ...arms.en} : arms;
   const house = profileLabel(persona, persona.dinastia), licence = en && arms.licencia === 'Dominio público' ? 'Public domain' : arms.licencia;
   return <figure className="public-portrait is-arms">
-    <div className="public-portrait-crop"><img src={arms.archivo} alt={en ? `${arms.emblemaEn} of the house of ${house}` : `${arms.emblema} de la casa ${house}`} decoding="async"/></div>
+    <div className="public-portrait-crop"><img src={armsImage(arms.archivo, 190)} alt={en ? `${arms.emblemaEn} of the house of ${house}` : `${arms.emblema} de la casa ${house}`} decoding="async"/></div>
     <figcaption><span>{en ? `No portrait recorded. ${arms.emblemaEn} of the house: ${house}.` : `Sin retrato registrado. ${arms.emblema} de la casa: ${house}.`}</span>
       <small>{work.autor} · {arms.licenciaUrl ? <a href={arms.licenciaUrl} target="_blank" rel="noreferrer">{licence}</a> : licence} · <a href={arms.fuente} target="_blank" rel="noreferrer">{en ? 'Source' : 'Fuente'}</a></small></figcaption>
   </figure>;

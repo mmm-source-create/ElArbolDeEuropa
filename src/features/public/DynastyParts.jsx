@@ -8,6 +8,7 @@ import LinkedText from './LinkedText.jsx';
 import {PersonaMiniCard, SectionHeading} from './publicShared.jsx';
 import DynastyArms, {ArmsCredit, ArmsSources} from '../../components/DynastyArms.jsx';
 import {esEmblemaNoHeraldico, nombreEmblema} from '../../content/dinastias/emblemas.js';
+import {armsImage} from '../../components/armsImage.js';
 import {armsOf} from '../../components/armsOf.js';
 import {HISTORIC_ARMS} from '../../content/dinastias/escudosHistoricos.js';
 import {englishCredit, englishReference} from '../english/imageCredits.js';
@@ -83,11 +84,11 @@ function ArmsGallery({items,parts,en}) {
   const selected=items[index],image=artwork(selected);
   const pager=<Pager {...{index,select,en}} count={items.length}/>;
   const credit=<ShieldCredit image={image} en={en}/>;
-  const img=<img src={image.archivo} alt={selected.blason} loading="lazy"/>;
+  const img=<img src={armsImage(image.archivo, 270)} alt={selected.blason} loading="lazy"/>;
   return <>
     <header className="hr-heading"><div><small>Armorial</small><h2>{en?'A history of the arms':'La historia del escudo'}</h2></div>{pager}</header>
     <div className="hr-plates" ref={strip}>{items.map((a,i)=><button type="button" key={a.titulo} aria-pressed={i===index} onClick={()=>select(i)}>
-      <img src={artwork(a).archivo} alt="" loading="lazy"/><span>{a.titulo}<small>{a.periodo}</small></span></button>)}</div>
+      <img src={armsImage(artwork(a).archivo, 32)} alt="" loading="lazy"/><span>{a.titulo}<small>{a.periodo}</small></span></button>)}</div>
     <div className="hr-plate">
       <button type="button" className="hr-specimen" aria-haspopup="dialog" aria-label={en?'Enlarge and view credits':'Ampliar y ver créditos'} onClick={event=>openPicture(event.currentTarget.querySelector('img'),()=>setZoom(true))}>
         <span>{img}</span><ZoomIn/>

@@ -11,6 +11,7 @@ import {europeMosaicAt} from '../src/cartography/europePanorama.js';
 import React from 'react';
 import {renderToStaticMarkup} from 'react-dom/server';
 import DynastyArms, {ArmsCredit} from '../src/components/DynastyArms.jsx';
+import {armsImage} from '../src/components/armsImage.js';
 import {ESCUDOS, escudoDe, CREDITOS_ESCUDOS} from '../src/content/dinastias/escudos.js';
 
 const read = path => fs.readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
@@ -91,7 +92,7 @@ test('los escudos de Wikimedia Commons se muestran con autor y licencia, sin con
       assert.doesNotMatch(file, /<script|javascript:|<foreignObject|\son[a-z]+\s*=/i, credit.archivo);
     }
     const html = renderToStaticMarkup(React.createElement(DynastyArms, {dinastia: credit.dinastia, size: 40}));
-    assert.match(html, new RegExp(`^<img[^>]+src="${credit.archivo.replace(/[.()]/g, '\\$&')}"`), credit.dinastia);
+    assert.match(html, new RegExp(`^<img[^>]+src="${armsImage(credit.archivo, 40).replace(/[.()]/g, '\\$&')}"`), credit.dinastia);
     const caption = renderToStaticMarkup(React.createElement(ArmsCredit, {dinastia: credit.dinastia}));
     assert.ok(caption.includes(credit.licencia) && caption.includes(credit.procedencia||'Wikimedia Commons'), credit.dinastia);
   }

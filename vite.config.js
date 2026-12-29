@@ -42,12 +42,15 @@ const lightCards = () => ({
 // the tests keep reading the whole files; each piece checks that nothing the browser uses is lost.
 // - Stories: their chapters without the text, which the Atlas asks for when a story opens (public/historias-meta).
 // - Portraits: the sizes of each file, instead of the address of every size.
+// - Pictures of people: the file, the framing and the description. The credit is in the record of each person, which the
+//   profile asks for when «Sobre el retrato» opens.
 // - German territories: the entities of a cartographic review, without its map assignments.
 const browserModule = async file => import(new URL(file, import.meta.url));
 export const slimStories = stories => stories.map(story => ({...story, pasos: story.pasos?.map(({texto: _texto, ...step}) => step)}));
 export const shortVariants = variants => Object.entries(variants).map(([src, {width, height, variants: sizes}]) => [src, width, height, sizes.map(size => size.width)]);
 export const fullVariants = list => Object.fromEntries(list.map(([src, width, height, sizes]) => [src, {width, height,
   variants: sizes.map(size => ({src: src.replace('/personas-img/', '/personas-img/responsive/').replace(/\.[^.]+$/, `-${size}.webp`), width: size}))}]));
+export const slimPortraits = portraits => Object.fromEntries(Object.entries(portraits).map(([id, {archivo, encuadre, posicion, zoom, alt}]) => [id, {archivo, encuadre, posicion, zoom, alt}]));
 const lightData = () => ({
   name: 'light-data',
   apply: 'build',
@@ -70,6 +73,10 @@ const lightData = () => ({
       const functions = value => typeof value === 'function' || Boolean(value) && typeof value === 'object' && Object.values(value).some(functions);
       if (functions(HISTORIAS) || functions(EVENTOS_HISTORICOS)) throw new Error('Las historias ya no son solo datos: revisar light-data en vite.config.js');
       return {code: `export const EVENTOS_HISTORICOS=${json(EVENTOS_HISTORICOS)};export const HISTORIAS=${json(slimStories(HISTORIAS))};`, map: null};
+    }
+    if (file.endsWith('/src/data/imagenesPersonas.js')) {
+      const {IMAGENES_PERSONAS} = await browserModule('./src/data/imagenesPersonas.js');
+      return {code: `export const IMAGENES_PERSONAS=${json(slimPortraits(IMAGENES_PERSONAS))};export default IMAGENES_PERSONAS;`, map: null};
     }
     if (file.endsWith('/src/data/imageVariants.js')) {
       const {IMAGE_VARIANTS} = await browserModule('./src/data/imageVariants.js'), short = shortVariants(IMAGE_VARIANTS);
