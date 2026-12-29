@@ -1,4 +1,4 @@
-import {reviewedLayerLocations, reviewedLayerActive, reviewedLayerEvidence} from './locationMapPilot.js';
+import {reviewedLayerLocations, reviewedLayerActive, reviewedLayerEvidence} from './reviewedLayers.js';
 import {supersededRegionalLayers} from './regions/regionalExtentRoutes.js';
 import {territorialColor, coalesceTerritorialLayers} from './territorialIdentity.js';
 const FRAME_ONLY_LAYERS = new Set(['Marco jurídico del Sacro Imperio']);

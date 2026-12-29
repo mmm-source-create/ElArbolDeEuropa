@@ -104,7 +104,7 @@ test('6.3.3: el árbol completo usa el mismo cálculo, con columnas por dinastí
   const generator = fs.readFileSync('scripts/generate/generate-tree-base.mjs', 'utf8');
   assert.match(generator, /layoutSelection\(PERSONAS, BY_ID, HIJOS_POR_ID, \{swapLimit: Infinity\}\)/);
   assert.doesNotMatch(generator, /function computeTreeLayout/);
-  const explorer = fs.readFileSync('src/features/atlas/Explorer.jsx', 'utf8');
+  const explorer = fs.readFileSync('src/features/atlas/state/useAtlasTree.js', 'utf8');
   assert.match(explorer, /visiblePeople\.length === PERSONAS\.length \|\| visiblePeople\.length > SELECTION_TREE_LIMIT/);
   assert.match(explorer, /columnOf: baseColumns/);
 });

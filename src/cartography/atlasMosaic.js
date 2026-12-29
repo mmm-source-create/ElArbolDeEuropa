@@ -2,7 +2,7 @@ import {PERSONAS} from '../data/personas.js';
 import {idsDeGobiernoEnAño} from './kingdomMaps.js';
 import {listaReinados, reinadoEsEfectivo} from '../domain/government/reigns.js';
 import {evidenceReady, personClaims} from '../evidence/evidenceRuntime.js';
-import {mapLocationsForGovernment, pilotJurisdictionsFor, reviewedLayerCovered} from './locationMapPilot.js';
+import {reviewedLocationsForGovernment, pilotJurisdictionsFor, reviewedLayerCovered} from './reviewedLayers.js';
 import {compareEs, mosaicPalette, politicalMosaicAt} from './locationMosaic.js';
 import {isCompletionSupplement} from './regions/germanyCompletionRoutes.js';
 import {territorialIdentity, territorialLabel} from './territorialIdentity.js';
@@ -63,7 +63,7 @@ function approximateGovernmentLayers(data, people, year, directByLocation, palet
       if (namedLayers.some(entry => !isCompletionSupplement(entry.name) && reviewedLayerCovered(data, entry, year))) continue;
 
       const oldIds = idsDeGobiernoEnAño(government, year, person.id);
-      const mappedIds = mapLocationsForGovernment(data, government, year, person.id, oldIds)
+      const mappedIds = reviewedLocationsForGovernment(data, government, year, person.id, oldIds)
         .filter(id => !directByLocation.has(id));
       if (!mappedIds.length) continue;
 

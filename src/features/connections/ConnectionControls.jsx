@@ -18,8 +18,9 @@ const NOTHING={dynasties:[],territories:[],stories:[],events:[],normalize:normal
 
 // Card over the tree, like the filters: the tree keeps its place and draws the path.
 export default function ConnectionControls({vm,mobile=false}) {
- const {connectionIds:ids,setConnectionIds:onChange,connectionCriterion:criterion,setConnectionCriterion:onCriterion,connectionResult:result,connectionRoute:route,connectionRoutes:routes,
-  setConnectionRouteIndex,connectionAlone,setConnectionAlone,connectionFitsTree,endConnection,seleccionarPersonaPorId:onSelect,locale}=vm;
+ const {seleccionarPersonaPorId:onSelect} = vm.selection;
+ const {connectionIds:ids, setConnectionIds:onChange, connectionCriterion:criterion, setConnectionCriterion:onCriterion, connectionResult:result, connectionRoute:route, connectionRoutes:routes, setConnectionRouteIndex, connectionAlone, setConnectionAlone, connectionFitsTree, endConnection} = vm.connection;
+ const {locale} = vm;
  const en=locale==='en',tr=(es,english)=>en?english:es;
  const [query,setQuery]=useState('');
  const [shareStatus,setShareStatus]=useState('');

@@ -11,7 +11,8 @@ import AtlasSearch from './AtlasTopbar.jsx';
 
 // Tree, map, both or Europe. At the top on a computer; within reach of the thumb on a phone.
 export function AtlasViews({vm, mobile, showTree, showMap}) {
-  const {atlasScene, changeAtlasScene, locale, setVistasActivas} = vm;
+  const {atlasScene, changeAtlasScene, setVistasActivas} = vm.surface;
+  const {locale} = vm;
   const en = locale === 'en', tr = (es, english) => en ? english : es;
   const europe = atlasScene === 'europa';
   const views = [
@@ -32,7 +33,10 @@ export function AtlasViews({vm, mobile, showTree, showMap}) {
 }
 
 export function AtlasFiltersToggle({vm, filterCount = 0}) {
-  const {alternarPanelAuxiliar, atlasScene, historiaActiva, locale, mode, mostrarFiltros} = vm;
+  const {alternarPanelAuxiliar, atlasScene, mostrarFiltros} = vm.surface;
+  const {historiaActiva} = vm.story;
+  const {mode} = vm.tree;
+  const {locale} = vm;
   const en = locale === 'en', tr = (es, english) => en ? english : es;
   const connecting = mode === 'conexion';
   if (atlasScene === 'europa') return null;
@@ -43,7 +47,12 @@ export function AtlasFiltersToggle({vm, filterCount = 0}) {
 
 // Barra única del Atlas: buscar, elegir vista y filtrar. Lo que se usa menos va en «Más opciones».
 export default function AtlasToolbar({vm, mobile, showTree, showMap, closeOtherToolbarMenus, onToolbarMenuToggle, openGuide, toolsMenuRef, filterCount = 0, searchOpen, searchResults, setSearchOpen, siteMenuOpen = false, onSiteMenu}) {
-  const {alternarPanelAuxiliar, atlasScene, compartirPersona, endConnection, getExportSelection, locale, mode, modoTrabajo, mostrarBiografia, mostrarCronologia, papalCompact, seleccion, setFocoMenuOpen, setModoTrabajo, setPapalCompact, shareStatus, startConnection, visiblePeople} = vm;
+  const {alternarPanelAuxiliar, atlasScene, modoTrabajo, mostrarBiografia, mostrarCronologia, setModoTrabajo} = vm.surface;
+  const {seleccion} = vm.selection;
+  const {endConnection, startConnection} = vm.connection;
+  const {compartirPersona, getExportSelection, shareStatus} = vm.sharing;
+  const {mode, papalCompact, setPapalCompact, visiblePeople} = vm.tree;
+  const {locale} = vm;
   const en = locale === 'en', tr = (es, english) => en ? english : es;
   const europe = atlasScene === 'europa';
   const reducedMotion = useReducedMotion();
@@ -57,7 +66,6 @@ export default function AtlasToolbar({vm, mobile, showTree, showMap, closeOtherT
   const connecting = mode === 'conexion';
   const toggleConnection = () => {
     if (connecting) endConnection(); else startConnection();
-    setFocoMenuOpen(false);
     closeMenu();
   };
   // The timeline opens under the canvas, out of view: go to it.

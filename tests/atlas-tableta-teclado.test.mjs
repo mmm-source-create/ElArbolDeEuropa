@@ -12,7 +12,7 @@ test('una sola tarjeta del árbol entra en el recorrido del tabulador', () => {
   const card = tabStop => renderToStaticMarkup(React.createElement(PersonBox, {p: BY_ID.CARLOS5, cls: 'box', hasDescendants: true, tabStop}));
   assert.equal(card(true).match(/tabindex="0"/g).length, 2);
   assert.equal(card(false).match(/tabindex="-1"/g).length, 2);
-  assert.match(fs.readFileSync('src/features/atlas/Explorer.jsx', 'utf8'), /tabStop=\{id === tabStopId\}/);
+  assert.match(fs.readFileSync('src/features/atlas/state/usePersonCards.jsx', 'utf8'), /tabStop=\{id === tabStopId\}/);
 });
 
 test('la hoja de la ficha usa el mismo ancho en el estilo y en el código', () => {

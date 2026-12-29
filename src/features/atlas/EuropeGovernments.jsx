@@ -11,7 +11,6 @@ import {FILTER_REGIONS,regionResolver} from '../../domain/filters/filterRegions.
 import {englishLabel,englishNote} from '../english/v6/englishRuntime.js';
 import {translatedEquivalent} from '../english/routes.js';
 import {civilRange, mandatoEnDia} from '../../domain/time/dayModel.js';
-import {formatMonth} from '../../domain/time/atlasDate.js';
 
 const {personRegion}=regionResolver(componentesDe);
 // Entities of the government table that are not components of a mapped root.

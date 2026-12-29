@@ -13,7 +13,7 @@ async function renderTopbar(query) {
   const {createRoot} = await import('react-dom/client');
   const {act} = React;
   const {default: AtlasTopbar} = await import('../src/features/atlas/view/AtlasTopbar.jsx');
-  const vm = {locale: 'es', query, setQuery() {}, queryTrim: query, searchMatchIds: query ? ['GALILEO'] : [], currentSearchIndex: 0, irACoincidencia() {}, anioGlobal: 1500, anioInput: '1500', atlasScene: 'atlas', positions: {}, gobernantesActivosEnAnio: [], personasVivasEnAnio: []};
+  const vm = {locale: 'es', filters: {query, setQuery() {}, queryTrim: query, searchMatchIds: query ? ['GALILEO'] : [], currentSearchIndex: 0, irACoincidencia() {}}, date: {anioGlobal: 1500, anioInput: '1500', gobernantesActivosEnAnio: [], personasVivasEnAnio: []}, surface: {atlasScene: 'atlas'}, tree: {positions: {}}, selection: {}, story: {}, connection: {}, growth: {ids: null}};
   const root = createRoot(document.getElementById('root'));
   await act(async () => root.render(React.createElement(AtlasTopbar, {vm, searchOpen: false, searchResults: results, setSearchOpen() {}})));
   return {dom, root, act};

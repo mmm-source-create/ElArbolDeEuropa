@@ -2,8 +2,8 @@
 // Up to 1788 the bar moves by years; from January 1789 to December 1815 by
 // months (V7 proposal, §3–4). A month shows the situation on its last day.
 import {useEffect, useMemo, useRef} from 'react';
-import {MONTHLY_THROUGH, isMonthlyYear, effectiveMonth, stepAtlasDate, formatMonth, formatAtlasDate} from '../../domain/time/atlasDate.js';
-import {civilDate, civilRange, mandatosAlFinalDelMes} from '../../domain/time/dayModel.js';
+import {MONTHLY_THROUGH, effectiveMonth, stepAtlasDate, formatMonth, formatAtlasDate} from '../../domain/time/atlasDate.js';
+import {civilDate, mandatosAlFinalDelMes} from '../../domain/time/dayModel.js';
 import {atlasChangeIndex, changesInMonth, monthsWithChanges} from '../../cartography/atlasChanges.js';
 import {NAPOLEONIC_TRANSFERS} from '../../cartography/napoleonic/transfers1815.js';
 import {TRANSFER_DATES, UNDATED_REASONS, undatedReason} from '../../cartography/napoleonic/dates1815.js';

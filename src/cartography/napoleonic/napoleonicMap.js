@@ -7,7 +7,7 @@
 // The annual map shows the situation at the end of each year: a change that
 // took effect during a year is drawn from that year on.
 import {PERSONAS} from '../../data/personas.js';
-import {reviewedEuropeMosaicAt} from '../europePanorama.js';
+import {reviewedEuropeMosaicAt} from '../reviewedEuropeMosaic.js';
 import {NAPOLEONIC_POLITIES} from './polities1815.js';
 import {NAPOLEONIC_TRANSFERS} from './transfers1815.js';
 import {TRANSFER_DATES, undatedReason} from './dates1815.js';

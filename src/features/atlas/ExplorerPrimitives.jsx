@@ -3,7 +3,7 @@ import {formatHistoricalDate, calendarLabel, historicalDay} from '../../domain/t
 import StoryCollectionTags from '../stories/StoryCollectionTags.jsx';
 import {governmentSummary} from '../../domain/government/governmentPresentation.js';
 import {territoriosDe} from '../../domain/genealogy/personAccessors.js';
-import React, { useState } from "react";
+import React from "react";
 import { ArrowRight, BookOpen, ChevronDown, ChevronRight, ExternalLink, Flag, Heart, Mail, Scale, X } from "lucide-react";
 import { PERSONAS } from "../../data/personas.js";
 import { HISTORIAS } from "../../data/historias.js";

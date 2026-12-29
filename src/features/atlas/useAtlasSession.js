@@ -2,6 +2,8 @@ import { useEffect, useLayoutEffect, useRef } from 'react';
 import { writeAtlasSession, sanitizeSession } from './atlasSession.js';
 import {rememberAtlasEntry} from './atlasNavigation.js';
 
+const sameValues = (a, b) => Object.keys(b).every(key => Object.is(a[key], b[key]));
+
 export function useAtlasSession(state, scrollRef, timelineRef, captureExtra) {
   const latest = useRef({ state, captureExtra });
   const lastPositions = useRef({ treeCenter: state.treeCenter, timelineScroll: state.timelineScroll, timelineAnchor: state.timelineAnchor });
@@ -22,10 +24,16 @@ export function useAtlasSession(state, scrollRef, timelineRef, captureExtra) {
       return snapshot;
     } catch { /* sessionStorage may be unavailable. */ }
   };
+  // The state is put together in every render: it is saved only when something in it changes, not each time that the
+  // pointer crosses a card.
+  const saved = useRef(null), pending = useRef(null);
   useEffect(() => {
-    const timer = setTimeout(save, 180);
-    return () => clearTimeout(timer);
-  }, [state]);
+    if (saved.current && sameValues(saved.current, state)) return;
+    saved.current = state;
+    clearTimeout(pending.current);
+    pending.current = setTimeout(save, 180);
+  });
+  useEffect(() => () => { clearTimeout(pending.current); saved.current = null; }, []);
   useEffect(() => {
     let timer;
     const schedule = () => { clearTimeout(timer); timer = setTimeout(save, 180); };

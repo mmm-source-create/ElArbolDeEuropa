@@ -114,16 +114,14 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
   }, [sheetProfile, sheet]);
   const openGuide = () => { guideOpenerRef.current = document.activeElement; setGuideOpen(true); };
   const closeGuide = () => { setGuideOpen(false); requestAnimationFrame(() => (guideOpenerRef.current?.isConnected ? guideOpenerRef.current : toolsMenuRef.current?.querySelector('summary'))?.focus()); };
-  const {
-    locale, territorios,
-    dinastias, titulos, siglos, relaciones, seleccion, mode, anioGlobal, atlasScene,
-    infoProyecto, setInfoProyecto, favoritosOpen, setFavoritosOpen, soloFavoritos, soloDocumentados, historiaPasoIndex,
-    personHistory, modoTrabajo, setModoTrabajo, historiaActiva, opciones,
-    actualizarAnioDesdeRango, mostrarArbol, mostrarMapa, mostrarFiltros, mostrarBiografia, mostrarCronologia, vistaPrincipal,
-    alternarPanelAuxiliar, queryTrim, seleccionarPersonaPorId, centrarSeleccion,
-    seleccionarEvento, aplicarPasoHistoria, iniciarHistoria, cambiarPasoHistoria, salirHistoria, filtrosActivosCompactos,
-    cambiarIdioma,
-  } = vm;
+  const {anioGlobal, actualizarAnioDesdeRango} = vm.date;
+  const {atlasScene, infoProyecto, setInfoProyecto, modoTrabajo, setModoTrabajo, mostrarArbol, mostrarMapa, mostrarFiltros, mostrarBiografia, mostrarCronologia, vistaPrincipal, alternarPanelAuxiliar} = vm.surface;
+  const {territorios, dinastias, titulos, siglos, relaciones, soloFavoritos, soloDocumentados, opciones, queryTrim, filtrosActivosCompactos} = vm.filters;
+  const {setFavoritosOpen} = vm.favorites;
+  const {seleccion, personHistory, seleccionarPersonaPorId, centrarSeleccion} = vm.selection;
+  const {historiaPasoIndex, historiaActiva, seleccionarEvento, aplicarPasoHistoria, iniciarHistoria, cambiarPasoHistoria, salirHistoria} = vm.story;
+  const {mode} = vm.tree;
+  const {locale, cambiarIdioma} = vm;
   const en = locale === 'en';
   // A phone shows one canvas at a time: with both views active, the tree.
   const showTree = mostrarArbol, showMap = mostrarMapa && !(mobile && mostrarArbol);
@@ -138,9 +136,9 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
   const canAddFamily = Boolean(seleccion && !historiaActiva && vm.growth.ids !== null && vm.growth.additions.family.length);
   const prepareTutorialPerson = (id) => {
     if (historiaActiva) salirHistoria();
-    vm.changeAtlasScene('atlas');
-    vm.setMode('view');
-    vm.setVistasActivas({arbol:true,mapa:mostrarMapa});
+    vm.surface.changeAtlasScene('atlas');
+    vm.tree.setMode('view');
+    vm.surface.setVistasActivas({arbol:true,mapa:mostrarMapa});
     if (!mostrarBiografia) alternarPanelAuxiliar('biografia');
     setBioMobileOpen(true);
     seleccionarPersonaPorId(id);
@@ -148,61 +146,61 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
   const tutorialAction = (step) => {
     if (!ready) return;
     if (step.action === 'search') {
-      vm.changeAtlasScene('atlas');
-      vm.setQuery(locale === 'en' ? 'Charles V' : 'Carlos V');
+      vm.surface.changeAtlasScene('atlas');
+      vm.filters.setQuery(locale === 'en' ? 'Charles V' : 'Carlos V');
       setSearchOpen(true);
       document.getElementById('atlas-person-search')?.focus();
     } else if (['select','sources','relative'].includes(step.action)) {
       prepareTutorialPerson(step.person);
       if (step.action === 'sources' || step.action === 'relative') requestAnimationFrame(() => scrollToBioSection(step.action === 'sources' ? 'fuentes' : 'familia'));
     } else if (step.action === 'family') {
-      vm.setVistasActivas({arbol:true,mapa:mostrarMapa});
+      vm.surface.setVistasActivas({arbol:true,mapa:mostrarMapa});
       vm.growth.onExpand('family');
     } else if (step.action === 'year') actualizarAnioDesdeRango(step.year);
     else if (step.action === 'timeline') { if (!mostrarCronologia) alternarPanelAuxiliar('cronologia'); }
     else if (step.action === 'connection') {
       prepareTutorialPerson(step.people[0]);
-      vm.startConnection(step.people, step.criterion || 'matrimonio');
+      vm.connection.startConnection(step.people, step.criterion || 'matrimonio');
     } else if (step.action === 'connectionExit') {
-      if (mode === 'conexion') vm.endConnection();
+      if (mode === 'conexion') vm.connection.endConnection();
     } else if (step.action === 'personalMap') {
       prepareTutorialPerson(step.person);
       actualizarAnioDesdeRango(step.year);
-      vm.setVistasActivas({arbol:false,mapa:true});
+      vm.surface.setVistasActivas({arbol:false,mapa:true});
     } else if (step.action === 'europe') {
-      vm.setMode('view');
+      vm.tree.setMode('view');
       if (historiaActiva) salirHistoria();
       actualizarAnioDesdeRango(step.year);
-      vm.changeAtlasScene('europa');
+      vm.surface.changeAtlasScene('europa');
     } else if (step.action === 'atlas') {
-      vm.setMode('view');
-      vm.changeAtlasScene('atlas');
-      vm.setVistasActivas({arbol:true,mapa:true});
+      vm.tree.setMode('view');
+      vm.surface.changeAtlasScene('atlas');
+      vm.surface.setVistasActivas({arbol:true,mapa:true});
     } else if (['filters','filterHouse','filterGovernment'].includes(step.action)) {
-      vm.changeAtlasScene('atlas');
+      vm.surface.changeAtlasScene('atlas');
       if (!mostrarFiltros) alternarPanelAuxiliar('filtros');
       if (step.action !== 'filters') {
-        vm.limpiarSoloFiltros();
+        vm.filters.limpiarSoloFiltros();
         vm.growth.onExpand('family');
-        vm.setDinastias(['Habsburgo']);
+        vm.filters.setDinastias(['Habsburgo']);
         if (step.action === 'filterGovernment') {
-          vm.setTerritorios(['Castilla']);
-          vm.setTerritorialFilterMode('government');
+          vm.filters.setTerritorios(['Castilla']);
+          vm.filters.setTerritorialFilterMode('government');
           actualizarAnioDesdeRango(step.year);
         }
       }
-    } else if (step.action === 'clearFilters') vm.limpiarSoloFiltros();
+    } else if (step.action === 'clearFilters') vm.filters.limpiarSoloFiltros();
     else if (step.action === 'favorite') {
       prepareTutorialPerson(step.person);
-      vm.setFavoritos(previous => [...new Set([...previous,step.person])]);
-    } else if (step.action === 'share') vm.compartirPersona();
+      vm.favorites.setFavoritos(previous => [...new Set([...previous,step.person])]);
+    } else if (step.action === 'share') vm.sharing.compartirPersona();
     else if (step.action === 'favorites') {
-      vm.changeAtlasScene('atlas');
+      vm.surface.changeAtlasScene('atlas');
       setFavoritosOpen(true);
     }
     else if (step.action === 'center') {
-      vm.changeAtlasScene('atlas');
-      vm.setVistasActivas({arbol:true,mapa:mostrarMapa});
+      vm.surface.changeAtlasScene('atlas');
+      vm.surface.setVistasActivas({arbol:true,mapa:mostrarMapa});
       centrarSeleccion();
     }
   };
@@ -313,7 +311,7 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
 
 
       <StoryWorkspace active={Boolean(historiaActiva)} over={atlasScene==='atlas'}>
-      {historiaActiva && <StoryAtlasGuide locale={locale} story={historiaActiva} index={historiaPasoIndex} returnPath={vm.storyReturn} count={vm.growth.ids?.length || 0} onStep={cambiarPasoHistoria} onCenter={()=>aplicarPasoHistoria(historiaActiva,historiaPasoIndex,{replace:true})} onExit={salirHistoria} onPerson={()=>{if(atlasScene==='europa')vm.changeAtlasScene('atlas');if(!mostrarBiografia)alternarPanelAuxiliar('biografia');setBioMobileOpen(true);}}/>}
+      {historiaActiva && <StoryAtlasGuide locale={locale} story={historiaActiva} index={historiaPasoIndex} returnPath={vm.story.storyReturn} count={vm.growth.ids?.length || 0} onStep={cambiarPasoHistoria} onCenter={()=>aplicarPasoHistoria(historiaActiva,historiaPasoIndex,{replace:true})} onExit={salirHistoria} onPerson={()=>{if(atlasScene==='europa')vm.surface.changeAtlasScene('atlas');if(!mostrarBiografia)alternarPanelAuxiliar('biografia');setBioMobileOpen(true);}}/>}
       {/* V5.20 · Atlas y Europa comparten URL y se deslizan como dos paneles contiguos. */}
       <div className={`atlas-scenes is-${atlasScene}${sceneSliding ? ' is-sliding' : ''}`}>
       <div className="atlas-scenes-track">
@@ -334,7 +332,7 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
           {showTree && <AtlasTreeStage vm={vm} setGuideOpen={openGuide} treeListOpen={treeListOpen} showMap={showMap} />}
 
           {/* With both views, the map sits in the corner of the tree, once there is a person to show. */}
-          {showMap && atlasScene === 'atlas' && (!showTree || (seleccion && vm.visiblePeople.length > 0)) && <React.Suspense fallback={<section className="workspace-stage workspace-map-stage" aria-busy="true"/>}><AtlasMapStage vm={vm} inset={showTree} /></React.Suspense>}
+          {showMap && atlasScene === 'atlas' && (!showTree || (seleccion && vm.tree.visiblePeople.length > 0)) && <React.Suspense fallback={<section className="workspace-stage workspace-map-stage" aria-busy="true"/>}><AtlasMapStage vm={vm} inset={showTree} /></React.Suspense>}
         </main>
 
         {!sheetProfile && biography}
@@ -343,7 +341,7 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
       {mostrarCronologia && atlasScene === 'atlas' && <AtlasTimeline vm={vm}/>}
       </div>
       <div className="atlas-europe-pane" hidden={atlasScene !== 'europa' && !sceneSliding}>
-      {(atlasScene === 'europa' || sceneSliding) && <React.Suspense fallback={<p role="status">{en ? 'Preparing Europe in this year…' : 'Preparando Europa en este año…'}</p>}><EuropeYearView viewState={vm.europeView} onViewStateChange={vm.updateEuropeView} year={anioGlobal ?? 1500} month={vm.fechaMes} onDateChange={vm.cambiarFechaAtlas} onYearChange={actualizarAnioDesdeRango} onSelect={id=>seleccionarPersonaPorId(id,{abrirAtlas:true})} onEvent={seleccionarEvento} timeline={mostrarCronologia && atlasScene === 'europa' ? <AtlasTimeline vm={vm}/> : null} locale={locale}/></React.Suspense>}
+      {(atlasScene === 'europa' || sceneSliding) && <React.Suspense fallback={<p role="status">{en ? 'Preparing Europe in this year…' : 'Preparando Europa en este año…'}</p>}><EuropeYearView viewState={vm.surface.europeView} onViewStateChange={vm.surface.updateEuropeView} year={anioGlobal ?? 1500} month={vm.date.fechaMes} onDateChange={vm.date.cambiarFechaAtlas} onYearChange={actualizarAnioDesdeRango} onSelect={id=>seleccionarPersonaPorId(id,{abrirAtlas:true})} onEvent={seleccionarEvento} timeline={mostrarCronologia && atlasScene === 'europa' ? <AtlasTimeline vm={vm}/> : null} locale={locale}/></React.Suspense>}
       </div>
       </div>
       </div>
@@ -352,7 +350,7 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
       <AtlasYearBar vm={vm} mobile={mobile}>{mobile && <><AtlasViews vm={vm} mobile showTree={showTree} showMap={showMap}/><AtlasFiltersToggle vm={vm} filterCount={filterCount}/></>}</AtlasYearBar>
       {sheetProfile && biography && createPortal(<div className="wrap atlas-mobile-profile-root"><div className="workspace-grid">{biography}</div></div>,document.body)}
 
-      {guideOpen && <AtlasGuide locale={locale} onClose={closeGuide} onAction={tutorialAction} selectedId={seleccion?.id} selectedInTree={Boolean(vm.positions[seleccion?.id])} canExpand={canAddFamily} exampleReady={!historiaActiva && mode === 'view' && atlasScene === 'atlas'} hasFilters={filterCount > 0} onClearFilters={vm.limpiarSoloFiltros} getExportSelection={vm.getExportSelection} favoriteSaved={vm.favoritos.includes('CARLOS5')} shareStatus={vm.shareStatus} ready={ready} />}
+      {guideOpen && <AtlasGuide locale={locale} onClose={closeGuide} onAction={tutorialAction} selectedId={seleccion?.id} selectedInTree={Boolean(vm.tree.positions[seleccion?.id])} canExpand={canAddFamily} exampleReady={!historiaActiva && mode === 'view' && atlasScene === 'atlas'} hasFilters={filterCount > 0} onClearFilters={vm.filters.limpiarSoloFiltros} getExportSelection={vm.sharing.getExportSelection} favoriteSaved={vm.favorites.favoritos.includes('CARLOS5')} shareStatus={vm.sharing.shareStatus} ready={ready} />}
       {infoProyecto && createPortal(<ModalProyecto seccion={infoProyecto} onClose={() => setInfoProyecto(null)} persona={seleccion} onStartHistoria={iniciarHistoria} locale={locale} />,
       document.body)}
 

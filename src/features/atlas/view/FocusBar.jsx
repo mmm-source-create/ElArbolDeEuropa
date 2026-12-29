@@ -3,7 +3,8 @@ import {ALCANCES_FOCO} from '../../../domain/genealogy/relationshipGraph.js';
 
 // Barra del modo foco.
 export default function FocusBar({vm}) {
-  const {focoAlcance, focoId, focoSet, locale, setFocoAlcance, setFocoId, setMode, visiblePeople} = vm;
+  const {focoAlcance, focoId, focoSet, setFocoAlcance, setFocoId, setMode, visiblePeople} = vm.tree;
+  const {locale} = vm;
   const en=locale==='en',tr=(es,english)=>en?english:es;
   const scopeLabels={cercana:'Close family',ascendencia:'Ancestors',descendencia:'Descendants'};
   return (

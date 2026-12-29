@@ -1,7 +1,7 @@
 import {gobiernosDe} from '../domain/genealogy/personAccessors.js';
 import {gobiernoEfectivo} from '../domain/government/effectiveGovernment.js';
 import {territorialIdentity, territorialLabel} from './territorialIdentity.js';
-import {reviewedMapLayers, reviewedLayerLocations, reviewedLayerEvidence,reviewedLayerActive} from './locationMapPilot.js';
+import {reviewedMapLayers, reviewedLayerLocations, reviewedLayerEvidence,reviewedLayerActive} from './reviewedLayers.js';
 import {tributaryColor} from './mapColors.js';
 import {archducalPhaseMatches} from './archducalDependency638.js';
 import {relationsOf} from './relations/registry.js';

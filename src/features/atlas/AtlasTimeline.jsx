@@ -17,10 +17,14 @@ const colorOf=event=>EVENT_CATEGORIES[event.categoria]?.[1]||'#9073ad';
 const MODES=[{value:'personas',label:'Personas'},{value:'eventos',label:'Eventos'},{value:'ambos',label:'Ambos'}];
 const TOUCH=()=>typeof window!=='undefined'&&Boolean(window.matchMedia?.('(pointer: coarse)').matches);
 export default function AtlasTimeline({vm}) {
- const {timelineMode:mode,setTimelineMode, timelineScaleIndex:scaleIndex,setTimelineScaleIndex,tlScrollRef:scrollRef,timelineListRef:listRef,timelineVirtual:virtual,anioGlobal:year,actualizarAnioDesdeRango:onYear,locale,seleccion,seleccionarPersonaPorId,seleccionarEvento:onEvent,eventoSeleccionado:event,setEventoSeleccionadoId,timelinePeople,eventosOrdenados:allEvents,timelinePxPerYear:scale,timelineTrackWidth:width}=vm;
+ const {anioGlobal:year, actualizarAnioDesdeRango:onYear} = vm.date;
+ const {seleccion, seleccionarPersonaPorId} = vm.selection;
+ const {seleccionarEvento:onEvent} = vm.story;
+ const {timelineMode:mode, setTimelineMode, timelineScaleIndex:scaleIndex, setTimelineScaleIndex, tlScrollRef:scrollRef, timelineListRef:listRef, timelineVirtual:virtual, eventoSeleccionado:event, setEventoSeleccionadoId, timelinePeople, eventosOrdenados:allEvents, timelinePxPerYear:scale, timelineTrackWidth:width} = vm.timeline;
+ const {locale} = vm;
  const en=locale==='en',tr=(es,english)=>en?english:es,term=value=>en?englishLabel(value):value;
  const modes=en?MODES.map((item,index)=>({...item,label:['People','Events','Both'][index]})):MODES;
- const onSelect=id=>seleccionarPersonaPorId(id,{abrirAtlas:vm.atlasScene==='europa'});
+ const onSelect=id=>seleccionarPersonaPorId(id,{abrirAtlas:vm.surface.atlasScene==='europa'});
  const [hidden,setHidden]=useState(()=>new Set()),[cursor,setCursor]=useState(null);
  const drag=useRef(null),zoomAnchor=useRef(null),suppressClick=useRef(false);
  const events=useMemo(()=>allEvents.filter(e=>!hidden.has(e.categoria||'otros')),[allEvents,hidden]);
@@ -95,7 +99,7 @@ export default function AtlasTimeline({vm}) {
    {EVENT_PAGES.has(event.id)&&<a className="atlas-timeline-event-page" href={EVENT_PAGES.get(event.id)[en?'en':'es']}>{tr('Leer la página del acontecimiento','Read the event page')}</a>}</>}
  </div>;
  return <section className={`atlas-timeline panel ${mode==='eventos'?'only-events':''}`} aria-labelledby="atlas-timeline-title">
-  <header className="atlas-timeline-heading"><div><h2 id="atlas-timeline-title">{tr('Línea temporal','Timeline')}</h2><span>{timelinePeople.length} {tr('personas','people')} · {allEvents.length} {tr('acontecimientos','events')}</span></div><div className="atlas-timeline-tools"><SegmentedControl options={modes} value={mode} onChange={setTimelineMode} label={tr('Contenido de la línea temporal','Timeline content')}/><div className="atlas-timeline-zoom" aria-label={tr('Escala temporal','Timeline scale')}><button aria-label={tr('Reducir escala temporal','Zoom timeline out')} disabled={scaleIndex===0} onClick={()=>setZoom(scaleIndex-1)}><ZoomOut size={16}/></button><button aria-label={tr('Centrar en el año global','Centre on selected year')} disabled={!Number.isInteger(year)} onClick={()=>vm.centerTimelineOnYear(year)}><Crosshair size={16}/></button><button aria-label={tr('Ampliar escala temporal','Zoom timeline in')} disabled={scaleIndex===TIMELINE_SCALES.length-1} onClick={()=>setZoom(scaleIndex+1)}><ZoomIn size={16}/></button></div></div></header>
+  <header className="atlas-timeline-heading"><div><h2 id="atlas-timeline-title">{tr('Línea temporal','Timeline')}</h2><span>{timelinePeople.length} {tr('personas','people')} · {allEvents.length} {tr('acontecimientos','events')}</span></div><div className="atlas-timeline-tools"><SegmentedControl options={modes} value={mode} onChange={setTimelineMode} label={tr('Contenido de la línea temporal','Timeline content')}/><div className="atlas-timeline-zoom" aria-label={tr('Escala temporal','Timeline scale')}><button aria-label={tr('Reducir escala temporal','Zoom timeline out')} disabled={scaleIndex===0} onClick={()=>setZoom(scaleIndex-1)}><ZoomOut size={16}/></button><button aria-label={tr('Centrar en el año global','Centre on selected year')} disabled={!Number.isInteger(year)} onClick={()=>vm.timeline.centerTimelineOnYear(year)}><Crosshair size={16}/></button><button aria-label={tr('Ampliar escala temporal','Zoom timeline in')} disabled={scaleIndex===TIMELINE_SCALES.length-1} onClick={()=>setZoom(scaleIndex+1)}><ZoomIn size={16}/></button></div></div></header>
   {legend}
   <div className="atlas-timeline-body">
   <div className="atlas-timeline-scroll" ref={scrollRef} tabIndex={0} aria-label={tr('Cronología. Flechas para desplazarse; pulsa el eje para elegir un año.','Chronology. Use arrow keys to move; select the axis to choose a year.')} onPointerDown={panStart} onPointerMove={panMove} onPointerUp={panEnd} onPointerCancel={()=>{drag.current=null;}} onPointerLeave={()=>setCursor(null)}>
