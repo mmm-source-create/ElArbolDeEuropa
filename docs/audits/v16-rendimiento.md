@@ -1,6 +1,6 @@
 # V16 · Arquitectura y rendimiento
 
-Medido el 29 de diciembre de 2026 con Chromium, ventana de 1440 × 900, caché vacía y las compilaciones de producción de antes (15.9.1) y después (16.8.0) servidas en local con gzip. Todo lo que se pide en siete segundos, sin tocar la página.
+Medido el 29 de diciembre de 2026 con Chromium, ventana de 1440 × 900, caché vacía y las compilaciones de producción de antes de la V16 y de la 16.8.0 servidas en local con gzip. Todo lo que se pide en siete segundos, sin tocar la página.
 
 ## Descarga de cada visita, en MB
 
@@ -39,6 +39,10 @@ La CI los vigila por tipo de página e idioma, con márgenes más ajustados que 
 | | Antes | Después |
 |---|---:|---:|
 | Tareas largas al abrir el árbol de Carlos V | 5,7 s | 3,2 s |
+| Pasar por encima de una persona | 148 ms | 141 ms |
+| Desplazar el árbol | 129 ms | 80 ms |
+| Elegir a una persona | 580 ms | 496 ms |
+| Mover el año | 338 ms | 200 ms |
 | Memoria con el árbol abierto | 54 MB | 40 MB |
 
 Tras 24 elecciones de persona o 24 cambios de año, la memoria se queda entre 2 y 3 MB por encima de la de partida.
