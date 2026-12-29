@@ -22,6 +22,8 @@ import {INFO_META} from '../../src/features/public/infoPages.js';
 import {isThinTerritory} from '../../src/features/public/thinPages.js';
 import {statisticsPageData} from '../lib/statistics.mjs';
 import {STATISTICS_SLUG} from '../../src/features/public/statisticsRoutes.js';
+import {dhPageData} from '../lib/dhAwards.mjs';
+import {DH_SLUG} from '../../src/features/public/dhAwards.js';
 import {createIndexNowManifest} from '../lib/indexnow-manifest.mjs';
 
 const ROOT = process.cwd();
@@ -50,7 +52,9 @@ const enPeople = (await read('catalogos/people-en.json')).items;
 await write('catalogos/index-en.json', {nombre: 'People from A to Z', slug: 'index-en', items: enPeople.map(p => ({n: p.nombre, p: p.path, d: lifeDates(p, 'en'), c: isNamedDynasty(p.dinastia) ? p.dinastia : ''})).sort(compare('en'))});
 // The Statistics page: names and addresses in each language, figures from the whole database.
 for (const [locale, people, houses, lands] of [['es', esPeople, 'dinastias', 'territorios'], ['en', enPeople, 'dynasties-en', 'territories-en']]) {
-  await write(`catalogos/${STATISTICS_SLUG[locale]}.json`, statisticsPageData(locale, {people, dynasties: (await read(`catalogos/${houses}.json`)).items, territories: (await read(`catalogos/${lands}.json`)).items}));
+  const statistics = statisticsPageData(locale, {people, dynasties: (await read(`catalogos/${houses}.json`)).items, territories: (await read(`catalogos/${lands}.json`)).items});
+  await write(`catalogos/${STATISTICS_SLUG[locale]}.json`, statistics);
+  await write(`catalogos/${DH_SLUG[locale]}.json`, dhPageData(locale, people, statistics));
 }
 
 // 2. lastmod per URL.

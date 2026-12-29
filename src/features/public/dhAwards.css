@@ -1,0 +1,61 @@
+/* The page for DH Awards voters: one action, a line of portraits and short lists, without cards. */
+.dh-page { --page-width:1080px; max-width:1080px; font-family:var(--eade-sans); }
+.dh-page > header { display:grid; grid-template-columns:minmax(0,640px) minmax(0,1fr); align-items:end; gap:32px 72px; padding:28px 0 12px; }
+.dh-page > header > div > p { margin:0; color:var(--eade-muted); font-size:var(--fs-lg); line-height:1.5; }
+.public-site .dh-page h1 { margin:8px 0 18px; color:var(--eade-ink); font:600 66px/1 var(--eade-display); letter-spacing:-.01em; text-wrap:balance; }
+.dh-page > header > div > .dh-lead { margin-bottom:26px; font-size:var(--fs-xl); line-height:1.55; }
+.dh-page > section { margin-top:52px; }
+.dh-page h2 { margin:0 0 20px; color:var(--eade-ink); font:600 36px/1.1 var(--eade-display); }
+.dh-page :where(ol,ul,dl) { margin:0; padding:0; list-style:none; }
+.dh-page section a { color:var(--eade-wine); text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:4px; }
+.dh-page section a:hover { color:var(--eade-ink); }
+
+.dh-line { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:20px; }
+.dh-page .dh-king { display:block; color:var(--eade-ink); text-decoration:none; }
+.dh-page .dh-king:hover strong { color:var(--eade-wine); }
+.dh-line .dh-photo { position:relative; display:block; width:100%; height:auto; aspect-ratio:3/4; border-radius:var(--r-sm); overflow:hidden; background-color:var(--eade-border); }
+.dh-photo img { display:block; width:100%; height:100%; object-fit:cover; }
+.dh-dot { position:relative; display:block; height:30px; }
+.dh-dot::before { content:""; position:absolute; top:14px; left:0; right:-20px; height:2px; background:var(--eade-wine); }
+.dh-line li:first-child .dh-dot::before { left:50%; }
+.dh-line li:last-child .dh-dot::before { right:50%; }
+.dh-dot::after { content:""; position:absolute; top:9px; left:calc(50% - 6px); width:12px; height:12px; border-radius:50%; background:var(--eade-wine); }
+.dh-king strong { display:block; font-size:var(--fs-lg); line-height:1.25; }
+.dh-king small { display:block; margin-top:4px; color:var(--eade-muted); font-size:var(--fs-md); }
+.dh-line p { margin:8px 0 0; font-size:var(--fs-md); line-height:1.45; }
+.dh-pedigree { max-width:34ch; margin:0; padding-left:24px; border-left:2px solid var(--eade-wine); color:var(--eade-ink); font:600 var(--fs-3xl)/1.3 var(--eade-display); }
+.dh-pedigree strong { color:var(--eade-wine); font-weight:inherit; }
+
+.dh-tries { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:32px 40px; }
+.dh-tries li { display:flex; flex-direction:column; align-items:flex-start; padding-top:16px; border-top:1px solid var(--eade-border-strong); }
+.dh-tries h3 { margin:0; color:var(--eade-ink); font:600 var(--fs-title)/1.3 var(--eade-title); }
+.dh-tries p { margin:8px 0 10px; color:var(--eade-muted); font-size:var(--fs-lg); line-height:1.55; }
+.dh-tries a { display:inline-flex; align-items:center; min-height:44px; margin-top:auto; font-weight:650; }
+
+.dh-figures { display:flex; flex-wrap:wrap; gap:20px 64px; }
+.dh-figures > div { display:flex; flex-direction:column-reverse; gap:6px; }
+.dh-figures dt { color:var(--eade-muted); font-size:var(--fs-md); }
+.dh-figures dd { margin:0; color:var(--eade-wine); font:600 40px/1 var(--eade-display); }
+.dh-sources { max-width:68ch; margin:22px 0 10px; font-size:var(--fs-lg); line-height:1.55; }
+.dh-links { display:flex; flex-wrap:wrap; gap:0 28px; }
+.dh-links a { display:inline-flex; align-items:center; min-height:44px; font-weight:650; }
+.dh-vote { margin:14px 0 0; color:var(--eade-muted); font-size:var(--fs-md); }
+
+@media (max-width:980px) { .dh-page > header { grid-template-columns:minmax(0,1fr); } }
+@media (max-width:860px) { .dh-tries { grid-template-columns:minmax(0,1fr); } }
+/* On a phone the line runs down the page, with the portraits beside the names. */
+@media (max-width:650px) {
+  .dh-page > header { padding-top:12px; }
+  .public-site .dh-page h1 { font-size:44px; }
+  .dh-page > header > div > .dh-lead { font-size:var(--fs-lg); }
+  .dh-page > header .public-primary { width:100%; }
+  .dh-page > section { margin-top:40px; }
+  .dh-page h2 { font-size:var(--fs-display-md); }
+  .dh-line { grid-template-columns:minmax(0,1fr); gap:0; }
+  .dh-line li { position:relative; min-height:148px; padding:0 0 20px 116px; }
+  .dh-line li:not(:last-child)::before { content:""; position:absolute; top:128px; bottom:0; left:47px; width:2px; background:var(--eade-wine); }
+  .dh-line .dh-photo { position:absolute; top:0; left:0; width:96px; }
+  .dh-dot { display:none; }
+  .dh-line li p { margin-top:6px; }
+  .dh-figures { gap:18px 36px; }
+}
