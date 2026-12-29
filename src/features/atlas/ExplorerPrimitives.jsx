@@ -29,7 +29,7 @@ export function Chip({ label, active, onClick, color, small = false }) {
 
 export const PersonBox = React.memo(function PersonBox({
   p, cls, accent, style, setRef, onEnter, onLeave, onClick,
-  hasDescendants = false, descendantsCollapsed = false, onToggleDescendants, showDates = false, year = null, locale = 'es', papalCompact = false,
+  hasDescendants = false, descendantsCollapsed = false, onToggleDescendants, showDates = false, year = null, locale = 'es', papalCompact = false, tabStop = true,
 }) {
   const en = locale === 'en';
   const term = value => en ? englishLabel(value) : value;
@@ -63,7 +63,7 @@ export const PersonBox = React.memo(function PersonBox({
   return (
     <div ref={setRef} className={`${cls}${hasDescendants ? " has-descendants" : ""}`} style={{ '--house': accent, ...style }}
       onMouseEnter={onEnter} onMouseLeave={onLeave}>
-      <button type="button" className="box-main" data-person-id={p.id} onClick={onClick} onKeyDown={navigateCard} aria-label={`${p.nombre} · ${roleText}`} aria-pressed={cls.includes('selected')}>
+      <button type="button" className="box-main" data-person-id={p.id} tabIndex={tabStop ? 0 : -1} onClick={onClick} onKeyDown={navigateCard} aria-label={`${p.nombre} · ${roleText}`} aria-pressed={cls.includes('selected')}>
         <span className="name" title={p.nombre}><span className={papalCompact?'papal-name':undefined}>{p.id==='AMEDEO8SAB'?(papalCompact?(en?'Felix V':'Félix V'):(en?'Felix V · Amadeus VIII':'Félix V · Amadeo VIII')):p.nombre}</span>{papalCompact && <small className="papal-years">{pontificateYears(p.id)}</small>}</span>
         {papalCompact ? <span className="papal-year-bar" title={pontificateTitle} aria-label={pontificateTitle}><span style={{width:`${Math.max(3,Math.min(100,(historicalDay(pontificate.fin)-historicalDay(pontificate.inicio))/365.25/35*100))}%`}}/></span> : <>
           {showDates && (Number.isFinite(p.nac) || Number.isFinite(p.muer)) && <span className="box-dates">{Number.isFinite(p.nac) ? p.nac : '?'}–{Number.isFinite(p.muer) ? p.muer : '?'}</span>}
@@ -73,6 +73,7 @@ export const PersonBox = React.memo(function PersonBox({
       {hasDescendants && (
         <button
           type="button"
+          tabIndex={tabStop ? 0 : -1}
           className={`desc-toggle${descendantsCollapsed ? " is-collapsed" : ""}`}
           onMouseDown={(event) => event.stopPropagation()}
           onKeyDown={(event) => event.stopPropagation()}

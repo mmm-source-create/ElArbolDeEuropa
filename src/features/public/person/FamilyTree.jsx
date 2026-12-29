@@ -1,6 +1,7 @@
 // 14.5.0 · The small family tree of a profile: grandparents, parents, partners and the children of each
 // couple. Every person is a link to their profile; with JavaScript a tap opens a short card first, from
 // which the tree can be centred on that person without leaving the page.
+import {scrollBehavior} from '../../../ui/motion.js';
 import React, {useEffect, useLayoutEffect, useMemo, useRef, useState} from 'react';
 import {ArrowRight, Crown, GitBranch, Undo2, X} from 'lucide-react';
 import {EvidenceMark} from '../../../components/EvidencePanel.jsx';
@@ -87,7 +88,7 @@ export default function FamilyTree({persona, claims = [], locale = 'es'}) {
       if (!next.hijos) throw new Error('family');
       setRecord(next);
       setSelected(null);
-      requestAnimationFrame(() => { centre.current?.focus({preventScroll: true}); box.current?.scrollIntoView?.({block: 'start', behavior: 'smooth'}); });
+      requestAnimationFrame(() => { centre.current?.focus({preventScroll: true}); box.current?.scrollIntoView?.({block: 'start', behavior: scrollBehavior()}); });
     } catch {
       window.location.assign(path);
     } finally {

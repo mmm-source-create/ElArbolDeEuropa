@@ -1,3 +1,4 @@
+import {scrollBehavior} from '../../ui/motion.js';
 import {MAP_FROM,MAP_THROUGH} from '../../cartography/mapCoverage.js';
 import GovernmentsTable from './EuropeGovernments.jsx';
 import {EVENT_CATEGORIES} from './timelineLayout.js';
@@ -43,7 +44,7 @@ function ShareView({year,month=null,locale='es'}) {
 }
 
 const JUMPS=[['europe-events-title','Cronología',CalendarDays],['europe-protagonists-title','Protagonistas',Users],['europe-governments-title','Gobernantes',Crown]];
-const jumpTo=id=>document.getElementById(id)?.closest('section')?.scrollIntoView({behavior:window.matchMedia?.('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
+const jumpTo=id=>document.getElementById(id)?.closest('section')?.scrollIntoView({behavior:scrollBehavior(),block:'start'});
 
 export default function EuropeYearView({year,month=null,onSelect,onEvent,onYearChange,onDateChange,timeline,locale='es',viewState,onViewStateChange}) {
  const en=locale==='en',tr=(es,english)=>en?english:es,term=value=>en?englishLabel(value):value,note=value=>en?englishNote(value):value;

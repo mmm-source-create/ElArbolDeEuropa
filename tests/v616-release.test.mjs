@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {PERSONAS} from '../src/data/personas.js';
 import {SOURCES} from '../src/content/sources.js';
-import {V607_REFERENCES} from '../src/content/v607People.js';
+import {V607_REFERENCES} from '../src/content/v607References.js';
 import {HISTORIA_DINASTIAS} from '../src/content/dinastias/index.js';
 import {CASAS_V615} from '../src/content/dinastias/casas-v615.js';
 import {EDITORIAL_HISTORY} from '../src/evidence/reviewRecords.js';

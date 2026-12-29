@@ -59,3 +59,20 @@ test('en una pantalla táctil los puntos de la cronología dejan sitio para el d
   dots.slice(1).forEach((dot, i) => assert.ok(dot.x - dots[i].x >= EVENT_GAP_TOUCH));
   assert.equal(dots.reduce((sum, dot) => sum + dot.events.length, 0), 5);
 });
+
+// Every size of type is one of the scale. The labels inside the tree and the timeline, which have
+// a fixed room, and the big display titles keep their own.
+test('los tamaños de letra pequeños y medianos salen de la escala', () => {
+  const own = /theme\.css|desafio|crowny|atlas-controls\.css|atlas-timeline\.css|atlas[\\/]view[\\/]/;
+  for (const file of files.filter(file => !own.test(file)))
+    for (const [rule, name, value] of read(file).matchAll(/(?<![\w-])(font(?:-size)?)\s*:\s*([^;{}]+)/g)) {
+      if (/clamp|max\(/.test(value)) continue;
+      const size = (name === 'font' ? value.split('/')[0] : value).replace(/var\([^)]*\)/g, '').match(/([\d.]+)(px|rem)/);
+      if (size) assert.ok(size[1] * (size[2] === 'rem' ? 16 : 1) > 30, `${file}: ${rule}`);
+    }
+});
+
+test('personas, dinastías y territorios comparten el índice de secciones', () => {
+  for (const file of ['PersonPage.jsx', 'DynastyParts.jsx', 'TerritoryProfile.jsx'])
+    assert.match(fs.readFileSync(`src/features/public/${file}`, 'utf8'), /<SectionNav /, file);
+});

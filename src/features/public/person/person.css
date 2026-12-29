@@ -1,7 +1,8 @@
 /* 14.5.0 · A person's profile as an illustrated biography: a large rectangular portrait and a clear title page,
    then the life, the family, the governments and the documents. Letters and colours: docs/estilo-visual.md. */
 .public-person-page { --person-gap: clamp(48px, 6vw, 80px); --person-rule: 1px solid var(--eade-border); }
-.public-person-page > article { display: grid; grid-template-columns: minmax(0,1fr); max-width: none; margin: 0; row-gap: var(--person-gap); }
+/* A column and not a grid: in a grid, the index of sections would not stay on screen. */
+.public-person-page > article { display: flex; flex-direction: column; max-width: none; margin: 0; gap: var(--person-gap); }
 .public-person-page > article > * { min-width: 0; margin-block: 0; }
 .public-person-page [id] { scroll-margin-top: 84px; }
 
@@ -52,8 +53,8 @@ html:has(.portrait-dialog[open]) { overflow: hidden; }
 .portrait-work a { color: var(--eade-wine); }
 
 /* Sections */
-.public-person-page > article > .public-person-nav { margin-top: clamp(-32px, -2.4vw, -12px); border-block: var(--person-rule); }
-.person-section > h2, .public-person-page .public-long-bio > h2 { margin: 0; color: var(--eade-ink); font: 600 clamp(32px, 3.4vw, 44px)/1.05 var(--eade-display); letter-spacing: -.02em; }
+.public-person-page > article > .section-nav { margin-top: clamp(-32px, -2.4vw, -12px); }
+.person-section > h2, .public-person-page .public-long-bio > h2 { margin: 0; color: var(--eade-ink); font: 600 var(--fs-section)/1.05 var(--eade-display); letter-spacing: -.02em; }
 .person-note { max-width: 68ch; margin: 10px 0 0; color: var(--eade-muted); font: 400 var(--fs-md)/1.6 var(--eade-sans); }
 .person-note a { color: var(--eade-wine); }
 .person-section > :is(.public-story-grid, .public-follow-grid) { margin-top: 24px; }

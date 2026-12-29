@@ -122,7 +122,7 @@ test('house reader keeps the animated maps opt-in and uses local cuts for the ot
     assert.equal(Boolean(doc.querySelector('#tierras input[type=range]')),Boolean(p.ficha&&!animated),name);
     assert.equal(doc.querySelectorAll('.hr-tree button').length,p.ficha?.ramas.length||0,name);
     assert.equal(doc.querySelectorAll('.hr-plates button').length,(p.ficha?.armas||p.armas||[]).length,name);
-    for(const a of doc.querySelectorAll('.hr-nav a,.dynasty-counts a'))assert.ok(doc.getElementById(a.hash.slice(1)),name+a.hash);
+    for(const a of doc.querySelectorAll('.section-nav a,.dynasty-counts a'))assert.ok(doc.getElementById(a.hash.slice(1)),name+a.hash);
     assert.equal(doc.querySelectorAll('.hr-members a').length,Math.min(p.miembros.length,12));
     dom.window.close();
   }

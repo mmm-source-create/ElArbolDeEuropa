@@ -49,6 +49,7 @@ import {
 import { reinadosActivos } from "../../domain/government/reigns.js";
 import {authorityFill} from './authorityPatterns.js';
 import {englishLabel,englishNote} from '../english/v6/englishRuntime.js';
+import {motionReduced} from '../../ui/motion.js';
 import {conciseMapNote} from '../../cartography/mapNotes.js';
 
 const MAP_ZOOM_FACTOR = 0.82;
@@ -69,6 +70,20 @@ function paintedLands(names) {
     },
     list: () => [...colors.values()].sort((a, b) => b.size - a.size).map(land => ({color: land.color, names: [...land.names], kinds: [...land.kinds]})),
   };
+}
+
+// From one year or person to the next, only the lands that change hands change colour, gradually.
+const MAX_BLEND = 3000;
+function blendFills(before, painted, find) {
+  if (!before.size || !painted.size || motionReduced()) return;
+  const changed = [];
+  for (const id of new Set([...before.keys(), ...painted])) {
+    const target = find(id);
+    if (target && target.style.getPropertyValue('fill') !== (before.get(id) || '')) changed.push(target);
+  }
+  if (changed.length > MAX_BLEND) return;
+  for (const target of changed) target.style.transition = 'fill .42s ease-out,stroke .42s ease-out';
+  setTimeout(() => { for (const target of changed) target.style.removeProperty('transition'); }, 460);
 }
 
 function parseViewBox(svg) {
@@ -358,9 +373,11 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
     const controller = new AbortController();
     setPaintingLife(false);
     try {
+      const before = new Map();
       pintadosRef.current.forEach((id) => {
         const target = buscarElemento(id);
         if (!target) return;
+        before.set(id, target.style.getPropertyValue("fill"));
         target.style.removeProperty("fill");
         target.style.removeProperty("stroke");
         target.style.removeProperty("stroke-width");
@@ -428,6 +445,7 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
           });
       }
 
+      blendFills(before, pintadosRef.current, buscarElemento);
     } catch (error) {
       console.error("[MapaEuropa] Error al renderizar:", error);
     }

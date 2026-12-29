@@ -1,6 +1,6 @@
 /* «Hoy en la Historia»: the dates of the home page and the page of each day. */
 .home-onthisday ol{display:grid;gap:12px;margin:0;padding:0;list-style:none}
-.home-onthisday li a,.home-onthisday li:has(.home-sk){display:grid;grid-template-columns:56px 48px minmax(0,1fr);gap:14px;align-items:center;min-height:64px;font-size:17px;line-height:1.3;text-decoration:none}
+.home-onthisday li a,.home-onthisday li:has(.home-sk){display:grid;grid-template-columns:56px 48px minmax(0,1fr);gap:14px;align-items:center;min-height:64px;font-size:var(--fs-lg);line-height:1.3;text-decoration:none}
 .home-onthisday li:has(.home-sk){grid-template-columns:56px minmax(0,1fr)}
 .home-onthisday li strong{color:var(--eade-wine);font-variant-numeric:lining-nums}
 .home-onthisday li a:hover span:last-child{color:var(--eade-wine);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
@@ -15,11 +15,11 @@
 .home-onthisday-picker>button:hover{background:var(--eade-paper);color:var(--eade-wine)}
 .home-onthisday-select{position:relative;display:inline-flex;align-items:center;height:36px}
 .home-onthisday-select+.home-onthisday-select{border-left:1px solid var(--eade-border)}
-.home-onthisday-select select{appearance:none;-webkit-appearance:none;height:36px;margin:0;padding:0 28px 0 12px;border:0;border-radius:var(--r-pill);background:transparent;color:var(--eade-ink);font:600 15px/1 var(--eade-sans);cursor:pointer}
+.home-onthisday-select select{appearance:none;-webkit-appearance:none;height:36px;margin:0;padding:0 28px 0 12px;border:0;border-radius:var(--r-pill);background:transparent;color:var(--eade-ink);font:600 var(--fs-lg)/1 var(--eade-sans);cursor:pointer}
 .home-onthisday-select select:hover{color:var(--eade-wine)}
 .home-onthisday-select svg{position:absolute;right:9px;pointer-events:none;color:var(--eade-muted)}
 .home-onthisday-picker :is(button,select):focus-visible,.home-onthisday-today:focus-visible{outline:2px solid var(--eade-wine);outline-offset:2px}
-.home-onthisday-today{display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 14px;border:0;border-radius:var(--r-pill);background:transparent;color:var(--eade-wine);font:600 13px var(--eade-sans);cursor:pointer}
+.home-onthisday-today{display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 14px;border:0;border-radius:var(--r-pill);background:transparent;color:var(--eade-wine);font:600 var(--fs-sm) var(--eade-sans);cursor:pointer}
 .home-onthisday-today:hover{background:var(--eade-paper-bright)}
 .home-onthisday-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px;border-bottom:1px solid var(--eade-border)}
 .home-onthisday-list>li{display:grid;grid-template-columns:58px 48px minmax(0,1fr);gap:14px;align-items:start;padding:16px 0;border-top:1px solid var(--eade-border)}
@@ -27,11 +27,11 @@
 .home-onthisday-list>li[data-group="acontecimientos"]{--otd-color:var(--otd-event)}
 .home-onthisday-list>li[data-group="vidas"]{--otd-color:var(--otd-life)}
 .home-onthisday-list>li[data-group="gobiernos"]{--otd-color:var(--otd-rule)}
-.home-onthisday-kind{display:inline-flex;align-items:center;gap:6px;color:var(--otd-color);font:650 12px/1.4 var(--eade-sans);letter-spacing:.01em}
+.home-onthisday-kind{display:inline-flex;align-items:center;gap:6px;color:var(--otd-color);font:650 var(--fs-xs)/1.4 var(--eade-sans);letter-spacing:.01em}
 .home-onthisday-kind::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
-.home-onthisday-title{display:block;margin:3px 0 0;color:var(--eade-ink);font: 500 17px/1.38 var(--eade-title);text-decoration:none;text-wrap:pretty}
+.home-onthisday-title{display:block;margin:3px 0 0;color:var(--eade-ink);font: 500 var(--fs-lg)/1.38 var(--eade-title);text-decoration:none;text-wrap:pretty}
 .home-onthisday-title:hover{color:var(--eade-wine);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
-.home-onthisday-copy small{display:block;margin-top:5px;color:var(--eade-muted);font:12px/1.5 var(--eade-sans)}
+.home-onthisday-copy small{display:block;margin-top:5px;color:var(--eade-muted);font:var(--fs-xs)/1.5 var(--eade-sans)}
 .home-onthisday-copy small a{color:var(--eade-wine);text-decoration:none}
 .home-onthisday-copy small a:hover{text-decoration:underline}
 @media (max-width:860px){
@@ -46,19 +46,19 @@
   .home-onthisday-select:last-of-type{flex:1}
   .home-onthisday-select:last-of-type select{width:100%}
   .home-onthisday-list>li{grid-template-columns:44px 40px minmax(0,1fr);gap:12px}
-  .home-onthisday-year{font-size:18px}
-  .home-onthisday-title{font-size:16px}
+  .home-onthisday-year{font-size:var(--fs-xl)}
+  .home-onthisday-title{font-size:var(--fs-lg)}
 }
 /* 7.5.0 · Link to the page of the day, and the page itself. */
 .day-page{--otd-event:var(--eade-wine);--otd-life:var(--eade-gold);--otd-rule:var(--eade-muted)}
 .day-page .home-onthisday-list>li{grid-template-columns:58px minmax(0,1fr)}
 .day-page-steps{display:flex;justify-content:space-between;gap:12px;margin:0 0 28px}
-.day-page-steps a,.day-page-month a{color:var(--eade-wine);font:600 14px var(--eade-sans);text-decoration:none}
+.day-page-steps a,.day-page-month a{color:var(--eade-wine);font:600 var(--fs-md) var(--eade-sans);text-decoration:none}
 .day-page-steps a:hover,.day-page-month a:hover{text-decoration:underline;text-underline-offset:3px}
 .day-page-group{margin:0 0 36px}
 .day-page-group h2,.day-page-month h2{margin:0 0 8px;font: 600 var(--fs-title)/1.3 var(--eade-title);color:var(--eade-ink)}
 .day-page-month{margin:8px 0 24px;padding-top:24px;border-top:1px solid var(--eade-border)}
 .day-page-month ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
 .day-page-month li a,.day-page-month li span{display:inline-flex;align-items:center;justify-content:center;min-width:36px;height:36px;border:1px solid var(--eade-border);border-radius:var(--r-sm)}
-.day-page-month li span{background:var(--eade-wine);border-color:var(--eade-wine);color:#fff;font:600 14px var(--eade-sans)}
+.day-page-month li span{background:var(--eade-wine);border-color:var(--eade-wine);color:#fff;font:600 var(--fs-md) var(--eade-sans)}
 @media (max-width:520px){.day-page .home-onthisday-list>li{grid-template-columns:44px minmax(0,1fr)}}

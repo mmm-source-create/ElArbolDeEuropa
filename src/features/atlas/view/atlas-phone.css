@@ -35,8 +35,14 @@
   html[data-eade-theme] .wrap.wrap.wrap .mapa-color-legend{left:8px;right:auto;bottom:8px;max-width:calc(100% - 76px)}
   html[data-eade-theme] .wrap.wrap.wrap .desc-toggle{width:32px;height:32px;bottom:0;right:0}
 
-  /* The profile: a line, half the screen or the whole screen. */
-  html[data-eade-theme] .wrap.wrap .workspace-grid>.workspace-inspector.is-sheet.has-person{position:fixed!important;inset:auto 0 0!important;z-index:75;box-sizing:border-box;display:block;width:auto;height:64px;max-height:none;overflow:hidden;border:0;border-top:1px solid var(--eade-border-strong);border-radius:var(--r-sheet) var(--r-sheet) 0 0;background:var(--eade-paper-soft);box-shadow:0 -4px 18px rgba(44,38,32,.13);transition:height .32s cubic-bezier(.22,1,.36,1)}
+  /* Full screen: the canvas and the profile, nothing else. */
+  html[data-eade-theme] .wrap.wrap.wrap.atlas-work-mode{padding:0}
+  html[data-eade-theme] .wrap.wrap.wrap.atlas-work-mode :is(.atlas-toolbar,.atlas-year-dock){display:none}
+  html[data-eade-theme] .wrap.wrap.wrap.atlas-work-mode .work-mode-exit{width:44px;height:44px;border-radius:var(--r-md);background:var(--eade-paper-bright);box-shadow:var(--shadow-float)}
+}
+@media(max-width:1144px){
+  /* The profile on phones and tablets: a line, half the screen or the whole screen. */
+  html[data-eade-theme] .wrap.wrap .workspace-grid>.workspace-inspector.is-sheet.has-person{position:fixed!important;inset:auto 0 0!important;z-index:75;box-sizing:border-box;display:block;width:auto;height:64px;max-height:none;overflow:hidden;border:0;border-top:1px solid var(--eade-border-strong);border-radius:var(--r-sheet) var(--r-sheet) 0 0;background:var(--eade-paper-soft);box-shadow:0 -4px 18px rgba(44,38,32,.13);transition:height .32s var(--ease)}
   html[data-eade-theme] .wrap.wrap .workspace-grid>.workspace-inspector.is-sheet.is-half{height:52dvh}
   html[data-eade-theme] .wrap.wrap .workspace-grid>.workspace-inspector.is-sheet.is-full{height:calc(100dvh - 60px)}
   html[data-eade-theme] .wrap.wrap .workspace-grid>.workspace-inspector.is-sheet.is-dragging{transition:none}
@@ -59,11 +65,19 @@
   html[data-eade-theme] .wrap.wrap.wrap .is-sheet .bio-tabs .ui-segments>button{min-height:44px}
   html[data-eade-theme] .wrap.wrap.wrap{--atlas-profile-space:64px}
   html[data-eade-theme] body:not(:has(.atlas-mobile-profile-root .has-person)) .wrap.wrap.wrap{--atlas-profile-space:0px}
-
-  /* Full screen: the canvas and the profile, nothing else. */
-  html[data-eade-theme] .wrap.wrap.wrap.atlas-work-mode{padding:0}
-  html[data-eade-theme] .wrap.wrap.wrap.atlas-work-mode :is(.atlas-toolbar,.atlas-year-dock){display:none}
-  html[data-eade-theme] .wrap.wrap.wrap.atlas-work-mode .work-mode-exit{width:44px;height:44px;border-radius:var(--r-md);background:var(--eade-paper-bright);box-shadow:var(--shadow-float)}
+}
+/* A tablet keeps the bars of a computer, so the sheet has to leave them room. */
+@media(min-width:701px) and (max-width:1144px){
+  html[data-eade-theme] body:has(.atlas-mobile-profile-root .has-person) .wrap.wrap.wrap .atlas-year-dock{bottom:var(--atlas-profile-space)}
+  html[data-eade-theme] body:has(.atlas-mobile-profile-root .has-person) .wrap.wrap.wrap :is(.workspace-grid.workspace-no-timeline,.story-workspace){--workspace-stage-height:max(420px,calc(100dvh - var(--atlas-header-offset,66px) - var(--atlas-toolbar-height,60px) - var(--atlas-dock-height,56px) - var(--atlas-profile-space)))}
+  body:has(.atlas-mobile-profile-root .has-person) .atlas-loading>.site-footer{padding-bottom:84px}
+  html[data-eade-theme] .wrap.wrap .workspace-grid>.workspace-inspector.is-sheet.is-full{height:calc(100dvh - var(--atlas-header-offset,66px) - 8px)}
+}
+@media(pointer:coarse){
+  html[data-eade-theme] .wrap.wrap.wrap{--ctl:44px}
+  html[data-eade-theme] .wrap.wrap.wrap :is(.tree-toolbar,.mapa-toolbar) .nav-btn{min-width:44px;height:44px}
+  html[data-eade-theme] .wrap.wrap.wrap :is(.atlas-toolbar-menu-panel,.atlas-start) button{min-height:44px}
+  html[data-eade-theme] .wrap.wrap.wrap .atlas-view-pills>button::after{content:"";position:absolute;inset:-7px 0}
 }
 @media(max-width:360px){
   html[data-eade-theme] .wrap.wrap.wrap .atlas-mobile-row{gap:4px}

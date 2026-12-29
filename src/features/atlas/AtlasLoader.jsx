@@ -1,6 +1,7 @@
 import AtlasSkeleton from './AtlasSkeleton.jsx';
 import {useEffect, useState} from 'react';
-import treeBaseUrl from '../../generated/treeBase.json?url';
+import treeBaseUrl from '../../generated/treeBasePacked.json?url';
+import {unpackTreeBase} from '../../domain/genealogy/treeBasePack.js';
 import {loadJsonAsset} from '../../utils/loadAsset.js';
 import {loadEnglishPresentation} from '../english/v6/englishRuntime.js';
 import {localeDesdePath} from '../../app/i18n.js';
@@ -28,7 +29,7 @@ export default function AtlasLoader(props) {
     // while the tree arrives; .sk overlays its actual boxes.
     loadExplorer().then(module => { if (!cancelled) setExplorer(() => module.default); })
       .catch(() => { if (!cancelled) setError(true); });
-    loadJsonAsset(treeBaseUrl).then(data => { if (!cancelled) setTreeBase(data); })
+    loadJsonAsset(treeBaseUrl).then(data => { if (!cancelled) setTreeBase(unpackTreeBase(data)); })
       .catch(() => { if (!cancelled) setError(true); });
     return () => { cancelled = true; };
   }, [attempt]);

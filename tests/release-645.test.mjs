@@ -8,7 +8,8 @@ import {escudoDe} from '../src/content/dinastias/escudos.js';
 import {HISTORIA_DINASTIAS} from '../src/content/dinastias/index.js';
 import {GRUPOS_DINASTICOS_GENEALOGICOS} from '../src/domain/genealogy/dynasties.js';
 import {RELEASE_645_REVIEWS} from '../src/evidence/release645Reviews.js';
-import {V607_PROFILES,V607_REFERENCES} from '../src/content/v607People.js';
+import {V607_PROFILES} from '../src/content/v607People.js';
+import {V607_REFERENCES} from '../src/content/v607References.js';
 const person=new Map(PERSONAS.map(p=>[p.id,p]));
 const p=id=>person.get(id);
 

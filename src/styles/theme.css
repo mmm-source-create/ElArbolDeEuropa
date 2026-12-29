@@ -37,6 +37,9 @@
   /* Título de tarjeta o de apartado pequeño, en --eade-title. Cormorant empieza en --fs-display-md. */
   --fs-title: 19px;
   --fs-display-md: 32px;
+  /* Título de una página y de un apartado grande: los mismos en índices, fichas, historias y portada. */
+  --fs-page: clamp(38px, 4.4vw, 54px);
+  --fs-section: clamp(32px, 3.4vw, 44px);
   /* Esquinas (docs/sistema-diseno.md): piezas dentro de un control, controles, tarjetas, hojas y píldoras. */
   --r-xs: 4px;
   --r-sm: 6px;
@@ -47,6 +50,12 @@
   --shadow-rest: 0 1px 3px rgba(44,38,32,.1);
   --shadow-float: 0 4px 16px rgba(44,38,32,.13);
   --shadow-over: 0 12px 36px rgba(44,38,32,.2);
+  /* Movimiento: respuesta de un control, cambio dentro de la página y piezas que viajan. */
+  --move-quick: .16s;
+  --move: .28s;
+  --move-slow: .42s;
+  --ease: cubic-bezier(.22,1,.36,1);
+  --ease-spring: cubic-bezier(.34,1.56,.64,1);
   --eade-radius-sm: var(--r-sm);
   --eade-radius-md: var(--r-md);
   --eade-shadow-card: var(--shadow-float);

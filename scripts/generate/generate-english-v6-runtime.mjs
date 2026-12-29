@@ -36,8 +36,6 @@ await fs.mkdir(new URL('../../src/generated/',import.meta.url),{recursive:true})
 await Promise.all([
  fs.writeFile(new URL('../../src/generated/englishV6Runtime.json',import.meta.url),JSON.stringify(runtime)),
  fs.writeFile(new URL('../../src/generated/englishProfilesRuntime.json',import.meta.url),JSON.stringify({profiles})),
- // Atlas 2nd pass: the Spanish start-up only needs each English name to build the /en/ addresses, not the profiles.
- fs.writeFile(new URL('../../src/generated/englishSlugNames.json',import.meta.url),JSON.stringify(Object.fromEntries(Object.entries(profiles).filter(([,p])=>p?.name).map(([id,p])=>[id,p.slugName||p.name])))),
  fs.writeFile(new URL('../../src/generated/englishVocabularyRuntime.json',import.meta.url),JSON.stringify({names:V6_NAMES,labels:V6_LABELS,notes:V6_NOTES,portraits:V6_PORTRAITS,timelineLabels,timelineNotes,entityLabels:{}})),
  fs.writeFile(new URL('../../src/generated/englishStoriesRuntime.json',import.meta.url),JSON.stringify({stories:V6_STORIES})),
 ]);
@@ -66,3 +64,7 @@ await fs.writeFile(new URL('../../src/generated/englishRoutes.json',import.meta.
  stories:routeTables.TRANSLATED_STORIES.map(({id,es,en,chapters})=>[id,es,en,chapters]),
  people:routeTables.TRANSLATED_PEOPLE.map(({id,es,en})=>[id,es,en]),
 }));
+// 15.6.0: of the English addresses of people, the browser only needs what the route table does not say.
+const {englishPersonSlugs}=await import('../../src/features/english/personSlugs.source.js');
+const slugNames=Object.fromEntries(Object.entries(profiles).filter(([,profile])=>profile?.name).map(([id,profile])=>[id,profile.slugName||profile.name]));
+await fs.writeFile(new URL('../../src/generated/englishPersonSlugs.json',import.meta.url),JSON.stringify(englishPersonSlugs(PERSONAS,slugNames,routeTables.TRANSLATED_PEOPLE)));

@@ -3,7 +3,7 @@ dialog.page-citation {
   background:var(--eade-paper-soft); color:var(--eade-ink);
   padding:clamp(16px,4vw,28px); border:1px solid var(--eade-border-strong);
   border-radius:var(--r-md); box-shadow:var(--eade-shadow-card);
-  text-align:left; font:400 15px/1.5 var(--eade-sans);
+  text-align:left; font:400 var(--fs-md)/1.5 var(--eade-sans);
 }
 dialog.page-citation:not([open]) { display:none; }
 .page-citation::backdrop { background:rgb(24 19 14 / 58%); backdrop-filter:blur(3px); }
@@ -14,18 +14,18 @@ dialog.page-citation:not([open]) { display:none; }
   justify-content:space-between; border-bottom:1px solid var(--eade-border);
   padding-bottom:14px; margin-bottom:18px;
 }
-.page-citation h2 { font: 600 1.65rem/1.2 var(--eade-title); margin:0; color:inherit; }
-.page-citation label { font:650 13px var(--eade-sans); color:var(--eade-muted); }
+.page-citation h2 { font: 600 var(--fs-3xl)/1.2 var(--eade-title); margin:0; color:inherit; }
+.page-citation label { font:650 var(--fs-sm) var(--eade-sans); color:var(--eade-muted); }
 .page-citation :is(textarea, select) {
   display:block; box-sizing:border-box; width:100%; padding:12px; margin:6px 0 16px;
-  font:400 15px/1.5 var(--eade-sans); background:var(--eade-paper-bright);
+  font:400 var(--fs-lg)/1.5 var(--eade-sans); background:var(--eade-paper-bright);
   color:var(--eade-ink); border:1px solid var(--eade-border-strong); border-radius:var(--r-sm);
 }
 .page-citation textarea { resize:vertical; overflow-wrap:anywhere; }
 .site-footer dialog.page-citation :is(button,a) {
   display:inline-flex; align-items:center; justify-content:center; gap:7px; color:var(--eade-wine);
   background:transparent; min-height:38px; padding:0 14px; border-radius:var(--r-pill);
-  border:1px solid var(--eade-border-strong); font:600 14px var(--eade-sans); text-decoration:none; cursor:pointer;
+  border:1px solid var(--eade-border-strong); font:600 var(--fs-md) var(--eade-sans); text-decoration:none; cursor:pointer;
 }
 .site-footer dialog.page-citation .citation-heading button { padding:0; width:38px; }
 .site-footer dialog.page-citation .citation-actions button { background:var(--eade-wine-fill); color:#fff8ee; border-color:transparent; }

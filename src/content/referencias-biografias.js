@@ -1,5 +1,5 @@
 import {V605_REFERENCES} from './v605People.js';
-import {V607_REFERENCES} from './v607People.js';
+import {V607_REFERENCES} from './v607References.js';
 import {V603_REFERENCES} from './v603People.js';
 import {V602_REFERENCES} from './v602References.js';
 import {POLISH_REFERENCES} from './polishReferences.js';

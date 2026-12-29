@@ -1,4 +1,5 @@
 import {uniqueSources} from '../../content/uniqueSources.js';
+import SectionNav from '../../components/SectionNav.jsx';
 import Institutions from '../../components/Institutions.jsx';
 // 6.3.2: la ficha de una persona vive en su propio módulo. Al hidratar una
 // ficha estática solo se carga este código: las afirmaciones, el retrato y las
@@ -24,6 +25,7 @@ import {usePublicMeta, PublicLayout, Breadcrumbs, PersonaMiniCard, rutaEntidad, 
 import ReadingSkeleton from '../stories/ReadingSkeleton.jsx';
 import {loadJsonAsset} from '../../utils/loadAsset.js';
 import {gnonaiProfileUrl} from '../../content/gnonaiProfiles.js';
+import usePictureDialog from '../../ui/usePictureDialog.js';
 import LinkedText, {linkedParts} from './LinkedText.jsx';
 import '../../styles/theme.css';
 import './person/person.css';
@@ -32,7 +34,7 @@ const GnonaiMark=()=><svg className="public-gnonai-mark" viewBox="0 0 64 64" wid
 // 14.5.0 · The portrait opens the profile. Its short
 // credit runs up its side, as in a printed book; «Sobre la obra» shows the whole picture with the complete record of the work.
 function Portrait({ persona, locale = 'es' }) {
-  const dialog = useRef(null);
+  const crop = useRef(null), picture = usePictureDialog(() => crop.current);
   const en = locale === 'en', t = (es, english) => en ? english : es;
   // 6.3.2: the record brings its portrait with its responsive variants.
   const image = en && persona.portrait || persona.retrato;
@@ -46,10 +48,10 @@ function Portrait({ persona, locale = 'es' }) {
   const width = responsive.width ? {'--portrait-width': `${Math.round(Math.max(260, responsive.width * 1.2))}px`} : undefined;
   return (
     <figure className="public-portrait" style={width}>
-      <div className="public-portrait-crop"><img {...responsive} alt={alt} decoding="async" fetchPriority="high" style={{ objectPosition, transform: `scale(${zoom})`, transformOrigin: objectPosition }} /></div>
+      <div ref={crop} className="public-portrait-crop"><img {...responsive} alt={alt} decoding="async" fetchPriority="high" style={{ objectPosition, transform: `scale(${zoom})`, transformOrigin: objectPosition }} /></div>
       <figcaption lang={en ? persona.translationComplete ? 'en' : 'es' : undefined}><span>{[image.autor, image.fecha].filter(Boolean).join(', ')}</span>
-        <button type="button" aria-haspopup="dialog" aria-label={t('Sobre la obra', 'About the artwork')} title={t('Sobre la obra', 'About the artwork')} onClick={() => dialog.current.showModal()}><Info size={20} aria-hidden="true"/></button></figcaption>
-      <dialog ref={dialog} className="portrait-dialog" aria-label={t('Sobre la obra', 'About the artwork')} onClick={event => { if (event.target === dialog.current) dialog.current.close(); }}>
+        <button type="button" aria-haspopup="dialog" aria-label={t('Sobre la obra', 'About the artwork')} title={t('Sobre la obra', 'About the artwork')} onClick={picture.open}><Info size={20} aria-hidden="true"/></button></figcaption>
+      <dialog {...picture.props} className="portrait-dialog" aria-label={t('Sobre la obra', 'About the artwork')}>
         <form method="dialog"><button aria-label={t('Cerrar', 'Close')}><X size={20} aria-hidden="true"/></button></form>
         <div className="portrait-work"><img {...responsive} sizes="(max-width: 700px) 90vw, 520px" alt={alt} loading="lazy" decoding="async"/><div>{credit(image)}</div></div>
         {image.alternativas?.map(work => <div className="portrait-work" key={work.archivo}><img src={work.archivo} alt={work.alt} loading="lazy" decoding="async"/><div><em>{t('Otro retrato', 'Another portrait')}</em>{credit(work)}</div></div>)}
@@ -151,7 +153,7 @@ export function PersonContent({ persona, locale = 'es', path, onExplore, mapSlot
         </div>
         <Portrait persona={persona} locale={locale}/>
       </header>
-      <SectionIndex sections={sections} en={en}/>
+      <SectionNav sections={sections.map(([id,text])=>[`#${id}`,text])} label={label('Secciones de la ficha','Profile sections')}/>
       {mapSlot}
       <div className={`person-body${biography?'':' is-short'}`}>
         {biography&&<section id="biografia" className="public-long-bio" aria-labelledby="public-long-bio-title"><h2 id="public-long-bio-title">{label('Vida de','Life of')} {persona.nombre}</h2>{rest&&extended&&<p className="person-bio-opening">{rest}</p>}{biography.map((part,index)=><section key={part.titulo||index}>{part.titulo&&<h3>{part.titulo}</h3>}<p><LinkedText parts={chapterParts[index]}/></p>{!!part.fuentes?.length&&<p className="public-long-bio-refs">{label('Referencias:','References:')} {uniqueSources(part.fuentes).map((f,i)=><React.Fragment key={f.url}>{i>0&&' · '}<a href={f.url} target="_blank" rel="noreferrer">{f.titulo}</a></React.Fragment>)}</p>}</section>)}</section>}
@@ -199,10 +201,6 @@ function KeyDetails({persona,claims,locale,dynasty}) {
   ].filter(Boolean);
   if(!rows.length)return null;
   return <section id="datos" className="person-facts" aria-label={label('Datos principales','Key details')}><dl>{rows.map(([term,value])=><div key={term}><dt>{term}</dt><dd>{value}</dd></div>)}</dl></section>;
-}
-// 14.2.0 · The sections of a long profile, one tap away, as dynasties and territories already have.
-function SectionIndex({sections,en}) {
-  return <nav className="public-person-nav" aria-label={en?'Profile sections':'Secciones de la ficha'}>{sections.map(([id,text])=><a key={id} href={`#${id}`}>{text}</a>)}</nav>;
 }
 // 8.5.1 · The source and passage behind a key date, written out beside it.
 function FactSource({claim,locale='es'}) {

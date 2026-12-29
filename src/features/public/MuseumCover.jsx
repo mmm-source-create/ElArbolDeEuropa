@@ -1,4 +1,5 @@
-import React, {useRef} from 'react';
+import React from 'react';
+import usePictureDialog from '../../ui/usePictureDialog.js';
 import {ArrowLeft, ArrowDown, Info, X} from 'lucide-react';
 import {EVENT_INDEX} from '../../content/eventos/rutas.js';
 import './museum.css';
@@ -43,14 +44,13 @@ const FOCUS = {
 };
 
 function ArtworkDetails({image, tr}) {
-  const dialog = useRef(null);
+  const dialog = usePictureDialog(() => document.querySelector('.museum-cover .museum-image'));
   const shape = image.width < 700 ? 'small' : image.width / image.height < 1.1 ? 'tall' : 'wide';
   return <>
-    <button className="museum-info" type="button" aria-haspopup="dialog" onClick={() => dialog.current.showModal()}>
+    <button className="museum-info" type="button" aria-haspopup="dialog" onClick={dialog.open}>
       <Info size={16} aria-hidden="true"/>{tr('Sobre la obra', 'About the artwork')}
     </button>
-    <dialog ref={dialog} className="museum-dialog" aria-labelledby="artwork-title"
-      onClick={event => { if (event.target === dialog.current) dialog.current.close(); }}>
+    <dialog {...dialog.props} className="museum-dialog" aria-labelledby="artwork-title">
       <form method="dialog"><button aria-label={tr('Cerrar','Close')}><X size={20} aria-hidden="true"/></button></form>
       <figure className="event-artwork" data-shape={shape}>
         <a href={image.source} target="_blank" rel="noreferrer" aria-label={tr('Consultar la obra original', 'View original artwork')}>

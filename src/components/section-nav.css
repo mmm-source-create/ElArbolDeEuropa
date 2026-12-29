@@ -1,0 +1,12 @@
+/* 15.7.0 · The index of sections, the same in people, dynasties and territories. The shadow and the
+   clip paint its background from one side of the window to the other. */
+.section-nav { position:sticky; top:var(--header-height,66px); z-index:21; display:flex; gap:clamp(22px,2.6vw,40px); overflow-x:auto; border-block:1px solid var(--eade-border); background:var(--eade-paper); box-shadow:0 0 0 100vmax var(--eade-paper); clip-path:inset(0 -100vmax); scrollbar-width:none; }
+.public-site .section-nav a { flex:none; display:inline-flex; align-items:center; min-height:48px; color:var(--eade-muted); font:600 var(--fs-md)/1.4 var(--eade-sans); text-decoration:none; white-space:nowrap; transition:color var(--move-quick) var(--ease); }
+.public-site .section-nav a:is([aria-current],:hover) { color:var(--eade-wine); }
+.public-site .section-nav a[aria-current] { box-shadow:inset 0 -2px; }
+.public-site .section-nav a:focus-visible { outline-offset:-3px; }
+/* A section reached from the index stops below the header and the index.
+   The page already keeps 84 px free above (controls.css). */
+:is(.public-person-page,.territory-page):has(.section-nav) :is(section,details,h2,h3)[id] { scroll-margin-top:calc(var(--header-height,66px) - 12px); }
+@media (max-width:700px){ .section-nav { margin-inline:-16px; padding-inline:16px; } }
+@media print { .section-nav { display:none; } }

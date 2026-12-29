@@ -1,3 +1,5 @@
+import {isDeepStrictEqual} from 'node:util';
+import {packTreeBase, unpackTreeBase} from '../../src/domain/genealogy/treeBasePack.js';
 import {territoryCatalogMetadata} from './territory-catalog.mjs';
 import {storyCardExtras} from '../lib/story-card.mjs';
 import {HISTORIA_TERRITORIOS} from '../../src/content/territorios/index.js';
@@ -427,7 +429,12 @@ const {gen, rows, columns, layout} = layoutSelection(PERSONAS, BY_ID, HIJOS_POR_
 
 await fs.mkdir(OUTPUT_DIR, { recursive: true });
 const catalogStats = await generarCatalogosPublicos();
-await fs.writeFile(OUTPUT_FILE, JSON.stringify({ gen, rows, columns, layout }), "utf8");
+const treeBase = JSON.stringify({ gen, rows, columns, layout });
+await fs.writeFile(OUTPUT_FILE, treeBase, "utf8");
+// Lo que descarga el navegador: la quinta parte, y al abrirlo da exactamente lo mismo.
+const packed = JSON.stringify(packTreeBase({gen, rows, columns, layout}));
+if (!isDeepStrictEqual(unpackTreeBase(JSON.parse(packed)), JSON.parse(treeBase))) throw new Error("treeBasePacked.json no reproduce treeBase.json");
+await fs.writeFile(path.join(OUTPUT_DIR, "treeBasePacked.json"), packed, "utf8");
 await fs.writeFile(META_FILE, JSON.stringify({
   personCount: PERSONAS.length,
   dynastyCount: catalogStats.dinastias,

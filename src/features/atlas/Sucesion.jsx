@@ -30,7 +30,7 @@ export default function Sucesion({territorio}) {
     <p className="territory-succession-count" role="status">{filas.length ? `${filas.length} mandatos registrados` : 'No hay gobiernos registrados con esta selección.'}</p>
     <div className="territory-succession-columns" data-single={grupos.length === 1 || undefined}>{grupos.map(t => <SuccessionHouses key={t} rows={filas.filter(f => f.gobierno.territorio === t)} title={(grupos.length > 1 || t !== territorio.nombre) && t} first={grupos.length > 1 ? 6 : undefined} houseLink={casa => ({nombre: casa, href: `/es/dinastia/${slugPublico(casa)}`})}>
       {({persona:p, gobierno:g, solapados, contextoDesde}) => <>
-          <h4><a href={`/es/persona/${encodeURIComponent(p.slug)}`}>{p.nombre}</a></h4>
+          <h3><a href={`/es/persona/${encodeURIComponent(p.slug)}`}>{p.nombre}</a></h3>
           <p>{g.titulo}{g.ambito && <span className="territory-succession-condition">{g.ambito}</span>}{g.condicion !== 'efectivo' && <span className="territory-succession-condition">{g.condicion}</span>}</p>
           {contextoDesde > g.desde && <p className="territory-succession-meta">En este conjunto desde {contextoDesde}; el mandato comenzó antes.</p>}
           {g.nota && <p className="territory-succession-meta">{g.nota}</p>}

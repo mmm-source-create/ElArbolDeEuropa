@@ -1,3 +1,4 @@
+import {scrollBehavior} from '../../ui/motion.js';
 import {useEffect, useRef, useState} from 'react';
 import {ExternalLink, Pause, Play} from 'lucide-react';
 import {embedCommand, parseEmbedMessage} from '../labs/movingPolygonsBridge.js';
@@ -20,7 +21,7 @@ export function YearScale({years, year, max, onYear, en}) {
   const scale = useRef(null);
   useEffect(() => {
     const line = scale.current, chosen = line?.querySelector('[aria-pressed="true"]');
-    if (chosen && line.scrollWidth > line.clientWidth) line.scrollTo({left: chosen.offsetLeft - (line.clientWidth - chosen.offsetWidth) / 2, behavior: 'smooth'});
+    if (chosen && line.scrollWidth > line.clientWidth) line.scrollTo({left: chosen.offsetLeft - (line.clientWidth - chosen.offsetWidth) / 2, behavior: scrollBehavior()});
   }, [year]);
   return <div ref={scale} className="house-years" role="group" aria-label={en ? 'Year' : 'Año'}>{years.map(anio => <button key={anio} type="button" aria-pressed={anio === year} title={anio === max ? (en ? 'Largest extent' : 'Mayor extensión') : undefined} onClick={() => onYear(anio)}>{anio}</button>)}</div>;
 }

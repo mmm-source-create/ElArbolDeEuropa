@@ -23,7 +23,6 @@ import {BY_ID, listaConyuges, listaAmantes, HIJOS_POR_ID, siglosDePersona} from 
 import {rutaEntidadLocalizada, slugPersonaPorLocale} from '../atlasRoutes.js';
 import {slugPublico} from '../../../domain/people/personLabels.js';
 import {nombrePrincipal, sobrenombreDePersona, formatoFechas, nRomano} from '../timelineUtils.js';
-import EvidencePanel from '../../../components/EvidencePanel.jsx';
 import {useEvidence} from '../useEvidence.js';
 import SegmentedControl from '../../../ui/SegmentedControl.jsx';
 import {englishLabel,englishProfileFor,englishProfilePortraits} from '../../english/v6/englishRuntime.js';
@@ -32,6 +31,7 @@ import {translatedEquivalent} from '../../english/routes.js';
 
 const bioOptions = en => ['resumen','familia','coronas','historias','fuentes'].map((value,index)=>({value,label:(en?['Summary','Family','Crowns','Stories','Sources']:['Resumen','Familia','Coronas','Historias','Fuentes'])[index],controls:`bio-section-${value}`}));
 
+const EvidencePanel = React.lazy(() => import('../../../components/EvidencePanel.jsx'));
 const AtlasCrowns = React.lazy(() => import('../AtlasCrowns.jsx'));
 
 function BioSection({ title, open, onToggle, children }) {
@@ -76,12 +76,13 @@ export default function AtlasBiographyPanel({vm, sheet = 'peek', setSheet, bioSc
   const mesFicha = parseMonth(fechaMes) && Number(fechaMes.slice(0, 4)) === anioGlobal ? fechaMes : null;
   const diaFicha = mesFicha ? civilRange(mesFicha)?.last ?? null : null;
   const en=locale==='en',tr=(es,english)=>en?english:es,term=value=>en?englishLabel(value):value;
-  const evidence=useEvidence(Boolean(personaBio));
   const portrait=personaBio ? (en ? localizedPortrait(personaBio.id,IMAGENES_PERSONAS[personaBio.id],englishProfilePortraits()) : IMAGENES_PERSONAS[personaBio.id]) : null;
   const portraitPosition=portrait?.encuadre||portrait?.posicion||'50% 20%';
   const biographySummary=personaBio ? (en ? englishProfileFor(personaBio.id)?.summary || resumenCortoPersona(personaBio) : resumenCortoPersona(personaBio)) : '';
   const sheetRef=React.useRef(null),headRef=React.useRef(null);
   const open=sheet!=='peek';
+  // The sources come last: they are asked for once the reader goes past the summary.
+  const evidence=useEvidence(Boolean(personaBio)&&(open||!mobile)&&bioSection!=='resumen');
   const dragged=useProfileSheet(sheetRef,headRef,sheet,setSheet,mobile&&Boolean(personaBio));
   const dates=personaBio&&(Number.isFinite(personaBio.nac)||Number.isFinite(personaBio.muer))?formatoFechas(personaBio).replace(/ [–-] /g,'–'):'';
   return (
@@ -215,7 +216,6 @@ export default function AtlasBiographyPanel({vm, sheet = 'peek', setSheet, bioSc
                     onToggle={() => alternarSeccionBio("datos")}
                   >
                     <dl>
-                      <dt>ID</dt><dd><code className="bio-id">{personaBio.id}</code></dd>
                       <dt>{tr('Territorio(s)','Territory or territories')}</dt><dd>{(governmentSummary(personaEnDia(personaBio, diaFicha), anioGlobal).length ? governmentSummary(personaEnDia(personaBio, diaFicha), anioGlobal) : territoriosDe(personaBio)).map(term).join(", ") || tr('No indicado','Not specified')}</dd>
                       {sobrenombreDePersona(personaBio) && <><dt>{tr('Sobrenombre','Nickname')}</dt><dd>{sobrenombreDePersona(personaBio)}</dd></>}
                       {!!personaBio.aliases?.length && <><dt>{tr('Otros nombres','Other names')}</dt><dd>{personaBio.aliases.join(", ")}</dd></>}
@@ -261,7 +261,7 @@ export default function AtlasBiographyPanel({vm, sheet = 'peek', setSheet, bioSc
                   <section id="bio-section-fuentes" data-bio-section="fuentes" className="bio-scroll-section bio-source-tab" aria-labelledby="bio-heading-fuentes" tabIndex={-1}>
                     <h4 id="bio-heading-fuentes" className="bio-section-heading">{tr('Fuentes','Sources')}</h4>
                     <DocumentationNotes persona={personaBio} locale={locale}/>
-                    {evidence ? <EvidencePanel person={personaBio} claims={personaBio.localizedClaims||personaBio.localizeClaims?.()||evidence.personClaims(personaBio)} contextual={evidence.sourcesForPerson(personaBio.id)} personNameById={id=>BY_ID[id]?.nombre} compact locale={locale}/> : <p className="project-muted" role="status">{tr('Cargando las fuentes…','Loading the sources…')}</p>}
+                    {evidence ? <React.Suspense fallback={<p className="project-muted" role="status">{tr('Cargando las fuentes…','Loading the sources…')}</p>}><EvidencePanel person={personaBio} claims={personaBio.localizedClaims||personaBio.localizeClaims?.()||evidence.personClaims(personaBio)} contextual={evidence.sourcesForPerson(personaBio.id)} personNameById={id=>BY_ID[id]?.nombre} compact locale={locale}/></React.Suspense> : <p className="project-muted" role="status">{tr('Cargando las fuentes…','Loading the sources…')}</p>}
                     <p>{tr('Las fechas y relaciones incompletas se indican en la ficha. Consulta el método y la bibliografía general para interpretar los datos.','Incomplete dates and relationships are identified in the profile. Consult the methodology and general bibliography when interpreting the data.')}</p>
                     <a className="bio-full-profile-link" href={en?'/en/methodology':'/es/fuentes'}>{tr('Fuentes y metodología','Sources and methodology')} <ExternalLink size={14}/></a>
                     <button type="button" className="bio-correction-link" onClick={()=>setInfoProyecto('reportar')}>{tr('Sugerir una corrección documentada','Suggest a documented correction')}</button>

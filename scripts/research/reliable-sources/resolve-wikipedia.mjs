@@ -35,7 +35,7 @@ const balanced = url => { while (url.endsWith(')') && (url.match(/\(/g) || []).l
 // Broader articles used when the cited page has no counterpart in a reference work.
 const EXTRA = ['Margraviate of Baden', 'Baden', 'Burgundian State', 'Transylvania', 'Kingdom of Georgia', 'Kingdom of Kakheti', 'Kingdom of Kartli', 'Armenian Kingdom of Cilicia', 'Habsburg Netherlands', 'Spanish Netherlands', 'Seventeen Provinces', 'House of Avesnes', 'County of Hainaut', 'Bagrationi dynasty', 'Lusignan dynasty', 'Hethumids', 'Rubenids', 'House of Lusignan', 'Battle of the Alte Veste', 'Second Bulgarian Empire', 'Duchy of Burgundy', 'Burgundian Netherlands', 'Georgia (country)', 'Kingdom of Kartli-Kakheti', 'County of Mark', 'Duchy of Cleves', 'Hainaut (province)'].map(t => `https://en.wikipedia.org/wiki/${encodeURIComponent(t.replace(/ /g, '_'))}`);
 // Biography references built by helper functions are read from the modules themselves.
-const {V607_REFERENCES} = await import('../../../src/content/v607People.js');
+const {V607_REFERENCES} = await import('../../../src/content/v607References.js');
 const built = Object.values(V607_REFERENCES).flat().map(ref => ref.url).filter(url => /wikipedia\.org\/wiki\//.test(url));
 const urls = [...new Set([...grep.split('\n').filter(Boolean).map(balanced), ...EXTRA, ...built])].filter(url => !out[url]);
 console.log('to resolve', urls.length);
