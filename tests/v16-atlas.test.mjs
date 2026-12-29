@@ -2,12 +2,12 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {PERSONAS} from '../src/data/personas.js';
-import {HISTORIAS} from '../src/data/historias.js';
+import {EVENTOS_HISTORICOS, HISTORIAS} from '../src/data/historias.js';
 import {BY_ID} from '../src/domain/genealogy/relations.js';
 import {viewsFromLocation} from '../src/features/atlas/atlasViews.js';
 import {personRecordUrl} from '../src/features/atlas/usePersonRecord.js';
 import {searchPeople} from '../src/features/atlas/peopleSearch.js';
-import {englishStoryName, englishLabel} from '../src/features/english/v6/atlasNames.js';
+import {englishStoryName, englishLabel, englishEventNote} from '../src/features/english/v6/atlasNames.js';
 import * as complete from '../src/features/english/v6/atlasPresentation.js';
 import {staticImports} from '../scripts/audits/peso-paginas.mjs';
 import {TRANSLATED_STORIES} from '../src/features/english/translatedRoutes.js';
@@ -54,6 +54,7 @@ test('los nombres ingleses que abren el Atlas son los de la presentación comple
   }
   for (const {id} of TRANSLATED_STORIES) assert.ok(englishStoryName(id)?.title, id);
   assert.equal(englishLabel('Francia'), 'France');
+  for (const event of EVENTOS_HISTORICOS) if (event.descripcion) assert.equal(englishEventNote(event), complete.englishNote(event.descripcion), event.id);
 });
 
 test('la lista corta de personas documentadas y de fuentes de coronas está completa', () => {

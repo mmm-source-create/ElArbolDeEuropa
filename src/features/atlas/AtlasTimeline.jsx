@@ -7,8 +7,7 @@ import {BY_ID} from '../../domain/genealogy/relations.js';
 import {TIMELINE_SCALES} from './atlasModel.js';
 import {governmentSummary} from '../../domain/government/governmentPresentation.js';
 import './atlas-timeline.css';
-import {useEnglishNotes} from '../english/v6/useEnglishNotes.js';
-import {englishLabel,englishNote} from '../english/v6/englishRuntime.js';
+import {englishLabel,englishEventNote} from '../english/v6/englishRuntime.js';
 import {eventPagesByAtlasId} from '../../content/eventos/eventLinks.js';
 // 8.2.0: the chronology events that have a page of their own link it from their detail.
 const EVENT_PAGES=eventPagesByAtlasId();
@@ -19,8 +18,7 @@ const MODES=[{value:'personas',label:'Personas'},{value:'eventos',label:'Eventos
 const TOUCH=()=>typeof window!=='undefined'&&Boolean(window.matchMedia?.('(pointer: coarse)').matches);
 export default function AtlasTimeline({vm}) {
  const {timelineMode:mode,setTimelineMode, timelineScaleIndex:scaleIndex,setTimelineScaleIndex,tlScrollRef:scrollRef,timelineListRef:listRef,timelineVirtual:virtual,anioGlobal:year,actualizarAnioDesdeRango:onYear,locale,seleccion,seleccionarPersonaPorId,seleccionarEvento:onEvent,eventoSeleccionado:event,setEventoSeleccionadoId,timelinePeople,eventosOrdenados:allEvents,timelinePxPerYear:scale,timelineTrackWidth:width}=vm;
- const en=locale==='en',tr=(es,english)=>en?english:es,term=value=>en?englishLabel(value):value,note=value=>en?englishNote(value):value;
- useEnglishNotes(en&&Boolean(event));
+ const en=locale==='en',tr=(es,english)=>en?english:es,term=value=>en?englishLabel(value):value;
  const modes=en?MODES.map((item,index)=>({...item,label:['People','Events','Both'][index]})):MODES;
  const onSelect=id=>seleccionarPersonaPorId(id,{abrirAtlas:vm.atlasScene==='europa'});
  const [hidden,setHidden]=useState(()=>new Set()),[cursor,setCursor]=useState(null);
@@ -92,7 +90,7 @@ export default function AtlasTimeline({vm}) {
    <span>{!listed&&eventIndex>=0&&<><button type="button" aria-label={tr('Acontecimiento anterior','Previous event')} disabled={eventIndex===0} onClick={()=>step(-1)}><ArrowLeft size={16}/></button><button type="button" aria-label={tr('Acontecimiento siguiente','Next event')} disabled={eventIndex===sequence.length-1} onClick={()=>step(1)}><ArrowRight size={16}/></button></>}<button type="button" aria-label={tr('Cerrar detalle del evento','Close event details')} onClick={closeCard}><X size={16}/></button></span></div>
   {listed?<ul>{listed.map(e=><li key={e.id}><button type="button" style={{'--event-color':colorOf(e)}} onClick={()=>onEvent(e)}><i/><b>{etiquetaFechaEvento(e)}</b><span>{term(e.titulo)}</span></button></li>)}</ul>:<>
    {group&&<small className="atlas-timeline-card-date">{etiquetaFechaEvento(event)}</small>}
-   <h3>{term(event.titulo)}</h3><p>{note(event.descripcion)}</p>
+   <h3>{term(event.titulo)}</h3><p>{en?englishEventNote(event):event.descripcion}</p>
    {event.personas?.length>0&&<div className="atlas-timeline-card-people">{event.personas.map(id=><button type="button" key={id} onClick={()=>onSelect(id)}>{BY_ID[id]?.nombre||id}</button>)}</div>}
    {EVENT_PAGES.has(event.id)&&<a className="atlas-timeline-event-page" href={EVENT_PAGES.get(event.id)[en?'en':'es']}>{tr('Leer la página del acontecimiento','Read the event page')}</a>}</>}
  </div>;

@@ -57,11 +57,14 @@ const [{provideTable},{default:labels}]=await Promise.all([import('../../src/uti
 provideTable('labels',labels);
 const {ENGLISH_STORIES}=await import('../../src/features/english/content.js');
 await fs.writeFile(new URL('../../src/generated/englishStoryContentRuntime.json',import.meta.url),JSON.stringify({stories:repairEnglishPresentation(ENGLISH_STORIES)}));
-// 16.5.0: what an English Atlas needs before it opens: the names of the people and the titles of the stories.
+// 16.5.0: what an English Atlas needs before it opens: the names of the people, the titles of the stories and what
+// happened in each event.
+const {englishNote}=await import('../../src/features/english/v6/atlasNotes.js');
 const storyNames=Object.fromEntries(HISTORIAS.map(story=>[story.id,[V6_STORIES[story.id]?.content?.titulo||ENGLISH_STORIES[story.id]?.title,V6_STORIES[story.id]?.content?.subtitulo||ENGLISH_STORIES[story.id]?.subtitle]]).filter(([,[title]])=>title));
 await fs.writeFile(new URL('../../src/generated/englishNamesRuntime.json',import.meta.url),JSON.stringify({
  people:Object.fromEntries(Object.entries(profiles).map(([id,{name,role,nickname,aliases}])=>[id,[name,role||0,nickname||0,aliases?.length?aliases:0]])),
  stories:repairEnglishPresentation(storyNames),
+ events:Object.fromEntries(EVENTOS_HISTORICOS.filter(event=>event.descripcion).map(event=>[event.id,englishNote(event.descripcion)])),
 }));
 
 // Atlas 2nd pass: the bilingual route tables, resolved here so the Spanish

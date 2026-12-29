@@ -38,4 +38,5 @@ export function englishNote(value) {
 }
 export const englishProfileFor = id => profiles ? profiles.englishProfileFor(id) : null;
 export const englishStoryName = id => names?.englishStoryName(id) || null;
+export const englishEventNote = event => names?.englishEventNote(event) || '';
 export const applyEnglishPersonPresentation = people => names ? names.applyEnglishPersonPresentation(people) : people;

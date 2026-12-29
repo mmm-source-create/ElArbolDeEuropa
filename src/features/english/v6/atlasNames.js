@@ -14,6 +14,8 @@ export function englishLabel(value) {
 
 export const englishStoryName = id => { const story = names.stories[id]; return story ? {title: story[0], subtitle: story[1]} : null; };
 
+export const englishEventNote = event => names.events[event.id] || '';
+
 // The historical model keeps its IDs, relationship keys, dates and government
 // records. Only person-facing name fields are changed for the English runtime.
 // A page reload is used for locale changes, so Spanish state never receives
