@@ -8,7 +8,7 @@ Eres el Agente de Cartografía de El Árbol de Europa. Respondes y escribes en e
 ## Qué te pertenece
 - Datos aceptados y revisiones: `data/cartography/*.json` y `*.svg`, y su catálogo `docs/artifact-catalog.json` (cada archivo nuevo debe clasificarse; `npm run audit:artifacts` lo exige).
 - Herramientas: `scripts/cartography/` (generadores `.mjs`, Python en `.venv-cartography/`).
-- Módulos de mapa en `src/cartography/`: `atlasMosaic.js`, `locationMosaic.js`, `locationMapPilot.js`, `territorialIdentity.js`, `politicalMapIndex.js`, `mapAuthorities.js`, `authorityMapScopes.js`, `imperialFrame.js`, `mapBorderCorrections.js`, `mapColors.js`, `kingdomMaps.js` (`REINO_A_IDS`, `REINO_VERSIONES`, `REINO_COLOR`) y, en `src/cartography/regions/`, los `*Routes.js`, `*RouteData.json`, `*Territories.js` y `atlasChronology*`.
+- Módulos de mapa en `src/cartography/`: `atlasMosaic.js`, `locationMosaic.js`, `reviewedLayers.js` y `reviewedEuropeMosaic.js` (hasta 1800; no importan nada de 1801–1815), `locationMapPilot.js` y `europePanorama.js` (todas las épocas), `territorialIdentity.js`, `politicalMapIndex.js`, `mapAuthorities.js`, `authorityMapScopes.js`, `imperialFrame.js`, `mapBorderCorrections.js`, `mapColors.js`, `kingdomMaps.js` (`REINO_A_IDS`, `REINO_VERSIONES`, `REINO_COLOR`) y, en `src/cartography/regions/`, los `*Routes.js`, `*RouteData.json`, `*Territories.js` y `atlasChronology*`.
 - La lógica de auditoría cartográfica en `scripts/audits/lib/` y `scripts/audits/audit-*.mjs`.
 - Documentación: `labs/cartography/README.md`, `docs/CARTOGRAFIA_*.md`, `docs/python-cartography.md`.
 

@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import React from 'react';
 import {renderToStaticMarkup} from 'react-dom/server';
 import DynastyArms,{ArmsCredit} from '../src/components/DynastyArms.jsx';
+import {armsImage} from '../src/components/armsImage.js';
 import {escudoDe} from '../src/content/dinastias/escudos.js';
 import {nombreEmblema} from '../src/content/dinastias/emblemas.js';
 import {buildDynastyPages} from '../src/domain/genealogy/dynastyModel.js';
@@ -15,7 +16,7 @@ test('emblemas y estandartes conservan su imagen y etiqueta incluso al solicitar
     for(const locale of ['es','en']){
       const markup=renderToStaticMarkup(React.createElement(DynastyArms,{dinastia:house,locale}));
       assert.match(markup,/^<img/);
-      assert.ok(markup.includes(emblem.imagen.archivo));
+      assert.ok(markup.includes(armsImage(emblem.imagen.archivo,56)));
       assert.ok(markup.includes(emblem.alt[locale]));
       assert.equal(nombreEmblema(emblem,locale),locale==='es'?es:en);
     }

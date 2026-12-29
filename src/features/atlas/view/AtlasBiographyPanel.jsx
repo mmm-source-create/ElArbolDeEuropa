@@ -86,11 +86,13 @@ export default function AtlasBiographyPanel({vm, sheet = 'peek', setSheet, bioSc
   const en=locale==='en',tr=(es,english)=>en?english:es,term=value=>en?englishLabel(value):value;
   const open=sheet!=='peek';
   // The record of the person brings their claims and sources, which come last: it is asked for once the reader goes
-  // past the summary. In English it also brings the summary and the credit of the portrait.
-  const {record,failed}=usePersonRecord(personaBio,locale,en||((open||!mobile)&&bioSection!=='resumen'));
+  // past the summary or opens the credit of the portrait. In English it also brings the summary.
+  const [creditOpen,setCreditOpen]=React.useState(false);
+  const {record,failed}=usePersonRecord(personaBio,locale,en||creditOpen||((open||!mobile)&&bioSection!=='resumen'));
   // The English notes of their crowns and dates are in the record too.
   const noted=React.useMemo(()=>en&&record?.englishNotes?{...personaBio,englishNotes:record.englishNotes}:personaBio,[en,personaBio,record]);
-  const portrait=personaBio ? (en ? localizedPortrait(personaBio.id,IMAGENES_PERSONAS[personaBio.id],record?.portrait?{[personaBio.id]:record.portrait}:{}) : IMAGENES_PERSONAS[personaBio.id]) : null;
+  const picture=personaBio&&IMAGENES_PERSONAS[personaBio.id],credited=picture&&{...picture,...record?.retrato};
+  const portrait=picture ? (en ? localizedPortrait(personaBio.id,credited,record?.portrait?{[personaBio.id]:record.portrait}:{}) : credited) : null;
   const portraitPosition=portrait?.encuadre||portrait?.posicion||'50% 20%';
   const biographySummary=personaBio ? (en ? record?.summary || (failed ? resumenCortoPersona(personaBio) : '') : resumenCortoPersona(personaBio)) : '';
   const sheetRef=React.useRef(null),headRef=React.useRef(null);
@@ -165,7 +167,7 @@ export default function AtlasBiographyPanel({vm, sheet = 'peek', setSheet, bioSc
                   </a>
 
                   {isNamedDynasty(personaBio.dinastia) && <a className="bio-full-profile-link" href={en?(translatedEquivalent(`/es/dinastia/${slugPublico(personaBio.dinastia)}`,'en')||`/es/dinastia/${slugPublico(personaBio.dinastia)}`):rutaEntidadLocalizada('es','dinastia',slugPublico(personaBio.dinastia))}>{tr('Explorar la casa de','Explore House')} {term(personaBio.dinastia)} <ExternalLink size={14}/></a>}
-                  {portrait && <details className="bio-portrait-caption">
+                  {portrait && <details className="bio-portrait-caption" onToggle={event=>setCreditOpen(event.currentTarget.open)}>
                     <summary>{tr('Sobre el retrato','About the portrait')}</summary>
                     <strong>{portrait.tipo}</strong>
                     <span>{portrait.obra}</span>

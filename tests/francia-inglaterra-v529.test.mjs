@@ -11,6 +11,7 @@ import {governmentSummary} from '../src/domain/government/governmentPresentation
 import {gobiernosDe} from '../src/domain/genealogy/personAccessors.js';
 import {ESCUDOS,escudoDe} from '../src/content/dinastias/escudos.js';
 import DynastyArms from '../src/components/DynastyArms.jsx';
+import {armsImage} from '../src/components/armsImage.js';
 
 const by = Object.fromEntries(PERSONAS.map(person => [person.id, person]));
 const data = JSON.parse(fs.readFileSync(new URL('../data/cartography/corridor-locations.json', import.meta.url)));
@@ -94,7 +95,7 @@ test('los escudos de las grandes casas se muestran y corresponden a dinastías d
     assert.match(escudo.blason, /^[A-ZÁÉÍÓÚ].+\.$/, name);
     const html = renderToStaticMarkup(React.createElement(DynastyArms, {dinastia: name, size: 40}));
     assert.match(html, /^<img[^>]+alt="/, name);
-    assert.ok(html.includes(escudoDe(name).imagen.archivo), name);
+    assert.ok(html.includes(armsImage(escudoDe(name).imagen.archivo, 40)), name);
   }
   assert.equal(renderToStaticMarkup(React.createElement(DynastyArms, {dinastia: 'Familias menores'})), '');
 });

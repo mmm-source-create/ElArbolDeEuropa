@@ -12,7 +12,7 @@ Este documento describe la fuente publicada y el contrato ejecutable de `scripts
 | Superficies, versiones y fuentes del mapa | Revisiones en `data/cartography/`; ensamblado mediante `scripts/cartography/merge-map-expansions.mjs` |
 | Dato cartográfico consumido por la aplicación | `data/cartography/corridor-locations.json` |
 | Identidades y etiquetas territoriales | `src/cartography/territorialIdentity.js` |
-| Correspondencia entre mandatos y capas | `src/cartography/locationMapPilot.js` y sus rutas fechadas |
+| Correspondencia entre mandatos y capas | `src/cartography/reviewedLayers.js` y sus rutas fechadas; `locationMapPilot.js` añade 1801–1815 |
 
 Los generadores producen el árbol base, los catálogos, los metadatos públicos y los sitemaps. No se editan esos derivados para corregir historia. Algunas revisiones JSON y el SVG son entradas revisadas del producto y permanecen versionadas aunque procedan de herramientas de generación.
 
