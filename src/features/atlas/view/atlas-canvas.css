@@ -61,6 +61,8 @@ html[data-eade-theme] .wrap.wrap.wrap :is(.atlas-growth-bar,.workspace-main-ambo
 /* With the filters open, the controls move beside them. */
 @media(min-width:701px){html[data-eade-theme] .wrap.wrap.wrap .workspace-grid:has(>.workspace-sidebar,>.connection-controls) :is(.tree-toolbar,.mapa-toolbar,.atlas-growth-bar,.minimap){left:312px}}
 @media(min-width:701px){html[data-eade-theme] .wrap.wrap.wrap .story-workspace.is-over :is(.tree-toolbar,.mapa-toolbar){left:342px}}
+/* The scroll bars are a thin line without a track: on a Mac with a mouse they are always on screen. */
 .tree-scroll{touch-action:pan-x pan-y;overscroll-behavior:contain}
+html[data-eade-theme] .wrap :is(.tree-scroll,.workspace-panel-scroll,.atlas-timeline-scroll){scrollbar-width:thin;scrollbar-color:var(--eade-border-strong) transparent}
 @media (prefers-reduced-motion:reduce){html[data-eade-theme] .wrap.wrap.wrap :is(.box,.desc-toggle),.family-connector{transition:none}}
 html[data-eade-motion="reduce"] :is(.box,.desc-toggle,.family-connector){transition:none!important}

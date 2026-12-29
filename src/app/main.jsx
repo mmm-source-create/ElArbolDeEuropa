@@ -71,6 +71,7 @@ if(staticPage) {
   // portrait by the time the code takes to run.
   const nextFrame=window.requestAnimationFrame?.bind(window)||(callback=>setTimeout(callback,16));
   const afterPaint=()=>nextFrame(()=>setTimeout(hydrate,0));
-  if(document.readyState==='complete')afterPaint();
+  // The stories of this reader are waiting for the application: they do not wait for the images too.
+  if(document.readyState==='complete'||document.documentElement.dataset.eadeStories)afterPaint();
   else window.addEventListener('load',afterPaint,{once:true});
 } else renderApp();

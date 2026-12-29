@@ -10,6 +10,9 @@
 
 .story-opening { display:grid; grid-template-columns:minmax(0,3fr) minmax(0,2fr); min-height:420px; margin-bottom:36px; overflow:hidden; border-radius:var(--r-md); background:var(--story-tone); color:var(--story-light); }
 .story-opening:has(.story-opening-cover > [data-tipo="retrato"]) { grid-template-columns:minmax(0,340px) minmax(0,1fr); }
+/* Until the reader's own stories are known (preferences-bootstrap.js), their place stays empty. */
+html[data-eade-stories] .story-catalog > *,html[data-eade-stories] .story-opening > * { visibility:hidden; }
+html[data-eade-stories="reading"] .story-catalog > .story-opening { visibility:visible; background:var(--eade-border); }
 .story-opening-cover { position:relative; display:block; min-height:280px; }
 .story-opening-cover > .story-cover { position:absolute; inset:0; }
 .story-opening-text { display:flex; flex-direction:column; justify-content:center; align-items:flex-start; padding:36px clamp(22px,3.2vw,44px); font-family:var(--eade-sans); }

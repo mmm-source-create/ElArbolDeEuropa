@@ -5,7 +5,6 @@ html, body {
   margin: 0;
   background: var(--eade-paper);
   color: var(--eade-ink);
-  color-scheme: light;
 }
 
 #root {
