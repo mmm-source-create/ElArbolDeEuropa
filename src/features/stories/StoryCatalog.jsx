@@ -1,4 +1,4 @@
-import {useLayoutEffect,useMemo,useRef} from 'react';
+import {useEffect,useLayoutEffect,useMemo,useRef} from 'react';
 import {ArrowRight} from 'lucide-react';
 import {centuryLabel} from '../public/centuries.js';
 import useCatalogParams from '../public/useCatalogParams.js';
@@ -91,6 +91,8 @@ export default function StoryCatalog({items,progress={},locale='es'}) {
   const saved=useCatalogReturn(path);
   const [filters,update,,ready]=useCatalogParams(PARAMS),[view,setView]=useCatalogView(filters,update);
   const [limit,more]=useOpenCards({path,step:STEP,signature:useSignature(filters),ready,saved});
+  // preferences-bootstrap.js hid the stories of the static page: these are already the reader's own.
+  useEffect(()=>{if(ready)delete document.documentElement.dataset.eadeStories;},[ready]);
   const available=useMemo(()=>items.filter(s=>s.disponible!==false),[items]);
   const planned=items.filter(s=>s.disponible===false);
   const facets=useMemo(()=>storyFacets(available,progress),[available,progress]);

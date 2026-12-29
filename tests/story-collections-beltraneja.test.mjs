@@ -33,8 +33,10 @@ test('las colecciones, el orden y la búsqueda filtran las historias y quedan en
   });
   const title=card=>card.querySelector('strong').textContent,clear=()=>press([...document.querySelectorAll('.catalog-chips button')].at(-1));
   const press=button=>act(()=>button.click());
+  document.documentElement.dataset.eadeStories='reading';
   try {
     await act(()=>root.render(React.createElement(StoryCatalog,{items})));
+    assert.equal(document.documentElement.dataset.eadeStories,undefined);
     // Every story keeps its link in the page; the ones after the first 24 wait for «Ver más».
     assert.equal(cards().length,total);
     assert.equal(cards().filter(c=>!c.hidden).length,24);

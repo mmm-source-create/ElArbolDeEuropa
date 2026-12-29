@@ -27,14 +27,14 @@ test('the statistics page has the same figures in both languages', () => {
 });
 
 // What preferences-bootstrap.js leaves on the page before it is painted.
-function boot(href, stored) {
+function boot(href, stored, progress = null) {
   const url = new URL(href, 'https://www.treeofeurope.eu'), root = {dataset: {}}, replaced = [];
   const location = {pathname: url.pathname, search: url.search, replace: path => replaced.push(path)};
   const document = {documentElement: root, createElement: () => ({}), head: {appendChild() {}}};
   vm.runInNewContext(fs.readFileSync('public/preferences-bootstrap.js', 'utf8'), {
-    document, location, URLSearchParams, setTimeout() {}, window: {}, localStorage: {getItem: key => key === 'eade.catalog.view' ? stored : null},
+    document, location, URLSearchParams, setTimeout() {}, window: {}, localStorage: {getItem: key => key === 'eade.catalog.view' ? stored : key === 'eade.storyProgress.v1' ? progress : null},
   });
-  return {catalog: root.dataset.eadeCatalog, replaced};
+  return {catalog: root.dataset.eadeCatalog, stories: root.dataset.eadeStories, replaced};
 }
 
 test('the indexes know the stored view before the first paint; the address wins', () => {
@@ -44,6 +44,17 @@ test('the indexes know the stored view before the first paint; the address wins'
   assert.equal(boot('/es/dinastias?vista=gallery', 'list').catalog, undefined);
   globalThis.window = {localStorage: {getItem: key => key === 'eade.catalog.view' ? 'list' : null}};
   try { assert.equal(VIEW_PARAM.stored(), 'list'); } finally { delete globalThis.window; }
+});
+
+test('the stories page does not show other stories before the one being read', () => {
+  const reading = JSON.stringify({gioconda: {last: 3, read: [1, 2]}});
+  assert.equal(boot('/es/historias', null, reading).stories, 'reading');
+  assert.equal(boot('/en/stories/', null, reading).stories, 'reading');
+  assert.equal(boot('/es/historias?coleccion=cruzadas', null).stories, 'filtered');
+  assert.equal(boot('/es/historias', null).stories, undefined);
+  assert.equal(boot('/es/historias', null, 'null').stories, undefined);
+  assert.equal(boot('/es/historias', null, '{').stories, undefined);
+  assert.equal(boot('/es/historia/gioconda', null, reading).stories, undefined);
 });
 
 test('old links to the statistics panel lead to the page', () => {
