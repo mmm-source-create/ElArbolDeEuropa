@@ -36,7 +36,10 @@ import "./atlas-interactions.css";
 import "./atlas-refinements.css";
 import "./atlas-mobile.css";
 import "./view/atlas-workspace.css";
-import AtlasToolbar from './view/AtlasToolbar.jsx';
+import "./view/atlas-canvas.css";
+import "./view/atlas-profile.css";
+import "./view/atlas-phone.css";
+import AtlasToolbar, {AtlasFiltersToggle, AtlasViews} from './view/AtlasToolbar.jsx';
 import {AtlasYearBar} from './view/AtlasTopbar.jsx';
 import FocusBar from './view/FocusBar.jsx';
 import AtlasFiltersPanel from './view/AtlasFiltersPanel.jsx';
@@ -57,7 +60,10 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
   const [guideOpen,setGuideOpen] = React.useState(() => typeof window !== "undefined" && new URLSearchParams(window.location.search).get("tutorial") === "1");
   const [bioSection,setBioSection] = React.useState('resumen');
   const bioScrollRef = React.useRef(null);
-  const [bioMobileOpen,setBioMobileOpen] = React.useState(false);
+  // The profile on a phone: a line with the name (peek), half the screen or all of it.
+  const [sheet,setSheet] = React.useState('peek');
+  const setBioMobileOpen = open => setSheet(open ? 'half' : 'peek');
+  const [siteMenuOpen,setSiteMenuOpen] = React.useState(false);
   const [treeListOpen,setTreeListOpen] = React.useState(() => {
     try { return readPreferences(window.localStorage).treeView === 'list'; } catch { return false; }
   });
@@ -88,6 +94,20 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
     document.addEventListener('keydown', onKeyDown);
     return () => { document.removeEventListener('pointerdown', onPointerDown); document.removeEventListener('keydown', onKeyDown); };
   }, []);
+  React.useEffect(() => {
+    if (!siteMenuOpen) return undefined;
+    const onKeyDown = event => { if (event.key === 'Escape') { setSiteMenuOpen(false); document.querySelector('.atlas-site-menu')?.focus(); } };
+    document.querySelector('.site-header .site-brand')?.focus({preventScroll: true});
+    document.addEventListener('keydown', onKeyDown);
+    return () => document.removeEventListener('keydown', onKeyDown);
+  }, [siteMenuOpen]);
+  // With the profile over half the screen, the person moves to the part of the tree that is left.
+  React.useEffect(() => {
+    if (!mobile || sheet !== 'half' || !showTree) return undefined;
+    const timer = setTimeout(centrarSeleccion, 340);
+    return () => clearTimeout(timer);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [mobile, sheet]);
   const openGuide = () => { guideOpenerRef.current = document.activeElement; setGuideOpen(true); };
   const closeGuide = () => { setGuideOpen(false); requestAnimationFrame(() => (guideOpenerRef.current?.isConnected ? guideOpenerRef.current : toolsMenuRef.current?.querySelector('summary'))?.focus()); };
   const {
@@ -199,7 +219,8 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
     const toolbar = document.querySelector('.wrap .atlas-toolbar'), dock = document.querySelector('.wrap .atlas-year-dock');
     const update = () => {
       const position = header && window.getComputedStyle?.(header).position;
-      const sticky = position === 'sticky' || position === 'fixed';
+      // On a phone the site header opens from the crown, above the Atlas, and takes no room.
+      const sticky = !mobile && (position === 'sticky' || position === 'fixed');
       root.style.setProperty('--atlas-header-offset', sticky ? `${header.getBoundingClientRect().height}px` : '0px');
       root.style.setProperty('--atlas-toolbar-height', toolbar ? `${toolbar.getBoundingClientRect().height}px` : '0px');
       // The months of 1789–1815 add a row to the year bar.
@@ -211,7 +232,7 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
     if (toolbar) observer?.observe(toolbar);
     if (dock) observer?.observe(dock);
     return () => { observer?.disconnect(); for (const name of ['--atlas-header-offset','--atlas-toolbar-height','--atlas-dock-height']) root.style.removeProperty(name); };
-  }, [modoTrabajo]);
+  }, [modoTrabajo, mobile]);
   const [sceneSliding, setSceneSliding] = React.useState(false);
   const previousSceneRef = React.useRef(atlasScene);
   React.useEffect(() => {
@@ -246,7 +267,9 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
     if (!scroller) return;
     const top = scroller.getBoundingClientRect().top + 16;
     const sections = [...scroller.querySelectorAll('[data-bio-section]')];
-    const current = sections.filter(section => section.getBoundingClientRect().top <= top).at(-1) || sections[0];
+    // A short last section never reaches the top: at the end of the profile, it is the current one.
+    const atEnd = scroller.scrollTop > 0 && scroller.scrollTop + scroller.clientHeight >= scroller.scrollHeight - 2;
+    const current = atEnd ? sections.at(-1) : sections.filter(section => section.getBoundingClientRect().top <= top).at(-1) || sections[0];
     if (current) setBioSection(current.dataset.bioSection);
   };
   const onToolbarMenuToggle = (event) => {
@@ -254,16 +277,17 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
     closeOtherToolbarMenus(event.currentTarget);
     setFavoritosOpen(false);
   };
-  const biography = mostrarBiografia && <AtlasBiographyPanel vm={vm} bioMobileOpen={bioMobileOpen} bioScrollRef={bioScrollRef} bioSection={bioSection} personaAnteriorId={personaAnteriorId} personaSiguienteId={personaSiguienteId} scrollToBioSection={scrollToBioSection} setBioMobileOpen={setBioMobileOpen} updateBioSectionOnScroll={updateBioSectionOnScroll} />;
+  const biography = mostrarBiografia && <AtlasBiographyPanel vm={vm} sheet={sheet} setSheet={setSheet} mobile={mobile} bioScrollRef={bioScrollRef} bioSection={bioSection} personaAnteriorId={personaAnteriorId} personaSiguienteId={personaSiguienteId} scrollToBioSection={scrollToBioSection} updateBioSectionOnScroll={updateBioSectionOnScroll} />;
   return (
-    <div className={`atlas-loading ${loading ? "loading" : ready ? "loaded" : ""}`} aria-busy={loading}>
+    <div className={`atlas-loading${siteMenuOpen && mobile ? ' is-site-menu-open' : ''} ${loading ? "loading" : ready ? "loaded" : ""}`} aria-busy={loading}>
       {loading && <span className="atlas-loading-status" role="status">{en ? 'Loading the Atlas…' : 'Cargando el atlas…'}</span>}
       {loadError && <AtlasLoadError onRetry={onRetry} locale={locale}/>}
+      {siteMenuOpen && mobile && <div className="atlas-site-menu-backdrop" onClick={() => setSiteMenuOpen(false)}/>}
       {!modoTrabajo && <SiteHeader variant="atlas" locale={locale} onLanguageChange={cambiarIdioma} />}
       {loading && <AtlasSkeletonSurface locale={locale} person={Boolean(seleccion) && showTree && showMap}/>}
     <div className={`wrap atlas-scene-${atlasScene}${historiaActiva ? " story-reading-active" : ""}${modoTrabajo ? " atlas-work-mode" : ""}`} inert={!ready}>
       {/* Una sola barra fija: buscar, elegir vista, filtrar y «Más opciones». */}
-      <AtlasToolbar vm={vm} mobile={mobile} showTree={showTree} showMap={showMap} closeOtherToolbarMenus={closeOtherToolbarMenus} onToolbarMenuToggle={onToolbarMenuToggle} openGuide={openGuide} toolsMenuRef={toolsMenuRef} filterCount={filterCount} searchOpen={searchOpen} searchResults={searchResults} setSearchOpen={setSearchOpen} />
+      <AtlasToolbar vm={vm} mobile={mobile} showTree={showTree} showMap={showMap} closeOtherToolbarMenus={closeOtherToolbarMenus} onToolbarMenuToggle={onToolbarMenuToggle} openGuide={openGuide} toolsMenuRef={toolsMenuRef} filterCount={filterCount} searchOpen={searchOpen} searchResults={searchResults} setSearchOpen={setSearchOpen} siteMenuOpen={siteMenuOpen} onSiteMenu={() => setSiteMenuOpen(open => !open)} />
 
       <p className="atlas-visually-hidden" role="status" aria-live="polite">
         {seleccion ? `${en ? 'Selected person' : 'Persona seleccionada'}: ${seleccion.nombre}.` : en ? 'No person selected.' : 'No hay persona seleccionada.'}
@@ -275,8 +299,8 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
           type="button"
           className="work-mode-exit"
           onClick={() => setModoTrabajo(false)}
-          title={en ? 'Exit work mode (Esc)' : 'Salir del modo de trabajo (Esc)'}
-          aria-label={en ? 'Exit work mode' : 'Salir del modo de trabajo'}
+          title={en ? 'Exit full screen (Esc)' : 'Salir de la pantalla completa (Esc)'}
+          aria-label={en ? 'Exit full screen' : 'Salir de la pantalla completa'}
         >
           <X size={16} />
         </button>
@@ -323,7 +347,7 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
       </div>
 
       </StoryWorkspace>
-      <AtlasYearBar vm={vm} />
+      <AtlasYearBar vm={vm} mobile={mobile}>{mobile && <><AtlasViews vm={vm} mobile showTree={showTree} showMap={showMap}/><AtlasFiltersToggle vm={vm} filterCount={filterCount}/></>}</AtlasYearBar>
       {mobile && biography && createPortal(<div className="wrap atlas-mobile-profile-root"><div className="workspace-grid">{biography}</div></div>,document.body)}
 
       {guideOpen && <AtlasGuide locale={locale} onClose={closeGuide} onAction={tutorialAction} selectedId={seleccion?.id} selectedInTree={Boolean(vm.positions[seleccion?.id])} canExpand={canAddFamily} exampleReady={!historiaActiva && mode === 'view' && atlasScene === 'atlas'} hasFilters={filterCount > 0} onClearFilters={vm.limpiarSoloFiltros} getExportSelection={vm.getExportSelection} favoriteSaved={vm.favoritos.includes('CARLOS5')} shareStatus={vm.shareStatus} ready={ready} />}

@@ -56,7 +56,7 @@ test('Atlas real: enlace de rama, búsqueda, retirada, exportación y salida con
  assert.ok(document.querySelector('.atlas-filters-toggle'));assert.ok(document.querySelector('.atlas-year-dock .global-year-number'));
  await click(document.querySelector('.atlas-tools-menu summary'));
  assert.equal(document.querySelector('.atlas-tools-menu [aria-label="Herramientas del Atlas"]')?.textContent.includes('Paneles'),false);
- await click(button('Pantalla de trabajo'));
+ await click(button('Pantalla completa'));
  assert.ok(document.querySelector('.tree-toolbar [aria-label="Exportar el árbol"]'));
  assert.deepEqual(errors.filter(e=>!e.includes('not wrapped in act')),[]);
  }finally{console.error=originalError;}

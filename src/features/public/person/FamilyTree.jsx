@@ -29,7 +29,7 @@ function Face({person, size}) {
   const {thumb} = person;
   return <span className="kin-face" aria-hidden="true">{thumb
     ? <img src={thumb.src} srcSet={thumb.srcSet} sizes={size} alt="" loading="lazy" decoding="async" style={{objectPosition: thumb.position}}/>
-    : <Crown size={18}/>}</span>;
+    : <Crown size={16}/>}</span>;
 }
 
 // Children under the parent they share; those whose other parent is not recorded close the list.
@@ -138,12 +138,12 @@ export default function FamilyTree({persona, claims = [], locale = 'es'}) {
       </section>)}
     </div>}
     {selected && <div className="kin-card" ref={card} role="dialog" aria-label={selected.nombre} tabIndex={-1}>
-      <button className="kin-card-close" type="button" onClick={close} aria-label={t('Cerrar', 'Close')}><X size={18} aria-hidden="true"/></button>
+      <button className="kin-card-close" type="button" onClick={close} aria-label={t('Cerrar', 'Close')}><X size={16} aria-hidden="true"/></button>
       <Face person={selected} size="72px"/>
       <div><strong>{selected.nombre}</strong><small>{[lifeYears(selected, locale), en ? selected.dynasty : profileLabel(record, selected.dinastia)].filter(Boolean).join(' · ')}</small></div>
       {selected.resumen && <p>{selected.resumen}</p>}
-      <div className="kin-card-actions"><a className="public-primary" href={selectedPath}>{t('Abrir su ficha', 'Open profile')}<ArrowRight size={15} aria-hidden="true"/></a>
-        {!(en && selectedPath.startsWith('/es/')) && <button className="public-secondary" type="button" disabled={loading} onClick={() => centreOn(selected)}><GitBranch size={15} aria-hidden="true"/>{t('Ver su familia', 'View family')}</button>}</div>
+      <div className="kin-card-actions"><a className="public-primary" href={selectedPath}>{t('Abrir su ficha', 'Open profile')}<ArrowRight size={16} aria-hidden="true"/></a>
+        {!(en && selectedPath.startsWith('/es/')) && <button className="public-secondary" type="button" disabled={loading} onClick={() => centreOn(selected)}><GitBranch size={16} aria-hidden="true"/>{t('Ver su familia', 'View family')}</button>}</div>
     </div>}
   </div>;
 }

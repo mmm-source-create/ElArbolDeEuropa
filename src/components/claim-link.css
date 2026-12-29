@@ -1,7 +1,7 @@
 /* V10 · Enlaces a un dato, historia de las armas y «Corona y gobierno». Siguen la tarjeta de
    «Evidencia de esta ficha» (components/evidence.css): sans de 13px, resumen en vino y pasajes en gris. */
 [id^="evidence-"] {scroll-margin-top:9rem;overflow-wrap:anywhere}
-[id^="evidence-"]:target {outline:2px solid var(--eade-gold);outline-offset:4px;border-radius:4px}
+[id^="evidence-"]:target {outline:2px solid var(--eade-gold);outline-offset:4px;border-radius:var(--r-xs)}
 .claim-link {display:flex;flex-wrap:wrap;align-items:baseline;gap:.35rem 1rem;margin:.5rem 0 0;color:var(--eade-muted);font:400 var(--fs-xs,11px)/1.5 var(--eade-sans)}
 .public-site .claim-link a,.claim-link a {color:var(--eade-wine);font-weight:600;text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor 40%,transparent);text-underline-offset:3px}
 .entity-evidence {display:grid;gap:14px;width:100%;box-sizing:border-box;margin:22px 0;color:var(--eade-ink);font:400 var(--fs-md,13px)/1.6 var(--eade-sans)}
@@ -11,7 +11,7 @@
 .entity-evidence summary::-webkit-details-marker {display:none}
 .entity-evidence summary::after {content:'';width:8px;height:8px;margin-left:auto;border:solid var(--eade-wine);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .15s}
 .entity-evidence details[open] > summary::after,details.entity-evidence[open] > summary::after {transform:rotate(-135deg)}
-.entity-evidence summary small {padding:2px 8px;border:1px solid var(--eade-border);border-radius:999px;color:var(--eade-muted);font:600 var(--fs-xs,11px)/1.4 var(--eade-sans)}
+.entity-evidence summary small {padding:2px 8px;border:1px solid var(--eade-border);border-radius:var(--r-pill);color:var(--eade-muted);font:600 var(--fs-xs,11px)/1.4 var(--eade-sans)}
 .entity-evidence article {padding:12px 0;border-top:1px solid var(--eade-border)}
 .entity-evidence h2 + article,.entity-evidence summary + article {margin-top:12px}
 .entity-evidence article p {margin:4px 0;font:inherit;color:var(--eade-ink)}
@@ -23,5 +23,5 @@
 .institution-roles {display:flex;flex-wrap:wrap;gap:4px 18px;margin:2px 0 4px;color:var(--eade-muted);font-size:var(--fs-sm,12px)}
 .institution-roles b {font-weight:600;color:var(--eade-ink)}
 .institution-maps {display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 6px}
-.public-site .institution-maps a,.institution-maps a {display:inline-flex;align-items:center;min-height:28px;padding:0 11px;border:1px solid var(--eade-border-strong);border-radius:999px;background:var(--eade-paper-bright);color:var(--eade-wine);font:600 var(--fs-xs,11px) var(--eade-sans);text-decoration:none}
+.public-site .institution-maps a,.institution-maps a {display:inline-flex;align-items:center;min-height:28px;padding:0 11px;border:1px solid var(--eade-border-strong);border-radius:var(--r-pill);background:var(--eade-paper-bright);color:var(--eade-wine);font:600 var(--fs-xs,11px) var(--eade-sans);text-decoration:none}
 .institution-maps a:hover {border-color:currentColor}

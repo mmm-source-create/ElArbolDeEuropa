@@ -82,7 +82,7 @@ export default function EventPage({data, locale = 'es'}) {
       <h1>{data.nombre}</h1>
       <p className="museum-summary"><Linked parts={summaryParts}/></p>
       <div className="museum-actions">
-        <a className="museum-primary" href={data.mapa}><MapIcon size={17} aria-hidden="true"/>{tr(`Mapa de ${data.anio}`, `Map of ${data.anio}`)}</a>
+        <a className="museum-primary" href={data.mapa}><MapIcon size={16} aria-hidden="true"/>{tr(`Mapa de ${data.anio}`, `Map of ${data.anio}`)}</a>
         {!data.matrimonio && !!data.consecuencias?.length &&
           <a href="#consecuencias">{tr('Consecuencias','Consequences')}<ArrowDown size={16} aria-hidden="true"/></a>}
       </div>
@@ -160,9 +160,9 @@ function Exhibit({items, locale, tr}) {
       </div>
       <div className="museum-actions"><a className="museum-primary" href={item.path}>{tr('Ver el acontecimiento', 'See the event')}<ArrowRight size={16} aria-hidden="true"/></a></div>
       <div className="event-reel" role="group" aria-label={tr('Elegir obra', 'Choose artwork')}>
-        <button type="button" onClick={() => go(-1)} aria-label={tr('Obra anterior', 'Previous work')}><ArrowLeft size={18}/></button>
+        <button type="button" onClick={() => go(-1)} aria-label={tr('Obra anterior', 'Previous work')}><ArrowLeft size={16}/></button>
         {items.map((other, index) => <button key={other.id} type="button" className="event-reel-work" aria-pressed={index === shown} aria-label={other.nombre} onClick={() => setShown(index)}><img src={other.imagen.src} alt="" width={other.imagen.width} height={other.imagen.height} decoding="async"/></button>)}
-        <button type="button" onClick={() => go(1)} aria-label={tr('Obra siguiente', 'Next work')}><ArrowRight size={18}/></button>
+        <button type="button" onClick={() => go(1)} aria-label={tr('Obra siguiente', 'Next work')}><ArrowRight size={16}/></button>
       </div>
     </div>
   </MuseumCover>;

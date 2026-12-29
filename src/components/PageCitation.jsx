@@ -25,11 +25,11 @@ export default function PageCitation({locale}) {
     }
   }
   return <>
-    <button className="citation-trigger" type="button" aria-haspopup="dialog" onClick={open}><Quote size={15} aria-hidden="true"/>{label}</button>
+    <button className="citation-trigger" type="button" aria-haspopup="dialog" onClick={open}><Quote size={16} aria-hidden="true"/>{label}</button>
     <dialog className="page-citation" ref={dialog} aria-labelledby={heading}>
       <div className="citation-heading">
         <h2 id={heading}>{label}</h2>
-        <button type="button" aria-label={tr('Cerrar','Close')} onClick={()=>dialog.current.close()}><X size={18}/></button>
+        <button type="button" aria-label={tr('Cerrar','Close')} onClick={()=>dialog.current.close()}><X size={16}/></button>
       </div>
       <label>{tr('Formato','Format')}
         <select value={format} onChange={e=>{setFormat(e.target.value);setStatus('')}}>
@@ -39,8 +39,8 @@ export default function PageCitation({locale}) {
       </label>
       <textarea ref={field} readOnly aria-label={tr('Referencia','Reference')} rows={format==='text'?5:9} value={value}/>
       <div className="citation-actions">
-        <button type="button" onClick={copy}><Copy size={15} aria-hidden="true"/>{tr('Copiar','Copy')}</button>
-        {format!=='text' && <a download={'tree-of-europe.'+format} href={'data:text/plain;charset=utf-8,'+encodeURIComponent(value)}><Download size={15} aria-hidden="true"/>{tr('Descargar','Download')}</a>}
+        <button type="button" onClick={copy}><Copy size={16} aria-hidden="true"/>{tr('Copiar','Copy')}</button>
+        {format!=='text' && <a download={'tree-of-europe.'+format} href={'data:text/plain;charset=utf-8,'+encodeURIComponent(value)}><Download size={16} aria-hidden="true"/>{tr('Descargar','Download')}</a>}
       </div>
       <span role="status">{status}</span>
     </dialog>

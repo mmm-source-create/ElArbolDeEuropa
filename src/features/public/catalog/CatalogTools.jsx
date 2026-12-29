@@ -34,12 +34,12 @@ export default function CatalogTools({locale = 'es', label, query, placeholder, 
   const clear = () => onChange(Object.fromEntries([['query', ''], ...filters.map(filter => [filter.key, ''])]));
   return <section className="catalog-tools" data-folded={folded || undefined} aria-label={label}>
     <div className="catalog-bar">
-      <label className="public-search"><Search size={18} aria-hidden="true"/><input id={SEARCH_ID} type="search" value={query} onChange={event => onChange({query: event.target.value})} placeholder={placeholder} aria-label={placeholder.replace('…', '')}/></label>
+      <label className="public-search"><Search size={16} aria-hidden="true"/><input id={SEARCH_ID} type="search" value={query} onChange={event => onChange({query: event.target.value})} placeholder={placeholder} aria-label={placeholder.replace('…', '')}/></label>
       <button type="button" className="catalog-filters-toggle" aria-expanded={open} aria-controls={id} onClick={() => setOpen(!open)}><SlidersHorizontal size={16} aria-hidden="true"/>{tr('Filtros', 'Filters')}{active.length > 0 && <b>{active.length}</b>}</button>
       <label className="catalog-order"><span>{tr('Ordenar por', 'Sort by')}</span><select value={order} onChange={event => onChange({order: event.target.value})}>{orders.map(([value, text]) => <option key={value} value={value}>{text}</option>)}</select></label>
       <div className="catalog-view" data-pending={viewReady ? undefined : ''} role="group" aria-label={tr('Vista', 'View')}>
-        <button type="button" aria-pressed={view === 'gallery'} onClick={() => onView('gallery')}><LayoutGrid size={17} aria-hidden="true"/><span>{tr('Galería', 'Gallery')}</span></button>
-        <button type="button" aria-pressed={view === 'list'} onClick={() => onView('list')}><List size={18} aria-hidden="true"/><span>{tr('Lista', 'List')}</span></button>
+        <button type="button" aria-pressed={view === 'gallery'} onClick={() => onView('gallery')}><LayoutGrid size={16} aria-hidden="true"/><span>{tr('Galería', 'Gallery')}</span></button>
+        <button type="button" aria-pressed={view === 'list'} onClick={() => onView('list')}><List size={16} aria-hidden="true"/><span>{tr('Lista', 'List')}</span></button>
       </div>
     </div>
     <div className="catalog-filters" id={id} data-open={open || undefined}>{filters.map(filter => filter.options

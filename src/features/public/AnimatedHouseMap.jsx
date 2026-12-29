@@ -98,12 +98,12 @@ export default function AnimatedHouseMap({map, name, year, years, onYear, en = f
         : <div className="house-animated-poster">
           <svg viewBox="330 330 560 350" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="/mapas/europa-silueta.svg#tierra"/></svg>
           <div><span>Moving Polygons · {map.from}–{map.to}</span><strong>{title}</strong>
-            <button type="button" onClick={load}><Play size={18} aria-hidden="true"/>{t.load}</button><small>{t.privacy}</small></div>
+            <button type="button" onClick={load}><Play size={16} aria-hidden="true"/>{t.load}</button><small>{t.privacy}</small></div>
         </div>}
     </div>
     <div className="house-animated-bar">
       {src && <button type="button" className="house-animated-play" disabled={!link.ready} aria-label={!link.ready ? t.wait : link.playing ? t.pause : t.play} title={!link.ready ? t.wait : link.playing ? t.pause : t.play} onClick={toggle}>
-        {link.playing ? <Pause size={17} aria-hidden="true"/> : <Play size={17} aria-hidden="true"/>}</button>}
+        {link.playing ? <Pause size={16} aria-hidden="true"/> : <Play size={16} aria-hidden="true"/>}</button>}
       {children}
     </div>
     <figcaption>
@@ -113,7 +113,7 @@ export default function AnimatedHouseMap({map, name, year, years, onYear, en = f
       {slow && !link.ready && <span role="status">{t.slow} <button type="button" onClick={load}>{t.retry}</button></span>}
       <span>{t.by} <a href="https://www.movingpolygons.com/" target="_blank" rel="noopener">Moving Polygons</a> · {t.data}</span>
       {map.onlyEnglish && !en && <span>Los textos del mapa están en inglés</span>}
-      <a href={houseMapUrl(map, en)} target="_blank" rel="noopener">{t.full} <ExternalLink size={12} aria-hidden="true"/></a>
+      <a href={houseMapUrl(map, en)} target="_blank" rel="noopener">{t.full} <ExternalLink size={14} aria-hidden="true"/></a>
       {src && <button type="button" onClick={() => setSrc(null)}>{t.close}</button>}
     </figcaption>
   </figure>;

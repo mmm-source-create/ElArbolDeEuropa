@@ -37,12 +37,25 @@
   /* Título de tarjeta o de apartado pequeño, en --eade-title. Cormorant empieza en --fs-display-md. */
   --fs-title: 19px;
   --fs-display-md: 32px;
-  /* Radios (V5.20): pequeño para controles, medio para tarjetas; las píldoras usan 999px. */
+  /* Esquinas (docs/sistema-diseno.md): piezas dentro de un control, controles, tarjetas, hojas y píldoras. */
+  --r-xs: 4px;
   --r-sm: 6px;
   --r-md: 10px;
+  --r-sheet: 14px;
+  --r-pill: 999px;
+  /* Sombras: lo que descansa en la página, lo que flota y lo que se abre encima de todo. */
+  --shadow-rest: 0 1px 3px rgba(44,38,32,.1);
+  --shadow-float: 0 4px 16px rgba(44,38,32,.13);
+  --shadow-over: 0 12px 36px rgba(44,38,32,.2);
   --eade-radius-sm: var(--r-sm);
   --eade-radius-md: var(--r-md);
-  --eade-shadow-card: 0 8px 30px rgba(74, 59, 40, .08);
+  --eade-shadow-card: var(--shadow-float);
+}
+
+html[data-eade-theme="dark"] {
+  --shadow-rest: 0 1px 3px rgba(0,0,0,.35);
+  --shadow-float: 0 4px 16px rgba(0,0,0,.42);
+  --shadow-over: 0 12px 36px rgba(0,0,0,.55);
 }
 
 .site-header {

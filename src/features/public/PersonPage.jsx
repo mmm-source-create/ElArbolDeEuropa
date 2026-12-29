@@ -41,7 +41,7 @@ function Portrait({ persona, locale = 'es' }) {
   const objectPosition = image.encuadre || image.posicion || "50% 20%";
   const zoom = Number.isFinite(image.zoom) && image.zoom > 0 ? image.zoom : 1;
   const alt = en ? `Portrait of ${persona.nombre}` : image.alt || `Retrato de ${persona.nombre}`;
-  const credit = work => <><strong>{work.obra}</strong><span>{[work.tipo, work.autor, work.fecha].filter(Boolean).join(' · ')}</span>{work.institucion && <span>{work.institucion}</span>}<small>{work.derechos}{work.fuenteUrl && <> · <a href={work.fuenteUrl} target="_blank" rel="noreferrer">{t('Fuente', 'Source')} <ExternalLink size={12} aria-hidden="true"/></a></>}</small></>;
+  const credit = work => <><strong>{work.obra}</strong><span>{[work.tipo, work.autor, work.fecha].filter(Boolean).join(' · ')}</span>{work.institucion && <span>{work.institucion}</span>}<small>{work.derechos}{work.fuenteUrl && <> · <a href={work.fuenteUrl} target="_blank" rel="noreferrer">{t('Fuente', 'Source')} <ExternalLink size={14} aria-hidden="true"/></a></>}</small></>;
   // A small file is shown at most a fifth larger than it is, so the picture stays clean.
   const width = responsive.width ? {'--portrait-width': `${Math.round(Math.max(260, responsive.width * 1.2))}px`} : undefined;
   return (
@@ -101,7 +101,7 @@ export function PersonPage({ slug, legacyId, onExplore, initialData = null }) {
   usePublicMeta(metadata);
 
   if (state.loading) return <PublicLayout pathname={metadata.path} prerendered={Boolean(initialData)}><main className="public-main"><ReadingSkeleton kind="person"/></main></PublicLayout>;
-  if (state.error || !persona) return <PublicLayout pathname={metadata.path} prerendered={Boolean(initialData)}><main className="public-main"><Breadcrumbs items={[{ label: "Inicio", href: "/es" }, { label: "Personas", href: "/es/personas" }, { label: "Ficha" }]} /><div className="public-error" role="alert"><h1>Ficha no disponible</h1><p>No se ha podido cargar esta ficha. El atlas completo sigue disponible.</p><button className="public-primary" onClick={() => window.location.reload()}>Reintentar</button> <a className="public-secondary" href="/es?atlas=1">Abrir atlas <ArrowRight size={15} /></a></div></main></PublicLayout>;
+  if (state.error || !persona) return <PublicLayout pathname={metadata.path} prerendered={Boolean(initialData)}><main className="public-main"><Breadcrumbs items={[{ label: "Inicio", href: "/es" }, { label: "Personas", href: "/es/personas" }, { label: "Ficha" }]} /><div className="public-error" role="alert"><h1>Ficha no disponible</h1><p>No se ha podido cargar esta ficha. El atlas completo sigue disponible.</p><button className="public-primary" onClick={() => window.location.reload()}>Reintentar</button> <a className="public-secondary" href="/es?atlas=1">Abrir atlas <ArrowRight size={16} /></a></div></main></PublicLayout>;
 
   return <PublicLayout pathname={metadata.path} prerendered={Boolean(initialData)}><PersonContent persona={persona} path={metadata.path} onExplore={initialData?undefined:onExplore}/></PublicLayout>;
 }
@@ -147,7 +147,7 @@ export function PersonContent({ persona, locale = 'es', path, onExplore, mapSlot
           {nickname && <div className="public-person-nickname">{nickname}</div>}
           <div className="person-dates">{lifeYears(persona,locale)&&<strong>{lifeYears(persona,locale)}</strong>}{role&&<span>{role}</span>}</div>
           <p className="person-lead">{extended?lead:<LinkedText parts={biographyParts[0]}/>}</p>
-          <div className="public-person-actions"><a className="public-primary" href={atlasPath} onClick={onExplore?e=>{e.preventDefault();onExplore();}:undefined}>{label('Abrir en el Atlas','Open in the Atlas')}<ArrowRight size={15}/></a>{hasFamily&&<a className="public-secondary" href="#familia">{label('Ver familia','View family')}</a>}{gnonaiProfileUrl(persona.id)&&<a className="public-gnonai" href={gnonaiProfileUrl(persona.id)} target="_blank" rel="noopener" title={label('Abre su página en Gnonai, el atlas de ideas','Opens their page in Gnonai, the atlas of ideas')}><GnonaiMark/>{label('Perfil de pensamiento en Gnonai','Thought profile in Gnonai')}<ExternalLink size={14}/></a>}</div>
+          <div className="public-person-actions"><a className="public-primary" href={atlasPath} onClick={onExplore?e=>{e.preventDefault();onExplore();}:undefined}>{label('Abrir en el Atlas','Open in the Atlas')}<ArrowRight size={16}/></a>{hasFamily&&<a className="public-secondary" href="#familia">{label('Ver familia','View family')}</a>}{gnonaiProfileUrl(persona.id)&&<a className="public-gnonai" href={gnonaiProfileUrl(persona.id)} target="_blank" rel="noopener" title={label('Abre su página en Gnonai, el atlas de ideas','Opens their page in Gnonai, the atlas of ideas')}><GnonaiMark/>{label('Perfil de pensamiento en Gnonai','Thought profile in Gnonai')}<ExternalLink size={14}/></a>}</div>
         </div>
         <Portrait persona={persona} locale={locale}/>
       </header>
@@ -171,7 +171,7 @@ export function PersonContent({ persona, locale = 'es', path, onExplore, mapSlot
       </section>}
       <Institutions person={persona.id} en={en}/>
       {!!persona.eventos?.length&&<section id="acontecimientos" className="person-section"><h2>{label('Acontecimientos relacionados','Related events')}</h2><div className="person-events">{persona.eventos.map(item=><a key={item.p} href={item.p}>{item.imagen?<img src={item.imagen.src} width={item.imagen.width} height={item.imagen.height} alt="" loading="lazy" decoding="async"/>:<span className="person-event-blank" aria-hidden="true"/>}<small>{item.anio}</small><strong>{item.t}</strong></a>)}</div></section>}
-      {!!persona.historias?.length&&<section id="historias" className="person-section"><h2>{label('Aparece en estos recorridos','Follow this person through history')}</h2><div className="public-story-grid">{persona.historias.map(h=><a key={h.id} className="public-story-card" href={h.path||rutaEntidad('historia',h.slug)}><span>{en&&!h.path?'Story · Spanish original':label('Historia','Story')}</span><h3>{h.titulo}</h3><p>{h.subtitulo}</p><b>{label('Comenzar','Start reading')}<ArrowRight size={13}/></b></a>)}</div></section>}
+      {!!persona.historias?.length&&<section id="historias" className="person-section"><h2>{label('Aparece en estos recorridos','Follow this person through history')}</h2><div className="public-story-grid">{persona.historias.map(h=><a key={h.id} className="public-story-card" href={h.path||rutaEntidad('historia',h.slug)}><span>{en&&!h.path?'Story · Spanish original':label('Historia','Story')}</span><h3>{h.titulo}</h3><p>{h.subtitulo}</p><b>{label('Comenzar','Start reading')}<ArrowRight size={14}/></b></a>)}</div></section>}
       <ProfileSources fuentes={persona.fuentes} persona={persona} claims={claims} sourcePath={sourcePath} locale={locale}/>
       <section className="person-section"><h2>{en?`More paths from ${persona.nombre}`:`Más caminos desde ${persona.nombre}`}</h2><div className="public-follow-grid">
         {/* 7.5.2 · A column without people is left out instead of showing an empty card. */}

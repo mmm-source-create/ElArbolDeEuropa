@@ -101,7 +101,7 @@ function Lands({ficha,house,name,en,year,setYear}) {
         {!animated&&<i style={{background:branchColor(i)}}/>}{branch.nombre}</a>
         <a className="hr-link hr-branch-tree" href={branchTreeLink(branch,year,en,b.gobernantes[0].persona.id)}
           aria-label={(en?'View branch in tree: ':'Ver rama en el árbol: ')+branch.nombre}>
-          {en?'View branch in tree':'Ver rama en el árbol'} <ArrowRight size={15}/></a></h3>
+          {en?'View branch in tree':'Ver rama en el árbol'} <ArrowRight size={16}/></a></h3>
         {b.gobernantes.map(({persona:p,territorios:ts})=><div key={p.id} className="hr-ruler">
           <Portrait p={p} size={48}/><div><PersonLink persona={p}/>
             <details key={year} data-ruler={p.id}><summary>{ts.length} {en?(ts.length===1?'territory':'territories'):(ts.length===1?'territorio':'territorios')}</summary>

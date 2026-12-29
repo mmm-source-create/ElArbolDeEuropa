@@ -107,7 +107,7 @@ html:has(.portrait-dialog[open]) { overflow: hidden; }
 .kin-pair::after, .kin-parents::after { content: ''; grid-column: 1 / -1; justify-self: center; width: 1px; height: var(--kin-drop); margin: 6px 0; background: var(--eade-border-strong); }
 .kin-pair.is-pair::after, .kin-parents.is-pair::after { width: 50%; height: calc(var(--kin-drop) * 2); background: linear-gradient(var(--eade-border-strong), var(--eade-border-strong)) center bottom / 1px 50% no-repeat; border: 0; }
 .kin-pair.is-pair, .kin-parents.is-pair { position: relative; }
-.kin-pair.is-pair::before, .kin-parents.is-pair::before { content: ''; position: absolute; left: 25%; right: 25%; bottom: calc(var(--kin-drop) + 6px); height: var(--kin-drop); border: var(--kin-line); border-top: 0; border-radius: 0 0 8px 8px; }
+.kin-pair.is-pair::before, .kin-parents.is-pair::before { content: ''; position: absolute; left: 25%; right: 25%; bottom: calc(var(--kin-drop) + 6px); height: var(--kin-drop); border: var(--kin-line); border-top: 0; border-radius: 0 0 var(--r-sm) var(--r-sm); }
 .kin-centre { display: flex; flex-direction: column; align-items: center; gap: 14px; width: fit-content; max-width: 100%; margin: 6px auto 0; text-align: center; }
 .kin-centre:focus { outline: none; }
 .kin-centre .kin-face { width: 112px; height: 112px; box-shadow: 0 0 0 4px var(--eade-paper), 0 0 0 6px var(--eade-wine); }
@@ -126,7 +126,7 @@ html:has(.portrait-dialog[open]) { overflow: hidden; }
 .kin-children { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 215px), max-content)); justify-content: center; gap: 4px 24px; margin: 0; padding: 0; list-style: none; }
 .kin-branch > .kin-children { margin-top: 10px; padding-top: 10px; border-top: var(--person-rule); }
 .kin-children .kin-face { width: 44px; height: 44px; }
-.kin-card { position: absolute; z-index: 5; top: 0; left: 0; box-sizing: border-box; display: grid; grid-template-columns: 72px minmax(0,1fr); gap: 14px 16px; align-items: center; width: min(360px, 100%); padding: 20px; border: 1px solid var(--eade-border-strong); border-radius: var(--r-md); background: var(--eade-paper-bright); box-shadow: 0 12px 36px color-mix(in srgb, var(--eade-ink) 20%, transparent); color: var(--eade-ink); }
+.kin-card { position: absolute; z-index: 5; top: 0; left: 0; box-sizing: border-box; display: grid; grid-template-columns: 72px minmax(0,1fr); gap: 14px 16px; align-items: center; width: min(360px, 100%); padding: 20px; border: 1px solid var(--eade-border-strong); border-radius: var(--r-md); background: var(--eade-paper-bright); box-shadow: var(--shadow-over); color: var(--eade-ink); }
 html[data-eade-theme="dark"] .kin-card { box-shadow: var(--eade-shadow-card); }
 .kin-card:focus { outline: none; }
 .kin-card .kin-face { width: 72px; height: 72px; }
@@ -147,7 +147,7 @@ html[data-eade-theme="dark"] .kin-card { box-shadow: var(--eade-shadow-card); }
 .reign-axis { position: absolute; inset: 28px calc(var(--reign-years) + 44px) 0 calc(var(--reign-name) + 16px); pointer-events: none; }
 .reign-axis span { position: absolute; inset: 0; }
 .reign-axis i { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--eade-border); }
-.reign-axis b { position: absolute; top: -26px; left: 0; transform: translateX(-50%); color: var(--eade-muted); font: 500 var(--fs-sm)/1.4 var(--eade-sans); font-variant-numeric: tabular-nums; }
+.reign-axis b { position: absolute; top: -26px; left: 0; transform: translateX(-50%); color: var(--eade-ink); font: 500 var(--fs-sm)/1.4 var(--eade-sans); font-variant-numeric: tabular-nums; }
 .reign { position: relative; border-top: var(--person-rule); }
 .reign:last-child { border-bottom: var(--person-rule); }
 .reign > summary, .reign-summary { display: grid; grid-template-columns: var(--reign-name) minmax(0,1fr) var(--reign-years) 16px; gap: 6px 14px; align-items: center; min-height: 52px; box-sizing: border-box; padding: 8px 0; list-style: none; }

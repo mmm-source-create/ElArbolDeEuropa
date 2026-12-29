@@ -100,7 +100,7 @@ export default function SavedViewsMenu({vm, onOpen}) {
                     {editing === view.id ? (
                       <form className="saved-view-rename" onSubmit={commitEdit}>
                         <input autoFocus value={draft} maxLength={SAVED_VIEW_NAME_LIMIT} aria-label={en ? `New name for ${view.name}` : `Nuevo nombre para ${view.name}`} onChange={event => setDraft(event.target.value)} onKeyDown={event => { if (event.key === 'Escape') { event.preventDefault(); event.stopPropagation(); setEditing(null); } }} onBlur={commitEdit}/>
-                        <button type="submit" aria-label={en ? 'Save name' : 'Guardar nombre'}><Check size={13} aria-hidden="true"/></button>
+                        <button type="submit" aria-label={en ? 'Save name' : 'Guardar nombre'}><Check size={14} aria-hidden="true"/></button>
                       </form>
                     ) : (
                       <button type="button" className="saved-view-open" onClick={() => openView(view)}>
@@ -108,8 +108,8 @@ export default function SavedViewsMenu({vm, onOpen}) {
                       </button>
                     )}
                     {editing !== view.id && <>
-                      <button type="button" className="saved-view-edit" onClick={() => copiarEnlaceVista(view.href)} aria-label={en ? `Copy the link to ${view.name}` : `Copiar el enlace de ${view.name}`} title={en ? 'Copy link' : 'Copiar enlace'}><Link2 size={12} aria-hidden="true"/></button>
-                      <button type="button" className="saved-view-edit" onClick={() => startEdit(view)} aria-label={en ? `Rename ${view.name}` : `Cambiar el nombre de ${view.name}`} title={en ? 'Rename' : 'Cambiar nombre'}><Pencil size={12} aria-hidden="true"/></button>
+                      <button type="button" className="saved-view-edit" onClick={() => copiarEnlaceVista(view.href)} aria-label={en ? `Copy the link to ${view.name}` : `Copiar el enlace de ${view.name}`} title={en ? 'Copy link' : 'Copiar enlace'}><Link2 size={14} aria-hidden="true"/></button>
+                      <button type="button" className="saved-view-edit" onClick={() => startEdit(view)} aria-label={en ? `Rename ${view.name}` : `Cambiar el nombre de ${view.name}`} title={en ? 'Rename' : 'Cambiar nombre'}><Pencil size={14} aria-hidden="true"/></button>
                     </>}
                     <button type="button" className="favorite-remove" onClick={() => savedViews.remove(view.id)} aria-label={en ? `Delete ${view.name}` : `Borrar ${view.name}`} title={en ? 'Delete view' : 'Borrar vista'}>×</button>
                   </li>

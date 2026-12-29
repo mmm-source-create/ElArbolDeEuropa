@@ -17,7 +17,7 @@ function FilterSection({ title, open, onToggle, activeCount = 0, children }) {
         <span className="filter-section-title">{title}</span>
         <span className="filter-section-meta">
           {activeCount > 0 && <span className="filter-section-count">{activeCount}</span>}
-          {open ? <ChevronDown size={12} /> : <ChevronRight size={12} />}
+          {open ? <ChevronDown size={14} /> : <ChevronRight size={14} />}
         </span>
       </button>
       {open && <div className="filter-static-content">{children}</div>}
@@ -38,7 +38,7 @@ function TerritoryFilterNode({ name, options, selected, expanded, onToggleTerrit
         {hasChildren && <button type="button" className="dinastia-expand-btn"
           onClick={() => onToggleExpanded(name)} aria-expanded={isExpanded}
           aria-label={locale==='en'?`${isExpanded?'Hide':'Show'} territories of ${englishLabel(name)}`:`${isExpanded ? 'Ocultar' : 'Mostrar'} territorios de ${name}`}>
-          {isExpanded ? <ChevronDown size={12} /> : <ChevronRight size={12} />}
+          {isExpanded ? <ChevronDown size={14} /> : <ChevronRight size={14} />}
         </button>}
       </span>
       {hasChildren && isExpanded && <div className="territory-filter-children">
@@ -53,7 +53,7 @@ function TerritoryFilterNode({ name, options, selected, expanded, onToggleTerrit
 function DynastyFilterNode({name,options,selected,expanded,onToggle,onExpand,folder=false,path=[],locale='es'}) {
  if(path.includes(name))return null;
  const children=options[name]||[],open=expanded.includes(name);
- return <div className="dinastia-block"><span className="dinastia-chip-row"><Chip label={locale==='en'?englishLabel(name):name} small={path.length>0} active={selected.includes(name)} color={ACCENTS[name]||'#71717A'} onClick={()=>onToggle(name)}/>{children.length>0&&<button type="button" className="dinastia-expand-btn" aria-expanded={open} aria-label={locale==='en'?`${open?'Hide':'Show'} ${folder?'houses':'branches'} of ${englishLabel(name)}`:`${open?'Ocultar':'Mostrar'} ${folder?'casas':'ramas'} de ${name}`} onClick={()=>onExpand(name)}>{open?<ChevronDown size={11}/>:<ChevronRight size={11}/>}</button>}</span>{open&&<div className="territory-filter-children">{children.map(child=><DynastyFilterNode key={child} name={child} options={options} selected={selected} expanded={expanded} onToggle={onToggle} onExpand={onExpand} path={[...path,name]} locale={locale}/>)}</div>}</div>;
+ return <div className="dinastia-block"><span className="dinastia-chip-row"><Chip label={locale==='en'?englishLabel(name):name} small={path.length>0} active={selected.includes(name)} color={ACCENTS[name]||'#71717A'} onClick={()=>onToggle(name)}/>{children.length>0&&<button type="button" className="dinastia-expand-btn" aria-expanded={open} aria-label={locale==='en'?`${open?'Hide':'Show'} ${folder?'houses':'branches'} of ${englishLabel(name)}`:`${open?'Ocultar':'Mostrar'} ${folder?'casas':'ramas'} de ${name}`} onClick={()=>onExpand(name)}>{open?<ChevronDown size={14}/>:<ChevronRight size={14}/>}</button>}</span>{open&&<div className="territory-filter-children">{children.map(child=><DynastyFilterNode key={child} name={child} options={options} selected={selected} expanded={expanded} onToggle={onToggle} onExpand={onExpand} path={[...path,name]} locale={locale}/>)}</div>}</div>;
 }
 
 // Panel lateral de filtros.

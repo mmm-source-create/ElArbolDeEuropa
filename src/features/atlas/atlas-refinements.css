@@ -10,7 +10,7 @@
 html[data-eade-theme] .wrap.wrap :is(.workspace-toolbar-search,.workspace-toolbar-year){border-color:transparent;background:transparent}
 
 /* Botones fantasma: sin borde ni relleno en reposo, una capa suave al pasar. */
-html[data-eade-theme] .wrap.wrap :is(.nav-btn,.atlas-toolbar-menu>summary){border-color:transparent;background:transparent;box-shadow:none;border-radius:999px;transition:background .2s,color .2s,border-color .2s}
+html[data-eade-theme] .wrap.wrap :is(.nav-btn,.atlas-toolbar-menu>summary){border-color:transparent;background:transparent;box-shadow:none;border-radius:var(--r-pill);transition:background .2s,color .2s,border-color .2s}
 html[data-eade-theme] .wrap.wrap :is(.nav-btn,.atlas-toolbar-menu>summary):is(:hover,:focus-visible){background:var(--eade-paper-bright);border-color:var(--eade-border)}
 html[data-eade-theme] .wrap.wrap :is(.nav-btn.active,.atlas-toolbar-menu[open]>summary){background:var(--eade-paper-bright);border-color:var(--eade-border-strong);color:var(--eade-wine)}
 
@@ -25,7 +25,7 @@ html[data-eade-theme] .wrap.wrap .bio-tabs{padding:10px 12px;border-bottom:1px s
 html[data-eade-theme] .wrap.wrap .bio-tabs .ui-segments{border:1px solid var(--eade-border-strong);background:var(--eade-paper-soft);padding:3px}
 html[data-eade-theme] .wrap.wrap .bio-tabs .ui-segments>button{font-size:var(--fs-xs, 11px);padding:7px 6px}
 html[data-eade-theme] .wrap.wrap .bio-tabs .ui-segments>button[aria-current="location"]{color:var(--eade-wine)}
-html[data-eade-theme] .wrap.wrap .bio-tabs .ui-segments-indicator{top:3px;bottom:3px;background:var(--eade-paper-bright);box-shadow:0 1px 4px #0000001f}
+html[data-eade-theme] .wrap.wrap .bio-tabs .ui-segments-indicator{top:3px;bottom:3px;background:var(--eade-paper-bright);box-shadow:var(--shadow-rest)}
 
 /* Cabecera de la ficha: la estrella respira junto al cierre. */
 html[data-eade-theme] .wrap.wrap .bio-head-actions{gap:2px}
@@ -38,7 +38,7 @@ html[data-eade-theme] .wrap.wrap .bio-head-actions{gap:2px}
 html[data-eade-theme] .wrap.wrap :is(.favorites-trigger,.atlas-tools-menu>summary){width:34px;min-width:34px;height:34px;padding:0;display:inline-grid;place-items:center;justify-content:center;gap:0}
 html[data-eade-theme] .wrap.wrap .compare-split-control{display:inline-flex;align-items:center}
 html[data-eade-theme] .wrap.wrap .favorites-trigger{position:relative}
-html[data-eade-theme] .wrap.wrap .favorites-count{position:absolute;top:2px;right:0;min-width:15px;height:15px;padding:0 4px;border-radius:999px;background:var(--eade-wine-fill);color:#fff8ef;font:700 var(--fs-2xs, 10px)/15px var(--eade-sans);text-align:center}
+html[data-eade-theme] .wrap.wrap .favorites-count{position:absolute;top:2px;right:0;min-width:15px;height:15px;padding:0 4px;border-radius:var(--r-pill);background:var(--eade-wine-fill);color:#fff8ef;font:700 var(--fs-2xs, 10px)/15px var(--eade-sans);text-align:center}
 html[data-eade-theme] .wrap.wrap .favorites-clear{display:flex;justify-content:flex-end;padding:8px 4px 2px}
 
 /* Año global: cifra grande junto a la etiqueta. */
@@ -51,12 +51,12 @@ html[data-eade-theme] .wrap.wrap .atlas-filter-mode>button{flex:1;padding:7px 8p
 html[data-eade-theme] .wrap.wrap .atlas-filter-mode .ui-segments-indicator{top:3px;bottom:3px}
 
 /* Controles del árbol y del mapa: sin caja; aparecen al acercarse al lienzo. */
-html[data-eade-theme] .wrap.wrap :is(.tree-toolbar,.mapa-toolbar){border-color:transparent;background:color-mix(in srgb,var(--eade-paper-bright) 82%,transparent);box-shadow:none;border-radius:999px;padding:3px 6px;transition:opacity .25s,background .2s}
-html[data-eade-theme] .wrap.wrap :is(.tree-toolbar,.mapa-toolbar) :is(button,.nav-btn){border-color:transparent;background:transparent;color:var(--eade-ink);box-shadow:none;border-radius:999px}
+html[data-eade-theme] .wrap.wrap :is(.tree-toolbar,.mapa-toolbar){border-color:transparent;background:color-mix(in srgb,var(--eade-paper-bright) 82%,transparent);box-shadow:none;border-radius:var(--r-pill);padding:3px 6px;transition:opacity .25s,background .2s}
+html[data-eade-theme] .wrap.wrap :is(.tree-toolbar,.mapa-toolbar) :is(button,.nav-btn){border-color:transparent;background:transparent;color:var(--eade-ink);box-shadow:none;border-radius:var(--r-pill)}
 html[data-eade-theme] .wrap.wrap :is(.tree-toolbar,.mapa-toolbar) :is(button,.nav-btn):is(:hover,:focus-visible){background:var(--eade-paper-soft)}
 html[data-eade-theme] .wrap.wrap :is(.tree-toolbar,.mapa-toolbar) :is(button,.nav-btn)[aria-pressed="true"]{color:var(--eade-wine)}
 html[data-eade-theme] .wrap.wrap :is(.tree-toolbar-separator,.mapa-toolbar-separator){background:var(--eade-border)}
-html[data-eade-theme] .wrap.wrap .mapa-toolbar .mapa-imperial-control{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:36px;max-width:100%;margin:0 6px 0 0;padding:7px 12px;border:1px solid var(--eade-border);border-radius:999px;background:var(--eade-paper-bright);color:var(--eade-ink);font:inherit;font-size:var(--fs-xs,11px);line-height:1.35;white-space:normal;cursor:pointer}
+html[data-eade-theme] .wrap.wrap .mapa-toolbar .mapa-imperial-control{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:36px;max-width:100%;margin:0 6px 0 0;padding:7px 12px;border:1px solid var(--eade-border);border-radius:var(--r-pill);background:var(--eade-paper-bright);color:var(--eade-ink);font:inherit;font-size:var(--fs-xs,11px);line-height:1.35;white-space:normal;cursor:pointer}
 html[data-eade-theme] .wrap.wrap .mapa-toolbar .mapa-imperial-control[aria-pressed="true"]{background:var(--eade-paper-soft);border-color:var(--eade-wine);color:var(--eade-wine)}
 .mapa-imperial-indicator{flex:0 0 10px;width:10px;height:10px;border:1px solid currentColor;border-radius:50%}
 [aria-pressed="true"]>.mapa-imperial-indicator{background:currentColor;box-shadow:inset 0 0 0 2px var(--eade-paper-bright)}
@@ -73,7 +73,7 @@ html[data-eade-theme] .wrap.wrap :is(.territory-hint,.workspace-map-hint){color:
 /* Botones Árbol / Mapa / Árbol y mapa: legibles en ambos temas. */
 html[data-eade-theme] .wrap.wrap .atlas-view-pills>button{color:var(--eade-muted);font-size:var(--fs-xs)}
 html[data-eade-theme] .wrap.wrap .atlas-view-pills>button.is-active{color:var(--eade-wine)}
-html[data-eade-theme] .wrap.wrap .atlas-view-pills .ui-segments-indicator{background:var(--eade-paper-bright);box-shadow:0 1px 4px #0000001f}
+html[data-eade-theme] .wrap.wrap .atlas-view-pills .ui-segments-indicator{background:var(--eade-paper-bright);box-shadow:var(--shadow-rest)}
 
 /* Escala tipográfica: nada por debajo de 10px y saltos regulares. */
 html[data-eade-theme] .wrap.wrap :is(.bio-discover-links a,.bio-portrait-rights,.bio-portrait-rights a,.bio-collapsible-toggle span,.bio-portrait-caption span,.bio-history-position,.bio-discover-group>span,.box .role,.bio-panel small){font-size:var(--fs-2xs)}
@@ -86,8 +86,6 @@ html[data-eade-theme] .wrap.wrap .bio-tabs .ui-segments>button{font-size:var(--f
    escenas, paneles sin marcos y radios coherentes. `.wrap.wrap` iguala la
    especificidad del tema oscuro. */
 
-/* Radios: tres medidas para todo el Atlas. */
-html[data-eade-theme] .wrap.wrap{--r-sm:6px;--r-md:10px;--r-pill:999px}
 
 /* 2 · Búsqueda. La barra y el sitio del año están en view/atlas-workspace.css. */
 html[data-eade-theme] .wrap.wrap .toolbar-search-box>svg{flex:none;width:14px;height:14px}
@@ -105,8 +103,8 @@ html[data-eade-theme] .wrap.wrap .global-year-slider .global-year-range{-webkit-
 html[data-eade-theme] .wrap.wrap .global-year-slider .global-year-range::-webkit-slider-runnable-track{height:4px;border-radius:var(--r-pill);background:linear-gradient(90deg,var(--eade-wine-fill) calc(var(--p) * 100%),var(--eade-border) 0)}
 html[data-eade-theme] .wrap.wrap .global-year-slider .global-year-range::-moz-range-track{height:4px;border-radius:var(--r-pill);background:var(--eade-border)}
 html[data-eade-theme] .wrap.wrap .global-year-slider .global-year-range::-moz-range-progress{height:4px;border-radius:var(--r-pill);background:var(--eade-wine-fill)}
-html[data-eade-theme] .wrap.wrap .global-year-slider .global-year-range::-webkit-slider-thumb{-webkit-appearance:none;width:var(--thumb-w);height:var(--thumb-h);margin-top:calc((4px - var(--thumb-h)) / 2);border:0;border-radius:var(--r-pill);background:var(--eade-wine-fill);box-shadow:0 2px 6px #0000002e}
-html[data-eade-theme] .wrap.wrap .global-year-slider .global-year-range::-moz-range-thumb{width:var(--thumb-w);height:var(--thumb-h);border:0;border-radius:var(--r-pill);background:var(--eade-wine-fill);box-shadow:0 2px 6px #0000002e}
+html[data-eade-theme] .wrap.wrap .global-year-slider .global-year-range::-webkit-slider-thumb{-webkit-appearance:none;width:var(--thumb-w);height:var(--thumb-h);margin-top:calc((4px - var(--thumb-h)) / 2);border:0;border-radius:var(--r-pill);background:var(--eade-wine-fill);box-shadow:var(--shadow-rest)}
+html[data-eade-theme] .wrap.wrap .global-year-slider .global-year-range::-moz-range-thumb{width:var(--thumb-w);height:var(--thumb-h);border:0;border-radius:var(--r-pill);background:var(--eade-wine-fill);box-shadow:var(--shadow-rest)}
 html[data-eade-theme] .wrap.wrap .global-year-slider .global-year-range:focus-visible{outline:none}
 html[data-eade-theme] .wrap.wrap .global-year-slider .global-year-range:focus-visible::-webkit-slider-thumb{outline:2px solid var(--eade-gold);outline-offset:2px}
 html[data-eade-theme] .wrap.wrap .global-year-thumb{position:absolute;top:0;left:calc(var(--p) * (100% - var(--thumb-w)));width:var(--thumb-w);height:var(--thumb-h);display:grid;place-items:center;color:#fff8ef;font:650 var(--fs-sm)/1 var(--eade-sans);font-variant-numeric:tabular-nums;pointer-events:none}
@@ -155,10 +153,10 @@ html[data-eade-theme] .wrap.wrap .workspace-sidebar .panel{border-color:transpar
 /* V5.21 · Selectores de píldora idénticos en todo el Atlas (escena, vista,
    biografía y línea temporal) y herramienta Conectar legible en ambos temas. */
 
-html[data-eade-theme] .wrap.wrap .ui-segments{padding:3px;gap:0;border:1px solid var(--eade-border-strong);border-radius:999px;background:var(--eade-paper-soft)}
-html[data-eade-theme] .wrap.wrap .ui-segments>button{padding:7px 14px;border-radius:999px;color:var(--eade-muted);font:600 var(--fs-xs)/1.2 var(--eade-sans);background:transparent}
+html[data-eade-theme] .wrap.wrap .ui-segments{padding:3px;gap:0;border:1px solid var(--eade-border-strong);border-radius:var(--r-pill);background:var(--eade-paper-soft)}
+html[data-eade-theme] .wrap.wrap .ui-segments>button{padding:7px 14px;border-radius:var(--r-pill);color:var(--eade-muted);font:600 var(--fs-xs)/1.2 var(--eade-sans);background:transparent}
 html[data-eade-theme] .wrap.wrap .ui-segments>button:is(.is-active,[aria-current="location"],[aria-selected="true"]){color:var(--eade-wine);background:transparent}
-html[data-eade-theme] .wrap.wrap .ui-segments-indicator{top:3px;bottom:3px;border-radius:999px;background:var(--eade-paper-bright);box-shadow:0 1px 4px #0000001f;opacity:1;transition:left .34s cubic-bezier(.22,1,.36,1),width .34s cubic-bezier(.22,1,.36,1)}
+html[data-eade-theme] .wrap.wrap .ui-segments-indicator{top:3px;bottom:3px;border-radius:var(--r-pill);background:var(--eade-paper-bright);box-shadow:var(--shadow-rest);opacity:1;transition:left .34s cubic-bezier(.22,1,.36,1),width .34s cubic-bezier(.22,1,.36,1)}
 html[data-eade-theme] .wrap.wrap .ui-segments:not(:has(.ui-segments-indicator))>button.is-active{background:var(--eade-paper-bright)}
 html[data-eade-theme] .wrap.wrap .bio-tabs .ui-segments{display:flex;width:100%}
 html[data-eade-theme] .wrap.wrap .bio-tabs .ui-segments>button{flex:1;padding:7px 6px;font-size:var(--fs-xs)}
@@ -169,12 +167,12 @@ html[data-eade-theme] .wrap.wrap .atlas-filter-region+.atlas-filter-region{margi
 html[data-eade-theme] .wrap.wrap .atlas-filter-region>.atlas-filter-heading{display:flex;align-items:baseline;justify-content:space-between;margin:0 0 6px;color:var(--eade-muted);font:700 var(--fs-2xs)/1.2 var(--eade-sans);}
 html[data-eade-theme] .wrap.wrap .atlas-filter-region>.atlas-filter-heading small{font-weight:600;letter-spacing:0;color:var(--eade-muted-soft)}
 
-html[data-eade-theme] .wrap.wrap .atlas-panel-count{display:inline-block;min-width:16px;margin-left:5px;padding:0 4px;border-radius:999px;background:var(--eade-wine-fill);color:#fff8ef;font:700 var(--fs-2xs,10px)/16px var(--eade-sans);text-align:center}
+html[data-eade-theme] .wrap.wrap .atlas-panel-count{display:inline-block;min-width:16px;margin-left:5px;padding:0 4px;border-radius:var(--r-pill);background:var(--eade-wine-fill);color:#fff8ef;font:700 var(--fs-2xs,10px)/16px var(--eade-sans);text-align:center}
 html[data-eade-theme] .wrap.wrap .tree-center-btn:disabled{opacity:.4;cursor:default}
 
 /* 7.16.0 · Meses del Atlas (1789–1815): bajo el año global, «Año» y los doce meses. */
 html[data-eade-theme] .wrap.wrap .workspace-toolbar-year .global-year-months{grid-column:2;display:grid;grid-template-columns:auto repeat(12,minmax(0,1fr));gap:3px;margin-top:6px}
-html[data-eade-theme] .wrap.wrap .global-year-months button{position:relative;padding:3px 6px;border:1px solid var(--eade-border);border-radius:var(--r-sm, 6px);background:var(--eade-paper);color:var(--eade-muted);font:var(--fs-2xs, 10px) var(--eade-sans);cursor:pointer}
+html[data-eade-theme] .wrap.wrap .global-year-months button{position:relative;padding:3px 6px;border:1px solid var(--eade-border);border-radius:var(--r-sm);background:var(--eade-paper);color:var(--eade-muted);font:var(--fs-2xs, 10px) var(--eade-sans);cursor:pointer}
 html[data-eade-theme] .wrap.wrap .global-year-months button[aria-pressed="true"]{background:var(--eade-wine);border-color:var(--eade-wine);color:#fff}
 html[data-eade-theme] .wrap.wrap .global-year-months button[data-changes]::after{content:"";position:absolute;top:2px;right:3px;width:4px;height:4px;border-radius:50%;background:var(--eade-wine)}
 html[data-eade-theme] .wrap.wrap .global-year-months button[aria-pressed="true"][data-changes]::after{background:#fff}

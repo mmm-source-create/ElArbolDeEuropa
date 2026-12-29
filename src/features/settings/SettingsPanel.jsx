@@ -48,13 +48,13 @@ export default function SettingsPanel({locale='es',prerendered=false,children}) 
   return <>
     <button type="button" className="site-theme-toggle" aria-label={themeAction} title={themeAction}
       onClick={() => update('theme', dark ? 'light' : 'dark')}>
-      <ThemeIcon size={19} strokeWidth={1.65} aria-hidden="true"/>
+      <ThemeIcon size={20} strokeWidth={1.65} aria-hidden="true"/>
     </button>
     {children}
     <div className="settings-anchor">
-      <button ref={triggerRef} type="button" className="settings-trigger" aria-label={copy.button} title={copy.button} aria-expanded={open} aria-controls="eade-settings-panel" onClick={()=>{setOpen(value=>!value);setPending(null);}}><Settings2 size={19} strokeWidth={1.65} aria-hidden="true"/></button>
+      <button ref={triggerRef} type="button" className="settings-trigger" aria-label={copy.button} title={copy.button} aria-expanded={open} aria-controls="eade-settings-panel" onClick={()=>{setOpen(value=>!value);setPending(null);}}><Settings2 size={20} strokeWidth={1.65} aria-hidden="true"/></button>
       {open&&<section ref={panelRef} id="eade-settings-panel" className="settings-panel" aria-label={copy.title}>
-        <div className="settings-heading"><div><h2>{copy.title}</h2><p>{copy.hint}</p></div><button type="button" aria-label={copy.close} onClick={()=>{setOpen(false);triggerRef.current?.focus();}}><X size={18} aria-hidden="true"/></button></div>
+        <div className="settings-heading"><div><h2>{copy.title}</h2><p>{copy.hint}</p></div><button type="button" aria-label={copy.close} onClick={()=>{setOpen(false);triggerRef.current?.focus();}}><X size={16} aria-hidden="true"/></button></div>
         {select(copy.text,'textSize',copy.textOptions)}
         {select(copy.motion,'motion',copy.motionOptions)}
         {select(copy.tree,'treeView',copy.treeOptions)}

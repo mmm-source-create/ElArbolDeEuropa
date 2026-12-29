@@ -18,7 +18,7 @@ html[data-eade-theme="dark"] .public-home.home-atlas{--home-band:var(--eade-pape
 .home-tile strong{display:block;font-size:16px;font-weight:700;line-height:1.25;overflow-wrap:break-word}
 .home-tile small{display:block;margin-top:4px;color:var(--eade-muted);font-size:14px;line-height:1.35}
 .home-tile:hover strong{color:var(--eade-wine)}
-.home-photo{position:relative;display:block;width:100%;height:auto;aspect-ratio:3/4;margin-bottom:12px;border-radius:8px;overflow:hidden;background-color:var(--home-track)}
+.home-photo{position:relative;display:block;width:100%;height:auto;aspect-ratio:3/4;margin-bottom:12px;border-radius:var(--r-sm);overflow:hidden;background-color:var(--home-track)}
 .home-photo img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.22,1,.36,1)}
 .home-photo.home-portrait:has(svg){display:grid}
 .home-tile:hover .home-photo img{transform:scale(var(--photo-hover,1.03))}
@@ -38,7 +38,7 @@ html[data-eade-theme="dark"] .home-atlas-map{background-image:var(--home-map-dar
 .home-atlas-copy>p{margin:20px 0 24px;color:var(--eade-muted);font-size:18px;line-height:1.55}
 .home-atlas-copy .home-search{max-width:none;margin:0}
 .home-atlas-copy .home-search :is(form>label,.home-search-hint){position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.home-atlas-copy .home-search-field{height:56px;padding:0 8px 0 18px;border:1px solid var(--eade-border-strong);border-radius:10px;background:var(--eade-paper-bright);box-shadow:0 6px 22px color-mix(in srgb,var(--eade-ink) 9%,transparent)}
+.home-atlas-copy .home-search-field{height:56px;padding:0 8px 0 18px;border:1px solid var(--eade-border-strong);border-radius:var(--r-md);background:var(--eade-paper-bright);box-shadow:var(--shadow-float)}
 html[data-eade-theme="dark"] .home-atlas-copy .home-search-field{box-shadow:none}
 .home-atlas-copy .home-search-field:focus-within{outline:0;border-color:var(--eade-wine);box-shadow:0 0 0 3px color-mix(in srgb,var(--eade-wine) 22%,transparent)}
 .home-atlas-copy .home-search-field input{height:100%;font-size:16px;text-overflow:ellipsis}
@@ -49,7 +49,7 @@ html[data-eade-theme="dark"] .home-atlas-copy .home-search-field{box-shadow:none
 .public-site .home-known a{color:var(--eade-ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
 .public-site .home-known a:hover{color:var(--eade-wine)}
 .home-atlas-copy .public-hero-actions{justify-content:flex-start;gap:10px;margin-top:14px}
-.home-atlas-panel{position:relative;padding:22px 28px 18px;border:1px solid var(--eade-border);border-radius:12px;background:var(--eade-paper-bright)}
+.home-atlas-panel{position:relative;padding:22px 28px 18px;border:1px solid var(--eade-border);border-radius:var(--r-md);background:var(--eade-paper-bright)}
 /* Room for a name of two lines, so that every year has the same height. */
 .home-atlas-panel .home-tile{min-height:calc(100cqi*4/3 + 94px)}
 .home-atlas-panel li{container-type:inline-size}
@@ -89,7 +89,7 @@ html[data-eade-theme="dark"] .home-atlas-copy .home-search-field{box-shadow:none
 /* The chosen year, across every row. */
 .home-chart ul::after{content:"";position:absolute;z-index:1;top:0;bottom:0;left:calc(129px + (100% - 349px)*var(--chosen));width:2px;margin-left:-1px;background:var(--eade-ink);pointer-events:none}
 .home-chart-kingdom{font-size:16px;font-weight:600}
-.home-chart-bar{position:relative;height:32px;border-radius:4px;overflow:hidden;background:var(--home-track)}
+.home-chart-bar{position:relative;height:32px;border-radius:var(--r-xs);overflow:hidden;background:var(--home-track)}
 /* A name that does not fit in its bar wraps to a second line, which is cut off. */
 .home-chart-bar i{position:absolute;top:0;bottom:0;display:flex;flex-wrap:wrap;overflow:hidden;background:color-mix(in srgb,var(--house) var(--house-share),var(--home-band));color:var(--eade-ink);font-style:normal;font-size:14px;line-height:32px}
 .home-chart-bar i::before{content:"";width:0;height:32px}
