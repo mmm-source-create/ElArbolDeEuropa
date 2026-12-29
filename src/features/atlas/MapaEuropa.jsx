@@ -1,6 +1,5 @@
 import {renderImperialOverlay} from '../../cartography/imperialOverlay.js';
-import {IMPERIAL_FRAME_RANGE} from '../../cartography/imperialFrame.js';
-import {MAP_READING_GUIDE} from '../../content/mapReadingGuide.js';
+import MapLegend from './MapLegend.jsx';
 import CrownyTip from '../../components/crowny/CrownyTip.jsx';
 import lupa from '../../components/crowny/poses/lupa.js';
 import './atlas-skeleton.css';
@@ -30,8 +29,6 @@ import commonMapDaysUrl from "../../generated/commonMapDays.json?url";
 import {monthOnMap} from '../../cartography/commonMapDays.js';
 import {effectiveMonth, formatMonth, formatAtlasDate} from '../../domain/time/atlasDate.js';
 import {napoleonicCellHistory} from '../../cartography/napoleonic/napoleonicMap.js';
-import {SPHERES, SPHERE_CLASSES} from '../../cartography/sphereRelations.js';
-import {SATELLITE_CLASSES, SATELLITE_OVERLORD} from '../../cartography/napoleonic/satellites1815.js';
 import {DATE_EVENTS, UNDATED_REASONS} from '../../cartography/napoleonic/dates1815.js';
 import {civilRange, civilDay, personaEnDia} from '../../domain/time/dayModel.js';
 import { loadTextAsset, loadJsonAsset, forgetTextAsset } from "../../utils/loadAsset.js";
@@ -58,6 +55,21 @@ const MAP_ZOOM_FACTOR = 0.82;
 const MAP_MIN_ZOOM = 0.015;
 const MAP_PAN_STEP = 0.12;
 const MAP_DRAG_THRESHOLD = 4;
+const LEGEND_SPACE = 312;
+
+// The colours of a personal map, the largest first, with the lands that carry each one.
+function paintedLands(names) {
+  const colors = new Map();
+  return {
+    add(entry, color) {
+      const land = colors.get(color) || {color, names: new Set(), kinds: new Set(), size: 0};
+      land.names.add(entry.territory); land.kinds.add(entry.dependencyPattern ? 'dependency' : entry.kind); land.size += entry.ids.length;
+      for (const id of entry.ids) names.set(id, entry.territory);
+      colors.set(color, land);
+    },
+    list: () => [...colors.values()].sort((a, b) => b.size - a.size).map(land => ({color: land.color, names: [...land.names], kinds: [...land.kinds]})),
+  };
+}
 
 function parseViewBox(svg) {
   const values = String(svg.getAttribute("viewBox") || "")
@@ -109,15 +121,23 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
   const initialViewBoxRef = useRef(null);
   const movedRef = useRef(Boolean(initialViewport));
   const framePaintedRef = useRef(null);
+  const framedRef = useRef(false);
   const viewportRef = useRef(null);
   const dragRef = useRef(null);
   const suppressClickRef = useRef(false);
+  const fingersRef = useRef(new Map());
+  const pinchRef = useRef(null);
+  const placeLabelRef = useRef(null);
   const [viewBox, setViewBox] = useState(null);
   const [originalMapFrame, setOriginalMapFrame] = useState(null);
   const [mapReady, setMapReady] = useState(false);
   const [paintingLife, setPaintingLife] = useState(false);
   const [showDependencies, setShowDependencies] = useState(true);
   const [showEmpire, setShowEmpire] = useState(false);
+  // What the map of a person has painted: the key and the label under the pointer read it.
+  const [lands, setLands] = useState([]);
+  const [legendSide, setLegendSide] = useState(panorama ? 'left' : 'right');
+  const landNamesRef = useRef(new Map());
   const [mapError, setMapError] = useState(false);
   const [mapAttempt, setMapAttempt] = useState(0);
   const [selectedRegionId, setSelectedRegionId] = useState(null);
@@ -285,6 +305,7 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
     const node = containerRef.current;
     const original = originalMapFrame;
     if (!mapReady || !node || !original) return;
+    let framing = null;
     const update = rect => {
       if (!(rect.width > 0 && rect.height > 0)) return;
       const next = { width: rect.width, height: rect.height };
@@ -301,19 +322,23 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
       setViewBox(current => current
         ? resizeMapViewBox(current, original, previous, next, MAP_MIN_ZOOM)
         : fitted);
+      // The corner map and the large one are the same: a view nobody has moved is framed again.
+      clearTimeout(framing);
+      if (!movedRef.current && framedRef.current) framing = setTimeout(() => framePaintedRef.current?.(), 60);
     };
     if (typeof ResizeObserver !== 'undefined') {
       const observer = new ResizeObserver(entries => update(entries[0]?.contentRect || node.getBoundingClientRect()));
       observer.observe(node);
-      return () => observer.disconnect();
+      return () => { clearTimeout(framing); observer.disconnect(); };
     }
     const onResize = () => update(node.getBoundingClientRect());
     window.addEventListener('resize', onResize);
-    return () => window.removeEventListener('resize', onResize);
+    return () => { clearTimeout(framing); window.removeEventListener('resize', onResize); };
   }, [mapReady, originalMapFrame]);
 
   useEffect(() => {
-    if (viewBox) onViewportChange?.(viewBox);
+    // Only a view chosen by the reader is remembered; the others are framed again on each stage.
+    if (viewBox && movedRef.current) onViewportChange?.(viewBox);
   }, [viewBox, onViewportChange]);
 
   useEffect(() => {
@@ -341,6 +366,8 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
         target.style.removeProperty("stroke-width");
       });
       pintadosRef.current = new Set();
+      landNamesRef.current = new Map();
+      const legend = paintedLands(landNamesRef.current);
 
       if (imperialReferenceActive) {
         pilotImperialFrameFor(pilotData, anioGlobal, monthDay).forEach((id) => {
@@ -365,6 +392,7 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
           if (!entry.paint) continue;
           const color = authorityColor(entry, colorTerritorioEnMapa(seleccion, entry.colorTerritory || entry.territory, anioGlobal));
           const fill = authorityFill(svg, color, entry.dependencyPattern?'dependency':entry.kind);
+          legend.add(entry, color);
           for (const id of entry.ids) {
             const target = buscarElemento(id);
             if (!target) continue;
@@ -373,6 +401,7 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
             pintadosRef.current.add(id);
           }
         }
+        setLands(legend.list());
       } else if (seleccion) {
         setPaintingLife(true);
         mapAuthoritiesAcrossLife(seleccion, pilotData, {includeDependencies:showDependencies, signal:controller.signal})
@@ -380,6 +409,7 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
             if (cancelled) return;
             for (const entry of entries) {
               const fill = authorityFill(svg, entry.color, entry.dependencyPattern?'dependency':entry.kind);
+              legend.add(entry, entry.color);
               for (const id of entry.ids) {
                 const target = buscarElemento(id);
                 if (!target) continue;
@@ -388,6 +418,7 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
                 pintadosRef.current.add(id);
               }
             }
+            setLands(legend.list());
             setPaintingLife(false);
             framePaintedRef.current?.();
           }).catch(error => {
@@ -438,11 +469,20 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
   // chosen person. It never moves a map that the reader has already moved.
   const framePaintedLands = useCallback(() => {
     const svg = containerRef.current?.querySelector('svg'), original = originalViewBoxRef.current;
-    if (!svg || !original || panorama || movedRef.current || !viewportRef.current) return;
+    if (!svg || !original || panorama || !viewportRef.current) return;
     const buscar = buscarElementoRef.current;
     const boxes = [...pintadosRef.current].map(id => buscar?.(id)).filter(Boolean).map(node => elementBounds(node, svg)).filter(Boolean);
-    const lands = landsViewBox(boxes, original, viewportRef.current);
-    if (lands) setViewBox(clampMapViewBox(lands, original, viewportRef.current, MAP_MIN_ZOOM));
+    // The key goes to the side with more room, and while open the lands are framed in what it leaves free.
+    const stage = viewportRef.current, key = containerRef.current.parentElement.querySelector('.mapa-color-legend[open]');
+    const covered = key && getComputedStyle(key).display !== 'none' && stage.width >= 800 ? LEGEND_SPACE : 0;
+    const lands = landsViewBox(boxes, original, {...stage, width: stage.width - covered});
+    if (!lands) return;
+    const left = lands.x + lands.width / 2 > original.x + original.width / 2;
+    const width = lands.width * stage.width / (stage.width - covered);
+    setLegendSide(left ? 'left' : 'right');
+    if (movedRef.current) return;
+    framedRef.current = true;
+    setViewBox(clampMapViewBox({...lands, x: left ? lands.x + lands.width - width : lands.x, width}, original, stage, MAP_MIN_ZOOM));
   }, [panorama]);
   framePaintedRef.current = framePaintedLands;
 
@@ -452,9 +492,38 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
     framePaintedLands();
   }, [framePaintedLands]);
 
+  const zoomAt = useCallback((box, factor, point) => originalViewBoxRef.current
+    ? zoomMapViewBox(box, factor, originalViewBoxRef.current, viewportRef.current, MAP_MIN_ZOOM, point) : box, []);
+
+  // Ctrl + wheel, or a pinch on a trackpad. Where the map fills the screen, the wheel alone is enough.
+  useEffect(() => {
+    const node = containerRef.current;
+    if (!node) return undefined;
+    const onWheel = event => {
+      if (panorama && !event.ctrlKey && !event.metaKey) return;
+      event.preventDefault();
+      movedRef.current = true;
+      const rect = node.getBoundingClientRect(), point = {x: (event.clientX - rect.left) / rect.width, y: (event.clientY - rect.top) / rect.height};
+      const delta = Math.max(-60, Math.min(60, event.deltaMode === 1 ? event.deltaY * 16 : event.deltaY));
+      setViewBox(box => box && zoomAt(box, Math.exp(delta * (event.ctrlKey ? 0.01 : 0.004)), point));
+    };
+    node.addEventListener('wheel', onWheel, {passive: false});
+    return () => node.removeEventListener('wheel', onWheel);
+  }, [panorama, zoomAt]);
+
+  const startPinch = node => {
+    const [a, b] = [...fingersRef.current.values()], rect = node.getBoundingClientRect();
+    return {box: viewBox, distance: Math.max(1, Math.hypot(a.x - b.x, a.y - b.y)), rect, x: ((a.x + b.x) / 2 - rect.left) / rect.width, y: ((a.y + b.y) / 2 - rect.top) / rect.height};
+  };
+
   const handlePointerDown = (event) => {
     if (event.button !== 0 || event.target.closest(".mapa-toolbar")) return;
     if (!viewBox) return;
+    hidePlaceLabel();
+    if (event.pointerType === 'touch') {
+      fingersRef.current.set(event.pointerId, {x: event.clientX, y: event.clientY});
+      if (fingersRef.current.size === 2) { dragRef.current = null; pinchRef.current = startPinch(event.currentTarget); return; }
+    }
 
     const rect = event.currentTarget.getBoundingClientRect();
     dragRef.current = {
@@ -469,7 +538,17 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
   };
 
   const handlePointerMove = (event) => {
+    if (fingersRef.current.has(event.pointerId)) fingersRef.current.set(event.pointerId, {x: event.clientX, y: event.clientY});
+    const pinch = pinchRef.current;
+    if (pinch && fingersRef.current.size === 2) {
+      const now = startPinch(event.currentTarget);
+      const zoomed = zoomAt(pinch.box, pinch.distance / now.distance, pinch);
+      movedRef.current = true; suppressClickRef.current = true;
+      setViewBox(clampMapViewBox({...zoomed, x: zoomed.x - (now.x - pinch.x) * zoomed.width, y: zoomed.y - (now.y - pinch.y) * zoomed.height}, originalViewBoxRef.current, viewportRef.current, MAP_MIN_ZOOM));
+      return;
+    }
     const drag = dragRef.current;
+    if (!drag && event.pointerType === 'mouse' && !event.buttons) showPlaceLabel(event);
     if (!drag || drag.pointerId !== event.pointerId || !originalViewBoxRef.current) return;
 
     const deltaX = event.clientX - drag.startX;
@@ -489,6 +568,22 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
     setViewBox(clampMapViewBox(next, originalViewBoxRef.current, viewportRef.current, MAP_MIN_ZOOM));
   };
 
+  // The name of the place under the pointer, without a click. It is written straight to the page:
+  // the map must not draw again on every movement.
+  const hidePlaceLabel = () => { if (placeLabelRef.current) placeLabelRef.current.hidden = true; };
+  const showPlaceLabel = event => {
+    const label = placeLabelRef.current, path = event.target.closest?.('path[id], polygon[id]');
+    if (!label) return;
+    const place = path && path.id !== 'svg-background' ? locationLabel(path.id) : null;
+    if (!place) { label.hidden = true; return; }
+    const land = landNamesRef.current.get(path.id), rect = event.currentTarget.getBoundingClientRect();
+    label.textContent = [term(place), land && land !== place ? term(land) : null].filter(Boolean).join(' · ');
+    label.hidden = false;
+    const x = event.clientX - rect.left, y = event.clientY - rect.top;
+    label.style.left = `${Math.min(x + 14, rect.width - label.offsetWidth - 8)}px`;
+    label.style.top = `${y > rect.height - 48 ? y - 38 : y + 18}px`;
+  };
+
   const selectRegionAt = (target) => {
     const path = target?.closest?.("path[id], polygon[id]");
     if (!path || !containerRef.current?.contains(path)) return;
@@ -497,6 +592,8 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
   };
 
   const finishPointer = (event) => {
+    fingersRef.current.delete(event.pointerId);
+    if (fingersRef.current.size < 2) pinchRef.current = null;
     const drag = dragRef.current;
     if (!drag || drag.pointerId !== event.pointerId) return;
     suppressClickRef.current = drag.moved;
@@ -524,12 +621,14 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
     node.addEventListener('pointerup', finishPointer);
     node.addEventListener('pointercancel', finishPointer);
     node.addEventListener('click', handleClick);
+    node.addEventListener('pointerleave', hidePlaceLabel);
     return () => {
       node.removeEventListener('pointerdown', handlePointerDown);
       node.removeEventListener('pointermove', handlePointerMove);
       node.removeEventListener('pointerup', finishPointer);
       node.removeEventListener('pointercancel', finishPointer);
       node.removeEventListener('click', handleClick);
+      node.removeEventListener('pointerleave', hidePlaceLabel);
     };
   }, [viewBox, onSelectTerritorio]);
 
@@ -557,9 +656,9 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
       {(!mapReady || paintingLife) && <div role={mapError ? "alert" : "status"} style={{ position: "absolute", inset: "50% 0 auto", textAlign: "center", zIndex: 2 }}>
         {mapError ? <>{tr('No se ha podido cargar el mapa.','The map could not be loaded.')} <button className="nav-btn" onClick={() => setMapAttempt(n => n + 1)}>{tr('Reintentar','Try again')}</button></> : paintingLife ? tr('Reuniendo los territorios de esta vida…','Gathering territories across this lifetime…') : tr('Cargando mapa…','Loading map…')}
       </div>}
-      <div className="mapa-toolbar" inert={!mapReady || paintingLife} aria-label={tr('Controles del mapa','Map controls')}>
-        {panorama && imperialOverlayIds.length>0 && <button type="button" className="mapa-imperial-control" aria-pressed={showEmpire}
+      {panorama && imperialOverlayIds.length>0 && <button type="button" className="mapa-imperial-control" aria-pressed={showEmpire}
           disabled={!mapReady} onClick={()=>setShowEmpire(value=>!value)}><span className="mapa-imperial-indicator" aria-hidden="true"/>{tr('Mostrar Sacro Imperio','Show Holy Roman Empire')}</button>}
+      <div className="mapa-toolbar" inert={!mapReady || paintingLife} aria-label={tr('Controles del mapa','Map controls')}>
         <button type="button" className="nav-btn" disabled={!controlLimits.zoomOut} onClick={() => zoomBy(1 / MAP_ZOOM_FACTOR)} title={controlLimits.zoomOut ? tr('Alejar mapa','Zoom out') : tr('Límite del mapa de Europa','Europe map limit')} aria-label={tr('Alejar mapa','Zoom out')}><Minus size={16} aria-hidden="true"/></button>
         <button type="button" className="nav-btn" onClick={resetView} title={tr('Volver a Europa','Return to Europe')} aria-label={tr('Volver a Europa','Return to Europe')}><RotateCcw size={16} aria-hidden="true"/></button>
         <button type="button" className="nav-btn" disabled={!controlLimits.zoomIn} onClick={() => zoomBy(MAP_ZOOM_FACTOR)} title={tr('Acercar mapa','Zoom in')} aria-label={tr('Acercar mapa','Zoom in')}><Plus size={16} aria-hidden="true"/></button>
@@ -569,62 +668,9 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
         <button type="button" className="nav-btn" disabled={!controlLimits.down} onClick={() => panBy(0, MAP_PAN_STEP)} title={tr('Mover mapa hacia abajo','Pan map down')} aria-label={tr('Mover mapa hacia abajo','Pan map down')}><ArrowDown size={16} aria-hidden="true"/></button>
         <button type="button" className="nav-btn" disabled={!controlLimits.right} onClick={() => panBy(MAP_PAN_STEP, 0)} title={tr('Mover mapa a la derecha','Pan map right')} aria-label={tr('Mover mapa a la derecha','Pan map right')}><ArrowRight size={16} aria-hidden="true"/></button>
       </div>
-      {panorama && <details className="mapa-color-legend" inert={!mapReady}>
-        <summary>{tr('Cómo leer el mapa','How to read the map')}</summary>
-        {showEmpire && <p>{tr('Superposición gris: ámbito jurídico aproximado, reconstruido para','Grey overlay: approximate legal extent, reconstructed for')} {IMPERIAL_FRAME_RANGE.from}–{IMPERIAL_FRAME_RANGE.through}. {tr('Los gobiernos territoriales siguen debajo y se pueden consultar.','Territorial governments remain underneath and can still be inspected.')} <a href="https://www.ieg-maps.uni-mainz.de/mapsp/mapp792d.htm" target="_blank" rel="noreferrer">{tr('Fuente del Sacro Imperio','Holy Roman Empire source')}</a></p>}
-        {en ? <>
-          <p>This map is a historical reconstruction. Its regions approximate changing jurisdictions and do not by themselves prove exact borders.</p>
-          <p>Colours identify documented authorities for the selected year. They do not imply that every territory formed a single centralised state.</p>
-        </> : <>{MAP_READING_GUIDE.paragraphs.map(text=><p key={text}>{text}</p>)}</>}
-        <p><a href={en?'/en/about':'/es/proyecto#como-leer-el-mapa'}>{tr('Criterios y fuentes del mapa','Map criteria and sources')}</a></p>
-        <div className="mapa-authority-key">
-          <span><i className="mapa-key-solid" aria-hidden="true"/>{tr('Autoridad territorial','Territorial authority')}</span>
-          <span><i className="mapa-key-disputed" aria-hidden="true"/>{tr('Control disputado / ocupación','Disputed control / occupation')}</span>
-          <span><i className="mapa-key-apanage" aria-hidden="true"/>{tr('Feudo, apanage o vasallo · gobierno propio','Fief, appanage or vassal · own government')}</span>
-          <span><i className="mapa-key-tributary" aria-hidden="true"/>{tr('Estado tributario · gobierno propio','Tributary state · own government')}</span>
-          <span><i className="mapa-key-several" aria-hidden="true"/>{tr('Varias atribuciones en una celda','Several attributions in one cell')}</span>
-          {month && <span><i className="mapa-key-imprecise" aria-hidden="true"/>{tr('Fecha no precisa: el cambio de este año no tiene mes conocido','Date not precise: this year’s change has no known month')}</span>}
-        </div>
-        {month && <p>{tr(`El mapa muestra la situación al final de ${formatMonth(month,'es')}. Un cambio conocido solo por su año se dibuja el 31 de diciembre; durante los meses anteriores de ese año su celda lleva un rayado claro.`,`The map shows the situation at the end of ${formatMonth(month,'en')}. A change known only by its year is drawn on 31 December; in the earlier months of that year its cell carries light hatching.`)}</p>}
-        <p>{tr('El rayado cruzado oscuro indica disputa u ocupación. Las bandas de varios colores señalan atribuciones diferentes en una misma celda; si una de ellas es una disputa o una dependencia, su signo se conserva encima. Pulsa una región para consultar autoridades y fuentes.','Dark cross-hatching indicates dispute or occupation. Bands of several colours show different attributions within one cell; when one of them is a dispute or a dependency, its sign stays on top. Select a region to inspect authorities and sources.')}</p>
-        <p>{tr('Las líneas verticales indican feudos, apanages y dependencias con gobierno propio. El fondo sigue el color del conjunto político; la información de cada región identifica su autoridad superior. Schleswig indica su dependencia danesa; la pertenencia de Holstein al Imperio se consulta en la capa del Sacro Imperio. Los puntos indican Estados tributarios con gobierno propio, como Valaquia bajo el Imperio otomano o Kyiv bajo la Horda. Los vínculos cambian según el año.','Vertical lines indicate fiefs, appanages and dependencies with their own government. The background follows the political grouping’s colour; each region’s information identifies its overlord. Schleswig shows its Danish dependency; Holstein’s imperial membership is shown in the Holy Roman Empire layer. Dots indicate tributary states with their own government, such as Wallachia under the Ottoman Empire or Kyiv under the Horde. Relationships change with the year.')}</p>
-        <p>{mosaicCounts[0]} {tr('jurisdicciones revisadas','reviewed jurisdictions')} · {mosaicCounts[1]} {tr('equivalencias aproximadas. El gris indica que falta una atribución para este año.','approximate matches. Grey indicates that no attribution is available for this year.')}</p>
-      </details>}
-      {!panorama && seleccion && <details className="mapa-color-legend" inert={!mapReady || paintingLife}>
-        <summary>{tr('Cómo leer el mapa personal','How to read the personal map')}</summary>
-        <p>{en?'Colours identify the selected person’s documented governments. These historical regions approximate changing jurisdictions and do not prove exact borders.':MAP_READING_GUIDE.paragraphs[1]}</p>
-        <p><a href={en?'/en/about':'/es/proyecto#como-leer-el-mapa'}>{tr('Criterios y fuentes del mapa','Map criteria and sources')}</a></p>
-        <p><a href={en?'/en?atlas=1&escena=europa&anio=1500':'/es/mapa-completo'} target="_blank" rel="noopener noreferrer">{tr('Probar el mapa conjunto','Open the complete map')} · 1106–1815</a></p>
-        <div className="mapa-authority-key">
-          <span><i className="mapa-key-solid" aria-hidden="true"/>{tr('Autoridad territorial','Territorial authority')}</span>
-          <span><i className="mapa-key-delegated" aria-hidden="true"/>{tr('Gobierno delegado','Delegated government')}</span>
-          <span><i className="mapa-key-disputed" aria-hidden="true"/>{tr('Control disputado / ocupación','Disputed control / occupation')}</span>
-          <span><i className="mapa-key-apanage" aria-hidden="true"/>{tr('Feudo, apanage o vasallo · gobierno propio','Fief, appanage or vassal · own government')}</span>
-          <span><i className="mapa-key-tributary" aria-hidden="true"/>{tr('Estado tributario · gobierno propio','Tributary state · own government')}</span>
-          <span><i className="mapa-key-mixed" aria-hidden="true"/>{Number.isInteger(anioGlobal) ? tr('Varias jurisdicciones en una celda','Several jurisdictions in one cell') : tr('Varias jurisdicciones o condiciones a lo largo de la vida','Several jurisdictions or conditions across a lifetime')}</span>
-        </div>
-        {showDependencies && seleccion.id === SATELLITE_OVERLORD && <div className="mapa-authority-key">
-          {Object.entries(SATELLITE_CLASSES).map(([id, item]) => <span key={id}><i className="mapa-key-satellite" style={{backgroundColor: item.color}} aria-hidden="true"/>{tr(item.label, item.labelEn)}</span>)}
-          <p>{tr('Estos Estados no fueron dominios suyos: los azules claros muestran hasta dónde llegaba su poder entre 1801 y 1814. El sombreado cruzado indica guerra u ocupación. Al elegir un año se ve la situación del 31 de diciembre.','These states were not his own dominions: the light blues show how far his power reached between 1801 and 1814. Cross-hatching marks war or occupation. A chosen year shows the situation on 31 December.')}</p>
-        </div>}
-        {showDependencies && SPHERES[seleccion.id] && <div className="mapa-authority-key">
-          {Object.entries(SPHERE_CLASSES).filter(([id]) => SPHERES[seleccion.id].relations.some(relation => relation.cls === id)).map(([id, item]) => <span key={id}><i className={`mapa-key-sphere mapa-key-sphere-${item.kind}`} style={{backgroundColor: SPHERES[seleccion.id][id]}} aria-hidden="true"/>{tr(item.label, item.labelEn)}</span>)}
-          <p>{tr('Estas tierras no eran dominios suyos: los tonos claros muestran dónde llegaban sus ejércitos, su tutela y sus alianzas. Elige un año y una región para ver las fechas, el tipo de vínculo y las fuentes.','These lands were not dominions of this ruler: the light tints show how far their armies, tutelage and alliances reached. Choose a year and a region to see the dates, the type of link and the sources.')}</p>
-        </div>}
-        <label className="mapa-dependency-toggle"><input type="checkbox" checked={showDependencies} onChange={event => setShowDependencies(event.target.checked)}/> {tr('Mostrar dependencias','Show dependencies')}</label>
-        <p>{tr('Las líneas verticales muestran feudos, apanages y dependencias con gobierno propio. La información de la región identifica el tipo de vínculo y su autoridad superior.','Vertical lines show fiefs, appanages and dependencies with their own government. The region’s information identifies the type of relationship and its higher authority.')}</p>
-        <p>{tr('Los puntos relacionan un Estado tributario con el soberano seleccionado. Conserva su título y gobierno; las superficies de administración directa tienen color sólido.','Dots link a tributary state to the selected sovereign. The state retains its title and government; directly administered areas use a solid colour.')}</p>
-        <p>{tr('Los títulos sin control acreditado se consultan en el inspector y no colorean dominios.','Titles without documented control appear in the inspector and do not colour territories.')}</p>
-        <p>{tr('El mapa detallado destaca los gobiernos de la persona seleccionada. El gris no significa ausencia de gobierno: indica que esa región no tiene una atribución revisada para la persona y el año elegidos. Las regiones de esta cartografía aproximan territorios históricos y no prueban por sí solas una frontera.','The detailed map highlights the selected person’s governments. Grey does not mean an absence of government: it indicates that the region has no reviewed attribution for this person and year. These map regions approximate historical territories and do not by themselves prove a border.')}</p>
-        {imperialReferenceActive && <p>{tr('El gris medio señala una aproximación al ámbito jurídico del Sacro Imperio, no tierras gobernadas directamente por el emperador ni todos los círculos imperiales.','Medium grey approximates the legal extent of the Holy Roman Empire, not lands directly governed by the emperor or every imperial circle.')} <a href="https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/ghdi:map-2809" target="_blank" rel="noreferrer">{tr('Fuente cartográfica','Map source')}</a>.</p>}
-        {hasImperialOffice && !imperialReferenceActive && <p>{tr('El marco imperial no está reconstruido para este año. Solo se colorean los gobiernos territoriales documentados de la persona.','The imperial framework has not been reconstructed for this year. Only the person’s documented territorial governments are coloured.')}</p>}
-        {Number.isFinite(anioGlobal) ? (
-          activeGroups.length ? activeGroups.map(grupo => <div className="mapa-color-legend-item" key={grupo.id}>
-            <span className="mapa-color-swatch" style={{ backgroundColor: grupo.color }} aria-hidden="true" />
-            <div><strong>{term(grupo.nombre)}</strong><p>{note(grupo.nota)} {grupo.fuente && <a href={grupo.fuente} target="_blank" rel="noreferrer">{tr('Fuente','Source')}</a>}</p></div>
-          </div>) : <p>{tr('Los colores corresponden a los territorios gobernados por esta persona en','Colours correspond to the territories governed by this person in')} {anioGlobal}; {tr('no indican que todos formasen un único Estado.','they do not indicate that all of them formed a single state.')}</p>
-        ) : <p>{tr('Elige un año para distinguir los conjuntos políticos de cada etapa. Sin año, el mapa reúne las superficies de distintas etapas de esta vida, que no coexistieron necesariamente. El color sigue el último conjunto político registrado de cada título.','Choose a year to distinguish the political groupings of each period. Without a year, the map combines areas from different stages of this life that did not necessarily coexist. The colour follows the latest recorded political grouping for each title.')}</p>}
-      </details>}
+      {(panorama || seleccion) && <MapLegend side={legendSide} inert={!mapReady || paintingLife} panorama={panorama} locale={locale} seleccion={seleccion} anioGlobal={anioGlobal} month={month} lands={lands}
+        showEmpire={showEmpire} mosaicCounts={mosaicCounts} activeGroups={activeGroups} showDependencies={showDependencies} setShowDependencies={setShowDependencies}
+        imperialReferenceActive={imperialReferenceActive} hasImperialOffice={hasImperialOffice}/>}
 
       <div
         ref={containerRef}
@@ -635,6 +681,7 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
         tabIndex={0}
         aria-label={tr('Mapa histórico de Europa. Flechas para mover, más y menos para zoom, Inicio para volver a Europa','Historical map of Europe. Arrow keys pan, plus and minus zoom, Home returns to Europe')}
       />
+      <span ref={placeLabelRef} className="mapa-place-label" hidden aria-hidden="true"/>
       {selectedRegionId && <aside className="mapa-region-inspector" aria-label={`${tr('Información histórica de','Historical information for')} ${term(locationLabel(selectedRegionId))}`}>
         <div className="mapa-region-inspector-head"><div><small>{tr('Región del mapa','Map region')} · {Number.isInteger(anioGlobal) ? dateLabel : tr('sin año','no year selected')}</small><h3>{term(locationLabel(selectedRegionId))}</h3></div><button type="button" onClick={() => setSelectedRegionId(null)} aria-label={tr('Cerrar información de la región','Close region information')}><X size={16}/></button></div>
         {month && impreciseIds.has(selectedRegionId) && <p className="mapa-region-imprecise" role="note">{tr('Fecha no precisa: esta región cambió durante este año, pero las fuentes no dan el mes. El mapa la dibuja como estaba hasta el 31 de diciembre.','Date not precise: this region changed during this year, but the sources do not give the month. The map draws it as it was until 31 December.')}</p>}

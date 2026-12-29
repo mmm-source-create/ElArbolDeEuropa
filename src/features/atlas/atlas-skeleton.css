@@ -88,4 +88,3 @@
 
 .mapa-toolbar { max-width:calc(100% - 16px); flex-wrap:wrap; justify-content:flex-end; }
 .mapa-stage .mapa-toolbar { color:var(--eade-ink); background:var(--eade-paper-bright); border-color:var(--eade-border); }
-.mapa-toolbar .mapa-imperial-control { margin:0 8px 0 0; font-size:var(--fs-xs,11px); }

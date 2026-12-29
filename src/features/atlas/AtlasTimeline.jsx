@@ -1,7 +1,7 @@
 import {useEffect,useLayoutEffect,useMemo,useRef,useState} from 'react';
 import {ArrowLeft,ArrowRight,ChevronLeft,Crosshair,X,ZoomIn,ZoomOut} from 'lucide-react';
 import SegmentedControl from '../../ui/SegmentedControl.jsx';
-import {EVENT_CATEGORIES,timelineX,timelineYearAt,layoutTimelineEvents,timelineGovernments} from './timelineLayout.js';
+import {EVENT_CATEGORIES,timelineX,timelineYearAt,layoutTimelineEvents,EVENT_GAP,EVENT_GAP_TOUCH,timelineGovernments} from './timelineLayout.js';
 import {TL_MIN,TL_MAX,inicioEvento,finEvento,anioInicioPersona,anioFinPersona,etiquetaFechaEvento,formatoFechas} from './timelineUtils.js';
 import {BY_ID} from '../../domain/genealogy/relations.js';
 import {TIMELINE_SCALES} from './atlasModel.js';
@@ -15,6 +15,7 @@ const EVENT_PAGES=eventPagesByAtlasId();
 const AXIS=30,PERIOD=20,DOT=24,TITLE=17,LANE_TITLE=24;
 const colorOf=event=>EVENT_CATEGORIES[event.categoria]?.[1]||'#9073ad';
 const MODES=[{value:'personas',label:'Personas'},{value:'eventos',label:'Eventos'},{value:'ambos',label:'Ambos'}];
+const TOUCH=()=>typeof window!=='undefined'&&Boolean(window.matchMedia?.('(pointer: coarse)').matches);
 export default function AtlasTimeline({vm}) {
  const {timelineMode:mode,setTimelineMode, timelineScaleIndex:scaleIndex,setTimelineScaleIndex,tlScrollRef:scrollRef,timelineListRef:listRef,timelineVirtual:virtual,anioGlobal:year,actualizarAnioDesdeRango:onYear,locale,seleccion,seleccionarPersonaPorId,seleccionarEvento:onEvent,eventoSeleccionado:event,setEventoSeleccionadoId,timelinePeople,eventosOrdenados:allEvents,timelinePxPerYear:scale,timelineTrackWidth:width}=vm;
  const en=locale==='en',tr=(es,english)=>en?english:es,term=value=>en?englishLabel(value):value,note=value=>en?englishNote(value):value;
@@ -29,7 +30,7 @@ export default function AtlasTimeline({vm}) {
   let top=0;const title=e=>en?englishLabel(e.titulo):e.titulo;
   const list=mode==='personas'?[]:mode==='eventos'?categories.map(key=>({key,events:allEvents.filter(e=>(e.categoria||'otros')===key),rows:3})):[{key:null,events,rows:2}];
   const bands=list.map(({key,events:own,rows})=>{
-   const layout=layoutTimelineEvents(own,scale,{rows,title}),head=key?LANE_TITLE:6,dotsTop=head+layout.periodRows*PERIOD;
+   const layout=layoutTimelineEvents(own,scale,{rows,title,gap:TOUCH()?EVENT_GAP_TOUCH:EVENT_GAP}),head=key?LANE_TITLE:6,dotsTop=head+layout.periodRows*PERIOD;
    const band={key,top,head,dotsTop,count:own.length,...layout,height:dotsTop+DOT+layout.titleRows*TITLE+6};
    top+=band.height;return band;
   });
