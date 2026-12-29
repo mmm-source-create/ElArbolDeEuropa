@@ -75,6 +75,8 @@
 }
 @media(pointer:coarse){
   html[data-eade-theme] .wrap.wrap.wrap{--ctl:44px}
+  html[data-eade-theme] .wrap.wrap.wrap :is(.tree-toolbar,.mapa-toolbar) .nav-btn{min-width:44px;height:44px}
+  html[data-eade-theme] .wrap.wrap.wrap :is(.atlas-toolbar-menu-panel,.atlas-start) button{min-height:44px}
   html[data-eade-theme] .wrap.wrap.wrap .atlas-view-pills>button::after{content:"";position:absolute;inset:-7px 0}
 }
 @media(max-width:360px){

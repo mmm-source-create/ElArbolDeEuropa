@@ -23,7 +23,24 @@ Las cifras de tiempo varían un 20 % entre pasadas.
 5. El mapa viajaba con el árbol. Ahora es una descarga aparte.
 6. Los textos de las historias, los mapas de asignación alemanes, las direcciones inglesas antiguas y la dirección de cada tamaño de retrato (`light-data` en `vite.config.js`).
 
+## Respuesta de cada gesto
+
+Milisegundos hasta que la pantalla responde, en Chromium con el procesador cuatro veces más lento.
+
+| Gesto | Antes | Después |
+|---|---|---|
+| Elegir a una persona | 1.872 | 616 |
+| Pasar por encima de una tarjeta | 136 | 48 |
+| Alejar el árbol | 632 | 168 |
+| Escribir en el buscador | 360 | 256 |
+| Cambiar de año | 800 | 536 |
+| Pasar al mapa | 512 | 600 |
+
+Pasar al mapa tarda algo más la primera vez, porque el mapa ya no viaja con el árbol.
+
 ## Lo que queda
+
+- Cambiar de año y pasar al mapa siguen por encima de lo recomendado en un equipo lento.
 
 - El objetivo de 1,5 MB pide partir los datos de las personas: `personas.js`, los lotes y las biografías cortas son más de la mitad de lo que queda.
 

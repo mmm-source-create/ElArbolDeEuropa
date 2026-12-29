@@ -4,6 +4,8 @@
 .public-site .public-main .catalog-title h1 { margin:0; color:var(--eade-ink); font:600 var(--fs-page)/1 var(--eade-display); }
 /* It moves to the search box, below the shelves. */
 .public-site .catalog-to-search { display:grid; place-items:center; align-self:center; width:44px; height:44px; margin-inline:-12px 0; border:1px solid var(--eade-border-strong); border-radius:var(--r-sm); background:var(--eade-paper-bright); color:var(--eade-wine); }
+/* On a narrow phone a long title takes two lines, beside the button. */
+.public-site .public-main .catalog-title:has(.catalog-to-search) h1 { max-width:calc(100% - 58px); }
 .public-site .catalog-to-search:hover { border-color:var(--eade-wine); background:var(--ctl-tint); }
 .catalog-tools { scroll-margin-top:96px; }
 .catalog-title p { flex:1 1 320px; margin:0; color:var(--eade-muted); font:400 var(--fs-lg)/1.5 var(--eade-sans); }
