@@ -37,6 +37,9 @@
   /* Título de tarjeta o de apartado pequeño, en --eade-title. Cormorant empieza en --fs-display-md. */
   --fs-title: 19px;
   --fs-display-md: 32px;
+  /* Título de una página y de un apartado grande: los mismos en índices, fichas, historias y portada. */
+  --fs-page: clamp(38px, 4.4vw, 54px);
+  --fs-section: clamp(32px, 3.4vw, 44px);
   /* Esquinas (docs/sistema-diseno.md): piezas dentro de un control, controles, tarjetas, hojas y píldoras. */
   --r-xs: 4px;
   --r-sm: 6px;

@@ -38,35 +38,35 @@
 .atlas-guide-window-actions { display:flex; gap:6px; }
 .atlas-guide button, .atlas-guide a { touch-action:manipulation; }
 .atlas-guide-close { min-width:36px; min-height:36px; }
-.atlas-guide p, .atlas-guide dd { font-size:13px; line-height:1.6; }
-.atlas-guide-tabs button { min-height:42px; font-size:12px; }
-.atlas-guide-action { min-height:40px; font-size:13px; }
+.atlas-guide p, .atlas-guide dd { font-size:var(--fs-sm); line-height:1.6; }
+.atlas-guide-tabs button { min-height:42px; font-size:var(--fs-xs); }
+.atlas-guide-action { min-height:40px; font-size:var(--fs-sm); }
 .atlas-guide-action:disabled { opacity:.55; cursor:default; }
 .atlas-guide-courses { list-style:none; padding:0; margin:0; display:grid; gap:12px; }
 .atlas-guide-courses li { padding:13px; border:1px solid var(--eade-border); border-radius:var(--r-sm); }
 .atlas-guide-course-heading { display:flex; align-items:baseline; gap:8px; flex-wrap:wrap; }
-.atlas-guide-course-heading > span:first-child { color:var(--eade-gold); font-size:12px; font-weight:750; }
-.atlas-guide-course-heading h3 { font-size:19px; flex:1; }
+.atlas-guide-course-heading > span:first-child { color:var(--eade-gold); font-size:var(--fs-xs); font-weight:750; }
+.atlas-guide-course-heading h3 { font-size:var(--fs-title); flex:1; }
 .atlas-guide-courses small { display:block; }
-.atlas-guide-complete { display:inline-flex; align-items:center; gap:4px; color:var(--eade-muted); font-size:11px; }
-.atlas-guide p.atlas-guide-note { font-size:11px; line-height:1.5; margin:14px 0 0; }
+.atlas-guide-complete { display:inline-flex; align-items:center; gap:4px; color:var(--eade-muted); font-size:var(--fs-xs); }
+.atlas-guide p.atlas-guide-note { font-size:var(--fs-xs); line-height:1.5; margin:14px 0 0; }
 .atlas-guide-back { background:transparent; border:0; padding:0; min-height:36px; color:var(--eade-wine); cursor:pointer; }
-.atlas-guide p.atlas-guide-course-name { margin:3px 0 8px; font-size:12px; }
+.atlas-guide p.atlas-guide-course-name { margin:3px 0 8px; font-size:var(--fs-xs); }
 .atlas-guide-progress { height:3px; margin:0 0 15px; }
 .atlas-guide-result { padding:12px; border-left:2px solid var(--eade-gold); background:var(--eade-paper-soft); }
-.atlas-guide-result strong { display:block; color:var(--eade-ink); font-size:12px; }
+.atlas-guide-result strong { display:block; color:var(--eade-ink); font-size:var(--fs-xs); }
 .atlas-guide-navigation { align-items:flex-start; }
-.atlas-guide-navigation button { min-height:40px; font-size:12px; max-width:70%; }
+.atlas-guide-navigation button { min-height:40px; font-size:var(--fs-xs); max-width:70%; }
 .atlas-guide-context { padding:10px; margin-bottom:12px; border:1px solid var(--eade-border-strong); border-radius:var(--r-sm); }
 .atlas-guide-context p, .atlas-guide-status p { margin:0 0 10px; }
 .atlas-guide-context button { background:transparent; color:var(--eade-wine); border:1px solid var(--eade-border-strong); border-radius:var(--r-sm); padding:7px; min-height:40px; cursor:pointer; }
 .atlas-guide-reading nav { display:grid; gap:8px; margin:14px 0 20px; }
 .atlas-guide a { color:var(--eade-wine); text-underline-offset:3px; }
 .atlas-guide a.atlas-guide-action { display:inline-flex; align-items:center; color:var(--eade-paper); text-decoration:none; }
-.atlas-guide-reading h4 { font-family: var(--eade-serif); font-size:18px; margin:20px 0 8px; }
+.atlas-guide-reading h4 { font-family: var(--eade-serif); font-size:var(--fs-xl); margin:20px 0 8px; }
 .atlas-guide-reading section { scroll-margin:12px; }
 .atlas-guide.is-collapsed .atlas-guide-heading { margin-bottom:0; }
-.atlas-guide p.atlas-guide-collapsed-label { font-size:12px; margin:8px 0 0; }
+.atlas-guide p.atlas-guide-collapsed-label { font-size:var(--fs-xs); margin:8px 0 0; }
 @media (max-width:700px) {
   .atlas-guide { right:8px; bottom:8px; width:min(390px,calc(100vw - 16px)); max-height:68dvh; padding:14px; }
   .atlas-guide-close, .atlas-guide-action, .atlas-guide-navigation button, .atlas-guide-context button, .atlas-guide-tabs button { min-height:44px; }

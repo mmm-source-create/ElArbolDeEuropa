@@ -1,7 +1,7 @@
 /* The Statistics page: figures, bars and short lists on the plain page, without cards. */
 .stats-page { --page-width:1080px; max-width:1080px; font-family:var(--eade-sans); }
 .stats-page > header { margin:0 0 32px; text-align:center; }
-.public-site .stats-page h1 { margin:0 0 10px; color:var(--eade-ink); font:600 clamp(38px,4.4vw,54px)/1 var(--eade-display); }
+.public-site .stats-page h1 { margin:0 0 10px; color:var(--eade-ink); font:600 var(--fs-page)/1 var(--eade-display); }
 .stats-page > header p { margin:0; color:var(--eade-muted); font-size:var(--fs-lg); line-height:1.5; }
 .stats-page :where(ol,ul,dl) { margin:0; padding:0; list-style:none; }
 .stats-page dd { margin:0; }
@@ -30,7 +30,7 @@
 .stats-bars li::after { width:var(--share); background:var(--eade-wine); }
 
 .stats-records li { display:grid; grid-template-columns:112px minmax(0,1fr); gap:14px; align-items:baseline; padding:11px 0; border-top:1px solid var(--eade-border); font-size:var(--fs-md); }
-.stats-records b { color:var(--eade-wine); font:600 21px/1.2 var(--eade-title); }
+.stats-records b { color:var(--eade-wine); font:600 var(--fs-2xl)/1.2 var(--eade-title); }
 .stats-records a { font-weight:600; }
 .stats-records small { display:block; margin-top:2px; color:var(--eade-muted); font-size:var(--fs-sm); }
 .stats-gaps > div { display:flex; justify-content:space-between; gap:20px; padding:10px 0; border-bottom:1px solid var(--eade-border); font-size:var(--fs-md); line-height:1.4; }
@@ -38,4 +38,4 @@
 .stats-gaps dd { font-weight:600; font-variant-numeric:tabular-nums; }
 
 @media (max-width:860px) { .stats-figures { grid-template-columns:repeat(3,minmax(0,1fr)); justify-content:stretch; } .stats-pair { grid-template-columns:minmax(0,1fr); } .stats-pair > :is(dl,ul)+:is(dl,ul) { margin-top:20px; } }
-@media (max-width:560px) { .stats-figures { grid-template-columns:repeat(2,minmax(0,1fr)); } .stats-figures dd { font-size:34px; } .stats-block { margin-top:36px; } .stats-centuries { gap:3px; } .stats-centuries li { font-size:11px; } .stats-centuries a { min-height:44px; } .stats-bars li { padding-block:11px 14px; } }
+@media (max-width:560px) { .stats-figures { grid-template-columns:repeat(2,minmax(0,1fr)); } .stats-figures dd { font-size:34px; } .stats-block { margin-top:36px; } .stats-centuries { gap:3px; } .stats-centuries li { font-size:var(--fs-xs); } .stats-centuries a { min-height:44px; } .stats-bars li { padding-block:11px 14px; } }

@@ -654,13 +654,6 @@ html, body {
   box-shadow: 0 0 0 2px rgba(142, 61, 104, 0.65) inset;
 }
 
-.bio-id {
-  padding: 1px 5px;
-  font-size: var(--fs-xs, 11px);
-  background: #EEE7D7;
-  color: #4A4436;
-}
-
 .bio-relations {
   margin-top: 18px;
   padding-top: 14px;

@@ -107,7 +107,7 @@
 .europe-ruler{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;align-items:start}
 .europe-ruler+.europe-ruler{margin-top:12px}
 .europe-ruler>img,.europe-ruler-initial{width:56px;height:72px;border-radius:var(--r-sm);background:var(--eade-paper);object-fit:cover}
-.europe-ruler-initial{display:grid;place-items:center;color:var(--eade-muted);font:600 28px var(--eade-display)}
+.europe-ruler-initial{display:grid;place-items:center;color:var(--eade-muted);font:600 var(--fs-3xl) var(--eade-display)}
 :is(.europe-ruler,.europe-entity-row) button{padding:0;border:0;background:none;color:var(--eade-wine);font:600 var(--fs-md)/1.4 var(--eade-sans);text-align:left;cursor:pointer}
 :is(.europe-ruler,.europe-entity-row) button:hover{text-decoration:underline;text-underline-offset:3px}
 .europe-ruler small,.europe-collective small{display:block;margin-top:2px;color:var(--eade-muted);font:var(--fs-sm)/1.45 var(--eade-sans)}

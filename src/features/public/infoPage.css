@@ -1,7 +1,7 @@
 /* 14.9.0 · Sources, licences, project and thanks: the same opening as the indexes, and sections that close up
    instead of leaving a gap beside a short one. */
 .public-info-page .public-page-title { max-width:none; margin:0 0 28px; text-align:left; }
-.public-info-page .public-page-title h1 { margin:0 0 10px; font-size:clamp(38px,4.4vw,54px); }
+.public-info-page .public-page-title h1 { margin:0 0 10px; font-size:var(--fs-page); }
 .public-info-page .public-page-title p { max-width:68ch; color:var(--eade-muted); font:400 var(--fs-lg)/1.5 var(--eade-sans); }
 /* Acknowledgements: Crowny and the title keep the centre of the page. */
 .public-info-page .public-page-title:has(> .crowny) { text-align:center; }

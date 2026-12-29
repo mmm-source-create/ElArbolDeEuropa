@@ -18,6 +18,17 @@ La forma dice qué es cada cosa.
 
 Hasta 3 px se puede escribir la medida (barras finas). Los libros de Historias conservan su lomo.
 
+## Tamaños de letra
+
+Todos salen de `--fs-*` en `theme.css`: 12, 13, 14, 16, 18, 19, 22, 28 y 32 px. `--fs-page` es el título de una
+página y `--fs-section` el de un apartado grande. Conservan su tamaño los nombres del árbol y de la cronología,
+que tienen un hueco fijo, y los títulos de portada de una persona, una casa o un acontecimiento.
+
+## Índice de secciones
+
+`SectionNav` es el mismo en personas, dinastías y territorios. Se queda bajo la cabecera al bajar por la página y
+subraya la sección que está en pantalla. Un título al que se llega desde él queda siempre a la vista.
+
 ## Sombras
 
 | Variable | Para qué |
@@ -32,7 +43,7 @@ Cambian solas en el tema oscuro. Un anillo de foco o un borde interior no es una
 
 | Clase | Ordenador | Táctil |
 | --- | --- | --- |
-| Acción (`--ctl-action`) | 44 px | 44 px |
+| Acción, buscador y desplegable (`--ctl-action`) | 44 px | 44 px |
 | Barra del Atlas | 40 px | 44 px |
 | Secundario (`--ctl-small`) | 36 px | 44 px |
 | Filtro y etiqueta (`--ctl-chip`) y control del lienzo | 32 px | 44 px |

@@ -57,7 +57,7 @@
   .connection-controls{top:calc(var(--workspace-stage-height) - 8px);left:8px;width:calc(100% - 16px);max-height:clamp(240px,calc(var(--workspace-stage-height)*.6),380px);transform:translateY(-100%);gap:10px}
   .connection-controls :is(.connection-close,.connection-route-switch button){width:44px;height:44px}
   .connection-controls :is(.connection-search input,.connection-actions button,.connection-options label,.connection-chip button){min-height:44px}
-  .connection-search input{font-size:16px!important}
+  .connection-search input{font-size:var(--fs-lg)!important}
   /* With a path to look at, the card shrinks: result and buttons first, the rest on scrolling. */
   .connection-controls.is-ready{max-height:clamp(200px,calc(var(--workspace-stage-height)*.48),300px)}
   .is-ready .connection-selection{grid-template-columns:1fr 1fr}

@@ -1,6 +1,7 @@
 // The opening, the summary and the arms of a house page, shared by both languages.
 import {useEffect,useState,useRef} from 'react';
-import {Pager,Viewer,HouseNav,openPicture} from './HouseReader.jsx';
+import SectionNav from '../../components/SectionNav.jsx';
+import {Pager,Viewer,openPicture} from './HouseReader.jsx';
 import {scrollBehavior} from '../../ui/motion.js';
 import {ArrowUpRight, Shield, ZoomIn} from 'lucide-react';
 import LinkedText from './LinkedText.jsx';
@@ -63,7 +64,7 @@ export function Opening({d,house,href,relations,summary,history,en=false}) {
   add(d.fuentes.length,['#fuentes','Fuentes'],['#sources','Sources']);
   return <>
     <HouseHero {...{house,href,relations,summary,gallery,en}} name={d.nombre} ficha={f} count={d.total}/>
-    <HouseNav sections={links} en={en}/>
+    <SectionNav sections={links} label={en?'Dynasty sections':'Secciones de la dinastía'}/>
   </>;
 }
 

@@ -1,6 +1,7 @@
 // V12 · The parts of a territory page that both languages share: key facts,
 // history in three parts and people with their portraits.
 import {useState} from 'react';
+import SectionNav from '../../components/SectionNav.jsx';
 import LinkedText from './LinkedText.jsx';
 import {PersonaMiniCard, SectionHeading} from './publicShared.jsx';
 import {TIPOS_GOBIERNO} from '../../content/territorios/instituciones/tipos.js';
@@ -84,5 +85,5 @@ export function TerritoryPeople({personas, en = false}) {
 export function TerritoryNav({items, en = false}) {
   const shown = items.filter(([, , visible]) => visible);
   if (shown.length < 3) return null;
-  return <nav className="territory-nav" aria-label={en ? 'Territory sections' : 'Secciones del territorio'}>{shown.map(([href, label]) => <a key={href} href={href}>{label}</a>)}</nav>;
+  return <SectionNav sections={shown} label={en ? 'Territory sections' : 'Secciones del territorio'}/>;
 }

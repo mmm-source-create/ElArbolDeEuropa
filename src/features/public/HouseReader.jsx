@@ -33,38 +33,6 @@ export function Viewer({title, close, en, children, onKeyDown}) {
 // The picture of the page grows into the one of the window.
 export const openPicture=(from,update)=>enlarge({from:()=>from,to:()=>document.querySelector('.hr-viewer[open] img'),update});
 
-export function HouseNav({sections, en}) {
-  const nav = useRef(null);
-  useEffect(()=>{
-    const bar = nav.current, header = document.querySelector('.site-header');
-    const links = Array.from(bar.querySelectorAll('a'));
-    const targets = links.map(a=>document.getElementById(a.hash.slice(1)));
-    let last;
-    function mark(){
-      const point = bar.getBoundingClientRect().bottom+45;
-      const i = targets.findLastIndex(node=>node && node.getBoundingClientRect().top<=point);
-      const current = window.scrollY+window.innerHeight >= document.documentElement.scrollHeight-2 ? links.at(-1) : links[Math.max(0,i)];
-      if (current===last) return;
-      last?.removeAttribute('aria-current');
-      current.setAttribute('aria-current','location');
-      if(bar.scrollWidth>bar.clientWidth) bar.scrollLeft=current.offsetLeft-16;
-      last=current;
-    }
-    function resize(){
-      bar.closest('.dynasty-page').style.setProperty('--hr-top',(header?.offsetHeight||0)+'px');
-      mark();
-    }
-    const observer = header && window.ResizeObserver && new window.ResizeObserver(resize);
-    observer?.observe(header);
-    resize();
-    window.addEventListener('scroll',mark,{passive:true});
-    return ()=>{ observer?.disconnect(); window.removeEventListener('scroll',mark); };
-  },[sections]);
-  return <nav ref={nav} className="hr-nav" aria-label={en?'Dynasty sections':'Secciones de la dinastía'}>
-    {sections.map(([href,label])=><a key={href} href={href}>{label}</a>)}
-  </nav>;
-}
-
 export function Portrait({p, size=160}) {
   const img = personThumbnail(p.id);
   return <span className="hr-portrait">{img

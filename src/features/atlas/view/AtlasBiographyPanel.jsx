@@ -216,7 +216,6 @@ export default function AtlasBiographyPanel({vm, sheet = 'peek', setSheet, bioSc
                     onToggle={() => alternarSeccionBio("datos")}
                   >
                     <dl>
-                      <dt>ID</dt><dd><code className="bio-id">{personaBio.id}</code></dd>
                       <dt>{tr('Territorio(s)','Territory or territories')}</dt><dd>{(governmentSummary(personaEnDia(personaBio, diaFicha), anioGlobal).length ? governmentSummary(personaEnDia(personaBio, diaFicha), anioGlobal) : territoriosDe(personaBio)).map(term).join(", ") || tr('No indicado','Not specified')}</dd>
                       {sobrenombreDePersona(personaBio) && <><dt>{tr('Sobrenombre','Nickname')}</dt><dd>{sobrenombreDePersona(personaBio)}</dd></>}
                       {!!personaBio.aliases?.length && <><dt>{tr('Otros nombres','Other names')}</dt><dd>{personaBio.aliases.join(", ")}</dd></>}
