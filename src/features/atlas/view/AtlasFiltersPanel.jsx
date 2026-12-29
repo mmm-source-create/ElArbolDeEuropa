@@ -58,7 +58,12 @@ function DynastyFilterNode({name,options,selected,expanded,onToggle,onExpand,fol
 
 // Panel lateral de filtros.
 export default function AtlasFiltersPanel({vm, filterCount, filtrosCompactosRestantes, filtrosCompactosVisibles, regionesDinasticas}) {
-  const {alternarPanelAuxiliar, alternarSeccionFiltro, anioGlobal, dinastias, dinastiasExpandidas, filterSectionsOpen, filtrosActivosCompactos, historiaActiva, limpiarSoloFiltros, locale, opciones, relaciones, setDinastias, setDinastiasExpandidas, setRelaciones, setSiglos, setSoloDocumentados, setTerritorialFilterMode, setTerritorios, setTerritoriosExpandidos, setTitulos, siglos, soloDocumentados, territorialFilterMode, territorios, territoriosExpandidos, titulos, toggle, visiblePeople} = vm;
+  const {anioGlobal} = vm.date;
+  const {alternarPanelAuxiliar, alternarSeccionFiltro, filterSectionsOpen} = vm.surface;
+  const {dinastias, dinastiasExpandidas, filtrosActivosCompactos, limpiarSoloFiltros, opciones, relaciones, setDinastias, setDinastiasExpandidas, setRelaciones, setSiglos, setSoloDocumentados, setTerritorialFilterMode, setTerritorios, setTerritoriosExpandidos, setTitulos, siglos, soloDocumentados, territorialFilterMode, territorios, territoriosExpandidos, titulos, toggle} = vm.filters;
+  const {historiaActiva} = vm.story;
+  const {visiblePeople} = vm.tree;
+  const {locale} = vm;
   const en=locale==='en',tr=(es,english)=>en?english:es;
   const territoryModes=en?TERRITORY_FILTER_MODES.map((option,index)=>({...option,label:['Associated','Ruling in the selected year'][index]})):TERRITORY_FILTER_MODES;
   return (

@@ -3,7 +3,7 @@ import earlyReview from './regions/earlyMedievalRouteData.json' with {type:'json
 import {gobiernosDe} from '../domain/genealogy/personAccessors.js';
 import {gobiernoEfectivo} from '../domain/government/effectiveGovernment.js';
 import {territorialIdentity} from './territorialIdentity.js';
-import {reviewedMapLayers,reviewedLayerLocations,reviewedLayerEvidence} from './locationMapPilot.js';
+import {reviewedMapLayers,reviewedLayerLocations,reviewedLayerEvidence} from './reviewedLayers.js';
 import {frenchFiefColor} from './mapColors.js';
 
 import {relationsOf, ENGLISH_HOMAGE, APPANAGE_SOURCE} from './relations/registry.js';

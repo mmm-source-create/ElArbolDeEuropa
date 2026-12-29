@@ -37,7 +37,7 @@ test('638: filtered papal selections do not invent succession across missing pon
 });
 
 test('638: Explorer uses the generated papal column without the obsolete six-column regrouping',()=>{
- const explorer=fs.readFileSync(new URL('../src/features/atlas/Explorer.jsx',import.meta.url),'utf8');
+ const explorer=fs.readFileSync(new URL('../src/features/atlas/state/useAtlasTree.js',import.meta.url),'utf8');
  assert.doesNotMatch(explorer,/\bgroupIsolatedPopes\b|\bisolatedPopeIds\b/);
  assert.match(explorer,/visiblePeople\.length === PERSONAS\.length && papalCompact \? TREE_BASE\.layout/);
  const generated=JSON.parse(fs.readFileSync(new URL('../src/generated/treeBase.json',import.meta.url),'utf8'));

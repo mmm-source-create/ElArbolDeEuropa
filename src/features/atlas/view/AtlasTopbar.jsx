@@ -14,7 +14,9 @@ import {englishLabel} from '../../english/v6/englishRuntime.js';
 // On a phone the row holds the views and the filters, and the year opens from its button.
 export function AtlasYearBar({vm, mobile = false, children}) {
   const [yearOpen, setYearOpen] = useState(false);
-  const {actualizarAnioDesdeRango, alternarReproduccionHistoria, anioGlobal, cambiarFechaAtlas, fechaMes, anioInput, atlasScene, confirmarAnioEscrito, gobernantesActivosEnAnio, locale, personasVivasEnAnio, reproduciendoHistoria, restablecerAnio, setAnioInput, setReproduciendoHistoria} = vm;
+  const {actualizarAnioDesdeRango, alternarReproduccionHistoria, anioGlobal, cambiarFechaAtlas, fechaMes, anioInput, confirmarAnioEscrito, gobernantesActivosEnAnio, personasVivasEnAnio, reproduciendoHistoria, restablecerAnio, setAnioInput, setReproduciendoHistoria} = vm.date;
+  const {atlasScene} = vm.surface;
+  const {locale} = vm;
   const en=locale==='en';
   // 7.0.4 · «Siguiente cambio» lives next to the player: the next recorded day after the date shown, up to 1815.
   const changeIndex=useMemo(()=>atlasChangeIndex(PERSONAS),[]);
@@ -147,7 +149,12 @@ export function AtlasYearBar({vm, mobile = false, children}) {
 
 // Búsqueda del Atlas, en la barra superior.
 export default function AtlasSearch({vm, searchOpen, searchResults, setSearchOpen}) {
-  const {atlasScene, currentSearchIndex, irACoincidencia, locale, positions, query, queryTrim, searchMatchIds, seleccionarEvento, seleccionarPersonaPorId, setQuery} = vm;
+  const {atlasScene} = vm.surface;
+  const {currentSearchIndex, irACoincidencia, query, queryTrim, searchMatchIds, setQuery} = vm.filters;
+  const {seleccionarPersonaPorId} = vm.selection;
+  const {seleccionarEvento} = vm.story;
+  const {positions} = vm.tree;
+  const {locale} = vm;
   const en=locale==='en';
   const label=value=>en?englishLabel(value):value;
   const entityHref=(kind,name)=>{const esKind={dinastia:'dinastia',territorio:'territorio',historia:'historia'}[kind],path=`/es/${esKind}/${slugPublico(name)}`;return en?(translatedEquivalent(path,'en')||path):path;};
@@ -190,7 +197,7 @@ export default function AtlasSearch({vm, searchOpen, searchResults, setSearchOpe
           </div>
           {searchOpen && queryTrim && <div id="atlas-search-results" className="atlas-search-results" aria-label={en?'Results from the entire database':'Resultados de toda la base'}>
             <span role="status">{searchResults.total ? `${searchResults.total} ${en?'matches in the Atlas':'coincidencias en el Atlas'}` : en?'No matches':'No hay coincidencias'}</span>
-            {searchResults.people.length > 0 && <section aria-label={en?'People':'Personas'}><strong>{en?'People':'Personas'}</strong>{searchResults.people.map(p=><button type="button" key={p.id} onClick={()=>{if(atlasScene === "europa")seleccionarPersonaPorId(p.id,{abrirAtlas:true});vm.growth.onSelect(p.id);setSearchOpen(false);}}><span>{p.nombre}</span><small>{vm.mode==='conexion'?(vm.connectionIds.length<2?(en?'Connect':'Conectar'):(en?'View profile':'Ver ficha')):positions[p.id]?(en?'View in tree':'Ver en el árbol'):vm.growth.ids!==null&&!vm.growth.ids.includes(p.id)&&!vm.historiaActiva?(en?'Add to tree':'Añadir al árbol'):(en?'View profile':'Ver ficha')}</small></button>)}</section>}
+            {searchResults.people.length > 0 && <section aria-label={en?'People':'Personas'}><strong>{en?'People':'Personas'}</strong>{searchResults.people.map(p=><button type="button" key={p.id} onClick={()=>{if(atlasScene === "europa")seleccionarPersonaPorId(p.id,{abrirAtlas:true});vm.growth.onSelect(p.id);setSearchOpen(false);}}><span>{p.nombre}</span><small>{vm.tree.mode==='conexion'?(vm.connection.connectionIds.length<2?(en?'Connect':'Conectar'):(en?'View profile':'Ver ficha')):positions[p.id]?(en?'View in tree':'Ver en el árbol'):vm.growth.ids!==null&&!vm.growth.ids.includes(p.id)&&!vm.story.historiaActiva?(en?'Add to tree':'Añadir al árbol'):(en?'View profile':'Ver ficha')}</small></button>)}</section>}
             {searchResults.dynasties.length > 0 && <section aria-label={en?'Dynasties':'Dinastías'}><strong>{en?'Dynasties':'Dinastías'}</strong>{searchResults.dynasties.map(name=><a key={name} href={entityHref('dinastia',name)}><span>{label(name)}</span><small>{en?'Open house':'Abrir casa'}</small></a>)}</section>}
             {searchResults.territories.length > 0 && <section aria-label={en?'Territories':'Territorios'}><strong>{en?'Territories':'Territorios'}</strong>{searchResults.territories.map(name=><a key={name} href={entityHref('territorio',name)}><span>{label(name)}</span><small>{en?'Open territory':'Abrir territorio'}</small></a>)}</section>}
             {searchResults.stories.length > 0 && <section aria-label={en?'Stories':'Historias'}><strong>{en?'Stories':'Historias'}</strong>{searchResults.stories.map(story=><a key={story.id} href={entityHref('historia',story.titulo)}><span>{label(story.titulo)}</span><small>{en?'Read story':'Leer historia'}</small></a>)}</section>}

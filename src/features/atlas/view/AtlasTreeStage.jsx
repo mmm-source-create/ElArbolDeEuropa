@@ -13,7 +13,13 @@ import TreeAccessibleList from '../TreeAccessibleList.jsx';
 export default function AtlasTreeStage({vm, setGuideOpen, treeListOpen, showMap}) {
   // The overview covers people, so it opens on request.
   const [overviewOpen, setOverviewOpen] = useState(false);
-  const { centrarSeleccion, treePositionRef, vacancyLabels, anioGlobal, cambiarZoomArbol, canvasSize, collapsedIds, connectorLayerKey, connectors, endDrag, getExportSelection, hiddenByCollapse, historiaActiva, locale, miniScaleX, miniScaleY, mode, modoTrabajo, onMinimapClick, onPointerDown, onPointerMove, positions, renderPersonBox, renderedTreeUnits, scrollBy, scrollRef, seleccion, seleccionarPersonaPorId, setCollapsedIds, visiblePeople, zoom} = vm;
+  const {anioGlobal} = vm.date;
+  const {modoTrabajo} = vm.surface;
+  const {centrarSeleccion, seleccion, seleccionarPersonaPorId} = vm.selection;
+  const {historiaActiva} = vm.story;
+  const {getExportSelection} = vm.sharing;
+  const {treePositionRef, vacancyLabels, cambiarZoomArbol, canvasSize, collapsedIds, connectorLayerKey, connectors, endDrag, hiddenByCollapse, miniScaleX, miniScaleY, mode, onMinimapClick, onPointerDown, onPointerMove, positions, renderPersonBox, renderedTreeUnits, scrollBy, scrollRef, setCollapsedIds, visiblePeople, zoom} = vm.tree;
+  const {locale} = vm;
   const en=locale==='en',tr=(es,english)=>en?english:es;
   useTreeArrival(scrollRef, positions);
   const personId = useRef(null);

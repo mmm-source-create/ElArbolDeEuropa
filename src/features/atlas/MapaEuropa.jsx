@@ -5,7 +5,6 @@ import lupa from '../../components/crowny/poses/lupa.js';
 import './atlas-skeleton.css';
 import {authorityColor} from '../../cartography/mapColors.js';
 import {locationLabel} from '../../cartography/locationLabels.js';
-import {territoriosDe} from '../../domain/genealogy/personAccessors.js';
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   ArrowDown,

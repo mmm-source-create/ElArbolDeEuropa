@@ -66,7 +66,7 @@ after(()=>{if(temp)fs.rmSync(temp,{recursive:true,force:true});});
 
 test('empty and populated Atlas search keep the same navigation controls in the DOM',()=>{
   for(const locale of ['es','en'])for(const query of ['','Galileo']){
-    const vm={locale,query,queryTrim:query,searchMatchIds:query?['GALILEO']:[],currentSearchIndex:0,anioGlobal:1500,anioInput:'1500',atlasScene:'atlas',positions:{},gobernantesActivosEnAnio:[],personasVivasEnAnio:[]};
+    const vm={locale,filters:{query,queryTrim:query,searchMatchIds:query?['GALILEO']:[],currentSearchIndex:0},date:{anioGlobal:1500,anioInput:'1500',gobernantesActivosEnAnio:[],personasVivasEnAnio:[]},surface:{atlasScene:'atlas'},tree:{positions:{}},selection:{},story:{},connection:{},growth:{ids:null}};
     const html=renderToStaticMarkup(React.createElement(components.AtlasTopbar,{vm,searchOpen:false,searchResults:{people:[],dynasties:[],territories:[],stories:[],events:[],total:0},setSearchOpen(){}}));
     const doc=new JSDOM(html).window.document,nav=doc.querySelector('.toolbar-search-nav');
     assert.equal(nav.hidden,!query);assert.equal(nav.querySelectorAll('button').length,3);

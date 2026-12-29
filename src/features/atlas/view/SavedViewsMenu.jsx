@@ -7,7 +7,11 @@ import {SAVED_VIEW_NAME_LIMIT, SAVED_VIEWS_LIMIT} from '../savedViews.js';
 
 // 6.5.1 · «Guardados»: the favourite people and the named views share one menu, in two tabs.
 export default function SavedViewsMenu({vm, onOpen}) {
-  const {locale, savedViews, guardarVistaActual, nombreSugeridoVista, favoritos, alternarFavorito, setFavoritos, soloFavoritos, setSoloFavoritos, seleccionarPersonaPorId, favoritosOpen: open, setFavoritosOpen: setOpen, copiarEnlaceVista, shareStatus} = vm;
+  const {soloFavoritos, setSoloFavoritos} = vm.filters;
+  const {favoritos, alternarFavorito, setFavoritos, favoritosOpen: open, setFavoritosOpen: setOpen} = vm.favorites;
+  const {seleccionarPersonaPorId} = vm.selection;
+  const {savedViews, guardarVistaActual, nombreSugeridoVista, copiarEnlaceVista, shareStatus} = vm.sharing;
+  const {locale} = vm;
   const en = locale === 'en';
   const [tab, setTab] = useState('personas');
   const [name, setName] = useState('');

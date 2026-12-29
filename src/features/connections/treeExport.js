@@ -1,4 +1,4 @@
-import {PAPAL_SUCCESSION,PAPAL_RANK,papalSuccessionPaths} from '../../domain/genealogy/papalSuccession.js';
+import {PAPAL_RANK,papalSuccessionPaths} from '../../domain/genealogy/papalSuccession.js';
 import {layoutSelection} from '../../domain/genealogy/selectionTree.js';
 import {TREE_BOX_H,TREE_BOX_W} from '../../domain/genealogy/treeMetrics.js';
 import {ACCENTS} from '../../domain/genealogy/dynastyColors.js';
