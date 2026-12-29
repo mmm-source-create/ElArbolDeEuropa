@@ -1,3 +1,4 @@
+import {scrollBehavior} from '../../ui/motion.js';
 import {formatHistoricalDate, calendarLabel} from '../../domain/time/historicalDates.js';
 import {papalSuccessionPaths, papalVacancyMarkers} from '../../domain/genealogy/papalSuccession.js';
 import {useEuropeYearUrl} from './useEuropeYearUrl.js';
@@ -613,7 +614,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     if (task.treeId && tree && positions[task.treeId] && !secondPass) {
       const clear = uncoveredArea(tree);
       const target = centeredScroll(positions[task.treeId], zoom, {clientWidth:clear.width,clientHeight:clear.height});
-      tree.scrollTo({ left: Math.max(0, target.left + clear.margin - clear.left), top: target.top, behavior: "smooth" });
+      tree.scrollTo({ left: Math.max(0, target.left + clear.margin - clear.left), top: target.top, behavior: scrollBehavior() });
     }
     const fitted = !secondPass && tree ? (task.fit || []).map(id => positions[id]).filter(Boolean) : [];
     if (fitted.length) {
@@ -846,7 +847,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     <span>{v.romanOnly ? (locale==='en'?'Roman line vacant':'Sede romana vacante') : (locale==='en'?'Sede vacante':'Sede vacante')}</span><small>{v.inicio.valor.slice(0,4)}–{v.fin.valor.slice(0,4)}</small>
   </div>);
 
-  const scrollBy = (dx, dy) => scrollRef.current?.scrollBy({ left: dx, top: dy, behavior: "smooth" });
+  const scrollBy = (dx, dy) => scrollRef.current?.scrollBy({ left: dx, top: dy, behavior: scrollBehavior() });
   const { onPointerDown, onPointerMove, endDrag } = useDragScroll(scrollRef);
   useTreeZoom(scrollRef, zoom, setZoom, mostrarArbol && ready);
 
@@ -1508,7 +1509,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     const relY = (e.clientY - rect.top) / miniScaleY;
     const scrollEl = scrollRef.current;
     if (!scrollEl) return;
-    scrollEl.scrollTo({ left: relX * zoom - scrollEl.clientWidth / 2, top: relY * zoom - scrollEl.clientHeight / 2, behavior: "smooth" });
+    scrollEl.scrollTo({ left: relX * zoom - scrollEl.clientWidth / 2, top: relY * zoom - scrollEl.clientHeight / 2, behavior: scrollBehavior() });
   };
 
   const changeAtlasScene = useCallback(scene=>{

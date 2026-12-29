@@ -1,4 +1,5 @@
 // 14.8 · Shared navigation, artwork viewer and people gallery for both editions.
+import {enlarge} from '../../ui/motion.js';
 import {useEffect, useRef, useState} from 'react';
 import {ArrowLeft, ArrowRight, Crown, Search, X} from 'lucide-react';
 import {normalizarBusquedaPublica} from '../../domain/people/personLabels.js';
@@ -28,6 +29,9 @@ export function Viewer({title, close, en, children, onKeyDown}) {
       {children}</div>
   </dialog>;
 }
+
+// The picture of the page grows into the one of the window.
+export const openPicture=(from,update)=>enlarge({from:()=>from,to:()=>document.querySelector('.hr-viewer[open] img'),update});
 
 export function HouseNav({sections, en}) {
   const nav = useRef(null);

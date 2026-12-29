@@ -1,3 +1,4 @@
+import {scrollBehavior} from '../../../ui/motion.js';
 import {useId, useState} from 'react';
 import {LayoutGrid, List, Search, SlidersHorizontal, X} from 'lucide-react';
 import Breadcrumbs from '../../../components/Breadcrumbs.jsx';
@@ -16,7 +17,7 @@ export function CatalogHeader({title, description, locale, search = null}) {
     if (!input) return;
     event.preventDefault();
     input.focus({preventScroll: true});
-    input.closest('.catalog-tools').scrollIntoView({behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start'});
+    input.closest('.catalog-tools').scrollIntoView({behavior: scrollBehavior(), block: 'start'});
   };
   return <>
     <Breadcrumbs locale={locale} items={[{label: en ? 'Home' : 'Inicio', href: en ? '/en' : '/es'}, {label: title}]}/>

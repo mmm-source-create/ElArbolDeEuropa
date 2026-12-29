@@ -31,7 +31,7 @@ html[data-eade-theme="dark"] .public-site .public-primary {
 :root:root:root .public-site .home-atlas-open{border:1px solid var(--eade-border-strong);background:var(--eade-paper-bright);color:var(--eade-wine)!important}
 :root:root:root .public-site .home-atlas-open:hover{border-color:var(--eade-wine);background:var(--ctl-tint)}
 :root:root:root[data-eade-theme="dark"] .public-site .public-primary:hover{background:#ffcfbd;border-color:#ffcfbd;color:#34201d}
-.public-site :is(.public-primary,.public-secondary,.home-atlas-open,.public-section-heading>a) svg{flex:none;transition:transform .2s cubic-bezier(.22,1,.36,1)}
+.public-site :is(.public-primary,.public-secondary,.home-atlas-open,.public-section-heading>a) svg{flex:none;transition:transform .2s var(--ease)}
 .public-site :is(.public-primary,.public-secondary,.home-atlas-open,.public-section-heading>a):hover svg.lucide-arrow-right{transform:translateX(3px)}
 .public-site .home-atlas-open{transition:background .2s,border-color .2s,color .2s,transform .22s}
 .public-site .home-atlas-open:active{transform:translateY(1px) scale(.985)}
@@ -62,7 +62,7 @@ html[data-eade-theme="dark"] .public-site .public-primary {
 :root:root:root .public-site a:is(.public-person-card,.public-story-card,.public-door-card):hover{border-color:var(--eade-wine);box-shadow:var(--shadow-float)}
 :root:root:root .public-site a:is(.public-person-card,.public-story-card,.public-door-card):hover :is(strong,h2,h3){color:var(--eade-wine)}
 :root:root:root .public-site a:is(.public-person-card,.public-story-card,.public-door-card):active{transform:scale(.99);box-shadow:none}
-.public-site a:is(.public-person-card,.public-story-card) svg.lucide-arrow-right{transition:transform .2s cubic-bezier(.22,1,.36,1)}
+.public-site a:is(.public-person-card,.public-story-card) svg.lucide-arrow-right{transition:transform .2s var(--ease)}
 .public-site a:is(.public-person-card,.public-story-card):hover svg.lucide-arrow-right{transform:translateX(3px)}
 
 :root:root:root .public-site .public-story-card :is(.public-primary,.public-secondary){min-height:var(--ctl-small);padding:0 12px;font-size:var(--fs-sm);white-space:nowrap}

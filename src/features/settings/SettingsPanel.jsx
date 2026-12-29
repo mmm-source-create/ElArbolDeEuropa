@@ -1,3 +1,5 @@
+import '../../ui/motion.css';
+import {viewTransition} from '../../ui/motion.js';
 import {useEffect,useRef,useState} from 'react';
 import {useSiteTheme} from '../public/useSiteTheme.js';
 import {Moon,Sun,Settings2,X} from 'lucide-react';
@@ -35,7 +37,10 @@ export default function SettingsPanel({locale='es',prerendered=false,children}) 
     return ()=>{document.removeEventListener('keydown',onKey);document.removeEventListener('pointerdown',onPointer);};
   },[open]);
   const update=(key,value)=>{
-    const next={...preferences,[key]:value};setPreferences(next);applyPreferences(next);
+    const next={...preferences,[key]:value};
+    const apply=()=>{setPreferences(next);applyPreferences(next);};
+    // The whole page changes at once, not piece by piece.
+    if(key==='theme')viewTransition('theme',apply);else apply();
     try{savePreferences(window.localStorage,next);}catch{/* Storage may be unavailable. */}
     window.dispatchEvent(new CustomEvent('eade:preferences-changed',{detail:next}));
   };

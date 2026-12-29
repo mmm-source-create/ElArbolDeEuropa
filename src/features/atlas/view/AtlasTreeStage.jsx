@@ -2,6 +2,7 @@ import {useLayoutEffect, useRef, useState} from 'react';
 import AtlasGrowth from '../AtlasGrowth.jsx';
 import TreeExport from '../../connections/TreeExport.jsx';
 import {Map as MapIcon, Crosshair, Minus, Plus} from 'lucide-react';
+import useTreeArrival from '../useTreeArrival.js';
 import {TREE_ZOOM} from '../useTreeZoom.js';
 import {PERSONAS} from '../../../data/personas.js';
 import {ACCENTS} from '../atlasModel.js';
@@ -14,6 +15,7 @@ export default function AtlasTreeStage({vm, setGuideOpen, treeListOpen, showMap}
   const [overviewOpen, setOverviewOpen] = useState(false);
   const { centrarSeleccion, treePositionRef, vacancyLabels, anioGlobal, cambiarZoomArbol, canvasSize, collapsedIds, connectorLayerKey, connectors, endDrag, getExportSelection, hiddenByCollapse, historiaActiva, locale, miniScaleX, miniScaleY, mode, modoTrabajo, onMinimapClick, onPointerDown, onPointerMove, positions, renderPersonBox, renderedTreeUnits, scrollBy, scrollRef, seleccion, seleccionarPersonaPorId, setCollapsedIds, visiblePeople, zoom} = vm;
   const en=locale==='en',tr=(es,english)=>en?english:es;
+  useTreeArrival(scrollRef, positions);
   const personId = useRef(null);
   useLayoutEffect(() => { personId.current = seleccion?.id || null; });
   // Back from the map, the tree returns to where it was, or to the person chosen meanwhile.

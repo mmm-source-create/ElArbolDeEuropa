@@ -4,7 +4,7 @@
 .story-catalog .story-all { margin-bottom:12px; }
 .story-card-progress { position:relative; display:block; height:4px; overflow:hidden; border-radius:var(--r-pill); background:var(--eade-border); }
 /* Finished chapters over the visited ones. */
-.public-site .story-card-progress i { position:absolute; inset:0 auto 0 0; border-radius:inherit; background:var(--eade-wine); transition:width .5s cubic-bezier(.22,1,.36,1); }
+.public-site .story-card-progress i { position:absolute; inset:0 auto 0 0; border-radius:inherit; background:var(--eade-wine); transition:width .5s var(--ease); }
 
 .public-site .story-card-progress .is-visited { opacity:.38; }
 
@@ -37,7 +37,7 @@
 .story-shelves ul { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; margin:0; padding:0; list-style:none; }
 .public-site .story-shelves a { display:block; overflow:hidden; border-radius:var(--r-sm); background:var(--story-tone); color:var(--story-light); text-decoration:none; }
 .story-shelf-cover { display:block; aspect-ratio:16/9; overflow:hidden; }
-.story-shelf-cover img { transition:transform .5s cubic-bezier(.22,1,.36,1); }
+.story-shelf-cover img { transition:transform .5s var(--ease); }
 .story-shelves a:hover .story-shelf-cover img { transform:scale(1.03); }
 .story-shelf-label { display:grid; gap:3px; padding:11px 14px 13px; }
 .story-shelf-label strong { font:600 16px/1.2 var(--eade-title); }
@@ -47,7 +47,7 @@
 .story-library { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:32px 22px; }
 .story-book { display:flex; flex-direction:column; min-width:0; }
 .story-catalog [hidden] { display:none; }
-.public-site .story-book-cover { display:flex; flex-direction:column; aspect-ratio:3/4; overflow:hidden; border-radius:3px 8px 8px 3px; background:var(--story-tone); box-shadow:inset 5px 0 0 color-mix(in srgb,#000 22%,var(--story-tone)),0 2px 8px #0000001f; color:var(--story-light); text-decoration:none; transition:transform .25s cubic-bezier(.22,1,.36,1),box-shadow .25s; }
+.public-site .story-book-cover { display:flex; flex-direction:column; aspect-ratio:3/4; overflow:hidden; border-radius:3px 8px 8px 3px; background:var(--story-tone); box-shadow:inset 5px 0 0 color-mix(in srgb,#000 22%,var(--story-tone)),0 2px 8px #0000001f; color:var(--story-light); text-decoration:none; transition:transform .25s var(--ease),box-shadow .25s; }
 .public-site .story-book-cover:hover { transform:translateY(-4px); box-shadow:inset 5px 0 0 color-mix(in srgb,#000 22%,var(--story-tone)),0 10px 22px #0000002e; }
 .story-book-cover > .story-cover { flex:1 1 0; min-height:0; margin-left:5px; width:auto; }
 .story-book-plate { display:flex; flex-direction:column; justify-content:space-between; gap:8px; min-height:35%; box-sizing:border-box; padding:15px 14px 14px 20px; }

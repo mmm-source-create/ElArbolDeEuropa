@@ -44,6 +44,28 @@ Cambian solas en el tema oscuro. Un anillo de foco o un borde interior no es una
 - Iconos: 14 px junto a un texto, 16 px en un control y 20 px cuando van solos. Las flechas de las tarjetas
   del árbol miden 12 px. Un botón que solo tiene icono lleva siempre su nombre accesible.
 
+## Movimiento
+
+El movimiento explica de dónde viene algo o adónde va. No hay animaciones de adorno que se repitan solas.
+
+| Variable | Valor | Para qué |
+|---|---|---|
+| `--move-quick` | 0,16 s | respuesta de un control |
+| `--move` | 0,28 s | cambio dentro de la página: tema, texto de un capítulo, ficha |
+| `--move-slow` | 0,42 s | piezas que viajan: tarjetas, mapa, retratos, tierras que cambian de color |
+| `--ease` | salida suave | casi todo |
+| `--ease-spring` | con rebote | solo la estrella de favoritos, los selectores y el botón de mantener pulsado |
+
+Las funciones están en `src/ui/motion.js`. Ninguna mueve nada si el lector pide menos movimiento, en su sistema o en Configuración.
+
+- `scrollBehavior()`: todo desplazamiento animado la usa; no se escribe `behavior: 'smooth'`.
+- `viewTransition(nombre, cambio)`: paso entre dos estados de la página. `theme` cambia todos los colores a la vez; `atlas` hace crecer o encoger el mapa entre la esquina y el lienzo.
+- `enlarge` y `usePictureDialog`: la imagen crece desde su sitio y vuelve a él al cerrar.
+- `settle(nodo)`: texto nuevo en el mismo sitio.
+- `useTreeArrival`: la familia que se añade sale de su pariente; quien ya estaba se desliza. Por encima de 400 personas el árbol cambia de golpe.
+
+En el mapa solo cambian de color, poco a poco, las tierras que cambian de manos.
+
 ## Piezas comunes
 
 | Pieza | Dónde |

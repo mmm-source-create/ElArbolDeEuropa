@@ -19,7 +19,7 @@ html[data-eade-theme="dark"] .public-home.home-atlas{--home-band:var(--eade-pape
 .home-tile small{display:block;margin-top:4px;color:var(--eade-muted);font-size:14px;line-height:1.35}
 .home-tile:hover strong{color:var(--eade-wine)}
 .home-photo{position:relative;display:block;width:100%;height:auto;aspect-ratio:3/4;margin-bottom:12px;border-radius:var(--r-sm);overflow:hidden;background-color:var(--home-track)}
-.home-photo img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.22,1,.36,1)}
+.home-photo img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
 .home-photo.home-portrait:has(svg){display:grid}
 .home-tile:hover .home-photo img{transform:scale(var(--photo-hover,1.03))}
 @media (prefers-reduced-motion:reduce){.home-photo img{transition:none}}

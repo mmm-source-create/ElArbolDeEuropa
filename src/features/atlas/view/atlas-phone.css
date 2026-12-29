@@ -36,7 +36,7 @@
   html[data-eade-theme] .wrap.wrap.wrap .desc-toggle{width:32px;height:32px;bottom:0;right:0}
 
   /* The profile: a line, half the screen or the whole screen. */
-  html[data-eade-theme] .wrap.wrap .workspace-grid>.workspace-inspector.is-sheet.has-person{position:fixed!important;inset:auto 0 0!important;z-index:75;box-sizing:border-box;display:block;width:auto;height:64px;max-height:none;overflow:hidden;border:0;border-top:1px solid var(--eade-border-strong);border-radius:var(--r-sheet) var(--r-sheet) 0 0;background:var(--eade-paper-soft);box-shadow:0 -4px 18px rgba(44,38,32,.13);transition:height .32s cubic-bezier(.22,1,.36,1)}
+  html[data-eade-theme] .wrap.wrap .workspace-grid>.workspace-inspector.is-sheet.has-person{position:fixed!important;inset:auto 0 0!important;z-index:75;box-sizing:border-box;display:block;width:auto;height:64px;max-height:none;overflow:hidden;border:0;border-top:1px solid var(--eade-border-strong);border-radius:var(--r-sheet) var(--r-sheet) 0 0;background:var(--eade-paper-soft);box-shadow:0 -4px 18px rgba(44,38,32,.13);transition:height .32s var(--ease)}
   html[data-eade-theme] .wrap.wrap .workspace-grid>.workspace-inspector.is-sheet.is-half{height:52dvh}
   html[data-eade-theme] .wrap.wrap .workspace-grid>.workspace-inspector.is-sheet.is-full{height:calc(100dvh - 60px)}
   html[data-eade-theme] .wrap.wrap .workspace-grid>.workspace-inspector.is-sheet.is-dragging{transition:none}

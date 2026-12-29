@@ -1,6 +1,7 @@
 // The opening, the summary and the arms of a house page, shared by both languages.
 import {useEffect,useState,useRef} from 'react';
-import {Pager,Viewer,HouseNav} from './HouseReader.jsx';
+import {Pager,Viewer,HouseNav,openPicture} from './HouseReader.jsx';
+import {scrollBehavior} from '../../ui/motion.js';
 import {ArrowUpRight, Shield, ZoomIn} from 'lucide-react';
 import LinkedText from './LinkedText.jsx';
 import {PersonaMiniCard, SectionHeading} from './publicShared.jsx';
@@ -30,7 +31,7 @@ export function HouseHero({house, name, summary, count, relations, ficha, galler
     <div><small>{en?'Dynasty':'Casa dinástica'}{house==='Habsburgo'&&(en?' · 11th – 20th centuries':' · Siglos XI – XX')}</small>
       <h1>{name}</h1></div>
     {arms?.imagen&&<figure>
-      <button type="button" aria-haspopup="dialog" aria-label={(en?'Enlarge · ':'Ampliar · ')+label} onClick={()=>setZoom(true)}>{image}<ZoomIn/></button>
+      <button type="button" aria-haspopup="dialog" aria-label={(en?'Enlarge · ':'Ampliar · ')+label} onClick={event=>openPicture(event.currentTarget.querySelector('img'),()=>setZoom(true))}>{image}<ZoomIn/></button>
       <figcaption>{house==='Habsburgo'?(en?'Arms of the Counts of Habsburg':'Armas de los condes de Habsburgo'):label+' · '+name}</figcaption>
       {zoom&&<Viewer title={name} en={en} close={()=>setZoom(false)}>{image}<div><h2>{name}</h2><ShieldCredit image={arms.imagen} en={en}/></div></Viewer>}
     </figure>}
@@ -75,7 +76,7 @@ function ArmsGallery({items,parts,en}) {
   // On a narrow screen the shields share one scrolling row, which keeps the chosen one in sight.
   useEffect(()=>{
     const row=strip.current,chosen=row.children[index];
-    if(row.scrollWidth>row.clientWidth)row.scrollTo({left:chosen.offsetLeft-row.offsetLeft-(row.clientWidth-chosen.offsetWidth)/2,behavior:'smooth'});
+    if(row.scrollWidth>row.clientWidth)row.scrollTo({left:chosen.offsetLeft-row.offsetLeft-(row.clientWidth-chosen.offsetWidth)/2,behavior:scrollBehavior()});
   },[index]);
   const selected=items[index],image=artwork(selected);
   const pager=<Pager {...{index,select,en}} count={items.length}/>;
@@ -86,7 +87,7 @@ function ArmsGallery({items,parts,en}) {
     <div className="hr-plates" ref={strip}>{items.map((a,i)=><button type="button" key={a.titulo} aria-pressed={i===index} onClick={()=>select(i)}>
       <img src={artwork(a).archivo} alt="" loading="lazy"/><span>{a.titulo}<small>{a.periodo}</small></span></button>)}</div>
     <div className="hr-plate">
-      <button type="button" className="hr-specimen" aria-haspopup="dialog" aria-label={en?'Enlarge and view credits':'Ampliar y ver créditos'} onClick={()=>setZoom(true)}>
+      <button type="button" className="hr-specimen" aria-haspopup="dialog" aria-label={en?'Enlarge and view credits':'Ampliar y ver créditos'} onClick={event=>openPicture(event.currentTarget.querySelector('img'),()=>setZoom(true))}>
         <span>{img}</span><ZoomIn/>
       </button>
       <div>{items.map((a,i)=><article key={a.titulo} hidden={i!==index}>

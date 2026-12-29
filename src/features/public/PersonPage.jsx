@@ -24,6 +24,7 @@ import {usePublicMeta, PublicLayout, Breadcrumbs, PersonaMiniCard, rutaEntidad, 
 import ReadingSkeleton from '../stories/ReadingSkeleton.jsx';
 import {loadJsonAsset} from '../../utils/loadAsset.js';
 import {gnonaiProfileUrl} from '../../content/gnonaiProfiles.js';
+import usePictureDialog from '../../ui/usePictureDialog.js';
 import LinkedText, {linkedParts} from './LinkedText.jsx';
 import '../../styles/theme.css';
 import './person/person.css';
@@ -32,7 +33,7 @@ const GnonaiMark=()=><svg className="public-gnonai-mark" viewBox="0 0 64 64" wid
 // 14.5.0 · The portrait opens the profile. Its short
 // credit runs up its side, as in a printed book; «Sobre la obra» shows the whole picture with the complete record of the work.
 function Portrait({ persona, locale = 'es' }) {
-  const dialog = useRef(null);
+  const crop = useRef(null), picture = usePictureDialog(() => crop.current);
   const en = locale === 'en', t = (es, english) => en ? english : es;
   // 6.3.2: the record brings its portrait with its responsive variants.
   const image = en && persona.portrait || persona.retrato;
@@ -46,10 +47,10 @@ function Portrait({ persona, locale = 'es' }) {
   const width = responsive.width ? {'--portrait-width': `${Math.round(Math.max(260, responsive.width * 1.2))}px`} : undefined;
   return (
     <figure className="public-portrait" style={width}>
-      <div className="public-portrait-crop"><img {...responsive} alt={alt} decoding="async" fetchPriority="high" style={{ objectPosition, transform: `scale(${zoom})`, transformOrigin: objectPosition }} /></div>
+      <div ref={crop} className="public-portrait-crop"><img {...responsive} alt={alt} decoding="async" fetchPriority="high" style={{ objectPosition, transform: `scale(${zoom})`, transformOrigin: objectPosition }} /></div>
       <figcaption lang={en ? persona.translationComplete ? 'en' : 'es' : undefined}><span>{[image.autor, image.fecha].filter(Boolean).join(', ')}</span>
-        <button type="button" aria-haspopup="dialog" aria-label={t('Sobre la obra', 'About the artwork')} title={t('Sobre la obra', 'About the artwork')} onClick={() => dialog.current.showModal()}><Info size={20} aria-hidden="true"/></button></figcaption>
-      <dialog ref={dialog} className="portrait-dialog" aria-label={t('Sobre la obra', 'About the artwork')} onClick={event => { if (event.target === dialog.current) dialog.current.close(); }}>
+        <button type="button" aria-haspopup="dialog" aria-label={t('Sobre la obra', 'About the artwork')} title={t('Sobre la obra', 'About the artwork')} onClick={picture.open}><Info size={20} aria-hidden="true"/></button></figcaption>
+      <dialog {...picture.props} className="portrait-dialog" aria-label={t('Sobre la obra', 'About the artwork')}>
         <form method="dialog"><button aria-label={t('Cerrar', 'Close')}><X size={20} aria-hidden="true"/></button></form>
         <div className="portrait-work"><img {...responsive} sizes="(max-width: 700px) 90vw, 520px" alt={alt} loading="lazy" decoding="async"/><div>{credit(image)}</div></div>
         {image.alternativas?.map(work => <div className="portrait-work" key={work.archivo}><img src={work.archivo} alt={work.alt} loading="lazy" decoding="async"/><div><em>{t('Otro retrato', 'Another portrait')}</em>{credit(work)}</div></div>)}

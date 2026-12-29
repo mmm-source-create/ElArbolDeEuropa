@@ -1,5 +1,6 @@
 // 9.x · Lists shared by person and house pages: the vertical carousel of governments
 // and the numbered list of sources. A house shows the same look as a person's profile.
+import {scrollBehavior} from '../../ui/motion.js';
 import React, {useState, useEffect, useRef} from 'react';
 import {ExternalLink, ChevronUp, ChevronDown} from 'lucide-react';
 import {uniqueSources} from '../../content/uniqueSources.js';
@@ -57,7 +58,7 @@ export function ReignsCarousel({title,rows,en,className=''}) {
     if(!box)return;
     const items=[...box.children];
     const target=items[Math.max(0,Math.min(items.length-1,range[0]-1+step))];
-    if(target)box.scrollTo({top:target.offsetTop,behavior:'smooth'});
+    if(target)box.scrollTo({top:target.offsetTop,behavior:scrollBehavior()});
   };
   const label=en?{prev:'Previous titles',next:'Next titles',list:title}:{prev:'Títulos anteriores',next:'Títulos siguientes',list:title};
   return <div className={`public-reigns public-reigns-carousel ${className}`.trim()}>

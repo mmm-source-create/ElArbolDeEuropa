@@ -4,6 +4,7 @@ import {PAPAL_RANK} from '../../../domain/genealogy/papalSuccession.js';
 import SegmentedControl from '../../../ui/SegmentedControl.jsx';
 import SavedViewsMenu from './SavedViewsMenu.jsx';
 import {SiteMark} from '../../../components/SiteLogo.jsx';
+import {viewTransition} from '../../../ui/motion.js';
 import useReducedMotion from '../../../ui/useReducedMotion.js';
 import AtlasSearch from './AtlasTopbar.jsx';
 
@@ -21,8 +22,10 @@ export function AtlasViews({vm, mobile, showTree, showMap}) {
   ];
   const changeView = value => {
     if (value === 'europa') { changeAtlasScene('europa'); return; }
-    if (europe) changeAtlasScene('atlas');
-    setVistasActivas({arbol: value !== 'mapa', mapa: value !== 'arbol'});
+    const show = () => setVistasActivas({arbol: value !== 'mapa', mapa: value !== 'arbol'});
+    // Coming from Europe the two scenes already slide; between tree and map, the map grows or shrinks.
+    if (europe) { changeAtlasScene('atlas'); show(); }
+    else viewTransition('atlas', show);
   };
   return <SegmentedControl className="atlas-view-pills" label={tr('Vista principal', 'Main view')} options={views} value={europe ? 'europa' : showTree && showMap ? 'ambos' : showMap ? 'mapa' : 'arbol'} onChange={changeView}/>;
 }

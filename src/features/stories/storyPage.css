@@ -4,7 +4,7 @@
   @view-transition { navigation:auto; }
   .story-hero { view-transition-name:story-hero; }
   .story-reading { view-transition-name:story-reading; }
-  ::view-transition-group(*) { animation-duration:.28s; animation-timing-function:cubic-bezier(.22,1,.36,1); }
+  ::view-transition-group(*) { animation-duration:.28s; animation-timing-function:var(--ease); }
 }
 
 .public-site .story-page { --page-width:1180px; max-width:1180px; }
@@ -44,7 +44,7 @@
 .public-site .story-pagination .story-next { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:6px 18px; flex:1 0 100%; box-sizing:border-box; padding:22px 26px; border-radius:var(--r-md); background:var(--story-tone); color:var(--story-light); font:400 var(--fs-md)/1.4 var(--eade-sans); text-align:left; text-decoration:none; }
 .story-next small { font-size:var(--fs-md); opacity:.88; }
 .story-next strong { grid-column:1; font:600 clamp(18px,2.6vw,24px)/1.2 var(--eade-title); }
-.story-next svg { grid-area:1/2/3/3; transition:transform .25s cubic-bezier(.22,1,.36,1); }
+.story-next svg { grid-area:1/2/3/3; transition:transform .25s var(--ease); }
 .story-next:hover svg { transform:translateX(5px); }
 .public-site .story-pagination .story-previous { display:inline-flex; align-items:center; gap:7px; min-height:44px; color:var(--eade-wine); font:600 var(--fs-md)/1.4 var(--eade-sans); text-align:left; }
 

@@ -5,13 +5,16 @@ import {saveStoryProgress} from '../stories/storyModel.js';
 import {ArrowLeft,ArrowRight,BookOpen,ChevronDown,ChevronUp,Crosshair,X} from 'lucide-react';
 import {englishStoryRuntime,englishStoryContent} from '../english/v6/englishRuntime.js';
 import './story-atlas.css';
+import {settle} from '../../ui/motion.js';
 import ProgressMeter from '../../ui/ProgressMeter.jsx';
 
 export default function StoryAtlasGuide({story,index,returnPath,count,onStep,onCenter,onExit,onPerson}) {
  const reading=useRef(null);
  // Folded, the card leaves the tree in view and keeps the way through the chapters.
+ const shown=useRef(index);
  const [folded,setFolded]=useState(false);
- useEffect(()=>{if(reading.current)reading.current.scrollTop=0;},[story.id,index]);
+ useEffect(()=>{if(reading.current)reading.current.scrollTop=0;
+  if(shown.current!==index){shown.current=index;settle(reading.current);}},[story.id,index]);
  const en=returnPath?.startsWith('/en/'),translation=en?englishStoryContent(story.id):null,v6=en?englishStoryRuntime(story.id)?.content:null,step=story.pasos[index];
  const chapter=translation?.chapters[index],v6step=v6?.pasos?.[index],text=v6step?.texto||chapter?.[1]||step?.texto;
  // The text scrolls inside its box: its end has to come into view there.

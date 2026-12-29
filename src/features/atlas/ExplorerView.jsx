@@ -1,3 +1,4 @@
+import {settle} from '../../ui/motion.js';
 import {isNamedDynasty} from '../../data/dynastyNames.js';
 // Los imports sin nombre de componentes que ahora usa ./view/ conservan aquí el orden de sus estilos en la cascada.
 import {dynastyRegions} from '../../domain/filters/atlasFilters.js';
@@ -253,6 +254,7 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
     setBioSection('resumen');
     setBioMobileOpen(Boolean(guideOpen) && !historiaActiva);
     if (bioScrollRef.current) bioScrollRef.current.scrollTop = 0;
+    if (seleccion?.id) settle(bioScrollRef.current);
   }, [seleccion?.id,historiaActiva?.id,guideOpen]);
   const scrollToBioSection = (key) => {
     const scroller = bioScrollRef.current;

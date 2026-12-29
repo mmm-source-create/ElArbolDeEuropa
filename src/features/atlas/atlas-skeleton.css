@@ -6,7 +6,7 @@
 .atlas-loading.loading .sk>*{opacity:0}
 .atlas-loading.loading .sk::after{opacity:1;animation:atlas-sk-shimmer 1.5s linear infinite;animation-delay:calc(var(--sk-index,0) * -110ms)}
 .atlas-loading.loading .sk.dim::after{background:var(--sk-fill);animation:atlas-sk-breathe 2.4s ease-in-out infinite}
-.atlas-loading.loaded .sk:not(.dim){animation:atlas-sk-resolve .5s cubic-bezier(.16,1,.3,1) both;animation-delay:calc(var(--sk-index,0) * 14ms)}
+.atlas-loading.loaded .sk:not(.dim){animation:atlas-sk-resolve .5s var(--ease) both;animation-delay:calc(var(--sk-index,0) * 14ms)}
 .atlas-loading-bar{position:absolute;top:0;left:0;width:40%;height:3px;background:var(--eade-wine,#7b2f2f);z-index:5;pointer-events:none;animation:atlas-sk-bar 1.4s ease-in-out infinite}
 .atlas-loading-status{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
 .atlas-loading-message{padding:18px 24px;color:var(--eade-ink,#312d28);background:var(--eade-paper)}

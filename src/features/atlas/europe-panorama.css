@@ -48,7 +48,7 @@
 .europe-events{scroll-margin-top:150px}
 .europe-note,.europe-empty{font:var(--fs-sm, 12px)/1.65 var(--eade-sans);color:var(--eade-muted)}
 .europe-person-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:18px}
-.europe-person-grid>article{border:1px solid var(--eade-border);border-radius:var(--r-md);background:var(--eade-paper-bright);overflow:hidden;transition:transform .3s cubic-bezier(.16,1,.3,1),border-color .2s}
+.europe-person-grid>article{border:1px solid var(--eade-border);border-radius:var(--r-md);background:var(--eade-paper-bright);overflow:hidden;transition:transform .3s var(--ease),border-color .2s}
 .europe-person-grid>article:hover{transform:translateY(-3px);border-color:var(--eade-wine)}
 .europe-person-card{display:flex;gap:14px;align-items:flex-start;width:100%;border:0;background:none;color:var(--eade-ink);text-align:left;padding:16px;cursor:pointer}
 .europe-person-card>img,.europe-person-initial{width:66px;height:86px;object-fit:cover;border-radius:var(--r-sm);flex-shrink:0;background:var(--eade-paper)}

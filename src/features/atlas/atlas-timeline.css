@@ -74,7 +74,7 @@
 .atlas-timeline-life{position:absolute;left:0;top:27px;height:3px;background:var(--person-color);opacity:.3;border-radius:var(--r-sm)}
 .atlas-timeline-life:before,.atlas-timeline-life:after{content:'';position:absolute;top:-2px;height:7px;width:1px;background:var(--person-color)}
 .atlas-timeline-life:before{left:0}.atlas-timeline-life:after{right:0}
-.atlas-timeline-reign{position:absolute;height:6px;border-radius:var(--r-sm);transition:transform .25s cubic-bezier(.16,1,.3,1)}
+.atlas-timeline-reign{position:absolute;height:6px;border-radius:var(--r-sm);transition:transform .25s var(--ease)}
 .atlas-timeline-reign.is-delegated{background-image:repeating-linear-gradient(45deg,transparent 0 3px,#ffffff88 3px 4px)}
 .atlas-timeline-person:hover .atlas-timeline-reign{transform:scaleY(1.5)}.atlas-timeline-person.is-selected{background:color-mix(in srgb,var(--eade-wine) 6%,transparent);outline:1px solid var(--eade-border);border-radius:var(--r-sm)}.atlas-timeline-person.is-selected .atlas-timeline-name{color:var(--eade-wine)}
 .atlas-timeline :is(button,[tabindex]):focus-visible{outline:2px solid var(--eade-wine);outline-offset:2px;z-index:8}
