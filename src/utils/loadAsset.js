@@ -22,6 +22,13 @@ export function loadTextAsset(url) {
 export async function loadJsonAsset(url) {
   try {
     if (IS_CLOUDFLARE && url.startsWith('/english-meta/')) {
+      // The name of a record says which page has it: without the index, which is 565 kB.
+      const [, kind, slug, version = ''] = url.match(/^\/english-meta\/(person|story|dynasty|territory)-([a-z0-9-]+)\.json(\?.*)?$/) || [];
+      if (slug) {
+        const route = `/en/${kind}/${slug}`;
+        try { return metadataFromHtml(await loadTextAsset(route + version), route); }
+        catch { forgetTextAsset(route + version); }
+      }
       const index = JSON.parse(await loadTextAsset('/cloudflare-meta-index.json'));
       const key = url.split('?')[0];
       const route = index[key];

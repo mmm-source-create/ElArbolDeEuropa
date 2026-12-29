@@ -12,6 +12,11 @@ function loadExplorer() {
   // The English vocabulary travels apart from the Atlas; an English Atlas
   // mounts only once both have arrived, so it never shows Spanish labels.
   const english = typeof window !== 'undefined' && localeDesdePath(window.location.pathname) === 'en';
+  // The databases are asked for on their own as well: they download together with the Atlas and each one is read in
+  // a task of its own, so the page keeps answering meanwhile.
+  import('../../data/personas.js').catch(() => {});
+  import('../../domain/government/governmentPresentation.js').catch(() => {});
+  import('../public/tables/atlas.js').catch(() => {});
   return explorerRequest ||= Promise.all([import('./Explorer.jsx'), english ? loadEnglishPresentation() : null])
     .then(([module]) => module).catch(error => {
     explorerRequest = null; throw error;

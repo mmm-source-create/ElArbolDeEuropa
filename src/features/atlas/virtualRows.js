@@ -6,7 +6,10 @@ export function layoutRows(rows, measured = new Map()) {
     total += size;
     return entry;
   });
-  return { items, total, byKey: new Map(items.map(row => [row.key, row])) };
+  const byKey = new Map(items.map(row => [row.key, row]));
+  // A packed lane of the timeline holds several people; each one leads to its lane.
+  for (const row of items) for (const {person} of row.people || []) byKey.set(`person:${person.id}`, row);
+  return { items, total, byKey };
 }
 
 export function visibleRowRange(items, top, height, overscan = 240) {

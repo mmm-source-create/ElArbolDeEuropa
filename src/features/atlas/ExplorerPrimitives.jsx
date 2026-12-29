@@ -3,7 +3,6 @@ import {formatHistoricalDate, calendarLabel, historicalDay} from '../../domain/t
 import StoryCollectionTags from '../stories/StoryCollectionTags.jsx';
 import {governmentSummary} from '../../domain/government/governmentPresentation.js';
 import {territoriosDe} from '../../domain/genealogy/personAccessors.js';
-import { useEvidence } from "./useEvidence.js";
 import React, { useState } from "react";
 import { ArrowRight, BookOpen, ChevronDown, ChevronRight, ExternalLink, Flag, Heart, Mail, Scale, X } from "lucide-react";
 import { PERSONAS } from "../../data/personas.js";
@@ -12,7 +11,7 @@ import StoryCollectionBrowser from "../stories/StoryCollectionBrowser.jsx";
 import { CORRECTORES, CORREOS_CORRECCIONES } from "./atlasModel.js";
 import { rutaEntidadLocalizada } from "./atlasRoutes.js";
 import { slugPublico } from "../../domain/people/personLabels.js";
-import {englishLabel,englishStoryRuntime,englishStoryContent} from '../english/v6/englishRuntime.js';
+import {englishLabel,englishStoryName} from '../english/v6/englishRuntime.js';
 
 export function Chip({ label, active, onClick, color, small = false }) {
   const red = parseInt(color?.slice(1, 3) || '5c', 16);
@@ -28,7 +27,7 @@ export function Chip({ label, active, onClick, color, small = false }) {
 }
 
 export const PersonBox = React.memo(function PersonBox({
-  p, cls, accent, style, setRef, onEnter, onLeave, onClick,
+  p, cls, accent, box = null, onEnter, onLeave, onClick,
   hasDescendants = false, descendantsCollapsed = false, onToggleDescendants, showDates = false, year = null, locale = 'es', papalCompact = false, tabStop = true,
 }) {
   const en = locale === 'en';
@@ -61,9 +60,9 @@ export const PersonBox = React.memo(function PersonBox({
     candidates[0].card.click();
   };
   return (
-    <div ref={setRef} className={`${cls}${hasDescendants ? " has-descendants" : ""}`} style={{ '--house': accent, ...style }}
-      onMouseEnter={onEnter} onMouseLeave={onLeave}>
-      <button type="button" className="box-main" data-person-id={p.id} tabIndex={tabStop ? 0 : -1} onClick={onClick} onKeyDown={navigateCard} aria-label={`${p.nombre} · ${roleText}`} aria-pressed={cls.includes('selected')}>
+    <div className={`${cls}${hasDescendants ? " has-descendants" : ""}`} style={{ '--house': accent, ...(box && {position: 'absolute', left: box.x, top: box.y, width: box.w, height: box.h}) }}
+      onMouseEnter={() => onEnter?.(p.id)} onMouseLeave={onLeave}>
+      <button type="button" className="box-main" data-person-id={p.id} tabIndex={tabStop ? 0 : -1} onClick={() => onClick?.(p.id)} onKeyDown={navigateCard} aria-label={`${p.nombre} · ${roleText}`} aria-pressed={cls.includes('selected')}>
         <span className="name" title={p.nombre}><span className={papalCompact?'papal-name':undefined}>{p.id==='AMEDEO8SAB'?(papalCompact?(en?'Felix V':'Félix V'):(en?'Felix V · Amadeus VIII':'Félix V · Amadeo VIII')):p.nombre}</span>{papalCompact && <small className="papal-years">{pontificateYears(p.id)}</small>}</span>
         {papalCompact ? <span className="papal-year-bar" title={pontificateTitle} aria-label={pontificateTitle}><span style={{width:`${Math.max(3,Math.min(100,(historicalDay(pontificate.fin)-historicalDay(pontificate.inicio))/365.25/35*100))}%`}}/></span> : <>
           {showDates && (Number.isFinite(p.nac) || Number.isFinite(p.muer)) && <span className="box-dates">{Number.isFinite(p.nac) ? p.nac : '?'}–{Number.isFinite(p.muer) ? p.muer : '?'}</span>}
@@ -77,7 +76,7 @@ export const PersonBox = React.memo(function PersonBox({
           className={`desc-toggle${descendantsCollapsed ? " is-collapsed" : ""}`}
           onMouseDown={(event) => event.stopPropagation()}
           onKeyDown={(event) => event.stopPropagation()}
-          onClick={(event) => { event.stopPropagation(); onToggleDescendants?.(); }}
+          onClick={(event) => { event.stopPropagation(); onToggleDescendants?.(p.id); }}
           aria-label={`${descendantsCollapsed ? (en ? "Show" : "Abrir") : (en ? "Hide" : "Cerrar")} ${en ? "descendants of" : "descendencia de"} ${p.nombre}`}
           title={`${descendantsCollapsed ? (en ? "Show" : "Abrir") : (en ? "Hide" : "Cerrar")} ${en ? "descendants" : "descendencia"}`}
         >
@@ -92,9 +91,15 @@ export const PersonBox = React.memo(function PersonBox({
 
 export function ModalProyecto({ seccion, onClose, persona, onStartHistoria, locale='es' }) {
   const en=locale==='en',tr=(es,english)=>en?english:es,term=value=>en?englishLabel(value):value;
-  const storyCopy=story=>en?(englishStoryRuntime(story.id)?.content||englishStoryContent(story.id)||{}):{};
-  // 9.3: the bibliography travels with the evidence, downloaded apart.
-  const evidence = useEvidence(seccion === "fuentes");
+  const storyCopy=story=>en&&englishStoryName(story.id)||{};
+  // The bibliography is downloaded when it is opened.
+  const [bibliography, setBibliography] = React.useState(null);
+  React.useEffect(() => {
+    if (seccion !== "fuentes") return undefined;
+    let active = true;
+    import('../../content/sources.js').then(sources => { if (active) setBibliography(sources); }).catch(() => {});
+    return () => { active = false; };
+  }, [seccion]);
   if (!seccion) return null;
   const correos = CORREOS_CORRECCIONES.filter(Boolean);
   const correoPrincipal = correos[0] || "";
@@ -178,13 +183,13 @@ export function ModalProyecto({ seccion, onClose, persona, onStartHistoria, loca
               <div className="project-section-icon"><BookOpen size={17} /></div>
               <p className="project-lead">{tr('El Árbol de Europa se construye como una base de síntesis: combina repertorios genealógicos, biografías académicas, archivos, instituciones culturales y páginas oficiales de casas reinantes. Cuando una filiación, una fecha o un reinado es discutido, se contrasta el dato con varias referencias antes de incorporarlo.','The Tree of Europe is built as a synthesis database, combining genealogical reference works, academic biographies, archives, cultural institutions and official pages of reigning houses. When a relationship, date or reign is disputed, it is checked against several references before being included.')}</p>
 
-              {!evidence && <p className="project-muted" role="status">{tr('Cargando la bibliografía…','Loading the bibliography…')}</p>}
-              {(evidence?.SOURCE_GROUPS || []).map(group => <React.Fragment key={group.title}>
+              {!bibliography && <p className="project-muted" role="status">{tr('Cargando la bibliografía…','Loading the bibliography…')}</p>}
+              {(bibliography?.SOURCE_GROUPS || []).map(group => <React.Fragment key={group.title}>
                 <h3>{term(group.title)}</h3>
                 <ul className="project-source-list">{group.sources.map(source => <li key={source.url}><a href={source.url} target="_blank" rel="noreferrer">{term(source.titulo)} <ExternalLink size={12} /></a>{source.nota && <span>{term(source.nota)}</span>}</li>)}</ul>
               </React.Fragment>)}
               <h3>{tr('Criterios de trabajo','Working principles')}</h3>
-              <ul className="project-method-list">{(evidence?.SOURCE_METHOD || []).map(text => <li key={text}>{term(text)}</li>)}</ul>
+              <ul className="project-method-list">{(bibliography?.SOURCE_METHOD || []).map(text => <li key={text}>{term(text)}</li>)}</ul>
             </>
           )}
 
@@ -206,7 +211,7 @@ export function ModalProyecto({ seccion, onClose, persona, onStartHistoria, loca
               <p className="project-lead">{tr('Recorridos guiados que utilizan el árbol, el mapa, las biografías y la cronología de la propia aplicación. Puedes abandonar el recorrido en cualquier momento y volver a explorar libremente.','Guided journeys through the application’s tree, map, biographies and timeline. You can leave a journey at any time and return to free exploration.')}</p>
               <StoryCollectionBrowser items={HISTORIAS} locale={locale} renderStories={stories => <div className="stories-grid">
                 {stories.map((historia) => {
-                  const copy=storyCopy(historia),storyTitle=copy.titulo||copy.title||historia.titulo,storySubtitle=copy.subtitulo||copy.subtitle||historia.subtitulo;
+                  const copy=storyCopy(historia),storyTitle=copy.title||historia.titulo,storySubtitle=copy.subtitle||historia.subtitulo;
                   return (
                   <article key={historia.id} className={`story-catalog-card${historia.disponible ? " is-available" : " is-coming"}`}>
                     <div className="story-catalog-topline">

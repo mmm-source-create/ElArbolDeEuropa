@@ -3,6 +3,7 @@ import './motion.css';
 
 // `rail` adds the Snap Rail behaviour: the pill previews the option under the
 // pointer with a spring and settles back on the selected one when it leaves.
+// `onIntent` of an option runs when the reader goes towards it, to have ready what it opens.
 export default function SegmentedControl({options, value, onChange, label, id, tabs = false, current, className = '', rail = false}) {
   const root = useRef(null);
   const buttons = useRef(new Map());
@@ -41,7 +42,7 @@ export default function SegmentedControl({options, value, onChange, label, id, t
       aria-controls={tabs ? `${id}-panel-${option.value}` : option.controls}
       aria-selected={tabs ? value === option.value : undefined} aria-pressed={!tabs && !current ? value === option.value : undefined} aria-current={current && value === option.value ? current : undefined}
       tabIndex={tabs && value !== option.value ? -1 : 0} className={value === option.value ? 'is-active' : ''}
-      onPointerEnter={rail ? event => { if (event.pointerType === 'mouse') setPreview(option.value); } : undefined}
+      onPointerEnter={event => { option.onIntent?.(); if (rail && event.pointerType === 'mouse') setPreview(option.value); }} onFocus={option.onIntent}
       onClick={() => { setPreview(null); onChange(option.value); }}>{option.label}</button>)}
   </div>;
 }

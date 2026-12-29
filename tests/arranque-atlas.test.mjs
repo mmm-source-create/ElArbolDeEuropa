@@ -31,7 +31,7 @@ test('las direcciones en inglés: solo viajan las excepciones y las antiguas sig
 
 test('el Atlas no pide las fuentes ni dibuja el árbol entero al abrirse', () => {
   const source = name => readFileSync(`src/features/atlas/${name}`, 'utf8');
-  assert.match(source('Explorer.jsx'), /useEvidence\(soloDocumentados\)/);
+  assert.match(source('Explorer.jsx'), /useDocumentedPeople\(soloDocumentados\)/);
   assert.match(source('AtlasLoader.jsx'), /treeBasePacked\.json\?url/);
   assert.doesNotMatch(source('useTreeViewport.js'), /return viewport;/);
 });

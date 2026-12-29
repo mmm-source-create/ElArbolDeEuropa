@@ -1,5 +1,6 @@
 import {EUROPE_REGIONS} from '../../domain/time/europeTimeline.js';
-import {territoriosDe} from '../../domain/genealogy/personAccessors.js';
+import {gobiernoEfectivo} from '../../domain/government/effectiveGovernment.js';
+import {gobiernosDe,territoriosDe} from '../../domain/genealogy/personAccessors.js';
 import {territorioCoincideConFiltro} from '../../domain/filters/territoryFilters.js';
 import {REINO_COLOR} from '../../cartography/kingdomMaps.js';
 import {groupedGovernmentIntervals} from '../../domain/government/governmentPresentation.js';
@@ -9,14 +10,20 @@ export const EVENT_CATEGORIES={guerra:['Guerras','#c15e4a'],religion:['Religión
 export const timelineX=(year,scale)=>(year-TL_MIN)*scale;
 export function timelineYearAt(x,scale,min,max){return Math.max(min,Math.min(max,Math.round(min+x/scale)));}
 const intervals=new WeakMap();
+// How many territories a person ruled: enough to guess the height of a lane, which is measured once it is drawn.
+const rules=new WeakMap();
+function ruledTerritories(person){if(!rules.has(person))rules.set(person,new Set(gobiernosDe(person).filter(g=>gobiernoEfectivo(g)).map(g=>g.territorio)).size);return rules.get(person);}
 export function timelineGovernments(person){if(!intervals.has(person))intervals.set(person,groupedGovernmentIntervals(person));return intervals.get(person);}
+
+const regions=new WeakMap();
+function regionOf(person){if(!regions.has(person))regions.set(person,EUROPE_REGIONS.find(([,roots])=>territoriosDe(person).some(t=>roots.some(root=>territorioCoincideConFiltro(t,root)))));return regions.get(person);}
 
 // Pack entire labels as well as dated lifespans. Names never collide even
 // when a brief lifespan is narrower than its label at the current scale.
 export function buildTimelineRows(people,scale) {
  const groups=new Map();
  for(const person of people){
-  const region=EUROPE_REGIONS.find(([,roots])=>territoriosDe(person).some(t=>roots.some(root=>territorioCoincideConFiltro(t,root))));
+  const region=regionOf(person);
   const label=region?.[0]||'Otras trayectorias';
   if(!groups.has(label))groups.set(label,{color:REINO_COLOR[region?.[1][0]]||'#9073ad',people:[]});
   const from=anioInicioPersona(person),through=anioFinPersona(person);
@@ -31,7 +38,7 @@ export function buildTimelineRows(people,scale) {
   const lanes=[];
   for(const entry of group.people.toSorted((a,b)=>a.start-b.start||a.person.id.localeCompare(b.person.id))){let lane=lanes.find(l=>l.end+14<=entry.start);if(!lane){lane={people:[],end:0};lanes.push(lane);}lane.people.push(entry);lane.end=entry.end;}
   lanes.forEach((lane,i)=>rows.push({key:`lane:${label}:${i}`,kind:'people',color:group.color,people:lane.people,
-   estimatedSize:Math.max(64,...lane.people.map(({person})=>38+new Set(timelineGovernments(person).map(g=>g.key)).size*7))}));
+   estimatedSize:Math.max(64,...lane.people.map(({person})=>38+ruledTerritories(person)*7))}));
  }
  return rows;
 }

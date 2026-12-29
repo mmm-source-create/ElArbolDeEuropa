@@ -18,14 +18,14 @@ import {reinadosActivos} from "../../domain/government/reigns.js";
 import { PERSONAS } from "../../data/personas.js";
 import { EVENTOS_HISTORICOS, HISTORIAS } from "../../data/historias.js";
 import { DEFAULT_LOCALE, SITE, localeDesdePath, t } from "../../app/i18n.js";
-import { textoBusquedaPersona } from "../../domain/people/personPresentation.js";
+import {searchPeople} from './peopleSearch.js';
 import { OTRAS_DINASTIAS, GRUPOS_DINASTICOS, getCategoriaDinastía } from "../../domain/genealogy/dynasties.js";
 import { SIN_FECHA, normalizaTexto, CATEGORIAS_TITULO, FILTROS_RELACION, ACCENTS, TIMELINE_SCALES, TIMELINE_FIXED_COLUMN, categoriasDeTitulo, cumpleFiltroRelacion } from "./atlasModel.js";
 import { slugPublico } from "../../domain/people/personLabels.js";
 import { rutaEntidadLocalizada, slugPersonaPorLocale, rutaPublicaDesdePath, personaIdDesdeRuta, valorPorSlug } from "./atlasRoutes.js";
 import { setMetaContent, ensureCanonical, setHreflangAlternates } from "../public/headMetadata.js";
 import { BY_ID, HIJOS_POR_ID, listaAmantes, siglosDePersona, fechasIncompletas, estaVivaEn, listaParejas } from "../../domain/genealogy/relations.js";
-import { splitPartnerComponents, computeTreeLayout, routeFamilyConnectors } from "../../domain/genealogy/treeLayout.js";
+import { splitPartnerComponents, computeTreeLayout } from "../../domain/genealogy/treeLayout.js";
 import { layoutSelection, SELECTION_TREE_LIMIT } from "../../domain/genealogy/selectionTree.js";
 import {
   ancestorsOf, descendantsOf, conjuntoFoco, buildGraph,
@@ -36,6 +36,9 @@ import { PersonBox } from "./ExplorerPrimitives.jsx";
 import {connectionTree,connectionFromSearch,connectionUrl,routeConnection,CONNECTION_LIMIT} from "../connections/connectionTree.js";
 import {selectionEdges,edgePath} from "../connections/selectionLayout.js";
 import ExplorerView from "./ExplorerView.jsx";
+import {viewsFromLocation} from './atlasViews.js';
+import {MOBILE_ATLAS_QUERY} from './panelLayout.js';
+import {useFamilyRouting} from './useFamilyRouting.js';
 import { useTreeViewport } from "./useTreeViewport.js";
 import { fitPeople, intersectsViewport, pathBounds, uncoveredArea } from "./treeViewport.js";
 import { useVirtualRows } from "./useVirtualRows.js";
@@ -51,9 +54,10 @@ import { describeView } from "./savedViews.js";
 import { useShareStatus } from "./useShareStatus.js";
 import { useDragScroll } from "./useDragScroll.js";
 import {TREE_ZOOM, clampZoom, useTreeZoom, zoomFromSearch} from './useTreeZoom.js';
-import { useEvidence } from "./useEvidence.js";
+import {useDocumentedPeople} from "./useDocumentedPeople.js";
 import {applyEnglishPersonPresentation,englishLabel,englishPresentationReady,loadEnglishPresentation} from '../english/v6/englishRuntime.js';
 
+const NO_ROWS = [], NOBODY = new Set();
 // Largest tree that keeps its people on screen while a connection is drawn.
 const CONNECTION_TREE_LIMIT = 150;
 // Three kinds of family line. Their colours follow the theme (atlas-tree.css).
@@ -62,7 +66,6 @@ const FAMILY_LINE = {
   lineage: {tone: 'is-lineage', order: 1, strokeWidth: 1.65},
   close: {tone: 'is-close', order: 2, strokeWidth: 2.05},
 };
-const SEARCH_TEXT_BY_ID = Object.fromEntries(PERSONAS.map(persona => [persona.id, normalizaTexto([textoBusquedaPersona(persona), nombrePrincipal(persona)].join(" "))]));
 
 export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loading = false, loadError = false, onRetry, ready = true }) {
   const familyData = useMemo(() => familyIndex(PERSONAS), []);
@@ -98,10 +101,8 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     loadEnglishPresentation().then(() => { if (active) setEnglishReady(true); }).catch(() => {});
     return () => { active = false; };
   }, [locale, englishReady]);
-  if (locale === 'en' && englishReady) {
-    applyEnglishPersonPresentation(PERSONAS);
-    for (const person of PERSONAS) SEARCH_TEXT_BY_ID[person.id]=normalizaTexto([textoBusquedaPersona(person),nombrePrincipal(person)].join(' '));
-  }
+  const english = locale === 'en' && englishReady;
+  useMemo(() => { if (english) applyEnglishPersonPresentation(PERSONAS); }, [english]);
   const [papalCompact, setPapalCompact] = useState(savedSession?.papalCompact !== false);
   const [europeView, setEuropeView] = useState(savedSession?.europeView || {eventCategory:'all',governmentQuery:'',governmentRegion:'all',peopleLimit:8});
   const updateEuropeView = patch => setEuropeView(value => ({...value,...patch}));
@@ -151,10 +152,8 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
 
   const [shareStatus, mostrarEstadoCompartir] = useShareStatus();
   const [collapsedIds, setCollapsedIds] = useState(savedSession?.collapsedIds ?? []);
-  const [vistasActivas, setVistasActivas] = useState(() => savedSession?.vistasActivas ?? {
-    arbol: true,
-    mapa: typeof window !== 'undefined' && !window.matchMedia('(max-width: 700px)').matches,
-  });
+  const [vistasActivas, setVistasActivas] = useState(() => savedSession?.vistasActivas
+    ?? viewsFromLocation(window.location, {byId: BY_ID, stories: HISTORIAS, phone: window.matchMedia(MOBILE_ATLAS_QUERY).matches}));
   const { panelesVisibles, filterSectionsOpen, bioSectionsOpen, alternarPanelAuxiliar, alternarSeccionFiltro, alternarSeccionBio, restoreAtlasLayout } = useAtlasLayout(savedSession, restorePanels);
   const [atlasExpansionFeedback, setAtlasExpansionFeedback] = useState(null);
   const [personHistory, setPersonHistory] = useState(savedSession?.personHistory ?? { ids: [], index: -1 });
@@ -560,19 +559,19 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     return true;
   };
 
-  // 15.6.0: the evidence comes with whatever shows it: here, the «documented» filter,
-  // which shows nobody rather than everybody until it arrives.
-  const evidence = useEvidence(soloDocumentados);
-  const documentedPeopleSet = useMemo(() => soloDocumentados
-    ? new Set(evidence ? PERSONAS.filter(evidence.hasDocumentedClaim).map(person => person.id) : []) : null, [soloDocumentados, evidence]);
-  const visiblePeople = useMemo(() => PERSONAS.filter(matches), [atlasSet, connectionVisible, hiddenByCollapse, focoSet, soloFavoritos, favoritosSet, soloDocumentados, documentedPeopleSet, territorios, dinastias, titulos, siglos, relaciones, opciones.otrasDinastias,anioGlobal,territorialFilterMode]);
-  const timelinePeople=atlasScene==='europa'?PERSONAS:visiblePeople;
-  const timelineRows = useMemo(()=>timelineMode === 'eventos' ? [] : buildTimelineRows(timelinePeople,timelinePxPerYear),[timelinePeople,timelinePxPerYear,timelineMode]);
+  // The «documented» filter asks for its list of people, and shows nobody rather than everybody until it arrives.
+  const documentedPeople = useDocumentedPeople(soloDocumentados);
+  const documentedPeopleSet = soloDocumentados ? documentedPeople : null;
+  // The year only decides who appears when a territory is chosen (who ruled there then).
+  const filterYear = territorios.length ? anioGlobal : null;
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const visiblePeople = useMemo(() => PERSONAS.filter(matches), [atlasSet, connectionVisible, hiddenByCollapse, focoSet, soloFavoritos, favoritosSet, soloDocumentados, documentedPeopleSet, territorios, dinastias, titulos, siglos, relaciones, opciones.otrasDinastias, filterYear, territorialFilterMode]);
+  // The lanes are packed only while the timeline is on screen.
+  const showTimelineRows = mostrarCronologia && atlasScene === 'atlas' && timelineMode !== 'eventos';
+  const timelineRows = useMemo(() => showTimelineRows ? buildTimelineRows(visiblePeople, timelinePxPerYear) : NO_ROWS, [showTimelineRows, visiblePeople, timelinePxPerYear]);
   const timelineVirtual = useVirtualRows(timelineRows, tlScrollRef, timelineListRef, mostrarCronologia);
-  // A packed lane can contain several people; all retain their own navigation anchor.
-  for(const row of timelineVirtual.items) for(const entry of row.people || []) timelineVirtual.byKey.set(`person:${entry.person.id}`,row);
-  const visibleIds = visiblePeople.map((persona) => persona.id);
-  const visibleSignature = visibleIds.join("|");
+  const visibleIds = useMemo(() => visiblePeople.map((persona) => persona.id), [visiblePeople]);
+  const visibleSignature = useMemo(() => visibleIds.join("|"), [visibleIds]);
   // 6.3.2: una selección parcial calcula sus propias filas (hermanos juntos,
   // hijos una fila por debajo); el árbol completo usa la base precalculada.
   const selectionTree = useMemo(() => {
@@ -615,7 +614,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     return boxes.reduce((near, box) => !near || far(box) < far(near) ? box : near, null)?.id;
   }, [renderedTreeUnits, seleccion?.id, treeViewport]);
   // The canvas has a minimum width; `people` is where the last person ends.
-  const canvasSize = { w: treeLayout.width, h: treeLayout.height, people: treeLayout.units.reduce((end, unit) => Math.max(end, unit.x + unit.width), 0) };
+  const canvasSize = useMemo(() => ({ w: treeLayout.width, h: treeLayout.height, people: treeLayout.units.reduce((end, unit) => Math.max(end, unit.x + unit.width), 0) }), [treeLayout]);
 
   const queueViewport = useViewportTask((task, secondPass) => {
     const tree = scrollRef.current, timeline = tlScrollRef.current, list = timelineListRef.current;
@@ -703,13 +702,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
   // según los filtros de chips (si una persona está oculta por un filtro,
   // no tiene sentido "encontrarla" con el buscador).
   const queryTrim = normalizaTexto(query);
-  const searchMatchIds = useMemo(() => {
-    if (!queryTrim) return [];
-    return PERSONAS.filter((persona) => {
-      return SEARCH_TEXT_BY_ID[persona.id].includes(queryTrim);
-    }).map((persona) => persona.id);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [queryTrim]);
+  const searchMatchIds = useMemo(() => searchPeople(queryTrim, english ? 'en' : 'es'), [queryTrim, english]);
   const searchMatchSet = useMemo(() => new Set(searchMatchIds), [searchMatchIds]);
   const searchSignature = searchMatchIds.join("|");
   const searchCurrentId = searchMatchIds.length ? searchMatchIds[((currentSearchIndex % searchMatchIds.length) + searchMatchIds.length) % searchMatchIds.length] : null;
@@ -736,24 +729,14 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
   const limpiarSoloFiltros = () => { setTerritorios([]); setDinastias([]); setTitulos([]); setSiglos([]); setRelaciones([]); setSoloFavoritos(false); setSoloDocumentados(false); };
   const limpiar = () => { setQuery(""); limpiarSoloFiltros(); };
 
-  const lineage = hovered
-    ? ancestorsOf(hovered)
-    : (seleccion?.id ? ancestorsOf(seleccion.id) : new Set());
+  const relacionFocoId = hovered || seleccion?.id || null;
+  const lineage = useMemo(() => relacionFocoId ? ancestorsOf(relacionFocoId) : NOBODY, [relacionFocoId]);
 
   const groupsByRow = useMemo(() => computeParentGroups(PERSONAS, treeGen), [treeGen]);
 
-  const routing = useMemo(() => routeFamilyConnectors({
-    groupsByRow,
-    positions,
-    pairContacts: treeLayout.pairContacts,
-    gen: treeGen,
-    rows: visibleRows,
-    rowBands: treeLayout.rowBands,
-    canvasWidth: treeLayout.width,
-  }), [groupsByRow, positions, treeLayout.pairContacts, treeGen, visibleRows, treeLayout.rowBands, treeLayout.width]);
+  const routing = useFamilyRouting({groupsByRow, treeLayout, treeGen, visibleRows});
 
-  const relacionFocoId = hovered || seleccion?.id || null;
-  const amantesFoco = new Set(relacionFocoId ? listaAmantes(BY_ID[relacionFocoId]) : []);
+  const amantesFoco = useMemo(() => new Set(relacionFocoId ? listaAmantes(BY_ID[relacionFocoId]) : []), [relacionFocoId]);
 
   const styleForFamilyLine = ({ parentIds, childIds, allChildIds = childIds, childId = null }) => {
     const relevantChildren = childId ? [childId] : childIds;
@@ -791,26 +774,22 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     return <path key={`connection-${edge.from}-${edge.to}`} className={`connection-line is-${edge.type}`} d={d || edgePath(edge, positions, i)} fill="none"/>;
   });
 
-  // Only the lines that cross the part of the tree in view are drawn: the whole tree has more than five thousand.
-  const connectorBounds = useMemo(() => new Map(), [routing]);
-  const lineInView = d => {
-    if (!d) return false;
-    if (!connectorBounds.has(d)) connectorBounds.set(d, pathBounds(d));
-    return intersectsViewport(connectorBounds.get(d), treeViewport);
-  };
   const familyLine = (key, part, d, {order: _order, tone, ...lineStyle}) => <path key={`family-${key}-${part}`}
     className={`family-connector family-connector-${part.split('-')[0]} ${tone}`} d={d} fill="none" strokeLinecap="round" strokeLinejoin="round" {...lineStyle}/>;
 
+  // Only the lines that cross the part of the tree in view are drawn: the whole tree has more than five thousand.
   // The lines of the chosen person's family go last, so that no other line crosses over them.
-  const connectors = routing.families.flatMap(family => {
-    const trunk = lineInView(family.trunkD), buses = (family.busDs || []).map((d, index) => [d, index]).filter(([d]) => lineInView(d));
-    const branches = family.branches.filter(branch => lineInView(branch.d));
-    return trunk || buses.length || branches.length ? [{family, trunk, buses, branches, shared: styleForFamilyLine(family)}] : [];
-  }).sort((a, b) => a.shared.order - b.shared.order).map(({family, trunk, buses, branches, shared}) => <React.Fragment key={`family-${family.key}`}>
-    {trunk && familyLine(family.key, 'trunk', family.trunkD, shared)}
-    {buses.map(([d, index]) => familyLine(family.key, `bus-${index}`, d, shared))}
-    {branches.map(branch => familyLine(family.key, `branch-${branch.childId}`, branch.d, styleForFamilyLine({...family, childId: branch.childId})))}
-  </React.Fragment>);
+  const connectors = useMemo(() => {
+    const inView = line => intersectsViewport(line.bounds, treeViewport);
+    return routing.lines.filter(inView).flatMap(({family, parts}) => {
+      const shown = parts.filter(inView);
+      return shown.length ? [{family, shown, shared: styleForFamilyLine(family)}] : [];
+    }).sort((a, b) => a.shared.order - b.shared.order).map(({family, shown, shared}) => <React.Fragment key={`family-${family.key}`}>
+      {shown.map(({part, d, childId}) => familyLine(family.key, part, d, childId ? styleForFamilyLine({...family, childId}) : shared))}
+    </React.Fragment>);
+    // styleForFamilyLine reads the person in focus, their ancestors and the connection being drawn.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [routing, treeViewport, relacionFocoId, lineage, connectionSet]);
 
   // 6.3.2: una pareja que la selección deja en filas contiguas se une con una
   // línea discontinua entre sus fichas.
@@ -823,13 +802,17 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
       strokeWidth={focus ? 2.05 : 1.25}/>;
   });
 
-  const papalLines = connectionSet && connectionVisible === connectionSet ? [] : papalSuccessionPaths(positions).filter(({d}) => lineInView(d)).map(({from, to, kind, d}) =>
+  const papal = useMemo(() => ({
+    lines: papalSuccessionPaths(positions).filter(({d}) => d).map(line => ({...line, bounds: pathBounds(line.d)})),
+    vacancies: papalVacancyMarkers(positions).map(marker => ({...marker, bounds: {x: marker.x, y: marker.y, width: marker.w, height: marker.h}})),
+  }), [positions]);
+  const papalLines = connectionSet && connectionVisible === connectionSet ? [] : papal.lines.filter(({bounds}) => intersectsViewport(bounds, treeViewport)).map(({from, to, kind, d}) =>
     <path key={`papal-${from}-${to}`} className="papal-succession-connector" d={d}
       fill="none" stroke="#9B8246" strokeWidth={2} strokeDasharray="7 5">
       <title>{({roman:locale==='en'?'Papal succession':'Sucesión pontificia',succession:locale==='en'?'Succession within an obedience':'Sucesión dentro de una obediencia',split:locale==='en'?'Rival obedience':'Obediencia rival',council:locale==='en'?'Conciliar settlement':'Resolución conciliar',deposition:locale==='en'?'Deposition at Constance; Benedict XIII continued his claim':'Deposición en Constanza; Benedicto XIII mantuvo su pretensión',reconciliation:locale==='en'?'Felix V’s resignation and recognition of Nicholas V, 1449':'Renuncia de Félix V y reconocimiento de Nicolás V, 1449'})[kind]}</title>
     </path>);
 
-  const vacancyLabels = connectionSet ? [] : papalVacancyMarkers(positions).filter(v => intersectsViewport({x:v.x,y:v.y,width:v.w,height:v.h}, treeViewport)).map(v => <div key={`vacancy-${v.from}`} className="papal-vacancy" role="note" aria-label={`${v.romanOnly?(locale==='en'?'Roman see vacant':'Sede romana vacante'):'Sede vacante'} · ${formatHistoricalDate(v.inicio,locale)} – ${formatHistoricalDate(v.fin,locale)} · ${calendarLabel(v.inicio.calendario,locale)}`} style={{left:v.x,top:v.y,width:v.w,height:v.h}} title={`${formatHistoricalDate(v.inicio,locale)} – ${formatHistoricalDate(v.fin,locale)} · ${calendarLabel(v.inicio.calendario,locale)}`}>
+  const vacancyLabels = connectionSet ? [] : papal.vacancies.filter(({bounds}) => intersectsViewport(bounds, treeViewport)).map(v => <div key={`vacancy-${v.from}`} className="papal-vacancy" role="note" aria-label={`${v.romanOnly?(locale==='en'?'Roman see vacant':'Sede romana vacante'):'Sede vacante'} · ${formatHistoricalDate(v.inicio,locale)} – ${formatHistoricalDate(v.fin,locale)} · ${calendarLabel(v.inicio.calendario,locale)}`} style={{left:v.x,top:v.y,width:v.w,height:v.h}} title={`${formatHistoricalDate(v.inicio,locale)} – ${formatHistoricalDate(v.fin,locale)} · ${calendarLabel(v.inicio.calendario,locale)}`}>
     <span>{v.romanOnly ? (locale==='en'?'Roman line vacant':'Sede romana vacante') : (locale==='en'?'Sede vacante':'Sede vacante')}</span><small>{v.inicio.valor.slice(0,4)}–{v.fin.valor.slice(0,4)}</small>
   </div>);
 
@@ -1421,24 +1404,11 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     }
   };
   
-  const getBoxHandlers = (id) => {
-    const p = BY_ID[id];
-    return {
-      onEnter: () => {
-        setHovered(id);
-      },
-      onLeave: () => {
-        setHovered(null);
-      },
-      onClick: () => {
-        if (typeof handleBoxClick === 'function') {
-          handleBoxClick(p);
-        } else {
-          seleccionarPersonaPorId(p.id);
-        }
-      }
-    };
-  };
+  // The cards receive the same functions in every render, so that pointing at one does not redraw the rest.
+  const boxClick = useRef(null);
+  useLayoutEffect(() => { boxClick.current = handleBoxClick; });
+  const leaveBox = useCallback(() => setHovered(null), []);
+  const clickBox = useCallback(id => boxClick.current(BY_ID[id]), []);
 
   // Centraliza el cálculo de clases y eventos de cada ficha del árbol.
   const renderPersonBox = (id, boxLayout) => {
@@ -1458,7 +1428,6 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
       if (!vivasEnFechaSet.has(id)) cls += " year-inactive";
       if (gobernandoEnFechaSet.has(id)) cls += " year-ruling";
     }
-    const h = getBoxHandlers(id);
     return (
       <PersonBox
         key={id}
@@ -1468,21 +1437,15 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
         year={anioGlobal}
         cls={cls}
         accent={ACCENTS[p.dinastia] || ACCENTS[getCategoriaDinastía(p.dinastia)] || "#71717A"}
-        style={boxLayout ? {
-          position: "absolute",
-          left: boxLayout.x,
-          top: boxLayout.y,
-          width: boxLayout.w,
-          height: boxLayout.h,
-        } : undefined}
-        onEnter={h.onEnter}
-        onLeave={h.onLeave}
-        onClick={h.onClick}
+        box={boxLayout}
+        onEnter={setHovered}
+        onLeave={leaveBox}
+        onClick={clickBox}
         tabStop={id === tabStopId}
         showDates={zoom >= 0.65}
         hasDescendants={mode !== "conexion" && (HIJOS_POR_ID[id] || []).length > 0}
         descendantsCollapsed={collapsedSet.has(id)}
-        onToggleDescendants={() => toggleDescendants(id)}
+        onToggleDescendants={toggleDescendants}
       />
     );
   };
@@ -1568,12 +1531,12 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     setSeleccion(BY_ID[id]);
     changeAtlasScope(ids, { center: id });
   };
-  const familyBranches = seleccion ? {
+  const familyBranches = useMemo(() => seleccion ? {
     family: familyIds(familyData, seleccion.id),
     ancestors: [...ancestorsOf(seleccion.id)],
     descendants: [...descendantsOf(seleccion.id)],
-  } : { family: [], ancestors: [], descendants: [] };
-  const additions = Object.fromEntries(Object.entries(familyBranches).map(([kind, ids]) => [kind, atlasSet ? ids.filter(id => !atlasSet.has(id)) : []]));
+  } : { family: [], ancestors: [], descendants: [] }, [familyData, seleccion]);
+  const additions = useMemo(() => Object.fromEntries(Object.entries(familyBranches).map(([kind, ids]) => [kind, atlasSet ? ids.filter(id => !atlasSet.has(id)) : []])), [familyBranches, atlasSet]);
   const expandFamily = (kind) => {
     if (historiaActiva || !seleccion || atlasIds === null || !additions[kind]?.length) return;
     const count = additions[kind].length;
@@ -1648,7 +1611,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     territorialFilterMode, setTerritorialFilterMode, filterSectionsOpen,
     bioSectionsOpen, personHistory, modoTrabajo, setModoTrabajo,
     alternarSeccionFiltro, alternarSeccionBio,
-    graph, favoritosSet, timelinePeople, timelinePxPerYear, timelineTrackWidth,
+    graph, favoritosSet, timelinePeople: atlasScene === 'europa' ? PERSONAS : visiblePeople, timelinePxPerYear, timelineTrackWidth,
     eventosOrdenados, eventoSeleccionado,
     historiaActiva, opciones, personaBio, toggle, focoSet,
     hiddenByCollapse, fechaMes, cambiarFechaAtlas, actualizarAnioDesdeRango, confirmarAnioEscrito, restablecerAnio, moverAnioHistoria, alternarReproduccionHistoria,

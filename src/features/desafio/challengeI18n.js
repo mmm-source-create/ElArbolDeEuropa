@@ -1,4 +1,5 @@
-import {englishLabel,englishNote} from '../english/v6/atlasPresentation.js';
+import {englishLabel} from '../english/v6/atlasNames.js';
+import {englishNote} from '../english/v6/atlasNotes.js';
 
 const EXACT={
  'Fácil':'Easy','Intermedio':'Intermediate','Difícil':'Hard','Experto':'Expert',

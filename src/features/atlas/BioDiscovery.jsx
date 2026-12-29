@@ -1,6 +1,6 @@
 import {territoriosDe} from '../../domain/genealogy/personAccessors.js';
 import { useMemo } from "react";
-import {englishStoryRuntime,englishStoryContent} from '../english/v6/englishRuntime.js';
+import {englishStoryName} from '../english/v6/englishRuntime.js';
 
 export default function BioDiscovery({
   persona,
@@ -18,7 +18,7 @@ export default function BioDiscovery({
   locale='es',
 }) {
   const en=locale==='en',tr=(es,english)=>en?english:es;
-  const storyTitle=story=>en?(englishStoryRuntime(story.id)?.content?.titulo||englishStoryContent(story.id)?.title||story.titulo):story.titulo;
+  const storyTitle=story=>en?(englishStoryName(story.id)?.title||story.titulo):story.titulo;
   const sugerencias = useMemo(() => {
     if (!persona) return { epoca: [], historias: [] };
     const familia = new Set([
@@ -54,11 +54,13 @@ export default function BioDiscovery({
           const pInicio = Number.isFinite(p.nac) ? p.nac : Number.isFinite(p.muer) ? p.muer - 60 : null;
           const pFin = Number.isFinite(p.muer) ? p.muer : Number.isFinite(p.nac) ? p.nac + 65 : null;
           return Number.isFinite(pInicio) && Number.isFinite(pFin) && inicio <= pFin && pInicio <= fin;
-        }).sort((a, b) => {
-          const comunesA = territoriosDe(a).filter((r) => territoriosPersona.has(r)).length;
-          const comunesB = territoriosDe(b).filter((r) => territoriosPersona.has(r)).length;
-          return comunesB - comunesA || relevancia(b) - relevancia(a) || distancia(a) - distancia(b) || a.nombre.localeCompare(b.nombre, "es");
-        }).slice(0, 3)
+        }).map((p) => ({p, comunes: territoriosDe(p).filter((r) => territoriosPersona.has(r)).length}))
+          // Only those who share the most territories are compared further: there may be a thousand contemporaries.
+          .sort((a, b) => b.comunes - a.comunes)
+          .filter((item, index, all) => index < 3 || item.comunes === all[2].comunes)
+          .map(({p, comunes}) => ({p, comunes, peso: relevancia(p), lejos: distancia(p)}))
+          .sort((a, b) => b.comunes - a.comunes || b.peso - a.peso || a.lejos - b.lejos || a.p.nombre.localeCompare(b.p.nombre, "es"))
+          .slice(0, 3).map(({p}) => p)
       : [];
 
     const relacionadas = historias

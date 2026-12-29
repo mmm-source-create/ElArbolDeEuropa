@@ -48,6 +48,7 @@ import {
 } from "../../cartography/kingdomMaps.js";
 import { reinadosActivos } from "../../domain/government/reigns.js";
 import {authorityFill} from './authorityPatterns.js';
+import {useEnglishNotes} from '../english/v6/useEnglishNotes.js';
 import {englishLabel,englishNote} from '../english/v6/englishRuntime.js';
 import {motionReduced} from '../../ui/motion.js';
 import {conciseMapNote} from '../../cartography/mapNotes.js';
@@ -125,7 +126,7 @@ function viewBoxString(box) {
 export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSelectTerritorio, onSelectPersona, initialViewport = null, onViewportChange, panorama = false, locale = 'es' }) {
   const en=locale==='en',tr=(es,english)=>en?english:es,term=value=>en?englishLabel(value):value,note=value=>en?englishNote(value):value;
   // 6.3.5: a layer note keeps only what concerns the chosen year; an untranslated one is not shown in English.
-  const mapNote=value=>{if(!value)return null;const text=en?englishNote(value):value;if(en&&text===value)return null;return conciseMapNote(text,anioGlobal,locale);};
+  const mapNote=value=>{if(!value)return null;const text=en?englishNote(value):value;if(!text)return null;if(en&&text===value)return null;return conciseMapNote(text,anioGlobal,locale);};
   // EU V Locations is the Atlas map. The old Provinces SVG remains only as
   // the geometric source for the migration crosswalk.
   const containerRef = useRef(null);
@@ -156,6 +157,7 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
   const [mapError, setMapError] = useState(false);
   const [mapAttempt, setMapAttempt] = useState(0);
   const [selectedRegionId, setSelectedRegionId] = useState(null);
+  useEnglishNotes(en && Boolean(selectedRegionId));
   const [pilotData, setPilotData] = useState(null);
   // The precomputed timeline paints the year at once; the panorama is only
   // computed here if it failed to load or does not cover the year.

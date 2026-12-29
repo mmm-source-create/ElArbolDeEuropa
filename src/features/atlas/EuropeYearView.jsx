@@ -21,7 +21,8 @@ import {governmentSummary} from '../../domain/government/governmentPresentation.
 import {IMAGENES_PERSONAS} from '../../data/imagenesPersonas.js';
 import {responsiveImage} from '../../utils/responsiveImage.js';
 import {slugPublico} from '../../domain/people/personLabels.js';
-import {englishLabel,englishNote} from '../english/v6/englishRuntime.js';
+import {useEnglishNotes} from '../english/v6/useEnglishNotes.js';
+import {englishLabel,englishNote,englishEventNote} from '../english/v6/englishRuntime.js';
 import {translatedEquivalent} from '../english/routes.js';
 import {englishStoryTitle, englishProtagonistReason} from '../english/europePresentation.js';
 import './europe-panorama.css';
@@ -48,6 +49,9 @@ const jumpTo=id=>document.getElementById(id)?.closest('section')?.scrollIntoView
 
 export default function EuropeYearView({year,month=null,onSelect,onEvent,onYearChange,onDateChange,timeline,locale='es',viewState,onViewStateChange}) {
  const en=locale==='en',tr=(es,english)=>en?english:es,term=value=>en?englishLabel(value):value,note=value=>en?englishNote(value):value;
+ // The notes are inside closed details: they are asked for on the first press in the view.
+ const [touched,setTouched]=useState(false);
+ useEnglishNotes(en&&touched);
  const [localView,setLocalView]=useState({peopleLimit:8,eventCategory:'all',governmentQuery:'',governmentRegion:'all'});
  const view=viewState || localView;
  const updateView=patch=>onViewStateChange ? onViewStateChange(patch) : setLocalView(value=>({...value,...patch}));
@@ -66,7 +70,7 @@ export default function EuropeYearView({year,month=null,onSelect,onEvent,onYearC
  // 7.0.0: a month of 1789–1815 is shown only once chosen; the URL keeps `anio`.
  const shownMonth=month?effectiveMonth(year,month):null;
  const changeDate=onDateChange||(({year:next})=>onYearChange(next));
- return <main className="europe-panorama" aria-labelledby="europe-panorama-title">
+ return <main className="europe-panorama" onClickCapture={touched?undefined:()=>setTouched(true)} aria-labelledby="europe-panorama-title">
   <header className="europe-heading"><div><h1 id="europe-panorama-title">{tr('Europa en','Europe in')} <em>{shownMonth?formatMonth(shownMonth,locale):year}</em></h1></div><div className="europe-heading-actions"><nav className="europe-jump" aria-label={tr('Secciones de esta vista','Sections in this view')}>{JUMPS.map(([target,label,Icon])=><button key={target} type="button" onClick={()=>jumpTo(target)}><Icon size={14} aria-hidden="true"/>{term(label)}</button>)}</nav><ShareView year={year} month={shownMonth} locale={locale}/></div></header>
   <EuropeDateBar year={year} month={shownMonth} onDateChange={changeDate} locale={locale}/>
   <div className="europe-overview">
@@ -78,7 +82,7 @@ export default function EuropeYearView({year,month=null,onSelect,onEvent,onYearC
     {shownMonth&&<h3 className="europe-events-year">{tr('Durante el año','During the year')}</h3>}
     {categories.length>1&&<div className="europe-filter-pills" role="group" aria-label={tr('Tipo de acontecimiento','Event type')}><button type="button" aria-pressed={currentCategory==='all'} onClick={()=>updateView({eventCategory:'all'})}>{tr('Todos','All')} <b>{result.eventos.length}</b></button>{categories.map(c=><button key={c} type="button" style={{'--event-color':EVENT_CATEGORIES[c]?.[1]||'var(--eade-muted)'}} aria-pressed={currentCategory===c} onClick={()=>updateView({eventCategory:c})}><i aria-hidden="true"/>{term(EVENT_CATEGORIES[c]?.[0]||c)} <b>{result.eventos.filter(e=>(e.categoria||'otros')===c).length}</b></button>)}</div>}
     {!events.length&&<p className="europe-empty">{tr('No hay hitos registrados para este año y categoría. Puedes explorar otro año en la línea temporal.','No milestones are recorded for this year and category. Explore another year on the timeline.')}</p>}
-    <ol>{events.map(event=><li key={event.id}><small>{event.hasta&&event.hasta!==(event.desde??event.anio)?`${event.desde??event.anio}–${event.hasta} · `:''}{term(EVENT_CATEGORIES[event.categoria]?.[0]||event.categoria)}</small><button type="button" onClick={()=>onEvent(event)}>{term(event.titulo)}</button><p>{note(event.descripcion)}</p>{event.personas?.length>0&&<div className="europe-event-people">{event.personas.map(id=>{const p=PERSONAS.find(p=>p.id===id);return p?<button key={id} onClick={()=>onSelect(id)}>{p.nombre}</button>:null;})}</div>}</li>)}</ol>
+    <ol>{events.map(event=><li key={event.id}><small>{event.hasta&&event.hasta!==(event.desde??event.anio)?`${event.desde??event.anio}–${event.hasta} · `:''}{term(EVENT_CATEGORIES[event.categoria]?.[0]||event.categoria)}</small><button type="button" onClick={()=>onEvent(event)}>{term(event.titulo)}</button><p>{en?englishEventNote(event):event.descripcion}</p>{event.personas?.length>0&&<div className="europe-event-people">{event.personas.map(id=>{const p=PERSONAS.find(p=>p.id===id);return p?<button key={id} onClick={()=>onSelect(id)}>{p.nombre}</button>:null;})}</div>}</li>)}</ol>
    </section>
   </div>
   <EuropeMonthChanges year={year} month={effectiveMonth(year,shownMonth)} locale={locale} onSelect={onSelect}/>

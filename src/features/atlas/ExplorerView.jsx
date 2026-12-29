@@ -40,20 +40,22 @@ import "./view/atlas-canvas.css";
 import "./view/atlas-profile.css";
 import "./view/atlas-phone.css";
 import './view/atlas-map.css';
+import {loadEuropeYearView} from './loadEuropeYearView.js';
 import AtlasToolbar, {AtlasFiltersToggle, AtlasViews} from './view/AtlasToolbar.jsx';
 import {AtlasYearBar} from './view/AtlasTopbar.jsx';
 import FocusBar from './view/FocusBar.jsx';
 import AtlasFiltersPanel from './view/AtlasFiltersPanel.jsx';
 import AtlasTreeStage from './view/AtlasTreeStage.jsx';
 import AtlasBiographyPanel from './view/AtlasBiographyPanel.jsx';
+import {useEnglishNotes} from '../english/v6/useEnglishNotes.js';
 import {englishLabel,englishNote} from '../english/v6/englishRuntime.js';
 
-const SEARCH_DYNASTIES = [...new Set(PERSONAS.map(persona => persona.dinastia).filter(isNamedDynasty))];
+let dynasties = null;
+const searchDynasties = () => dynasties ||= [...new Set(PERSONAS.map(persona => persona.dinastia).filter(isNamedDynasty))];
 const SEARCH_TERRITORIES = Object.keys(TERRITORIOS);
 
 // The map brings its own borders and rules: the tree does not wait for them.
 const AtlasMapStage = React.lazy(() => import('./view/AtlasMapStage.jsx'));
-const loadEuropeYearView = () => import('./EuropeYearView.jsx');
 const EuropeYearView = React.lazy(loadEuropeYearView);
 
 export default function ExplorerView({ vm, loading = false, loadError = false, onRetry, ready = true }) {
@@ -207,13 +209,6 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
   const regionesDinasticas = React.useMemo(() => dynastyRegions(PERSONAS, opciones.dinastias), [opciones.dinastias]);
   // Changing scene slides the whole view; the inactive pane is hidden once it settles.
   const reducedMotion = useReducedMotion();
-  // Warm the Europa scene once the Atlas is idle, so the slide reveals content.
-  React.useEffect(() => {
-    if (!ready) return;
-    const idle = window.requestIdleCallback || (callback => setTimeout(callback, 1500));
-    const handle = idle(() => { loadEuropeYearView().catch(() => {}); });
-    return () => (window.cancelIdleCallback || clearTimeout)(handle);
-  }, [ready]);
   // The sticky Atlas toolbar sits right under the site header, whatever its height.
   React.useEffect(() => {
     const header = document.querySelector('.site-header');
@@ -247,11 +242,12 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
     const timer = setTimeout(() => setSceneSliding(false), 650);
     return () => clearTimeout(timer);
   }, [atlasScene, reducedMotion]);
+  const notesReady = useEnglishNotes(en && Boolean(queryTrim));
   const searchResults = React.useMemo(() => atlasSearch(queryTrim, {
-    people: PERSONAS, dynasties: SEARCH_DYNASTIES, territories: SEARCH_TERRITORIES,
+    people: PERSONAS, dynasties: searchDynasties(), territories: SEARCH_TERRITORIES,
     stories: HISTORIAS, events: EVENTOS_HISTORICOS, normalize: normalizaTexto,
-    localize:value=>locale==='en'?(englishLabel(value)!==value?englishLabel(value):englishNote(value)):value,
-  }, 4), [queryTrim,locale]);
+    localize:value=>locale==='en'?(englishLabel(value)!==value?englishLabel(value):englishNote(value)||value):value,
+  }, 4), [queryTrim,locale,notesReady]);
   React.useEffect(() => {
     setBioSection('resumen');
     setBioMobileOpen(Boolean(guideOpen) && !historiaActiva);

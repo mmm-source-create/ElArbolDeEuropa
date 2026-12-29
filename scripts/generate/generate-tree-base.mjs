@@ -13,7 +13,7 @@ import {accesosDe} from '../../src/domain/government/crowns.js';
 import {HISTORIA_DINASTIAS} from "../../src/content/dinastias/index.js";
 import {dynastyOrderCounts} from '../../src/domain/genealogy/dynastyOrder.js';
 import {isNamedDynasty,dynastyAliasesFor} from '../../src/data/dynastyNames.js';
-import { sourcesForPerson } from "../../src/content/sources.js";
+import { SOURCES, sourcesForPerson } from "../../src/content/sources.js";
 import { TERRITORIOS, componentesDe } from "../../src/data/territorios.js";
 import fs from "node:fs/promises";
 import path from "node:path";
@@ -21,7 +21,7 @@ import { biografiaExtensaPersona } from "../../src/content/biografias-extensas.j
 import { IMAGENES_PERSONAS } from "../../src/data/imagenesPersonas.js";
 import { IMAGE_VARIANTS } from "../../src/data/imageVariants.js";
 import { responsiveImage } from "../../src/utils/responsiveImage.js";
-import { personClaims } from "../../src/evidence/claims.js";
+import { hasDocumentedClaim, personClaims } from "../../src/evidence/claims.js";
 import { crownTimelineData } from "../../src/domain/government/crownTimelineModel.js";
 import { regionResolver } from "../../src/domain/filters/filterRegions.js";
 import { aliasesDePersona, biografiaPublicaPersona, contenidoEditorialPersona, resumenCortoPersona, slugBasePersona, slugPublico, tieneContenidoEditorial } from "../../src/domain/people/personPresentation.js";
@@ -444,6 +444,11 @@ await fs.writeFile(META_FILE, JSON.stringify({
   buildVersion: Date.now(),
 }), "utf8");
 await generarPortadasPersona();
+// 16.4.0: the profile of the Atlas names the sources of each crown without loading the whole bibliography.
+const crownUrls = new Set([...ACCESOS_CORONAS, ...RELEVOS, ...PERSONAS.flatMap((persona) => accesosDe(persona, ACCESOS_CORONAS, RELEVOS))].flatMap((acceso) => acceso.fuentes || []));
+await fs.writeFile(path.join(OUTPUT_DIR, "crownSources.json"), JSON.stringify([...crownUrls].map((url) => SOURCES.find((source) => source.url === url)).filter(Boolean).map(({url, titulo}) => ({url, titulo}))), "utf8");
+// And its «documented» filter only needs to know who has a claim checked against a source.
+await fs.writeFile(path.join(OUTPUT_DIR, "documentedPeople.json"), JSON.stringify(PERSONAS.filter(hasDocumentedClaim).map(({id}) => id)), "utf8");
 
 console.log(`treeBase.json generado: ${PERSONAS.length} personas, ${rows.length} generaciones, canvas ${Math.round(layout.width)}x${Math.round(layout.height)}`);
 console.log(`Portadas ligeras generadas: ${PERSONAS.length} fichas + índice en public/personas-meta/`);
