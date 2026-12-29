@@ -39,6 +39,7 @@ import "./view/atlas-workspace.css";
 import "./view/atlas-canvas.css";
 import "./view/atlas-profile.css";
 import "./view/atlas-phone.css";
+import './view/atlas-map.css';
 import AtlasToolbar, {AtlasFiltersToggle, AtlasViews} from './view/AtlasToolbar.jsx';
 import {AtlasYearBar} from './view/AtlasTopbar.jsx';
 import FocusBar from './view/FocusBar.jsx';

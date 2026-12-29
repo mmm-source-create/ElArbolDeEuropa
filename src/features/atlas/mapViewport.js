@@ -83,7 +83,7 @@ export function resizeMapViewBox(box, original, previousViewport, nextViewport, 
   }, original, nextViewport, minZoom);
 }
 
-export function zoomMapViewBox(box, factor, original, viewport, minZoom = 0.015) {
+export function zoomMapViewBox(box, factor, original, viewport, minZoom = 0.015, point = {x: 0.5, y: 0.5}) {
   if (!box || !original || !Number.isFinite(factor) || factor <= 0) return box;
   const current = clampMapViewBox(box, original, viewport, minZoom);
   const fitted = fittedMapViewBox(original, viewport);
@@ -91,11 +91,10 @@ export function zoomMapViewBox(box, factor, original, viewport, minZoom = 0.015)
   const width = Math.max(minWidth, Math.min(fitted.width, current.width * factor));
   if (Math.abs(width - current.width) < 0.0001) return current;
   const height = width / (fitted.width / fitted.height);
-  const centerX = current.x + current.width / 2;
-  const centerY = current.y + current.height / 2;
+  // `point` goes from 0 to 1 across the stage and stays over the same place.
   return clampMapViewBox({
-    x: centerX - width / 2,
-    y: centerY - height / 2,
+    x: current.x + point.x * (current.width - width),
+    y: current.y + point.y * (current.height - height),
     width,
     height,
   }, original, viewport, minZoom);

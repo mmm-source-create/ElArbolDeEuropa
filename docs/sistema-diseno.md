@@ -64,6 +64,9 @@ Cambian solas en el tema oscuro. Un anillo de foco o un borde interior no es una
   descendencia en teja (`--tree-line-lineage`) y las demás en gris arena, más tenues. Las importantes se dibujan encima.
 - **Tamaño.** El árbol abre al 100 % y va del 40 al 140 %. Se cambia con dos dedos, con Ctrl y la rueda o con las
   teclas + − 0. El punto bajo los dedos no se mueve.
+- **Mapa.** La leyenda empieza por lo que se ve: cada color con sus territorios y los signos presentes; el método va
+  plegado debajo. Se coloca en el lado con más sitio y el mapa encuadra los territorios en lo que queda libre. Una capa,
+  como el Sacro Imperio, es una píldora arriba a la derecha.
 - **Persona elegida.** Cabecera fija con retrato, nombre, sobrenombre, título, fechas y casa. La ficha solo cambia al
   elegir a otra persona, no al pasar por encima.
 - **Móvil.** Una fila arriba y otra al alcance del pulgar. El menú de la web se abre desde la corona. La ficha es una

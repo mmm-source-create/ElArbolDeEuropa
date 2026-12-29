@@ -38,16 +38,16 @@ export function buildTimelineRows(people,scale) {
 // The events share one band of fixed height. Those lasting long enough to be seen are bars; the rest,
 // dots, and dots that would touch become one with their number. A title is written only where it fits,
 // the main events first; the others are read by pointing at their dot or opening it.
-export const EVENT_GAP=20,EVENT_PERIOD_WIDTH=64;
+export const EVENT_GAP=20,EVENT_GAP_TOUCH=36,EVENT_PERIOD_WIDTH=64;
 const EVENT_RANK=['principal','secundario','historia'];
-export function layoutTimelineEvents(events,scale,{rows=2,title=event=>event.titulo}={}) {
+export function layoutTimelineEvents(events,scale,{rows=2,title=event=>event.titulo,gap=EVENT_GAP}={}) {
  const periods=[],ends=[],dots=[];
  for(const event of events.toSorted((a,b)=>inicioEvento(a)-inicioEvento(b)||a.id.localeCompare(b.id))){
   const x=timelineX(inicioEvento(event),scale),width=(finEvento(event)-inicioEvento(event))*scale;
   if(width>=EVENT_PERIOD_WIDTH){
    let row=ends.findIndex(end=>end+3<=x);if(row<0)row=ends.length;
    ends[row]=x+width;periods.push({event,x,width,row});
-  }else if(dots.length&&x-dots.at(-1).x<EVENT_GAP)dots.at(-1).events.push(event);
+  }else if(dots.length&&x-dots.at(-1).x<gap)dots.at(-1).events.push(event);
   else dots.push({x,events:[event]});
  }
  const rank=event=>EVENT_RANK.indexOf(nivelTimelineEvento(event));

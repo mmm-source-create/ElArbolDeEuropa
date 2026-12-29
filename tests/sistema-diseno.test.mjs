@@ -4,6 +4,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {sheetHeights, sheetSnap} from '../src/features/atlas/sheetSnap.js';
 import {anchoredScroll, clampZoom} from '../src/features/atlas/useTreeZoom.js';
+import {zoomMapViewBox} from '../src/features/atlas/mapViewport.js';
+import {EVENT_GAP_TOUCH, layoutTimelineEvents} from '../src/features/atlas/timelineLayout.js';
 
 // docs/sistema-diseno.md · The labs keep their own look.
 const files = fs.readdirSync('src', {recursive: true}).map(file => path.join('src', file))
@@ -41,4 +43,19 @@ test('al cambiar el tamaño del árbol, el punto bajo los dedos no se mueve', ()
   assert.equal((before.top + point.y) / 1, (after.top + point.y) / 0.8);
   assert.equal(clampZoom(5), 1.4);
   assert.equal(clampZoom(0.1), 0.4);
+});
+
+test('el mapa se acerca al punto que señala el lector', () => {
+  const original = {x: 0, y: 0, width: 400, height: 300}, stage = {width: 800, height: 600}, box = {x: 100, y: 75, width: 200, height: 150};
+  const point = {x: 0.25, y: 0.8}, next = zoomMapViewBox(box, 0.5, original, stage, 0.015, point);
+  assert.equal(next.width, 100);
+  assert.equal(next.x + point.x * next.width, box.x + point.x * box.width);
+  assert.equal(next.y + point.y * next.height, box.y + point.y * box.height);
+});
+
+test('en una pantalla táctil los puntos de la cronología dejan sitio para el dedo', () => {
+  const events = [1500, 1501, 1502, 1503, 1504].map(anio => ({id: `e${anio}`, titulo: 'Paz', anio, desde: anio}));
+  const {dots} = layoutTimelineEvents(events, 21, {gap: EVENT_GAP_TOUCH});
+  dots.slice(1).forEach((dot, i) => assert.ok(dot.x - dots[i].x >= EVENT_GAP_TOUCH));
+  assert.equal(dots.reduce((sum, dot) => sum + dot.events.length, 0), 5);
 });

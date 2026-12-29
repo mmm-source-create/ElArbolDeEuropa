@@ -42,10 +42,11 @@ test('the colour bands tile without gaps', () => {
 test('tributaries take dots and fiefs lines, as the common-map legend now says', () => {
   assert.equal(mosaicAuthorityKind([{tributaryRelation: {type: 'tributo'}}]), 'tributary');
   assert.equal(mosaicAuthorityKind([{tributaryRelation: {type: 'feudo'}}]), 'apanage');
-  const map = read('src/features/atlas/MapaEuropa.jsx');
+  const map = read('src/features/atlas/MapLegend.jsx');
   assert.doesNotMatch(map, /El rayado claro indica/);
   assert.doesNotMatch(map, /tributarios otomanos como Valaquia, Moldavia o Transilvania y feudos/);
   assert.match(map, /Los puntos indican Estados tributarios/);
+  assert.match(map, /\['tributary', \['tributary'\]/);
   assert.match(map, /mapa-key-several/);
   assert.match(read('src/styles/app.css'), /\.mapa-key-disputed \{ background: repeating-linear-gradient\(45deg[^}]*-45deg/);
 });
