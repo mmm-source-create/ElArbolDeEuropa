@@ -6,7 +6,8 @@ import {REVIEWED_100_PROFILES} from '../src/features/english/reviewed100Profiles
 import {REVIEWED_100_NAMES} from '../src/data/reviewed100Names.js';
 import {REVIEWED_HOUSES} from '../src/features/english/reviewedHouseTranslations.js';
 import {COMPLETE_ENGLISH_PROFILES} from '../src/features/english/fullProfiles.js';
-import {TRANSLATED_PEOPLE,translatedEquivalent} from '../src/features/english/routes.js';
+import {TRANSLATED_PEOPLE} from '../src/features/english/translatedRoutes.js';
+import {translatedEquivalent} from '../src/features/english/routes.js';
 import {completeEnglishProfile} from '../scripts/generate/complete-english-profile.mjs';
 import {englishEntityPages} from '../scripts/generate/english-entities.mjs';
 import {IMAGENES_PERSONAS} from '../src/data/imagenesPersonas.js';

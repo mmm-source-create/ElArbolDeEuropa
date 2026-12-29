@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {withLayerSources} from '../src/cartography/layerSources.js';
-import {TRANSLATED_PEOPLE,TRANSLATED_DYNASTIES,TRANSLATED_TERRITORIES,TRANSLATED_STORIES} from '../src/features/english/routes.js';
+import {TRANSLATED_PEOPLE,TRANSLATED_DYNASTIES,TRANSLATED_TERRITORIES,TRANSLATED_STORIES} from '../src/features/english/translatedRoutes.js';
 import * as source from '../src/features/english/routeTables.source.js';
 
 const read=path=>JSON.parse(fs.readFileSync(new URL(path,import.meta.url),'utf8'));

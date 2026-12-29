@@ -7,7 +7,7 @@ import {REVIEWED_100_NAMES} from '../src/data/reviewed100Names.js';
 import {REVIEWED_NEXT_100_NAMES} from '../src/data/reviewedNext100Names.js';
 import {REVIEWED_THIRD_100_NAMES} from '../src/data/reviewedThird100Names.js';
 import {REVIEWED_FOURTH_200_PROFILES as profiles} from '../src/features/english/reviewedFourth200Profiles.js';
-import {TRANSLATED_PEOPLE} from '../src/features/english/routes.js';
+import {TRANSLATED_PEOPLE} from '../src/features/english/translatedRoutes.js';
 import {COMPLETE_ENGLISH_PROFILES} from '../src/features/english/fullProfiles.js';
 import {completeEnglishProfile} from '../scripts/generate/complete-english-profile.mjs';
 import {personClaims} from '../src/evidence/claims.js';

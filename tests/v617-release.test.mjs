@@ -7,7 +7,7 @@ import {REVIEWS_617} from '../src/evidence/reviews617.js';
 import {AUTHORITY_REVIEWS_616} from '../src/evidence/authorityReviews616.js';
 import {coverageReport} from '../src/evidence/claims.js';
 import {ENGLISH_TERRITORY_EVOLUTION} from '../src/features/english/territoryEvolution617.js';
-import {TRANSLATED_PEOPLE} from '../src/features/english/routes.js';
+import {TRANSLATED_PEOPLE} from '../src/features/english/translatedRoutes.js';
 import {COMPLETE_ENGLISH_PROFILES} from '../src/features/english/fullProfiles.js';
 import {repairEnglishPresentation} from '../src/features/english/nameCorrections.js';
 

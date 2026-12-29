@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {TERRITORIOS,componentesDe,gobiernoEfectivo} from '../src/data/territorios.js';
 import {auditarTerritorios} from '../scripts/audits/lib/auditTerritorios.js';
-import {sucesionDe} from '../src/domain/government/sucesion.js';
+import {sucesionDeTerritorio as sucesionDe} from './fixtures/sucesion.mjs';
 import {etiquetaClaseGobierno,slugPublico,textoBusquedaPersona,normalizarBusquedaPublica} from '../src/domain/people/personPresentation.js';
 import {PERSONA_CONTENT} from '../src/content/personas/index.js';
 import {FRONTERAS_V28} from '../src/content/personas/fronteras-v28.js';

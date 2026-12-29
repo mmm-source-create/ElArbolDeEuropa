@@ -34,7 +34,7 @@ try {
  await build({configFile:false,root,publicDir:false,logLevel:'error',build:{ssr:'src/features/public/ssg-entry.jsx',outDir:path.join(temp,'renderer'),emptyOutDir:true,minify:false,rolldownOptions:{output:{entryFileNames:'entry.mjs'}}}});
  const {renderPage,renderNotFound,renderPrivacy}=await import(pathToFileURL(path.join(temp,'renderer/entry.mjs')).href);
  for(const route of routes) {
-  const assets=await withCssBundle(dist,assetsForStaticPage(manifest,route.kind,route.path),{write:true,shell});
+  const assets=await withCssBundle(dist,assetsForStaticPage(manifest,route),{write:true,shell});
   // 6.1.0: the home map is the largest element of the first view and was found
   // only after the stylesheets. The theme follows the system unless chosen; the small copy on tablets. Phones do not show the map.
   if(['/es','/es/','/en','/en/'].includes(route.path))assets.preload=[['min-width: 651px) and (max-width: 980px',true],['min-width: 981px',false]].flatMap(([width,small])=>[['light',false],['dark',true]].map(([scheme,dark])=>`<link rel="preload" as="image" href="${homeMapImage(HOME_YEAR,dark,small)}" media="(${width}) and (prefers-color-scheme: ${scheme})" fetchpriority="high">`));
@@ -54,7 +54,7 @@ try {
   stats.counts[route.kind]++;stats.pages.push({path:route.path,canonical:rendered.meta.canonical,bytes:Buffer.byteLength(html),js:assets.js});
  }
  if(!sample) {
-  const notFoundAssets=await withCssBundle(dist,assetsForStaticPage(manifest,'persona'),{write:true,shell});
+  const notFoundAssets=await withCssBundle(dist,assetsForStaticPage(manifest,{kind:'persona'}),{write:true,shell});
   for(const file of [...notFoundAssets.css,...notFoundAssets.js])await fs.access(path.join(dist,file));
   const rendered=renderNotFound('es',siteUrl);
   const html=makeStaticDocument(shell,rendered,null,notFoundAssets);

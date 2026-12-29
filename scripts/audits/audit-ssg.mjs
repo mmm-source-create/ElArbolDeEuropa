@@ -1,3 +1,4 @@
+import '../../src/features/public/tables/all.js';
 import {auditScriptPolicy} from '../lib/security-policy.mjs';
 import {reviewMarks} from '../lib/review-marks.mjs';
 import fs from 'node:fs/promises';
@@ -40,7 +41,8 @@ export function auditDocument(html,page,assets,siteUrl=DEFAULT_SITE_URL,shellPre
  const scripts=[...body.matchAll(new RegExp(`<script id="${STATIC_DATA_ID}" type="application/json">([\\s\\S]*?)<\\/script>`,'g'))];
  try {
   if(scripts.length!==1)throw new Error();
-  const raw=scripts[0][1],embedded=parsePage(raw);
+  // The entries of the shared tables (utils/pageTables.js) are not in the source file.
+  const raw=scripts[0][1],{tables,...embedded}=parsePage(raw);
   if(/[<>&\u2028\u2029]/.test(raw)||!validatePage(embedded)||JSON.stringify(embedded)!==JSON.stringify(page))throw new Error();
  } catch {errors.push('Datos iniciales ausentes, inseguros o distintos del JSON fuente');}
  const links=[...head.matchAll(/<link\b[^>]*>/g)].map(m=>m[0]);
@@ -65,7 +67,7 @@ async function auditBuild(root=process.cwd()) {
  const counts={persona:0,dinastia:0,territorio:0,historia:0,english:0},errors=auditScriptPolicy(shell,siteUrl).map(e=>`Shell: ${e}`);
  for(const route of routes) {
   try {
-   const assets=await withCssBundle(dist,assetsForStaticPage(manifest,route.kind,route.path),{shell});
+   const assets=await withCssBundle(dist,assetsForStaticPage(manifest,route),{shell});
    for(const asset of [...assets.css,...assets.js])await fs.access(path.join(dist,asset));
    const data=staticPageData(route,JSON.parse(await fs.readFile(path.join(dist,STATIC_FOLDERS[route.kind],`${route.slug}${route.chapter?`/capitulo/${route.chapter}`:""}.json`),'utf8')));
    const page={schema:STATIC_SCHEMA,...route,data};

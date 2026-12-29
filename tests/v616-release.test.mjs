@@ -9,7 +9,7 @@ import {CASAS_V615} from '../src/content/dinastias/casas-v615.js';
 import {EDITORIAL_HISTORY} from '../src/evidence/reviewRecords.js';
 import {AUTHORITY_REVIEWS_616} from '../src/evidence/authorityReviews616.js';
 import {coverageReport, personClaims} from '../src/evidence/claims.js';
-import {TRANSLATED_PEOPLE} from '../src/features/english/routes.js';
+import {TRANSLATED_PEOPLE} from '../src/features/english/translatedRoutes.js';
 import {englishSourceTitle} from '../src/features/english/v535Vocabulary.js';
 import {ENGLISH_SLUGS_616} from '../src/data/englishSlugs616.js';
 

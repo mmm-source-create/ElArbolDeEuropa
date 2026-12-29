@@ -1,5 +1,5 @@
 import {gobiernosDe} from '../genealogy/personAccessors.js';
-import {gobiernoEfectivo} from '../../data/territorios.js';
+import {gobiernoEfectivo} from './effectiveGovernment.js';
 
 // ---------------------------------------------------------------------------
 // ¿Gobernaba de verdad, o solo estaba vinculado al territorio (consorte,

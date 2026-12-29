@@ -44,16 +44,16 @@ test('los estilos y preloads recorren imports comunes, sin cargar el motor diná
 });
 test('cada tipo de ficha pública carga solo su módulo y las dependencias estáticas compartidas',()=>{
  const manifest={
-  'src/features/public/PublicSite.jsx':{file:'persona.js',name:'PublicSite',src:'src/features/public/PublicSite.jsx',isDynamicEntry:true,css:['persona.css'],imports:['shared']},
+  'src/features/public/PersonPage.jsx':{file:'persona.js',name:'PersonPage',src:'src/features/public/PersonPage.jsx',isDynamicEntry:true,css:['persona.css'],imports:['shared']},
   'src/features/public/DynastyPage.jsx':{file:'dynasty.js',name:'DynastyPage',src:'src/features/public/DynastyPage.jsx',isDynamicEntry:true,imports:['shared']},
   '_StoryPage-test.js':{file:'story.js',name:'StoryPage',imports:['shared']},
   shared:{file:'shared.js',css:['shared.css']},
   'src/features/public/StaticPublicPage.jsx':{file:'all-pages.js'},
  };
- assert.deepEqual(assetsForStaticPage(manifest,'persona'),{css:['persona.css','shared.css'],js:['persona.js','shared.js']});
- assert.deepEqual(assetsForStaticPage(manifest,'dinastia'),{css:['shared.css'],js:['dynasty.js','shared.js']});
- assert.deepEqual(assetsForStaticPage(manifest,'historia'),{css:['shared.css'],js:['story.js','shared.js']});
- assert.throws(()=>assetsForStaticPage(manifest,'unknown'),/punto de entrada/);
+ assert.deepEqual(assetsForStaticPage(manifest,{kind:'persona'}),{css:['persona.css','shared.css'],js:['persona.js','shared.js']});
+ assert.deepEqual(assetsForStaticPage(manifest,{kind:'dinastia'}),{css:['shared.css'],js:['dynasty.js','shared.js']});
+ assert.deepEqual(assetsForStaticPage(manifest,{kind:'historia'}),{css:['shared.css'],js:['story.js','shared.js']});
+ assert.throws(()=>assetsForStaticPage(manifest,{kind:'unknown'}),/Página sin módulo/);
 });
 test('el HTML contiene metadatos únicos, contenido y JSON seguro incluso con texto hostil',()=>{
  const page=structuredClone(person);page.data.biografia='</script><img src=x onerror=alert(1)> & $& \u2028 \u2029';
@@ -99,12 +99,13 @@ test('las reglas de alojamiento priorizan atlas=1 y preservan las rutas de histo
 
 test('Challenge server HTML includes lazy challenge styles without eagerly loading its code',()=>{
  const manifest={
-  'src/features/english/EnglishPage.jsx':{file:'english.js',css:['public.css']},
+  'src/features/english/EnglishChallengePage.jsx':{file:'english.js',css:['public.css']},
+  'src/features/public/catalog/PeoplePage.jsx':{file:'people.js',css:['public.css']},
   'src/features/english/EnglishChallenge.jsx':{file:'challenge.js',css:['challenge.css'],imports:['base']},
   base:{file:'base.js',css:['app.css']},
  };
- assert.deepEqual(assetsForStaticPage(manifest,'english','/en/challenge'),{css:['public.css','challenge.css','app.css'],js:['english.js']});
- assert.deepEqual(assetsForStaticPage(manifest,'english','/en/people'),{css:['public.css'],js:['english.js']});
+ assert.deepEqual(assetsForStaticPage(manifest,{kind:'english',slug:'challenge'}),{css:['public.css','challenge.css','app.css'],js:['english.js']});
+ assert.deepEqual(assetsForStaticPage(manifest,{kind:'english',slug:'people'}),{css:['public.css'],js:['people.js']});
 });
 
 test('la variante española de Caterina Sforza redirige a la ficha de Catalina',()=>{
@@ -114,11 +115,12 @@ test('la variante española de Caterina Sforza redirige a la ficha de Catalina',
 
 test('la ficha territorial o dinástica inglesa solo toma los recursos de su entrada',()=>{
  const manifest={
-  'src/features/english/EnglishPage.jsx':{file:'english.js',css:['all.css']},
-  'src/features/english/EnglishEntityPage.jsx':{file:'entity.js',css:['entity.css']},
+  'src/features/public/catalog/PeoplePage.jsx':{file:'people.js',css:['all.css']},
+  'src/features/english/EnglishTerritoryPage.jsx':{file:'territory.js',css:['territory.css']},
+  'src/features/english/EnglishDynastyPage.jsx':{file:'dynasty.js',css:['dynasty.css']},
  };
- for(const path of ['/en/territory/bohemia','/en/dynasty/aldobrandini']){
-  assert.deepEqual(assetsForStaticPage(manifest,'english',path),{css:['entity.css'],js:['entity.js']});
+ for(const [slug,name] of [['territory-bohemia','territory'],['dynasty-aldobrandini','dynasty']]){
+  assert.deepEqual(assetsForStaticPage(manifest,{kind:'english',slug}),{css:[`${name}.css`],js:[`${name}.js`]});
  }
- assert.deepEqual(assetsForStaticPage(manifest,'english','/en/people'),{css:['all.css'],js:['english.js']});
+ assert.deepEqual(assetsForStaticPage(manifest,{kind:'english',slug:'people'}),{css:['all.css'],js:['people.js']});
 });

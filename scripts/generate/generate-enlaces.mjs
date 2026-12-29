@@ -7,8 +7,10 @@
 // Every link carries the place it goes to (`n`, the match of its text it falls on, when not the first one), so a
 // name rejected in one place («Margarita de Austria») does not take the link meant for a later one («Austria»).
 // The links it adds are recomputed on every run, so running it again leaves the files as one run would.
+import '../../src/features/public/tables/all.js';
 import fs from 'node:fs/promises';
-import {TRANSLATED_PEOPLE, TRANSLATED_STORIES, englishRoute} from '../../src/features/english/routes.js';
+import {TRANSLATED_PEOPLE,TRANSLATED_STORIES} from '../../src/features/english/translatedRoutes.js';
+import {englishRoute} from '../../src/features/english/routes.js';
 import {buildBiographyLinkIndex, biographyLinks, linkTextMatches} from '../../src/domain/people/biographyLinks.js';
 import {buildEntityLinkIndex, entityMentions} from '../../src/domain/links/entityLinks.js';
 import {dynastyTexts} from '../../src/domain/genealogy/dynastyTexts.js';

@@ -1,7 +1,7 @@
 import review from './regions/franceLowCountriesRouteData.json' with {type:'json'};
 import earlyReview from './regions/earlyMedievalRouteData.json' with {type:'json'};
 import {gobiernosDe} from '../domain/genealogy/personAccessors.js';
-import {gobiernoEfectivo} from '../data/territorios.js';
+import {gobiernoEfectivo} from '../domain/government/effectiveGovernment.js';
 import {territorialIdentity} from './territorialIdentity.js';
 import {reviewedMapLayers,reviewedLayerLocations,reviewedLayerEvidence} from './locationMapPilot.js';
 import {frenchFiefColor} from './mapColors.js';

@@ -3,7 +3,7 @@ import {isRepublicanOffice} from '../filters/atlasFilters.js';
 import {mandateIdentity,identityLabel} from '../../cartography/territorialNames.js';
 import {ORANGE_NASSAU} from '../../cartography/mapColors.js';
 import {gobiernosDe,intervalosDisputadosDe} from '../genealogy/personAccessors.js';
-import {gobiernoEfectivo} from '../../data/territorios.js';
+import {gobiernoEfectivo} from './effectiveGovernment.js';
 import {agrupacionesPoliticasEnMapa, colorTerritorioEnMapa, REINO_COLOR} from '../../cartography/kingdomMaps.js';
 import {authorityKind} from './authorityKind.js';
 import {PERSONAS} from '../../data/personas.js';

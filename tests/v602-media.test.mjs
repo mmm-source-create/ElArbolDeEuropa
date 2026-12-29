@@ -9,7 +9,8 @@ import {V602_BIOGRAPHIES} from '../src/content/v602Biographies.js';
 import {V602_REFERENCES} from '../src/content/v602References.js';
 import {ARMS_602,ARMS_IMAGES_602} from '../src/content/dinastias/escudos602.js';
 import {escudoDe} from '../src/content/dinastias/escudos.js';
-import {TRANSLATED_PEOPLE,translatedEquivalent} from '../src/features/english/routes.js';
+import {TRANSLATED_PEOPLE} from '../src/features/english/translatedRoutes.js';
+import {translatedEquivalent} from '../src/features/english/routes.js';
 import {completeEnglishProfile} from '../scripts/generate/complete-english-profile.mjs';
 import {slugBasePersona} from '../src/domain/people/personLabels.js';
 

@@ -3,7 +3,7 @@ import {DEFAULT_LOCALE} from '../../app/i18n.js';
 import {PERSONAS} from '../../data/personas.js';
 import {slugBasePersona, slugPublico} from '../../domain/people/personPresentation.js';
 import personSlugs from '../../generated/englishPersonSlugs.json' with {type:'json'};
-import {TRANSLATED_PEOPLE} from '../english/routes.js';
+import {TRANSLATED_PEOPLE} from '../english/translatedRoutes.js';
 
 export const PERSONA_SLUG_BASE_COUNT = PERSONAS.reduce((acc, persona) => {
   const base = slugBasePersona(persona, "es");

@@ -9,7 +9,7 @@ import {fileURLToPath, pathToFileURL} from 'node:url';
 import {build} from 'vite';
 import {INSTAGRAM_URL, SUPPORT_URL} from '../src/app/siteConfig.js';
 
-let ProjectSupport, SiteFooter, InfoPage, EnglishPage, PrivacyPage, temp;
+let ProjectSupport, SiteFooter, InfoPage, EnglishPage, PrivacyPage, infoSections, temp;
 before(async () => {
   const root = fileURLToPath(new URL('../', import.meta.url));
   temp = await fs.mkdtemp(path.join(root, '.ssg-build-support-test-'));
@@ -24,7 +24,7 @@ before(async () => {
       ssr: 'tests/fixtures/project-support-entry.jsx', outDir: temp, emptyOutDir: false,
       minify: false, rolldownOptions: {output: {entryFileNames: 'entry.mjs'}},
     }});
-    ({ProjectSupport, SiteFooter, InfoPage, EnglishPage, PrivacyPage} = await import(pathToFileURL(path.join(temp, 'entry.mjs')).href));
+    ({ProjectSupport, SiteFooter, InfoPage, EnglishPage, PrivacyPage, infoSections} = await import(pathToFileURL(path.join(temp, 'entry.mjs')).href));
   } finally {
     if (nodeEnv === undefined) delete process.env.NODE_ENV;
     else process.env.NODE_ENV = nodeEnv;
@@ -90,7 +90,7 @@ for (const locale of ['es', 'en']) {
 
 test('el bloque de apoyo aparece en Acerca del proyecto español, no en fuentes ni licencias', () => {
   for (const tipo of ['proyecto', 'fuentes', 'licencias', 'agradecimientos']) {
-    documentFor(React.createElement(InfoPage, {tipo}), doc => {
+    documentFor(React.createElement(InfoPage, {tipo, initialData: {sections: infoSections(tipo)}}), doc => {
       assert.equal(doc.querySelectorAll('main .project-support-card').length, tipo === 'proyecto' ? 1 : 0);
     });
   }
@@ -98,7 +98,7 @@ test('el bloque de apoyo aparece en Acerca del proyecto español, no en fuentes 
 
 test('el bloque inglés aparece en About, incluido el render estático, no en Methodology', () => {
   for (const type of ['about', 'methodology']) {
-    const page = {slug: type, data: {type, path: `/en/${type}`, nombre: type, description: 'Test', sections: []}};
+    const page = {kind: 'english', slug: type, path: `/en/${type}`, data: {type, path: `/en/${type}`, nombre: type, description: 'Test', sections: []}};
     documentFor(React.createElement(EnglishPage, {page}), doc => {
       assert.equal(doc.querySelectorAll('main .project-support-card').length, type === 'about' ? 1 : 0);
       assert.equal(doc.querySelectorAll(`footer a[href="${SUPPORT_URL}"]`).length, 1);

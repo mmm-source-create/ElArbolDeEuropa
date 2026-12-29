@@ -13,7 +13,7 @@ import {TERRITORIOS} from '../src/data/territorios.js';
 import {auditarTerritorios} from '../scripts/audits/lib/auditTerritorios.js';
 import {auditDynasties,buildDynastyPages} from '../src/domain/genealogy/dynastyModel.js';
 import {auditarSucesiones,prepararSucesiones,coincideMandato} from '../src/domain/government/successionHistory.js';
-import {sucesionDe} from '../src/domain/government/sucesion.js';
+import {sucesionDeTerritorio as sucesionDe} from './fixtures/sucesion.mjs';
 import {RelevoExplicado} from '../src/features/atlas/SuccessionContext.jsx';
 import {auditDocumentation,documentaryBounds} from '../src/domain/time/documentaryDates.js';
 import {REINO_A_IDS} from '../src/cartography/kingdomMaps.js';

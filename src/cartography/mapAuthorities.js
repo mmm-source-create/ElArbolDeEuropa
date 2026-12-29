@@ -5,7 +5,7 @@ import {gobiernosDe} from '../domain/genealogy/personAccessors.js';
 import {authorityKind} from '../domain/government/authorityKind.js';
 import {idsDeGobiernoEnAño, colorTerritorioEnMapa} from './kingdomMaps.js';
 import {authorityColor} from './mapColors.js';
-import {gobiernoEfectivo} from '../data/territorios.js';
+import {gobiernoEfectivo} from '../domain/government/effectiveGovernment.js';
 import {evidenceReady, personClaims} from '../evidence/evidenceRuntime.js';
 import {mapLocationsForGovernment, pilotBurgundianGovernmentsFor,
   pilotDisputedHungarianClaimsFor, pilotLocationsFor, reviewedMapLayers, reviewedLayerNamed,

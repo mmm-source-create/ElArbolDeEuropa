@@ -4,9 +4,11 @@
 // - The pool for the person of the day: people with a painted portrait and an
 //   extended biography in Spanish and English (public/catalogos/recomendaciones.json).
 // Runs after generate-english, before generate-seo.
+import '../../src/features/public/tables/all.js';
 import fs from 'node:fs/promises';
 import {PERSONAS} from '../../src/data/personas.js';
 import {IMAGENES_PERSONAS} from '../../src/data/imagenesPersonas.js';
+import portraitEntry from '../../src/features/public/tables/portraits.js';
 import {escudoDe} from '../../src/content/dinastias/escudos.js';
 import {isNamedDynasty} from '../../src/data/dynastyNames.js';
 import {ENGLISH_DYNASTIES, ENGLISH_TERRITORIES} from '../../src/features/english/entityTranslations.js';
@@ -130,7 +132,18 @@ for (const p of PERSONAS) {
 }
 pool.sort((a, b) => a.id.localeCompare(b.id));
 if (pool.length < 30) throw new Error(`Solo ${pool.length} personas para la recomendación diaria`);
-await writeJson('public/catalogos/recomendaciones.json', {items: pool});
+// 16.2.0: the browser reads one block of the pool, the one with the person of the day, and each block brings its portraits.
+const portraitsOf = ids => ({portraits: Object.fromEntries([...new Set(ids)].map(id => [id, portraitEntry(id) ?? null]))});
+const PICKS = 25;
+await fs.rm('public/catalogos/recomendaciones', {recursive: true, force: true});
+await fs.mkdir('public/catalogos/recomendaciones', {recursive: true});
+for (let start = 0; start < pool.length; start += PICKS) {
+  const items = pool.slice(start, start + PICKS);
+  await writeJson(`public/catalogos/recomendaciones/${start / PICKS}.json`, {items, tables: portraitsOf(items.map(p => p.id))});
+}
+home.picks = englishHome.picks = {total: pool.length, size: PICKS};
+// The complete list, for the filters of the catalogue of people (utils/pageTables.js).
+await writeJson('public/catalogos/retratos.json', Object.fromEntries(Object.keys(IMAGENES_PERSONAS).map(id => [id, portraitEntry(id)])));
 // The person of the day is chosen in the browser: the static page must not
 // depend on the day it was built.
 delete home.recomendacion;
@@ -153,8 +166,9 @@ const {eventPagesByDate} = await import('../../src/content/eventos/eventLinks.js
 const EVENT_PAGES = eventPagesByDate();
 const days = onThisDayDays({eventPage: id => EVENT_PAGES.get(id) || null, personas: PERSONAS, eventos: HISTORICAL_EVENTS, territory: name => enTerritory[name] || EXTRA_TERRITORIES[name] || name, title: name => PROFILE_LABELS[name] || name,
   person: id => esById.has(id) && enById.has(id) ? {es: {nombre: esById.get(id).nombre, path: `/es/persona/${esById.get(id).slug}`}, en: {nombre: enById.get(id).nombre, path: enById.get(id).path}} : null});
+const withPortraits = month => ({...month, tables: portraitsOf(Object.values(month).flat().map(entry => entry.id).filter(Boolean))});
 await fs.mkdir('public/catalogos/efemerides', {recursive: true});
-for (let month = 1; month <= 12; month++) await writeJson(`public/catalogos/efemerides/${String(month).padStart(2, '0')}.json`, monthOfDays(days, month));
+for (let month = 1; month <= 12; month++) await writeJson(`public/catalogos/efemerides/${String(month).padStart(2, '0')}.json`, withPortraits(monthOfDays(days, month)));
 // 7.5.0: the data of the page of each day, in each language (public/catalogos/dia-MM-DD.json, day-MM-DD.json).
 const {ALL_DAYS, dayKey, daySlug, dayTitle} = await import('../../src/features/public/onThisDayDates.js');
 for (const date of ALL_DAYS) for (const locale of ['es', 'en']) {

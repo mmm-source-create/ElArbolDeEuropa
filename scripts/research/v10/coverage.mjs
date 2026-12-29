@@ -1,3 +1,4 @@
+import '../../../src/features/public/tables/all.js';
 import fs from 'node:fs';
 import {EVENTOS} from '../../../src/content/eventos/index.js';
 import {eventRouteById,eventPath} from '../../../src/content/eventos/rutas.js';

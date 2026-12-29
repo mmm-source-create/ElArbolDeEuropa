@@ -6,7 +6,7 @@ import {COMPLETE_ENGLISH_PROFILES} from '../../src/features/english/fullProfiles
 import {PERSONAS} from '../../src/data/personas.js';
 import {TERRITORIOS} from '../../src/data/territorios.js';
 import {ENGLISH_DYNASTIES,ENGLISH_TERRITORIES} from '../../src/features/english/entityTranslations.js';
-import {TRANSLATED_STORIES,englishPaths} from '../../src/features/english/routes.js';
+import {TRANSLATED_STORIES,englishPaths} from '../../src/features/english/translatedRoutes.js';
 
 const manifest=JSON.parse(await fs.readFile(new URL('../../docs/v6/manifest.json',import.meta.url),'utf8'));
 const errors=[];

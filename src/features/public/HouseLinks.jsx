@@ -2,7 +2,7 @@
 // (origin, branches, alliances), with what joins them and the way to see it in the tree.
 import {ArrowRight} from 'lucide-react';
 import DynastyArms from '../../components/DynastyArms.jsx';
-import {connectionUrl} from '../connections/connectionTree.js';
+import {connectionUrl} from '../connections/connectionUrl.js';
 
 const GROUPS = [
   ['casasOrigen', 'Casa de origen', 'Parent house'],

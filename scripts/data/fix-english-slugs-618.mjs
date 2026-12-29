@@ -6,7 +6,7 @@
 import fs from 'node:fs';
 const root = new URL('../../', import.meta.url);
 const DRY = process.argv.includes('--dry');
-const {TRANSLATED_PEOPLE, TRANSLATED_DYNASTIES, TRANSLATED_TERRITORIES} = await import('../../src/features/english/routes.js');
+const {TRANSLATED_PEOPLE,TRANSLATED_DYNASTIES,TRANSLATED_TERRITORIES} = await import('../../src/features/english/translatedRoutes.js');
 const {COMPLETE_ENGLISH_PROFILES} = await import('../../src/features/english/fullProfiles.js');
 const {repairEnglishPresentation} = await import('../../src/features/english/nameCorrections.js');
 const {ENGLISH_DYNASTIES, ENGLISH_TERRITORIES} = await import('../../src/features/english/entityTranslations.js');

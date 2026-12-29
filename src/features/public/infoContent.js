@@ -1,28 +1,10 @@
-import SourceList from '../../components/SourceList.jsx';
-import './thumbnailLookup.js';
-import './infoPage.css';
-import {CatalogHeader} from './catalog/CatalogTools.jsx';
-import PeopleCatalog from './catalog/PeopleCatalog.jsx';
-import DynastyCatalog from './catalog/DynastyCatalog.jsx';
-import TerritoryCatalog from './TerritoryCatalog.jsx';
+// 16.3.0 · The text of the Spanish information pages. generate-seo.mjs writes it in the data of each page
+// (public/catalogos/<page>.json), so the browser downloads neither this module nor the lists of sources behind it.
 import {MAP_READING_GUIDE} from '../../content/mapReadingGuide.js';
-import {SITE_NAME,SITE_NAME_EN} from '../../app/siteConfig.js';
 import {SOURCE_SECTIONS} from '../../content/sources.js';
-import {useState, useEffect} from 'react';
-import {ExternalLink, BookOpen} from 'lucide-react';
-import {usePublicMeta, PublicLayout, Breadcrumbs, useJson} from './publicShared.jsx';
-export {PersonPage, PersonContent} from './PersonPage.jsx';
-import ProjectSupport from '../../components/ProjectSupport.jsx';
-import AckPeople from './AckPeople.jsx';
-import Crowny from '../../components/crowny/Crowny.jsx';
-import gracias from '../../components/crowny/poses/gracias.js';
 import {CREDITOS_ESCUDOS, CREDITOS_HISTORICOS} from '../../content/dinastias/escudos.js';
-import ReadingSkeleton from '../stories/ReadingSkeleton.jsx';
-import StoryCatalog from '../stories/StoryCatalog.jsx';
-import {STORY_PROGRESS_KEY} from '../stories/storyModel.js';
-import SITE_META from '../../generated/siteMeta.json';
+import SITE_META from '../../generated/siteMeta.json' with {type: 'json'};
 import {INFO_META} from './infoPages.js';
-import '../../styles/theme.css';
 
 const n = value => Number(value || 0).toLocaleString('es-ES');
 const INFO_PAGES = {
@@ -94,55 +76,4 @@ const INFO_PAGES = {
   },
 };
 
-export function InfoPage({ tipo }) {
-  const page = INFO_PAGES[tipo] || INFO_PAGES.proyecto;
-  usePublicMeta({ title: `${page.title} — ${SITE_NAME}`, description: page.description, path: `/es/${tipo}` });
-  return (
-    <PublicLayout>
-      <main className="public-main public-info-page">
-        <Breadcrumbs items={[{ label: "Inicio", href: "/es" }, { label: page.title }]} />
-        <section className="public-page-title">
-          {tipo === 'agradecimientos' && <Crowny pose={gracias} size={150}/>}
-          <h1>{page.title}</h1>
-          <p>{page.description}</p>
-        </section>
-        <div className="public-info-grid">
-          {page.sections.map((section) => (
-            <section className="public-info-card" key={section.title} id={section.id}>
-              <h2>{section.title}</h2>
-              {(section.paragraphs || []).map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
-              {!!section.people?.length && <AckPeople people={section.people} />}
-              {!!section.links?.length && (section.links.length > 5 ? <SourceList links={section.links} title={section.title} locale="es" credits={section.id === "escudos"}/> : <div className="public-info-links">{section.links.map(([label, href]) => <a key={href} href={href} target="_blank" rel="noreferrer">{label} <ExternalLink size={14} /></a>)}</div>)}
-            </section>
-          ))}
-          {tipo === 'proyecto' && <ProjectSupport />}
-        </div>
-      </main>
-    </PublicLayout>
-  );
-}
-
-const INDEXES = {personas: PeopleCatalog, dinastias: DynastyCatalog, territorios: TerritoryCatalog, historias: StoriesPage};
-
-export function CatalogPage({tipo, locale = 'es', initialData = null, embedded = false, catalogTitle = null}) {
-  const Index = INDEXES[tipo] || PeopleCatalog;
-  const page = <Index locale={locale} initialData={initialData} title={catalogTitle}/>;
-  return embedded ? page : <PublicLayout pathname={`/es/${tipo}`} prerendered={Boolean(initialData)}>{page}</PublicLayout>;
-}
-
-function StoriesPage({locale, initialData, title: given}) {
-  const en = locale === 'en', tr = (es, english) => en ? english : es;
-  const title = given || tr('Historias', 'Stories');
-  const description = tr('Recorridos por capítulos, con las personas, los mapas y las fechas del Atlas.', 'Stories in chapters, with the people, the maps and the dates of the Atlas.');
-  const {data, loading, error} = useJson('/catalogos/historias.json', initialData);
-  // Progreso de lectura guardado en este navegador (solo se lee tras montar).
-  const [progress, setProgress] = useState({});
-  useEffect(() => { try { setProgress(JSON.parse(window.localStorage.getItem(STORY_PROGRESS_KEY)) || {}); } catch { setProgress({}); } }, []);
-  usePublicMeta({title: `${title} — ${en ? SITE_NAME_EN : SITE_NAME}`, description, path: en ? '/en/stories' : '/es/historias'});
-  return <main className="public-main public-catalog">
-    <CatalogHeader title={title} description={description} locale={locale} search={tr('Buscar una historia', 'Search the stories')}/>
-    {loading && <ReadingSkeleton kind="catalog-list" list="stories" locale={locale}/>}
-    {error && <div className="public-error">{tr('No se ha podido cargar este catálogo. Puedes seguir explorando el atlas.', 'This catalogue could not load. You can continue exploring the Atlas.')}</div>}
-    {data && <StoryCatalog items={data.items || []} progress={progress} locale={locale}/>}
-  </main>;
-}
+export const infoSections = slug => INFO_PAGES[slug].sections;

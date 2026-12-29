@@ -5,7 +5,7 @@ import {PERSONAS} from '../src/data/personas.js';
 import {HISTORIAS} from '../src/data/historias.js';
 import {V6_STORIES} from '../src/features/english/v6/index.js';
 import {COMPLETE_ENGLISH_PROFILES} from '../src/features/english/fullProfiles.js';
-import {TRANSLATED_PEOPLE} from '../src/features/english/routes.js';
+import {TRANSLATED_PEOPLE} from '../src/features/english/translatedRoutes.js';
 import {englishLabel} from '../src/features/english/v6/atlasPresentation.js';
 import {buildDinastleModel} from '../src/features/desafio/dinastleEngine.js';
 import {IMAGENES_PERSONAS} from '../src/data/imagenesPersonas.js';

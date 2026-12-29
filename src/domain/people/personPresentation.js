@@ -1,5 +1,5 @@
 import {gobiernosDe, territoriosDe} from '../genealogy/personAccessors.js';
-import { gobiernoEfectivo } from "../../data/territorios.js";
+import {gobiernoEfectivo} from "../government/effectiveGovernment.js";
 import { contenidoPersona, tieneContenidoEditorial } from "../../content/personas/index.js";
 
 export { slugPublico, aliasesDePersona, slugBasePersona, normalizarBusquedaPublica, textoBusquedaPersona, etiquetaClaseGobierno } from "./personLabels.js";

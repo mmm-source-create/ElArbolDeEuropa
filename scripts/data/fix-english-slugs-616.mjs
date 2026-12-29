@@ -3,7 +3,7 @@
 // Writes src/data/englishSlugs616.js and adds permanent redirects to routes.json.
 import fs from 'node:fs';
 const root = new URL('../../', import.meta.url);
-const {TRANSLATED_PEOPLE} = await import('../../src/features/english/routes.js');
+const {TRANSLATED_PEOPLE} = await import('../../src/features/english/translatedRoutes.js');
 const {ENGLISH_NAME_CORRECTIONS} = await import('../../src/features/english/nameCorrections.js');
 const {slugPublico} = await import('../../src/domain/people/personLabels.js');
 const file = new URL('src/data/englishSlugs616.js', root);

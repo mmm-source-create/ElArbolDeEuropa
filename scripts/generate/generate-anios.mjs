@@ -3,6 +3,7 @@
 // whose event pages it links to. Everything but the written context (src/content/anios) is computed here from
 // the data for that year: the states on the map (the same mosaic as the Atlas and the home maps), the rulers
 // with an effective reign, the figures and the dated events around the year.
+import '../../src/features/public/tables/all.js';
 import fs from 'node:fs/promises';
 import {PERSONAS} from '../../src/data/personas.js';
 import {TERRITORIOS} from '../../src/data/territorios.js';
@@ -13,7 +14,8 @@ import {YEARS, yearPath, yearCatalogSlug, YEAR_INDEX, YEAR_INDEX_SLUG} from '../
 import {EVENTOS} from '../../src/content/eventos/index.js';
 import {eventRouteById, eventRouteByDate, eventPath} from '../../src/content/eventos/rutas.js';
 import {profileEntityPath} from '../../src/features/english/profilePresentation.js';
-import {TRANSLATED_PEOPLE, englishRoute} from '../../src/features/english/routes.js';
+import {TRANSLATED_PEOPLE} from '../../src/features/english/translatedRoutes.js';
+import {englishRoute} from '../../src/features/english/routes.js';
 import {buildBiographyLinkIndex, biographyLinks} from '../../src/domain/people/biographyLinks.js';
 import {personThumbnail} from '../../src/features/public/personThumbnail.js';
 import {eventMentions} from '../../src/domain/events/eventMentions.js';

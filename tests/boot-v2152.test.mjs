@@ -19,16 +19,15 @@ before(async () => {
   temp = await fs.mkdtemp(path.resolve('.ssg-build-boot-'));
   const routeModules = new Map([
     ['./App.jsx', `import React from 'react';export default function Page(){return React.createElement('h1',null,'SPA');}`],
-    ['../features/public/PersonPage.jsx', `import React from 'react';export function PersonPage(){return React.createElement('h1',null,'SSG');}`],
+    ['../features/public/PersonPage.jsx', `import React from 'react';export default function PersonPage(){return React.createElement('h1',null,'SSG');}`],
     ['../features/public/DynastyPage.jsx', `import React from 'react';export default function Page(){return React.createElement('h1',null,'DINASTÍA');}`],
-    ['../features/public/TerritoryPage.jsx', `import React from 'react';export function TerritoryPage(){return React.createElement('h1',null,'TERRITORIO');}`],
-    ['../features/english/EnglishPage.jsx', `import React from 'react';export default function Page(){return React.createElement('h1',null,'ENGLISH');}`],
+    ['../features/public/TerritoryPage.jsx', `import React from 'react';export default function TerritoryPage(){return React.createElement('h1',null,'TERRITORIO');}`],
     ['../features/stories/StoryPage.jsx', `import React from 'react';export default function Page(){return React.createElement('h1',null,'HISTORIA');}`],
   ]);
   await build({configFile: false, publicDir: false, logLevel: 'error', plugins: [{
     name: 'boot-route-fixtures', enforce: 'pre',
     resolveId(id, importer) {
-      if (importer?.endsWith('/src/app/main.jsx') && routeModules.has(id)) return '\0boot:' + id;
+      if (/\/src\/app\/(main\.jsx|pages\.js)$/.test(importer) && routeModules.has(id)) return '\0boot:' + id;
     },
     load(id) {
       if (id.startsWith('\0boot:')) return routeModules.get(id.slice('\0boot:'.length));

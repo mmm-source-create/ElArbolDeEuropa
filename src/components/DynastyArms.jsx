@@ -1,10 +1,13 @@
 import {englishCredit, englishReference} from '../features/english/imageCredits.js';
-import {escudoDe, nombreEmblema, esEmblemaNoHeraldico} from '../content/dinastias/escudos.js';
+import {nombreEmblema, esEmblemaNoHeraldico} from '../content/dinastias/emblemas.js';
+import {useTables} from '../utils/useTables.js';
+import {armsOf} from './armsOf.js';
 
 // Every shield is a published image, from Wikimedia Commons or supplied by the author. A house without one shows none.
 export default function DynastyArms({dinastia, size = 56, className = '', locale = 'es', label, image}) {
+  useTables();
   // `image` shows the shield of one moment of the house instead of its usual arms.
-  const escudo = image ? {imagen: image, blason: label} : escudoDe(dinastia);
+  const escudo = image ? {imagen: image, blason: label} : armsOf(dinastia);
   if (!escudo?.imagen) return null;
   // A blazon with no English version is not read out in Spanish: the name of the house is always beside it.
   // The credit travels with the image as a tooltip; pages show it in full at
@@ -19,7 +22,8 @@ export const ArmsSources = ({fuentes, en = false}) => fuentes.map(f => <span key
 
 // Author, licence and file page of a Commons image, shown under the shield.
 export function ArmsCredit({dinastia, className = '', locale = 'es'}) {
-  const escudo = escudoDe(dinastia);
+  useTables();
+  const escudo = armsOf(dinastia);
   const imagen = escudo?.imagen;
   if (!imagen) return null;
   return <small className={`dynasty-arms-credit ${className}`.trim()}>

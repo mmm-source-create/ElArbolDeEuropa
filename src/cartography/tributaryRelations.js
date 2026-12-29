@@ -1,5 +1,5 @@
 import {gobiernosDe} from '../domain/genealogy/personAccessors.js';
-import {gobiernoEfectivo} from '../data/territorios.js';
+import {gobiernoEfectivo} from '../domain/government/effectiveGovernment.js';
 import {territorialIdentity, territorialLabel} from './territorialIdentity.js';
 import {reviewedMapLayers, reviewedLayerLocations, reviewedLayerEvidence,reviewedLayerActive} from './locationMapPilot.js';
 import {tributaryColor} from './mapColors.js';

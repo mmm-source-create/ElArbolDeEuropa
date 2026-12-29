@@ -1,7 +1,7 @@
 import Breadcrumbs from '../../components/Breadcrumbs.jsx';
 import EntityEvidence from '../../components/ClaimLink.jsx';
-import '../public/thumbnailLookup.js';
-import {escudoDe,nombreEmblema} from '../../content/dinastias/escudos.js';
+import {nombreEmblema} from '../../content/dinastias/emblemas.js';
+import {armsOf} from '../../components/armsOf.js';
 import {HouseArms,Opening} from '../public/DynastyParts.jsx';
 import {HousePeople,initialFilter} from '../public/HouseReader.jsx';
 import {useHouseChoice,useHousePosition} from '../public/useHouseVisit.js';
@@ -12,13 +12,8 @@ import {PersonaMiniCard,SectionHeading} from '../public/publicShared.jsx';
 import DynastyProfile from '../public/DynastyProfile.jsx';
 import {dynastyTexts,splitProfileParts} from '../../domain/genealogy/dynastyTexts.js';
 import {EntityLink} from './englishEntityLinks.jsx';
-import EnglishTerritory from './EnglishTerritory.jsx';
-
 import '../public/dynasty.css';
-export default function EnglishEntity({data}){
- return data.type==='dynasty'?<EnglishDynasty data={data}/>:<EnglishTerritory data={data}/>;
-}
-function EnglishDynasty({data:d}){
+export default function EnglishDynasty({data:d}){
  const [filter,setFilter]=useHouseChoice('gallery',initialFilter, value =>
     typeof value?.query==='string' && typeof value.branch==='string' && Number.isInteger(value.limit));
  useHousePosition(!!d);
@@ -32,7 +27,7 @@ function EnglishDynasty({data:d}){
  const [resumenParts,...restParts]=parts;
  const historyParts={Origin:restParts[0],Development:restParts[1],Legacy:restParts[2]};
  const profileParts=splitProfileParts(parts,ficha),gallery=ficha?.armas||d.armas;
- const armsCredit=d.arms&&<small className="dynasty-arms-credit">{nombreEmblema(escudoDe(d.key),'en')}: <a href={d.arms.fuente} target="_blank" rel="noreferrer">{d.arms.autor}</a> · {d.arms.licenciaUrl?<a href={d.arms.licenciaUrl} target="_blank" rel="noreferrer license">{d.arms.licencia}</a>:d.arms.licencia} · {d.arms.procedencia==='Aportación del autor'?'Supplied by the author':d.arms.procedencia||'Wikimedia Commons'}. {d.arms.modifications}</small>;
+ const armsCredit=d.arms&&<small className="dynasty-arms-credit">{nombreEmblema(armsOf(d.key),'en')}: <a href={d.arms.fuente} target="_blank" rel="noreferrer">{d.arms.autor}</a> · {d.arms.licenciaUrl?<a href={d.arms.licenciaUrl} target="_blank" rel="noreferrer license">{d.arms.licencia}</a>:d.arms.licencia} · {d.arms.procedencia==='Aportación del autor'?'Supplied by the author':d.arms.procedencia||'Wikimedia Commons'}. {d.arms.modifications}</small>;
  const history=historySections.length>0&&<section id="history" className="dynasty-history">{historySections.map(([title,text])=><article key={title} className="public-content-card"><h2>{title}</h2><p><LinkedText parts={historyParts[title]}/></p></article>)}</section>;
  return <main className="public-main dynasty-page">
   <Breadcrumbs locale="en" items={[{label:'Home',href:'/en'},{label:'Dynasties',href:'/en/dynasties'},{label:d.nombre}]}/>

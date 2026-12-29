@@ -6,7 +6,7 @@ import {HISTORIA_DINASTIAS,RAMAS_DINASTICAS} from '../src/content/dinastias/inde
 import {CASAS_V210} from '../src/content/personas/casas-v210.js';
 import {SOURCES,SOURCE_PUBLICATIONS,SOURCE_GROUPS,sourcesForPerson,FUENTES_TERRITORIOS} from '../src/content/sources.js';
 import {TERRITORIOS} from '../src/data/territorios.js';
-import {sucesionDe} from '../src/domain/government/sucesion.js';
+import {sucesionDeTerritorio as sucesionDe} from './fixtures/sucesion.mjs';
 import {auditDocumentation,documentaryLife,documentaryLifeBounds,formatDocumentaryDate} from '../src/domain/time/documentaryDates.js';
 import {slugBasePersona,slugPublico} from '../src/domain/people/personLabels.js';
 

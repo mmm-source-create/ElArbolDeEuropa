@@ -3,7 +3,7 @@ import {TERRITORIOS_SUB, TERRITORIOS_DESTACADOS, subterritoriosDeFiltro} from '.
 import {GRUPOS_DINASTICOS, GRUPOS_DINASTICOS_REGIONALES, DINASTIAS_DESTACADAS, OTRAS_DINASTIAS} from '../genealogy/dynasties.js';
 import {territoriosDe,gobiernosDe} from '../genealogy/personAccessors.js';
 import {FILTER_REGIONS,TERRITORY_REGION} from './filterRegions.js';
-import {gobiernoEfectivo} from '../../data/territorios.js';
+import {gobiernoEfectivo} from '../government/effectiveGovernment.js';
 
 const alphabetical=(a,b)=>a.localeCompare(b,'es',{sensitivity:'base'});
 // Use the same immediate genealogy as house pages; regional folders remain separate.

@@ -1,12 +1,14 @@
 // 14.9.0 · What to read after a story: the ones that share people, territories or years with it, and what they share.
 // It runs after generate-enlaces, whose links say which territories each chapter names, and rewrites the
 // recommendations of the story pages in both languages.
+import '../../src/features/public/tables/all.js';
 import fs from 'node:fs/promises';
 import {HISTORIAS} from '../../src/data/historias.js';
 import {slugPublico} from '../../src/domain/people/personPresentation.js';
 import {relatedStories} from '../../src/features/stories/storyRecommendations.js';
 import {storyCollections} from '../../src/features/stories/storyThemes.js';
-import {TRANSLATED_STORIES, englishRoute} from '../../src/features/english/routes.js';
+import {TRANSLATED_STORIES} from '../../src/features/english/translatedRoutes.js';
+import {englishRoute} from '../../src/features/english/routes.js';
 
 const read = async file => JSON.parse(await fs.readFile(file, 'utf8'));
 const TERRITORY = '/es/territorio/';

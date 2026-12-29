@@ -5,7 +5,6 @@ import SectionNav from '../../components/SectionNav.jsx';
 import LinkedText from './LinkedText.jsx';
 import {PersonaMiniCard, SectionHeading} from './publicShared.jsx';
 import {TIPOS_GOBIERNO} from '../../content/territorios/instituciones/tipos.js';
-import './thumbnailLookup.js';
 import './territoryProfile.css';
 
 export const HISTORY_PARTS = ['origen', 'gobierno', 'desenlace'];

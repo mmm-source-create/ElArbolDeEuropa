@@ -16,7 +16,7 @@ test('every year of the home time line has a map in both themes', () => {
 });
 
 test('the time line previews a year on the page; only the button opens the Atlas', () => {
-  const home = read('src/features/public/HomePage.jsx');
+  const home = read('src/features/public/HomeContent.jsx');
   assert.match(home, /<button key=\{y\} type="button" aria-pressed=\{y === year\}[^>]*onClick=\{\(\) => onYear\(y\)\}/);
   assert.match(home, /<a className="home-atlas-open" href=\{`\/\$\{locale\}\?atlas=1&anio=\$\{year\}&panel=europa`\}>/);
   assert.match(home, /--home-map-light': `url\(\$\{mapImage\(year, false\)\}\)`/);
@@ -43,7 +43,7 @@ test('the home page shows each story with the cover of the stories index, in bot
   };
   same(JSON.parse(read('src/generated/home.json')).historiasCarrusel, JSON.parse(read('public/catalogos/historias.json')).items);
   same(JSON.parse(read('public/english-meta/home.json')).stories, JSON.parse(read('public/english-meta/stories.json')).stories);
-  assert.match(read('src/features/public/HomePage.jsx'), /<StoryCover cover=\{story\.portada\}/);
+  assert.match(read('src/features/public/HomeContent.jsx'), /<StoryCover cover=\{story\.portada\}/);
 });
 
 test('the home page shows twelve other stories each day and every story comes round', () => {

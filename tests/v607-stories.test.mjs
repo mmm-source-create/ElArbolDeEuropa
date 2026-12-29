@@ -4,7 +4,8 @@ import {PERSONAS} from '../src/data/personas.js';
 import {HISTORIAS} from '../src/data/historias.js';
 import {STORY_DRAFTS_607,STORIES_607_EN} from '../src/data/historias607.js';
 import {ENGLISH_STORIES} from '../src/features/english/content.js';
-import {TRANSLATED_STORIES,translatedEquivalent} from '../src/features/english/routes.js';
+import {TRANSLATED_STORIES} from '../src/features/english/translatedRoutes.js';
+import {translatedEquivalent} from '../src/features/english/routes.js';
 import {slugPublico} from '../src/domain/people/personPresentation.js';
 import {storyEditorialIssues} from '../src/content/storyEditorialPolicy.js';
 

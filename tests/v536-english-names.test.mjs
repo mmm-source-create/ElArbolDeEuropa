@@ -11,7 +11,8 @@ import {COMPLETE_ENGLISH_PROFILES} from '../src/features/english/fullProfiles.js
 import {completeEnglishProfile} from '../scripts/generate/complete-english-profile.mjs';
 import {nameReviewIssues,displayedNickname} from '../src/domain/people/personNaming.js';
 import {PERSON_NAME_REVIEWS,CURRENT_PERSON_NAME_REVIEWS} from '../src/data/personNameReviews.js';
-import {TRANSLATED_PEOPLE,translatedEquivalent} from '../src/features/english/routes.js';
+import {TRANSLATED_PEOPLE} from '../src/features/english/translatedRoutes.js';
+import {translatedEquivalent} from '../src/features/english/routes.js';
 import {portraitSuggestions} from '../src/features/desafio/portraitSearch.js';
 import HouseLinks from '../src/features/public/HouseLinks.jsx';
 

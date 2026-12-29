@@ -1,6 +1,8 @@
+import '../../src/features/public/tables/all.js';
 import fs from 'node:fs';
 import {HISTORIAS} from '../../src/data/historias.js';
-import {TRANSLATED_STORIES, englishRoute} from '../../src/features/english/routes.js';
+import {TRANSLATED_STORIES} from '../../src/features/english/translatedRoutes.js';
+import {englishRoute} from '../../src/features/english/routes.js';
 
 // Reuse the published story translations instead of translating their titles
 // again for the year's protagonists and links.

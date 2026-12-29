@@ -10,7 +10,8 @@ import {PERSONAS} from '../src/data/personas.js';
 import {iberianRoyalRecords} from '../src/domain/people/iberianRulers.js';
 import {IBERIAN_ENGLISH_PROFILES} from '../src/features/english/iberianProfiles.js';
 import {COMPLETE_ENGLISH_PROFILES} from '../src/features/english/fullProfiles.js';
-import {TRANSLATED_PEOPLE,translatedEquivalent} from '../src/features/english/routes.js';
+import {TRANSLATED_PEOPLE} from '../src/features/english/translatedRoutes.js';
+import {translatedEquivalent} from '../src/features/english/routes.js';
 import {completeEnglishProfile} from '../scripts/generate/complete-english-profile.mjs';
 import {biografiaExtensaPersona} from '../src/content/biografias-extensas.js';
 import {IBERIAN_NAME_REVIEWS} from '../src/data/iberianNameReviews.js';
@@ -26,7 +27,7 @@ registerHooks({resolve(specifier,context,nextResolve){
  if(/generated\/(home|siteMeta)\.json$/.test(specifier))return {url:'data:text/javascript,'+encodeURIComponent('export default '+JSON.stringify({buildVersion:'test',stats:{personas:2,dinastias:1,territorios:1,historias:1},personasDestacadas:[],historiasDestacadas:[],historiasCarrusel:[{id:'prueba',titulo:'Prueba',slug:'prueba',pasos:1}]})),shortCircuit:true};
  return nextResolve(specifier,context);
 }});
-const {HomeContent}=await import('../src/features/public/HomePage.jsx');
+const {default:HomeContent}=await import('../src/features/public/HomeContent.jsx');
 
 test('every recorded Iberian royal holder has a complete English edition with its own offices and biography',()=>{
  const rulers=iberianRoyalRecords(PERSONAS);assert.equal(rulers.length,121); // Lote 978: Ramiro II and Petronilla of Aragon; 6.9.0: Ferdinand VII; 6.8.0: Joseph Bonaparte, disputed king of Spain
@@ -59,8 +60,8 @@ test('Iberian name decisions retain published URLs and searchable ordinal and ni
 test('both homepages link straight to the tutorial in their language, preserving the Stories entry elsewhere',()=>{
  for(const locale of ['es','en']){
   // 6.0.10: each edition renders with its own home data, as on the site.
-  const data=locale==='en'?JSON.parse(fs.readFileSync(new URL('../public/english-meta/home.json',import.meta.url),'utf8')):undefined;
-  const doc=new JSDOM(renderToStaticMarkup(React.createElement(HomeContent,{locale,prerendered:true,...(data?{data}:{})}))).window.document;
+  const data=JSON.parse(fs.readFileSync(new URL(locale==='en'?'../public/english-meta/home.json':'../src/generated/home.json',import.meta.url),'utf8'));
+  const doc=new JSDOM(renderToStaticMarkup(React.createElement(HomeContent,{locale,data}))).window.document;
   const links=doc.querySelectorAll('.public-hero-actions a');assert.equal(links.length,2);assert.equal(links[1].textContent.trim(),'Tutorial');
   const url=new URL(links[1].getAttribute('href'),'https://example.test');assert.equal(url.pathname,`/${locale}`);assert.equal(url.searchParams.get('tutorial'),'1');
   const route=resolverRuta(url.pathname,url.search);assert.equal(route.view,'explorer');assert.equal(route.locale,locale);

@@ -1,4 +1,4 @@
-import {gobiernoEfectivo} from '../../../data/territorios.js';
+import {gobiernoEfectivo} from '../../../domain/government/effectiveGovernment.js';
 import {isNamedDynasty} from '../../../data/dynastyNames.js';
 
 // The maps are taken every ten years, from 1205 to 1800.

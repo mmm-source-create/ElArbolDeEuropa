@@ -5,7 +5,7 @@
 import {dayNumber, civilFromDay, GREGORIAN_REFORM_DAY} from './calendars.js';
 import {validGovernmentDate} from './governmentDates.js';
 import {gobiernosDe} from '../genealogy/personAccessors.js';
-import {gobiernoEfectivo} from '../../data/territorios.js';
+import {gobiernoEfectivo} from '../government/effectiveGovernment.js';
 
 const pad = n => String(n).padStart(2, '0');
 

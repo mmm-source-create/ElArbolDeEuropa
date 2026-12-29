@@ -31,7 +31,7 @@ test('fichas: carrusel de gobiernos y fuentes en dos columnas, con estilos para 
 });
 
 test('dinastías: gobiernos y bibliografía con el mismo aspecto que las fichas, en ES y EN', () => {
- for (const file of ['src/features/public/DynastyPage.jsx', 'src/features/english/EnglishEntity.jsx']) {
+ for (const file of ['src/features/public/DynastyPage.jsx', 'src/features/english/EnglishDynasty.jsx']) {
   const page = fs.readFileSync(file, 'utf8');
   assert.match(page, /<HouseGovernments /, file);
   assert.match(page, /<SourcesCard fuentes=\{d\.fuentes\}/, file);

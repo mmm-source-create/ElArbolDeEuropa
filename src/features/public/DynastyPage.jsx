@@ -1,6 +1,5 @@
 import Breadcrumbs from '../../components/Breadcrumbs.jsx';
 import EntityEvidence from '../../components/ClaimLink.jsx';
-import './thumbnailLookup.js';
 import {entityMeta} from "./publicMeta.js";
 import {HousePeople,initialFilter} from './HouseReader.jsx';
 import {useHouseChoice,useHousePosition} from './useHouseVisit.js';
@@ -11,7 +10,7 @@ import {useJson,usePublicMeta,PersonaMiniCard} from './publicShared.jsx';
 import ReadingSkeleton from '../stories/ReadingSkeleton.jsx';
 import {slugPublico} from '../../domain/people/personLabels.js';
 import {HouseArms,Opening} from './DynastyParts.jsx';
-import {escudoDe} from '../../content/dinastias/escudos.js';
+import {armsOf} from '../../components/armsOf.js';
 import './dynasty.css';
 
 import {condicionTexto} from './governmentLabels.js';
@@ -29,7 +28,7 @@ export default function DynastyPage({slug,initialData=null}) {
   const showBranch=branch=>setFilter({...initialFilter,branch});
   usePublicMeta(entityMeta('dinastia',d,slug));
   const atlas=`/es/dinastia/${d?.slug||slug}?atlas=1`;
-  const escudo=escudoDe(d?.nombre);
+  const escudo=armsOf(d?.nombre);
   const branches=d?.ramas||[];
   const internalBranches=branches.filter(r=>r.origen===d.nombre&&r.destino===d.nombre);
   // 8.4.0: first mentions of people and events in the house's texts link to their pages.

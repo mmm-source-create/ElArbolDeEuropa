@@ -10,7 +10,8 @@ import {REVIEWED_NEXT_100_NAMES} from '../src/data/reviewedNext100Names.js';
 import {REVIEWED_100_NAMES} from '../src/data/reviewed100Names.js';
 import {NEXT_HOUSES} from '../src/features/english/nextHouseTranslations.js';
 import {REVIEWED_HOUSES} from '../src/features/english/reviewedHouseTranslations.js';
-import {TRANSLATED_PEOPLE,translatedEquivalent} from '../src/features/english/routes.js';
+import {TRANSLATED_PEOPLE} from '../src/features/english/translatedRoutes.js';
+import {translatedEquivalent} from '../src/features/english/routes.js';
 import {completeEnglishProfile} from '../scripts/generate/complete-english-profile.mjs';
 import {englishEntityPages} from '../scripts/generate/english-entities.mjs';
 import {escudoDe} from '../src/content/dinastias/escudos.js';
@@ -19,7 +20,7 @@ import {chapterArtworks} from '../src/features/stories/storyArtworks.js';
 let EnglishEntity,renderDir;
 before(async()=>{
  const root=fileURLToPath(new URL('../',import.meta.url));renderDir=fs.mkdtempSync(path.join(root,'.ssg-build-test-'));
- await build({root,configFile:false,publicDir:false,logLevel:'error',build:{ssr:'src/features/english/EnglishEntity.jsx',outDir:renderDir,emptyOutDir:false,minify:false,rolldownOptions:{output:{entryFileNames:'entry.mjs'}}}});
+ await build({root,configFile:false,publicDir:false,logLevel:'error',build:{ssr:'tests/fixtures/english-dynasty-entry.jsx',outDir:renderDir,emptyOutDir:false,minify:false,rolldownOptions:{output:{entryFileNames:'entry.mjs'}}}});
  EnglishEntity=(await import(pathToFileURL(path.join(renderDir,'entry.mjs')).href)).default;
 });
 after(()=>{if(renderDir)fs.rmSync(renderDir,{recursive:true,force:true});});

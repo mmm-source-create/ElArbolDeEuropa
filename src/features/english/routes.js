@@ -1,13 +1,7 @@
 import {dayFromPath, dayPath} from '../public/onThisDayDates.js';
 import {eventFromPath, eventPath, EVENT_INDEX} from '../../content/eventos/rutas.js';
 import {yearFromPath, yearPath, yearIndexLocale, YEAR_INDEX} from '../../content/anios/rutas.js';
-// Atlas 2nd pass: the route tables are computed at generate time from
-// routeTables.source.js; here only the compact es/en pairs are loaded.
-import table from '../../generated/englishRoutes.json' with {type:'json'};
-export const TRANSLATED_DYNASTIES=table.dynasties.map(([es,en])=>({es,en}));
-export const TRANSLATED_TERRITORIES=table.territories.map(([es,en])=>({es,en}));
-export const TRANSLATED_STORIES=table.stories.map(([id,es,en,chapters])=>({id,es,en,chapters}));
-export const TRANSLATED_PEOPLE=table.people.map(([id,es,en])=>({id,es,en}));
+import {readTable} from '../../utils/pageTables.js';
 export function englishRoute(pathname) {
  const path=String(pathname).replace(/\/$/,'');
  const simple={'/en':'home','/en/about':'about','/en/methodology':'methodology','/en/licences':'licences','/en/acknowledgements':'acknowledgements','/en/stories':'stories','/en/people':'people','/en/dynasties':'dynasties','/en/territories':'territories','/en/challenge':'challenge'};
@@ -25,22 +19,15 @@ export function translatedEquivalent(pathname,locale) {
   if(locale==='en'&&path===es)return en;
   if(locale==='es'&&path===en.replace(/\/$/,''))return es==='\/es'?'/es/':es;
  }
- for(const s of TRANSLATED_STORIES){
-  const from=locale==='en'?`/es/historia/${s.es}`:`/en/story/${s.en}`,to=locale==='en'?`/en/story/${s.en}`:`/es/historia/${s.es}`;
-  if(path===from)return to;
-  const prefix=from+(locale==='en'?'/capitulo/':'/chapter/');
-  if(path.startsWith(prefix)&&/^[1-9][0-9]*$/.test(path.slice(prefix.length)))return to+(locale==='en'?'/chapter/':'/capitulo/')+path.slice(prefix.length);
- }
- for(const [items,esKind,enKind] of [[TRANSLATED_DYNASTIES,'dinastia','dynasty'],[TRANSLATED_TERRITORIES,'territorio','territory']])for(const p of items){if(locale==='en'&&path===`/es/${esKind}/${p.es}`)return `/en/${enKind}/${p.en}`;if(locale==='es'&&path===`/en/${enKind}/${p.en}`)return `/es/${esKind}/${p.es}`;}
  // 7.5.0: the pages of «Hoy en la Historia» / “Today in History”.
  {const day=dayFromPath(path);if(day&&day.locale!==locale&&dayPath(day,day.locale)===path)return dayPath(day,locale);}
  // 8.1.0: the event pages and their indexes.
  {const event=eventFromPath(path);if(event&&event.locale!==locale)return eventPath(event.route,locale);if(path===EVENT_INDEX.es&&locale==='en')return EVENT_INDEX.en;if(path===EVENT_INDEX.en&&locale==='es')return EVENT_INDEX.es;}
  // 8.5.0: «Europa por años».
  {const year=yearFromPath(path);if(year&&year.locale!==locale)return yearPath(year.year,locale);const index=yearIndexLocale(path);if(index&&index!==locale)return YEAR_INDEX[locale];}
- for(const p of TRANSLATED_PEOPLE){if(locale==='en'&&path===`/es/persona/${p.es}`)return `/en/person/${p.en}`;if(locale==='es'&&path===`/en/person/${p.en}`)return `/es/persona/${p.es}`;}
- return null;
-}
-export function englishPaths() {
- return ['/en/dynasties','/en/territories','/en/challenge',...TRANSLATED_DYNASTIES.map(p=>`/en/dynasty/${p.en}`),...TRANSLATED_TERRITORIES.map(p=>`/en/territory/${p.en}`),'/en/','/en/about','/en/stories','/en/people','/en/methodology','/en/licences','/en/acknowledgements',...TRANSLATED_PEOPLE.map(p=>`/en/person/${p.en}`),...TRANSLATED_STORIES.filter(s=>s.chapters>0).flatMap(s=>[`/en/story/${s.en}`,...Array.from({length:s.chapters},(_,i)=>`/en/story/${s.en}/chapter/${i+1}`)])];
+ // 16.1.0: stories, houses, territories and people, from the entries of the page or the complete table.
+ const record=path.match(locale==='en'?/^(\/es\/(?:dinastia|territorio|persona|historia)\/[^/]+)$|^(\/es\/historia\/[^/]+)\/capitulo\/([1-9][0-9]*)$/:/^(\/en\/(?:dynasty|territory|person|story)\/[^/]+)$|^(\/en\/story\/[^/]+)\/chapter\/([1-9][0-9]*)$/);
+ if(!record)return null;
+ const target=readTable('equivalents',record[1]||record[2]);
+ return target&&record[3]?`${target}/${locale==='en'?'chapter':'capitulo'}/${record[3]}`:target;
 }

@@ -1,4 +1,5 @@
 import {SCREEN_NOTICE_SCRIPT} from '../../src/features/public/screenNotice.js';
+import {PAGES,pageKey} from '../../src/app/pages.js';
 import {gzipSync} from 'node:zlib';
 import {STATIC_DATA_ID,serializePage,staticRoute} from '../../src/features/public/staticData.js';
 export const escapeHtml = value => String(value).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
@@ -28,33 +29,22 @@ export function assetGraph(manifest,entry) {
  visit(entry);
  return {css:[...css],js:[...js]};
 }
-const STATIC_PAGE_ENTRIES=Object.freeze({
- english:'src/features/english/EnglishPage.jsx',
- englishEntity:'src/features/english/EnglishEntityPage.jsx',
- historia:'src/features/stories/StoryPage.jsx',
- persona:'src/features/public/PublicSite.jsx',
- dinastia:'src/features/public/DynastyPage.jsx',
- territorio:'src/features/public/TerritoryPage.jsx',
- catalogo:'src/features/public/CatalogStaticPage.jsx',
-});
-const STATIC_PAGE_NAMES=Object.freeze({english:'EnglishPage',englishEntity:'EnglishEntityPage',historia:'StoryPage',persona:'PublicSite',dinastia:'DynastyPage',territorio:'TerritoryPage',catalogo:'CatalogStaticPage'});
-export function assetsForStaticPage(manifest,kind,pathname='') {
- const entryKind=kind==='english'&&/^\/en\/(?:dynasty|territory)\//.test(pathname)?'englishEntity':kind;
- let entry=STATIC_PAGE_ENTRIES[entryKind];
- if(!entry)throw new Error(`Tipo de ficha sin punto de entrada: ${kind}`);
- if(!manifest[entry])entry=Object.entries(manifest).find(([,item])=>item.name===STATIC_PAGE_NAMES[entryKind]&&item.file?.endsWith('.js'))?.[0];
- if(!entry)throw new Error(`Entrada dinámica ausente del manifest: ${kind}`);
+export function assetsForStaticPage(manifest,page) {
+ const {source}=PAGES[pageKey(page)],name=source.split('/').at(-1).replace('.jsx','');
+ const entry=manifest[source]?source:Object.entries(manifest).find(([,item])=>item.name===name&&item.file?.endsWith('.js'))?.[0];
+ if(!entry)throw new Error(`Entrada dinámica ausente del manifest: ${source}`);
  const assets=assetGraph(manifest,entry);
  // Challenge HTML is rendered on the server while its interaction code stays lazy.
  // Include its complete stylesheet graph before the first paint as well.
- if(kind==='english'&&/^\/en\/challenge\/?$/.test(pathname)) {
+ if(pageKey(page)==='englishChallenge') {
   const challenge=Object.entries(manifest).find(([key,item])=>key==='src/features/english/EnglishChallenge.jsx'||item.name==='EnglishChallenge')?.[0];
   if(!challenge)throw new Error('Missing challenge stylesheet entry');
   assets.css=[...new Set([...assets.css,...assetGraph(manifest,challenge).css])];
  }
  return assets;
 }
-export function makeStaticDocument(shell,{html,meta},page,assets) {
+export function makeStaticDocument(shell,{html,meta,tables},page,assets) {
+ if(page&&tables&&Object.keys(tables).length)page={...page,tables};
  if(!/<div id="root"><\/div>/.test(shell))throw new Error('El shell no contiene una raíz vacía');
  const metaKeys=new Set(meta.meta.map(([a,key])=>`${a}:${key}`));
  let head=shell.match(/<head>([\s\S]*?)<\/head>/i)?.[1];

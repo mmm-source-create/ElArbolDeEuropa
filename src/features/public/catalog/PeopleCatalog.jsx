@@ -3,7 +3,8 @@ import {Crown} from 'lucide-react';
 import {SITE_NAME, SITE_NAME_EN} from '../../../app/siteConfig.js';
 import {HOMONYM_YEARS} from '../../../data/homonyms.js';
 import DynastyArms from '../../../components/DynastyArms.jsx';
-import {escudoDe} from '../../../content/dinastias/escudos.js';
+import {armsOf} from '../../../components/armsOf.js';
+import {useTables} from '../../../utils/useTables.js';
 import ReadingSkeleton from '../../stories/ReadingSkeleton.jsx';
 import {englishLabel} from '../../english/presentationLabels.js';
 import {personFacets} from '../catalogPreview.js';
@@ -29,6 +30,7 @@ const PARAMS = {
 };
 
 function Card({person, locale, list, eager}) {
+  useTables();
   const en = locale === 'en', image = personThumbnail(person.id), house = person.dynastyKey || person.dinastia;
   const position = [en ? person.role : person.titulo, person.dinastia !== 'Sin casa identificada' && person.dinastia].filter(Boolean);
   const life = [HOMONYM_YEARS[person.id], (Number.isFinite(person.nac) || Number.isFinite(person.muer)) && personaDates(person, locale)].filter(Boolean)[0];
@@ -36,7 +38,7 @@ function Card({person, locale, list, eager}) {
   return <a className={list ? 'catalog-row is-person' : 'catalog-person'} href={person.path || rutaEntidad('persona', person.slug)}>
     <span className={`catalog-portrait${image ? '' : ' is-empty'}`}>{image
       ? <img src={image.src} srcSet={image.srcSet} sizes={list ? '48px' : '(max-width: 600px) 46vw, 190px'} width={image.width} height={image.height} alt={`${en ? 'Portrait of' : 'Retrato de'} ${person.nombre}`} loading={eager ? undefined : 'lazy'} decoding="async" style={{objectPosition: image.position}}/>
-      : escudoDe(house)?.imagen ? <DynastyArms dinastia={house} size={list ? 22 : 64} locale={locale}/> : <Crown size={list ? 18 : 30} strokeWidth={1.2} aria-hidden="true"/>}</span>
+      : armsOf(house)?.imagen ? <DynastyArms dinastia={house} size={list ? 22 : 64} locale={locale}/> : <Crown size={list ? 18 : 30} strokeWidth={1.2} aria-hidden="true"/>}</span>
     <span className="catalog-name"><strong>{person.nombre}</strong>{spanish && <small> · ES</small>}{list && person.sobrenombre && <em>{person.sobrenombre}</em>}</span>
     <span className="catalog-role">{position.join(' · ') || (en ? 'Historical profile' : 'Ficha histórica')}</span>
     {list && <span className="catalog-place">{person.region && person.region !== 'Otros' ? en ? englishLabel(person.region) : person.region : ''}</span>}

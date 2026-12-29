@@ -7,6 +7,9 @@ import SITE_META from '../../generated/siteMeta.json';
 import {loadJsonAsset} from '../../utils/loadAsset.js';
 import {setMetaContent, ensureCanonical, setHreflangAlternates} from './headMetadata.js';
 import {publicMeta} from './publicMeta.js';
+import {personThumbnail} from './personThumbnail.js';
+import {seedTables} from '../../utils/pageTables.js';
+import {useTables} from '../../utils/useTables.js';
 import {Crown, ArrowRight} from 'lucide-react';
 import React, {useEffect, useState} from 'react';
 import './public.css';
@@ -32,6 +35,7 @@ export function personaDates(persona, locale) { return locale === 'en' ? textoFe
 
 
 export function usePublicMeta({ title, description, path, image, imageAlt }) {
+  const tables = useTables();
   useEffect(() => {
     if (typeof document === "undefined" || typeof window === "undefined") return;
     const metadata=publicMeta({title,description,path,...(image?{image,imageAlt}:{})},PUBLIC_SITE_URL);
@@ -40,17 +44,18 @@ export function usePublicMeta({ title, description, path, image, imageAlt }) {
     for(const [attribute,key,value] of metadata.meta)setMetaContent(`meta[${attribute}="${key}"]`,{[attribute]:key},value);
     ensureCanonical(metadata.canonical);
     setHreflangAlternates(metadata.alternates);
-  }, [title, description, path, image, imageAlt]);
+  }, [title, description, path, image, imageAlt, tables]);
 }
 
+// Without an address it waits. A file may bring the entries of the tables that its items need (`tables`).
 export function useJson(path, initialData = null) {
   const [state, setState] = useState(() => ({ path, loading: !initialData, data: initialData, error: false }));
   useEffect(() => {
-    if (initialData) return;
+    if (initialData || !path) return;
     let cancelled = false;
     setState({ path, loading: true, data: null, error: false });
     loadJsonAsset(`${path}?v=${encodeURIComponent(BUILD_VERSION)}`)
-      .then((data) => { if (!cancelled) setState({ path, loading: false, data, error: false }); })
+      .then((data) => { seedTables(data?.tables); if (!cancelled) setState({ path, loading: false, data, error: false }); })
       .catch(() => { if (!cancelled) setState({ path, loading: false, data: null, error: true }); });
     return () => { cancelled = true; };
   }, [path, initialData]);
@@ -63,15 +68,11 @@ export function PublicLayout({ children, pathname, prerendered = false }) {
 
 export {default as Breadcrumbs} from '../../components/Breadcrumbs.jsx';
 
-// 6.3.2: a record brings the thumbnails of the people it links (`thumb`).
-// Catalogue and dynasty pages register a lookup over the portrait table, so a
-// record page does not load that table.
-let thumbnailFor = () => null;
-export function setThumbnailLookup(lookup) { thumbnailFor = lookup; }
-
+// 6.3.2: a record brings the thumbnails of the people it links (`thumb`); the others are read from the portraits.
 export function PersonaMiniCard({ persona, compact = false, locale = 'es' }) {
+  useTables();
   if (!persona) return null;
-  const image = 'thumb' in persona ? persona.thumb : thumbnailFor(persona.id);
+  const image = 'thumb' in persona ? persona.thumb : personThumbnail(persona.id);
   return (
     <a className={`public-person-card${compact ? " is-compact" : ""}`} href={persona.path || rutaEntidad("persona", persona.slug)}>
       {image ? (

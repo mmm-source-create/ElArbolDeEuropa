@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import React,{act} from 'react';
 import {JSDOM} from 'jsdom';
 import {homeSearchResults,featuredPeopleForLocale} from '../src/features/public/homeSearch.js';
-import {TRANSLATED_PEOPLE} from '../src/features/english/routes.js';
+import {TRANSLATED_PEOPLE} from '../src/features/english/translatedRoutes.js';
 import {IMAGENES_PERSONAS} from '../src/data/imagenesPersonas.js';
 import {ENGLISH_PROFILE_PORTRAITS} from '../src/features/english/profilePortraits.js';
 import {escudoDe} from '../src/content/dinastias/escudos.js';
