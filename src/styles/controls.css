@@ -3,8 +3,7 @@
    keyboard focus. The shape says what it does: a 6 px corner is an action, a pill is a filter or a label. The triple :root outranks the older rules of each page. */
 :root{--ctl-action:44px;--ctl-small:36px;--ctl-chip:32px;--ctl-tint:color-mix(in srgb,var(--eade-wine) 8%,var(--eade-paper-bright));--gap-card:16px}
 
-/* The Atlas keeps its own scale: its toolbars, lists and boxes were measured with these sizes. */
-.wrap{--fs-2xs:10px;--fs-xs:11px;--fs-sm:12px;--fs-md:13px;--fs-lg:15px}
+/* 15.0.0 · The Atlas uses the same type scale as the rest of the site (docs/sistema-diseno.md). */
 
 /* Display lettering is reserved for headings; long-form text retains its reading face. */
 .public-site .public-main :is(h1, .public-section-heading h2, .story-reading h2),
@@ -60,7 +59,7 @@ html[data-eade-theme="dark"] .public-site .public-primary {
 /* Cards that are links answer all in the same way. */
 :root:root:root .public-site :is(.public-person-card,.public-story-card,.public-door-card){border-radius:var(--r-md);transition:border-color .18s,background .18s,box-shadow .18s,transform .18s}
 :root:root:root .public-site :is(.public-content-card,.public-follow-grid>div,.public-info-card){border-radius:var(--r-md)}
-:root:root:root .public-site a:is(.public-person-card,.public-story-card,.public-door-card):hover{border-color:var(--eade-wine);box-shadow:0 4px 14px color-mix(in srgb,var(--eade-ink) 9%,transparent)}
+:root:root:root .public-site a:is(.public-person-card,.public-story-card,.public-door-card):hover{border-color:var(--eade-wine);box-shadow:var(--shadow-float)}
 :root:root:root .public-site a:is(.public-person-card,.public-story-card,.public-door-card):hover :is(strong,h2,h3){color:var(--eade-wine)}
 :root:root:root .public-site a:is(.public-person-card,.public-story-card,.public-door-card):active{transform:scale(.99);box-shadow:none}
 .public-site a:is(.public-person-card,.public-story-card) svg.lucide-arrow-right{transition:transform .2s cubic-bezier(.22,1,.36,1)}
@@ -122,6 +121,11 @@ html[data-eade-theme="dark"] .public-site .public-primary {
   :root:root:root .public-site :is(.dynasty-nav,.territory-nav,.public-person-nav)>a{min-height:44px}
   :root:root:root .public-site main summary{min-height:44px;align-content:center}
   :root:root:root .public-site .claim-link a{display:inline-flex;align-items:center;min-height:32px}
+  :root:root:root .public-site :is(.house-years,.hr-pager) button{min-width:44px;min-height:46px}
+  :root:root:root .wrap summary{min-height:44px;align-content:center}
+  /* A link inside a line keeps its size and answers in a taller area. */
+  :root:root:root :is(.public-site,.wrap) .evidence-meta button{position:relative}
+  :root:root:root :is(.public-site,.wrap) .evidence-meta button::after{content:"";position:absolute;inset:-11px -6px}
 }
 @media (prefers-reduced-motion:reduce){:root:root:root .public-site :is(a,button,svg){transition:none}}
 html[data-eade-motion="reduce"] .public-site :is(a,button,svg){transition:none!important}

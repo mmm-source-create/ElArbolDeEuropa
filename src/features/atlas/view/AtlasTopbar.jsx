@@ -1,5 +1,5 @@
-import {useMemo} from 'react';
-import {Search, ChevronRight, X, RotateCcw, Pause, Play, SkipForward} from 'lucide-react';
+import {useMemo, useState} from 'react';
+import {Search, ChevronRight, X, RotateCcw, CalendarDays, Pause, Play, SkipForward} from 'lucide-react';
 import {slugPublico} from '../../../domain/people/personLabels.js';
 import {TL_MIN, ANIO_GLOBAL_MAX as TL_MAX} from '../timelineUtils.js';
 import {PERSONAS} from '../../../data/personas.js';
@@ -11,7 +11,9 @@ import {translatedEquivalent} from '../../english/routes.js';
 import {englishLabel} from '../../english/v6/englishRuntime.js';
 
 // Barra del año: se queda al pie de la pantalla, bajo el árbol y el mapa.
-export function AtlasYearBar({vm}) {
+// On a phone the row holds the views and the filters, and the year opens from its button.
+export function AtlasYearBar({vm, mobile = false, children}) {
+  const [yearOpen, setYearOpen] = useState(false);
   const {actualizarAnioDesdeRango, alternarReproduccionHistoria, anioGlobal, cambiarFechaAtlas, fechaMes, anioInput, atlasScene, confirmarAnioEscrito, gobernantesActivosEnAnio, locale, personasVivasEnAnio, reproduciendoHistoria, restablecerAnio, setAnioInput, setReproduciendoHistoria} = vm;
   const en=locale==='en';
   // 7.0.4 · «Siguiente cambio» lives next to the player: the next recorded day after the date shown, up to 1815.
@@ -36,8 +38,10 @@ export function AtlasYearBar({vm}) {
   const nextText=nextChange?`${formatAtlasDate(nextChange.date,locale)} · ${describeChange(nextChange.changes[0],locale)}`:(en?'No later change up to 1815':'No hay más cambios hasta 1815');
   const goNextChange=()=>nextChange&&cambiarFechaAtlas({year:nextChange.year,month:isMonthlyYear(nextChange.year)?nextChange.date.slice(0,7):null});
   return (
-    <div className="atlas-year-dock">
-        <section className="workspace-toolbar-year">
+    <div className={`atlas-year-dock${mobile ? ' is-compact' : ''}`}>
+        {mobile && <div className="atlas-mobile-row">{children}
+          <button type="button" className="atlas-year-chip" aria-expanded={yearOpen} aria-controls="atlas-year-controls" aria-label={`${en?'Year':'Año'}: ${Number.isFinite(anioGlobal) ? anioGlobal : en?'all':'todos'}`} onClick={() => setYearOpen(open => !open)}><CalendarDays size={16} aria-hidden="true"/><span>{Number.isFinite(anioGlobal) ? anioGlobal : en?'Year':'Año'}</span></button></div>}
+        <section id="atlas-year-controls" className="workspace-toolbar-year" hidden={mobile && !yearOpen}>
           <div className="global-year-heading-row">
             <div className="toolbar-label sk" style={{"--sk-index":0}}>{en?'Global year':'Año global'}</div>
 
@@ -100,7 +104,7 @@ export function AtlasYearBar({vm}) {
                 title={en?'Show all years':'Mostrar todos los años'}
                 aria-label={en?'Show all years':'Mostrar todos los años'}
               >
-                <RotateCcw size={12} />
+                <RotateCcw size={14} />
               </button>
             </div>
             <div id="atlas-year-playback" className="history-playback-controls" aria-label={en?'Play the years':'Reproducir los años'}>
@@ -111,7 +115,7 @@ export function AtlasYearBar({vm}) {
                 title={reproduciendoHistoria ? (en?'Pause playback':"Pausar reproducción") : (en?'Play: 1 year every 0.5 seconds, and 1 month from 1789 to 1815':"Reproducir: 1 año cada 0,5 segundos y, de 1789 a 1815, 1 mes")}
                 aria-label={reproduciendoHistoria ? (en?'Pause playback':"Pausar reproducción") : (en?'Play story':"Reproducir historia")}
               >
-                {reproduciendoHistoria ? <Pause size={12} /> : <Play size={12} />}
+                {reproduciendoHistoria ? <Pause size={14} /> : <Play size={14} />}
               </button>
               <button
                 type="button"
@@ -121,7 +125,7 @@ export function AtlasYearBar({vm}) {
                 title={`${en?'Next change':'Siguiente cambio'}: ${nextText}`}
                 aria-label={`${en?'Next change':'Siguiente cambio'}: ${nextText}`}
               >
-                <SkipForward size={12} />
+                <SkipForward size={14} />
               </button>
             </div>
           </div>
@@ -152,7 +156,7 @@ export default function AtlasSearch({vm, searchOpen, searchResults, setSearchOpe
           <div className="toolbar-label sk" style={{"--sk-index":0}}>{en?'Search':'Búsqueda'}</div>
           {/* 6.2.1: the whole box is the field; a press anywhere but on a control focuses it. */}
           <div className="search-box toolbar-search-box sk" style={{"--sk-index":1}} onMouseDown={e=>{if(e.target.closest('button,input'))return;e.preventDefault();e.currentTarget.querySelector('input')?.focus();}}>
-            <Search size={13} aria-hidden="true" />
+            <Search size={14} aria-hidden="true" />
             <input
               id="atlas-person-search"
               placeholder={en?'Search people, houses, places, stories…':'Buscar personas, casas, lugares, historias…'}
@@ -176,12 +180,12 @@ export default function AtlasSearch({vm, searchOpen, searchResults, setSearchOpe
                   {searchMatchIds.length ? `${Math.max(1, currentSearchIndex + 1)} / ${searchMatchIds.length}` : '0'}
                 </span>
                 <button type="button" className="nav-btn search-nav-btn" aria-label={en?'Previous person in search':'Persona anterior de la búsqueda'} disabled={!searchMatchIds.length} onClick={() => irACoincidencia(-1)}>
-                  <ChevronRight size={10} style={{ transform: "rotate(180deg)" }} />
+                  <ChevronRight size={14} style={{ transform: "rotate(180deg)" }} />
                 </button>
                 <button type="button" className="nav-btn search-nav-btn" aria-label={en?'Next person in search':'Persona siguiente de la búsqueda'} disabled={!searchMatchIds.length} onClick={() => irACoincidencia(1)}>
-                  <ChevronRight size={10} />
+                  <ChevronRight size={14} />
                 </button>
-                <button type="button" className="nav-btn search-nav-btn" aria-label={en?'Clear search':'Borrar búsqueda'} title={en?'Clear search':'Borrar búsqueda'} onClick={() => { setQuery(''); setSearchOpen(false); }}><X size={12}/></button>
+                <button type="button" className="nav-btn search-nav-btn" aria-label={en?'Clear search':'Borrar búsqueda'} title={en?'Clear search':'Borrar búsqueda'} onClick={() => { setQuery(''); setSearchOpen(false); }}><X size={14}/></button>
               </div>
           </div>
           {searchOpen && queryTrim && <div id="atlas-search-results" className="atlas-search-results" aria-label={en?'Results from the entire database':'Resultados de toda la base'}>

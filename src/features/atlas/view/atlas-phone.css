@@ -1,0 +1,76 @@
+/* 15.4.0 · El Atlas en el móvil: una fila arriba, el lienzo, una fila al alcance del pulgar y la ficha. */
+.site-mark{display:block;width:32px;height:32px}
+.atlas-site-menu-backdrop{position:fixed;inset:0;z-index:89;background:rgba(37,37,30,.38)}
+@media(max-width:700px){
+  /* The site header opens from the crown and does not take a permanent place. */
+  .atlas-loading.is-site-menu-open>.site-header{position:fixed;inset:0 0 auto;z-index:90;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;padding:10px 14px 14px;border:0;border-radius:0 0 var(--r-sheet) var(--r-sheet);box-shadow:var(--shadow-over)}
+  .atlas-loading.is-site-menu-open>.site-header .site-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 8px;padding:8px 0 0;border-top:1px solid var(--eade-border)}
+  .atlas-loading.is-site-menu-open>.site-header .site-nav a{justify-content:flex-start;min-height:44px;padding:0 10px;font-size:var(--fs-lg)}
+
+  html[data-eade-theme] .wrap.wrap.wrap .atlas-toolbar{display:flex;gap:4px;padding:6px 8px;border-bottom:1px solid var(--eade-border)}
+  html[data-eade-theme] .wrap.wrap.wrap .atlas-site-menu{flex:none;display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;background:transparent;cursor:pointer}
+  html[data-eade-theme] .wrap.wrap.wrap .workspace-toolbar-search{flex:1}
+  html[data-eade-theme] .wrap.wrap.wrap .toolbar-search-box input{font-size:16px;text-overflow:ellipsis}
+  html[data-eade-theme] .wrap.wrap.wrap .atlas-toolbar-actions{gap:0;margin:0}
+  /* The results use the whole width, not only that of the field. */
+  html[data-eade-theme] .wrap.wrap.wrap .workspace-toolbar-search{position:static}
+  html[data-eade-theme] .wrap.wrap.wrap .atlas-search-results{top:100%;left:8px;right:8px;width:auto;max-width:none;max-height:calc(100dvh - 80px)}
+
+  html[data-eade-theme] .wrap.wrap.wrap .atlas-year-dock{min-height:0;padding:6px 8px;border-top:1px solid var(--eade-border)}
+  html[data-eade-theme] .wrap.wrap.wrap .atlas-mobile-row{display:flex;align-items:center;gap:6px}
+  html[data-eade-theme] .wrap.wrap.wrap .atlas-mobile-row .atlas-view-pills{flex:1;min-width:0}
+  html[data-eade-theme] .wrap.wrap.wrap .atlas-year-chip{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:6px;box-sizing:border-box;min-width:84px;height:44px;padding:0 12px;border:1px solid var(--eade-border-strong);border-radius:var(--r-sm);background:transparent;color:var(--eade-ink);font:600 var(--fs-md)/1 var(--eade-sans);font-variant-numeric:lining-nums tabular-nums;cursor:pointer}
+  html[data-eade-theme] .wrap.wrap.wrap .atlas-year-chip[aria-expanded="true"]{border-color:var(--eade-wine);background:var(--eade-paper-bright);color:var(--eade-wine)}
+  html[data-eade-theme] .wrap.wrap.wrap .atlas-year-dock .workspace-toolbar-year{margin-top:6px}
+  html[data-eade-theme] .wrap.wrap.wrap .atlas-year-dock .workspace-toolbar-year[hidden]{display:none!important}
+  /* In a story the chapter sets the year; the views stay. */
+  html[data-eade-theme] .wrap.wrap.wrap.story-reading-active.atlas-scene-atlas .atlas-year-dock{display:grid}
+  html[data-eade-theme] .wrap.wrap.wrap.story-reading-active.atlas-scene-atlas .atlas-year-dock :is(.atlas-year-chip,.workspace-toolbar-year){display:none!important}
+
+  /* Canvas controls: larger, and out of the way of the person. */
+  html[data-eade-theme] .wrap.wrap.wrap :is(.tree-toolbar,.mapa-toolbar){left:auto;right:8px;bottom:8px;flex-direction:column}
+  html[data-eade-theme] .wrap.wrap.wrap :is(.tree-toolbar,.mapa-toolbar) .nav-btn{width:44px;min-width:44px;height:44px}
+  html[data-eade-theme] .wrap.wrap.wrap .tree-toolbar :is(.tree-zoom-level,.tree-overview-btn,.tree-scope-label,.atlas-canvas-separator,.tree-scope-label~*){display:none}
+  html[data-eade-theme] .wrap.wrap.wrap .atlas-growth-bar{left:8px;bottom:8px;max-width:calc(100% - 76px)}
+  html[data-eade-theme] .wrap.wrap.wrap .mapa-color-legend{left:8px;right:auto;bottom:8px;max-width:calc(100% - 76px)}
+  html[data-eade-theme] .wrap.wrap.wrap .desc-toggle{width:32px;height:32px;bottom:0;right:0}
+  /* The switch of the Holy Roman Empire has a text: the bar stays in a row. */
+  html[data-eade-theme] .wrap.wrap.wrap .mapa-toolbar:has(.mapa-imperial-control){flex-flow:row wrap;justify-content:flex-end}
+
+  /* The profile: a line, half the screen or the whole screen. */
+  html[data-eade-theme] .wrap.wrap .workspace-grid>.workspace-inspector.is-sheet.has-person{position:fixed!important;inset:auto 0 0!important;z-index:75;box-sizing:border-box;display:block;width:auto;height:64px;max-height:none;overflow:hidden;border:0;border-top:1px solid var(--eade-border-strong);border-radius:var(--r-sheet) var(--r-sheet) 0 0;background:var(--eade-paper-soft);box-shadow:0 -4px 18px rgba(44,38,32,.13);transition:height .32s cubic-bezier(.22,1,.36,1)}
+  html[data-eade-theme] .wrap.wrap .workspace-grid>.workspace-inspector.is-sheet.is-half{height:52dvh}
+  html[data-eade-theme] .wrap.wrap .workspace-grid>.workspace-inspector.is-sheet.is-full{height:calc(100dvh - 60px)}
+  html[data-eade-theme] .wrap.wrap .workspace-grid>.workspace-inspector.is-sheet.is-dragging{transition:none}
+  html[data-eade-theme] .wrap.wrap.wrap .is-sheet>.workspace-bio-panel{height:100%;max-height:none!important;border:0}
+  html[data-eade-theme] .wrap.wrap.wrap .is-sheet .bio-head{grid-template-columns:44px minmax(0,1fr) auto;align-items:center;gap:12px;box-sizing:border-box;min-height:63px;padding:12px 6px 6px 14px;touch-action:none;user-select:none;-webkit-user-select:none}
+  html[data-eade-theme] .wrap.wrap.wrap .is-sheet .bio-head:not(:has(>.bio-portrait-frame)){grid-template-columns:minmax(0,1fr) auto}
+  html[data-eade-theme] .wrap.wrap.wrap .is-sheet .bio-head::before{content:"";position:absolute;top:5px;left:50%;width:36px;height:4px;margin-left:-18px;border-radius:2px;background:var(--eade-border-strong)}
+  html[data-eade-theme] .wrap.wrap.wrap .is-sheet .bio-head .bio-portrait-frame{width:44px;height:44px;border-radius:50%}
+  html[data-eade-theme] .wrap.wrap.wrap .is-sheet .bio-head-text{gap:2px}
+  html[data-eade-theme] .wrap.wrap.wrap .is-sheet .bio-nombre{max-width:100%;font-size:var(--fs-lg);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  html[data-eade-theme] .wrap.wrap.wrap .is-sheet .bio-head-facts{max-width:100%;font-size:var(--fs-sm);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  html[data-eade-theme] .wrap.wrap.wrap .is-sheet .bio-head-facts>:is(i,span){display:inline}
+  html[data-eade-theme] .wrap.wrap.wrap .is-sheet .bio-head :is(.bio-sobrenombre,.bio-house){display:none}
+  html[data-eade-theme] .wrap.wrap.wrap .is-sheet .bio-mobile-toggle{position:absolute;inset:0;display:block;width:100%;height:100%;min-height:0;padding:0;border:0;border-radius:var(--r-sheet) var(--r-sheet) 0 0;background:transparent}
+  html[data-eade-theme] .wrap.wrap.wrap .is-sheet .bio-mobile-toggle:focus-visible{outline:2px solid var(--eade-wine);outline-offset:-4px}
+  html[data-eade-theme] .wrap.wrap.wrap .is-sheet .bio-head-actions{position:relative;margin:0}
+  html[data-eade-theme] .wrap.wrap.wrap .is-sheet .bio-head-actions button{width:44px;height:44px}
+  html[data-eade-theme] .wrap.wrap.wrap .is-peek :is(.bio-tabs,.workspace-bio-scroll){visibility:hidden}
+  html[data-eade-theme] .wrap.wrap.wrap .is-sheet .workspace-bio-scroll{overscroll-behavior:contain;padding-bottom:env(safe-area-inset-bottom)}
+  html[data-eade-theme] .wrap.wrap.wrap .is-sheet .bio-tabs .ui-segments>button{min-height:44px}
+  html[data-eade-theme] .wrap.wrap.wrap{--atlas-profile-space:64px}
+  html[data-eade-theme] body:not(:has(.atlas-mobile-profile-root .has-person)) .wrap.wrap.wrap{--atlas-profile-space:0px}
+
+  /* Full screen: the canvas and the profile, nothing else. */
+  html[data-eade-theme] .wrap.wrap.wrap.atlas-work-mode{padding:0}
+  html[data-eade-theme] .wrap.wrap.wrap.atlas-work-mode :is(.atlas-toolbar,.atlas-year-dock){display:none}
+  html[data-eade-theme] .wrap.wrap.wrap.atlas-work-mode .work-mode-exit{width:44px;height:44px;border-radius:var(--r-md);background:var(--eade-paper-bright);box-shadow:var(--shadow-float)}
+}
+@media(max-width:360px){
+  html[data-eade-theme] .wrap.wrap.wrap .atlas-mobile-row{gap:4px}
+  html[data-eade-theme] .wrap.wrap.wrap .atlas-year-chip{min-width:60px;padding:0 8px}
+  html[data-eade-theme] .wrap.wrap.wrap .atlas-year-chip svg{display:none}
+}
+@media (prefers-reduced-motion:reduce){html[data-eade-theme] .wrap.wrap .workspace-grid>.workspace-inspector.is-sheet.has-person{transition:none}}
+html[data-eade-motion="reduce"] .workspace-inspector.is-sheet{transition:none!important}

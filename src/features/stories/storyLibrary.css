@@ -2,7 +2,7 @@
 .story-catalog h2 { margin:0 0 14px; color:var(--eade-ink); font:600 22px/1.2 var(--eade-title); }
 .story-catalog > :is(section:not(.catalog-tools),.story-all) { margin-top:0; }
 .story-catalog .story-all { margin-bottom:12px; }
-.story-card-progress { position:relative; display:block; height:4px; overflow:hidden; border-radius:999px; background:var(--eade-border); }
+.story-card-progress { position:relative; display:block; height:4px; overflow:hidden; border-radius:var(--r-pill); background:var(--eade-border); }
 /* Finished chapters over the visited ones. */
 .public-site .story-card-progress i { position:absolute; inset:0 auto 0 0; border-radius:inherit; background:var(--eade-wine); transition:width .5s cubic-bezier(.22,1,.36,1); }
 
@@ -30,7 +30,7 @@
 .story-resume a > span:last-child { display:grid; flex:1; gap:5px; min-width:0; }
 .story-resume strong { font:600 16px/1.2 var(--eade-title); }
 .story-resume small { color:var(--eade-muted); font:400 var(--fs-sm)/1.4 var(--eade-sans); }
-.story-row-cover { display:block; flex:none; width:64px; height:64px; overflow:hidden; border-radius:4px; }
+.story-row-cover { display:block; flex:none; width:64px; height:64px; overflow:hidden; border-radius:var(--r-xs); }
 .story-row-cover > .story-cover { box-sizing:border-box; border-left:5px solid var(--story-tone); }
 
 .story-shelves { margin:0 0 40px; }

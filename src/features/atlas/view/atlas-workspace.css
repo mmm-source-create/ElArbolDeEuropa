@@ -52,14 +52,14 @@ html[data-eade-theme] .wrap.wrap.wrap .workspace-main-ambos>.workspace-tree-stag
 html[data-eade-theme] .wrap.wrap.wrap .tree-toolbar{opacity:1}
 html[data-eade-theme] .wrap.wrap.wrap .tree-toolbar .nav-btn:has(>span){width:auto;padding-inline:10px;gap:6px}
 /* The map in the corner of the tree. */
-html[data-eade-theme] .wrap.wrap.wrap .workspace-main-ambos>.workspace-map-stage{position:absolute;right:12px;bottom:12px;z-index:8;width:clamp(250px,38%,440px);height:clamp(180px,40%,320px);border:1px solid var(--eade-border-strong);border-radius:var(--r-md);background:var(--eade-paper-bright);box-shadow:0 6px 20px #2c26201f}
+html[data-eade-theme] .wrap.wrap.wrap .workspace-main-ambos>.workspace-map-stage{position:absolute;right:12px;bottom:12px;z-index:8;width:clamp(250px,38%,440px);height:clamp(180px,40%,320px);border:1px solid var(--eade-border-strong);border-radius:var(--r-md);background:var(--eade-paper-bright);box-shadow:var(--shadow-float)}
 html[data-eade-theme] .wrap.wrap.wrap .workspace-main-ambos>.workspace-map-stage :is(.mapa-toolbar,.mapa-color-legend){display:none}
 html[data-eade-theme] .wrap.wrap.wrap .atlas-map-enlarge{position:absolute;top:8px;right:8px;z-index:9;display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 10px;border:1px solid var(--eade-border);border-radius:var(--r-sm);background:var(--eade-paper-bright);color:var(--eade-wine);font:600 var(--fs-sm) var(--eade-sans);cursor:pointer}
 html[data-eade-theme] .wrap.wrap.wrap .atlas-map-enlarge:is(:hover,:focus-visible){border-color:var(--eade-wine)}
 
 /* 4 · Filtros: se abren encima del lienzo, sin mover el árbol.
    Sin `grid-area:auto` se colocan respecto a la segunda fila de la rejilla, fuera de la pantalla. */
-html[data-eade-theme] .wrap.wrap.wrap .workspace-grid>.workspace-sidebar{grid-area:auto;position:absolute;top:10px;left:10px;z-index:12;width:290px;height:calc(var(--workspace-stage-height) - 20px);min-height:0;margin:0;padding:0;overflow:hidden;border:1px solid var(--eade-border-strong);border-radius:var(--r-md);background:var(--eade-paper);box-shadow:0 8px 28px #2c262026}
+html[data-eade-theme] .wrap.wrap.wrap .workspace-grid>.workspace-sidebar{grid-area:auto;position:absolute;top:10px;left:10px;z-index:12;width:290px;height:calc(var(--workspace-stage-height) - 20px);min-height:0;margin:0;padding:0;overflow:hidden;border:1px solid var(--eade-border-strong);border-radius:var(--r-md);background:var(--eade-paper);box-shadow:var(--shadow-over)}
 /* Un árbol pequeño empieza a la izquierda: se aparta lo que quepa para no quedar bajo el panel. */
 @media(min-width:701px){html[data-eade-theme] .wrap.wrap.wrap .workspace-grid:has(>.workspace-sidebar) .tree-canvas-frame{margin-left:clamp(0px,calc(100% - var(--tree-people-width)),310px)}}
 html[data-eade-theme] .wrap.wrap.wrap .workspace-sidebar .workspace-filter-panel{height:100%;max-height:none;border:0}
@@ -76,7 +76,7 @@ html[data-eade-theme] .wrap.wrap.wrap .bio-history-nav:has(button:first-of-type:
 
 /* 6 · Historia guiada: la tarjeta se abre encima del lienzo, como los filtros. En Europa, que es una página larga, va al lado. */
 html[data-eade-theme] .wrap.wrap.wrap .story-workspace.is-over{display:block;position:relative}
-html[data-eade-theme] .wrap.wrap.wrap .story-workspace.is-over>.story-atlas-guide{position:absolute;top:10px;left:10px;z-index:14;width:320px;max-height:calc(var(--workspace-stage-height) - 20px);box-shadow:0 8px 28px #2c262026}
+html[data-eade-theme] .wrap.wrap.wrap .story-workspace.is-over>.story-atlas-guide{position:absolute;top:10px;left:10px;z-index:14;width:320px;max-height:calc(var(--workspace-stage-height) - 20px);box-shadow:var(--shadow-over)}
 /* Room beside the card, so that whoever is on that edge can be moved out from under it. */
 html[data-eade-theme] .wrap.wrap.wrap .story-workspace.is-over .tree-canvas-frame{margin-left:340px}
 @media(min-width:701px){

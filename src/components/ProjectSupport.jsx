@@ -27,7 +27,7 @@ export function ProjectSupportLink({locale = 'es', prominent = false}) {
   return <a className={`project-support-link${prominent ? ' is-prominent' : ''}`}
     href={SUPPORT_URL} target="_blank" rel="noopener noreferrer"
     aria-label={`${label} — ${copy.external}`}>
-    <span className="project-support-mark" aria-hidden="true"><Coffee size={18}/></span>
+    <span className="project-support-mark" aria-hidden="true"><Coffee size={16}/></span>
     <span className="project-support-label">{label}</span>
     {!prominent && <span className="project-support-brand" aria-hidden="true">Ko-fi</span>}
     <ArrowUpRight className="project-support-arrow" size={14} aria-hidden="true" />

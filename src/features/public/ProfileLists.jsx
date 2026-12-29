@@ -11,7 +11,7 @@ export function sourceParts(title='') {
   return parts.length>1?{publisher:parts[0],work:parts.slice(1).join(' · ')}:{publisher:'',work:parts[0]};
 }
 
-const sourceItem=(f,i)=>{const {publisher,work}=sourceParts(f.titulo);return <li key={f.url||i}><a className="public-source-link" href={f.url} target="_blank" rel="noreferrer">{publisher&&<small>{publisher}</small>}<span>{work}</span><ExternalLink size={13} aria-hidden="true"/></a></li>;};
+const sourceItem=(f,i)=>{const {publisher,work}=sourceParts(f.titulo);return <li key={f.url||i}><a className="public-source-link" href={f.url} target="_blank" rel="noreferrer">{publisher&&<small>{publisher}</small>}<span>{work}</span><ExternalLink size={14} aria-hidden="true"/></a></li>;};
 export const SourceList=({fuentes})=><ol className="public-sources-list">{fuentes.map(sourceItem)}</ol>;
 
 // V10 · Each address appears once, whatever the number of claims or sections that cite it.

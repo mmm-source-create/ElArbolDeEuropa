@@ -1,5 +1,5 @@
 /* Línea temporal: una banda baja con los acontecimientos y, debajo, las personas. La usan el Atlas y Europa por años. */
-.atlas-timeline{margin:16px 0;scroll-margin-top:calc(var(--atlas-header-offset,66px) + var(--atlas-toolbar-height,60px) + 8px);background:var(--eade-paper-soft);border:1px solid var(--eade-border);border-radius:var(--r-md, 10px);overflow:hidden;color:var(--eade-ink)}
+.atlas-timeline{margin:16px 0;scroll-margin-top:calc(var(--atlas-header-offset,66px) + var(--atlas-toolbar-height,60px) + 8px);background:var(--eade-paper-soft);border:1px solid var(--eade-border);border-radius:var(--r-md);overflow:hidden;color:var(--eade-ink)}
 .atlas-timeline-heading{display:flex;align-items:center;justify-content:space-between;gap:10px 16px;padding:10px 14px;flex-wrap:wrap}
 .atlas-timeline-heading>div:first-child{display:flex;flex-wrap:wrap;gap:2px 12px;align-items:baseline}
 .atlas-timeline-heading h2{font:650 15px/1.3 var(--eade-sans);margin:0}
@@ -7,11 +7,11 @@
 .atlas-timeline-tools{display:flex;align-items:center;gap:8px}
 .atlas-timeline-tools .ui-segments>button{padding:8px 14px}
 .atlas-timeline-zoom{display:flex;gap:2px}
-.atlas-timeline-zoom button{display:grid;place-items:center;width:36px;height:36px;padding:0;background:none;border:0;border-radius:var(--r-sm, 6px);color:var(--eade-ink);cursor:pointer}
+.atlas-timeline-zoom button{display:grid;place-items:center;width:36px;height:36px;padding:0;background:none;border:0;border-radius:var(--r-sm);color:var(--eade-ink);cursor:pointer}
 .atlas-timeline-zoom button:hover:not(:disabled){background:var(--eade-paper-bright);color:var(--eade-wine)}
 .atlas-timeline-zoom button:disabled{opacity:.35;cursor:default}
 .atlas-timeline-legend{display:flex;gap:6px;padding:0 14px 10px;overflow-x:auto;scrollbar-width:none}
-.atlas-timeline-legend button{display:inline-flex;flex:none;align-items:center;gap:7px;min-height:30px;padding:0 12px;border:1px solid var(--eade-border);border-radius:999px;background:var(--eade-paper-bright);color:var(--eade-ink);font:var(--fs-sm, 12px) var(--eade-sans);cursor:pointer}
+.atlas-timeline-legend button{display:inline-flex;flex:none;align-items:center;gap:7px;min-height:30px;padding:0 12px;border:1px solid var(--eade-border);border-radius:var(--r-pill);background:var(--eade-paper-bright);color:var(--eade-ink);font:var(--fs-sm, 12px) var(--eade-sans);cursor:pointer}
 .atlas-timeline-legend button::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--event-color)}
 .atlas-timeline-legend button[aria-pressed=false]{background:none;color:var(--eade-muted)}
 .atlas-timeline-legend button[aria-pressed=false]::before{background:none;box-shadow:inset 0 0 0 1.5px var(--event-color)}
@@ -30,7 +30,7 @@
 .atlas-timeline-band h3>span{position:sticky;left:10px;z-index:2;display:inline-flex;align-items:center;gap:7px;padding:4px 8px 2px 4px;color:var(--eade-ink);font:650 var(--fs-sm, 12px)/16px var(--eade-sans);background:var(--eade-paper-bright)}
 .atlas-timeline-band h3 i{width:8px;height:8px;border-radius:50%;background:var(--event-color)}
 .atlas-timeline-band h3 small{color:var(--eade-muted);font-weight:400;font-size:var(--fs-xs, 11px)}
-.atlas-timeline-span{position:absolute;box-sizing:border-box;height:17px;padding:0 8px;border:0;border-radius:4px;background:color-mix(in srgb,var(--event-color) 24%,var(--eade-paper-bright));color:var(--eade-ink);text-align:left;font:600 var(--fs-xs, 11px)/17px var(--eade-sans);cursor:pointer;overflow:clip}
+.atlas-timeline-span{position:absolute;box-sizing:border-box;height:17px;padding:0 8px;border:0;border-radius:var(--r-xs);background:color-mix(in srgb,var(--event-color) 24%,var(--eade-paper-bright));color:var(--eade-ink);text-align:left;font:600 var(--fs-xs, 11px)/17px var(--eade-sans);cursor:pointer;overflow:clip}
 .atlas-timeline-span>span{position:sticky;left:8px;display:inline-block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .atlas-timeline-span:is(:hover,[aria-pressed="true"]){background:color-mix(in srgb,var(--event-color) 42%,var(--eade-paper-bright))}
 .atlas-timeline-dot{position:absolute;width:20px;height:24px;margin-left:-10px;padding:0;border:0;background:none;color:var(--eade-ink);font:var(--fs-xs, 11px)/16px var(--eade-sans);text-align:left;cursor:pointer}
@@ -45,22 +45,22 @@
 .atlas-timeline-dot:is(:hover,.is-active)>span>b{color:var(--eade-wine)}
 .atlas-timeline-period{position:absolute;top:0;bottom:0;opacity:.09;pointer-events:none}
 /* La ficha del acontecimiento va encima, junto a su punto: no empuja nada. */
-.atlas-timeline-card{position:absolute;z-index:9;top:40px;left:8px;box-sizing:border-box;width:min(340px,calc(100% - 16px));max-height:calc(100% - 44px);overflow:auto;padding:8px 14px 14px;border:1px solid var(--eade-border-strong);border-radius:var(--r-md, 10px);background:var(--eade-paper-bright);box-shadow:0 8px 28px #2c262026;font:var(--fs-md, 13px)/1.55 var(--eade-sans)}
+.atlas-timeline-card{position:absolute;z-index:9;top:40px;left:8px;box-sizing:border-box;width:min(340px,calc(100% - 16px));max-height:calc(100% - 44px);overflow:auto;padding:8px 14px 14px;border:1px solid var(--eade-border-strong);border-radius:var(--r-md);background:var(--eade-paper-bright);box-shadow:var(--shadow-over);font:var(--fs-md, 13px)/1.55 var(--eade-sans)}
 .atlas-timeline-card :is(small,h3,p){margin:0}
 .atlas-timeline-card small{display:flex;align-items:center;gap:7px;color:var(--eade-muted);font-size:var(--fs-sm, 12px)}
 .atlas-timeline-card small>i,.atlas-timeline-card li i{flex:none;width:8px;height:8px;border-radius:50%;background:var(--event-color)}
 .atlas-timeline-card h3{margin:2px 0 4px;font:650 var(--fs-lg, 15px)/1.3 var(--eade-title)}
 .atlas-timeline-card-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:36px}
 .atlas-timeline-card-bar>span{display:flex;margin:0 -8px 0 auto}
-.atlas-timeline-card-bar button{display:inline-flex;align-items:center;justify-content:center;gap:4px;min-width:32px;height:32px;padding:0;border:0;border-radius:var(--r-sm, 6px);background:none;color:var(--eade-ink);font:600 var(--fs-sm, 12px) var(--eade-sans);cursor:pointer}
+.atlas-timeline-card-bar button{display:inline-flex;align-items:center;justify-content:center;gap:4px;min-width:32px;height:32px;padding:0;border:0;border-radius:var(--r-sm);background:none;color:var(--eade-ink);font:600 var(--fs-sm, 12px) var(--eade-sans);cursor:pointer}
 .atlas-timeline-card-bar button:hover:not(:disabled){background:var(--eade-paper-soft);color:var(--eade-wine)}
 .atlas-timeline-card-bar button:disabled{opacity:.35;cursor:default}
 .atlas-timeline-card ul{margin:0 -8px -6px;padding:0;list-style:none}
-.atlas-timeline-card li button{display:flex;align-items:baseline;gap:8px;width:100%;min-height:34px;padding:7px 8px;border:0;border-radius:var(--r-sm, 6px);background:none;color:var(--eade-ink);font:inherit;line-height:1.4;text-align:left;cursor:pointer}
+.atlas-timeline-card li button{display:flex;align-items:baseline;gap:8px;width:100%;min-height:34px;padding:7px 8px;border:0;border-radius:var(--r-sm);background:none;color:var(--eade-ink);font:inherit;line-height:1.4;text-align:left;cursor:pointer}
 .atlas-timeline-card li button:hover{background:var(--eade-paper-soft);color:var(--eade-wine)}
 .atlas-timeline-card li b{flex:none;font-weight:600;font-variant-numeric:tabular-nums}
 .atlas-timeline-card-people{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
-.atlas-timeline-card-people button{min-height:30px;padding:0 10px;border:1px solid var(--eade-border);border-radius:var(--r-sm, 6px);background:var(--eade-paper-soft);color:var(--eade-wine);font:600 var(--fs-sm, 12px) var(--eade-sans);cursor:pointer}
+.atlas-timeline-card-people button{min-height:30px;padding:0 10px;border:1px solid var(--eade-border);border-radius:var(--r-sm);background:var(--eade-paper-soft);color:var(--eade-wine);font:600 var(--fs-sm, 12px) var(--eade-sans);cursor:pointer}
 .atlas-timeline-card-people button:hover{border-color:var(--eade-wine)}
 .atlas-timeline-event-page{display:inline-block;margin-top:10px;color:var(--eade-wine);font-weight:600;text-decoration:underline;text-underline-offset:2px}
 .atlas-timeline-scroll:active{cursor:grabbing}.atlas-timeline-content{position:relative;min-height:100%}
@@ -71,12 +71,12 @@
 .atlas-timeline-person{position:absolute;top:0;background:none;border:0;text-align:left;padding:0;color:var(--eade-ink);cursor:pointer;overflow:hidden;transition:opacity .2s}
 .atlas-timeline-name{position:absolute;top:5px;left:0;display:block;max-width:340px;white-space:nowrap;font:600 var(--fs-sm, 12px) var(--eade-sans)}
 .atlas-timeline-name small{font-weight:400;font-size:var(--fs-2xs, 10px);color:var(--eade-muted);margin-left:7px}
-.atlas-timeline-life{position:absolute;left:0;top:27px;height:3px;background:var(--person-color);opacity:.3;border-radius:var(--r-sm, 6px)}
+.atlas-timeline-life{position:absolute;left:0;top:27px;height:3px;background:var(--person-color);opacity:.3;border-radius:var(--r-sm)}
 .atlas-timeline-life:before,.atlas-timeline-life:after{content:'';position:absolute;top:-2px;height:7px;width:1px;background:var(--person-color)}
 .atlas-timeline-life:before{left:0}.atlas-timeline-life:after{right:0}
-.atlas-timeline-reign{position:absolute;height:6px;border-radius:var(--r-sm, 6px);transition:transform .25s cubic-bezier(.16,1,.3,1)}
+.atlas-timeline-reign{position:absolute;height:6px;border-radius:var(--r-sm);transition:transform .25s cubic-bezier(.16,1,.3,1)}
 .atlas-timeline-reign.is-delegated{background-image:repeating-linear-gradient(45deg,transparent 0 3px,#ffffff88 3px 4px)}
-.atlas-timeline-person:hover .atlas-timeline-reign{transform:scaleY(1.5)}.atlas-timeline-person.is-selected{background:color-mix(in srgb,var(--eade-wine) 6%,transparent);outline:1px solid var(--eade-border);border-radius:var(--r-sm, 6px)}.atlas-timeline-person.is-selected .atlas-timeline-name{color:var(--eade-wine)}
+.atlas-timeline-person:hover .atlas-timeline-reign{transform:scaleY(1.5)}.atlas-timeline-person.is-selected{background:color-mix(in srgb,var(--eade-wine) 6%,transparent);outline:1px solid var(--eade-border);border-radius:var(--r-sm)}.atlas-timeline-person.is-selected .atlas-timeline-name{color:var(--eade-wine)}
 .atlas-timeline :is(button,[tabindex]):focus-visible{outline:2px solid var(--eade-wine);outline-offset:2px;z-index:8}
 @media(prefers-reduced-motion:reduce){.atlas-timeline-person,.atlas-timeline-reign{transition:none}.atlas-timeline-person:hover .atlas-timeline-reign{transform:none}}
 
@@ -85,7 +85,7 @@
 .atlas-timeline-life.is-incomplete{background:repeating-linear-gradient(90deg,var(--person-color) 0 4px,transparent 4px 7px)}
 /* Año elegido y año bajo el cursor: la cifra va en el eje. */
 .atlas-timeline-year,.atlas-timeline-hover{position:absolute;top:0;bottom:0;border-left:1.5px solid var(--eade-wine);pointer-events:none;z-index:7}
-.atlas-timeline-year>b,.atlas-timeline-hover>b{position:sticky;top:5px;display:block;width:max-content;padding:0 7px;border-radius:999px;transform:translateX(-50%);background:var(--eade-wine-fill);color:#fff8e8;font:650 var(--fs-xs, 11px)/20px var(--eade-sans)}
+.atlas-timeline-year>b,.atlas-timeline-hover>b{position:sticky;top:5px;display:block;width:max-content;padding:0 7px;border-radius:var(--r-pill);transform:translateX(-50%);background:var(--eade-wine-fill);color:#fff8e8;font:650 var(--fs-xs, 11px)/20px var(--eade-sans)}
 .atlas-timeline-hover{border-left:1px dashed var(--eade-muted);z-index:6}
 .atlas-timeline-hover>b{background:var(--eade-ink);color:var(--eade-paper-bright)}
 .atlas-timeline-footer{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;padding:10px 14px;font:var(--fs-sm, 12px)/1.6 var(--eade-sans);color:var(--eade-muted)}

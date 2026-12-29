@@ -69,7 +69,7 @@ function Opening({story,reading,en,locale}) {
       <p>{[storyPeriod(story),started?en?`${done} of ${count} chapters finished`:`${done} de ${count} capítulos terminados`:extent(story,count,en)].filter(Boolean).join(' · ')}</p>
       {started&&<Progress reading={reading} en={en}/>}
       <div className="story-entry-actions">
-        <a className="story-light-button" href={started?chapterPathOf(story,last,en):storyPathOf(story)}>{started?en?`Go to chapter ${last}`:`Seguir en el capítulo ${last}`:en?'Read the story':'Leer la historia'} <ArrowRight size={15} aria-hidden="true"/></a>
+        <a className="story-light-button" href={started?chapterPathOf(story,last,en):storyPathOf(story)}>{started?en?`Go to chapter ${last}`:`Seguir en el capítulo ${last}`:en?'Read the story':'Leer la historia'} <ArrowRight size={16} aria-hidden="true"/></a>
         <a className="story-line-button" href={catalogStoryAtlasUrl(story,started?last:1,locale)}>{en?'Read in the Atlas':'Leer en el Atlas'}</a>
       </div>
     </div>

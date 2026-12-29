@@ -31,7 +31,7 @@ export default function LearningSession({questions, mode, sharedUrl, warning, by
   }
   function next() { answerLock.current=false; setIndex(index+1); setSelection(null); setOrder([]); }
   return <section ref={shell} className="desafio-shell desafio-play">
-    {!finished && <button type="button" className="desafio-back" onClick={onBack}><ArrowLeft size={13}/> {tr('Modos','Modes')}</button>}
+    {!finished && <button type="button" className="desafio-back" onClick={onBack}><ArrowLeft size={14}/> {tr('Modos','Modes')}</button>}
     <div className="desafio-progress-row"><div><span className="desafio-kicker">{title}</span><strong>{finished?tr('Sesión completada','Session complete'):`${index+1} ${tr('de','of')} ${questions.length}`}</strong></div><span className="desafio-practice-label">{mode==='repaso'?tr('Sin vidas ni puntuación','No lives or score'):tr('A tu ritmo','At your own pace')}</span></div>
     {questions.length > 0 && <ProgressMeter className="desafio-session-progress" value={results.length} max={questions.length} label={tr('Preguntas respondidas','Questions answered')}/>}
     {finished ? <div className="desafio-question-card desafio-learning-end"><h2 ref={heading} tabIndex={-1}>{questions.length ? (mode==='repaso'?tr('Cada repaso cuenta','Every review helps'):tr('Ya conoces estas sucesiones','You know these successions')) : tr('Todavía no hay errores que repasar','There are no mistakes to review yet')}</h2>
@@ -48,6 +48,6 @@ export default function LearningSession({questions, mode, sharedUrl, warning, by
       {selection!==null && <Explicacion correcta={results.at(-1)} pregunta={question} onContinue={next} puedeAtlas={!!byId[question.atlasPersonId]} onAtlas={()=>onAtlas(question.atlasPersonId)} locale={locale}/>}
     </>}
     {warning && <p className="desafio-fineprint" role="status">{warning}</p>}
-    {url && <div className="desafio-share-panel"><strong>{tr('Mismas preguntas, mismo orden','Same questions, same order')}</strong><p>{tr('Envía este enlace para comparar aciertos. El enlace no incluye las respuestas.','Send this link to compare scores. The link does not include the answers.')}</p><div><input aria-label={tr('Enlace del desafío compartido','Shared challenge link')} value={url} readOnly onFocus={e=>e.target.select()}/><button type="button" className="desafio-secondary" onClick={copy}><Share2 size={13}/> {tr('Copiar enlace','Copy link')}</button></div><span role="status">{shareStatus}</span></div>}
+    {url && <div className="desafio-share-panel"><strong>{tr('Mismas preguntas, mismo orden','Same questions, same order')}</strong><p>{tr('Envía este enlace para comparar aciertos. El enlace no incluye las respuestas.','Send this link to compare scores. The link does not include the answers.')}</p><div><input aria-label={tr('Enlace del desafío compartido','Shared challenge link')} value={url} readOnly onFocus={e=>e.target.select()}/><button type="button" className="desafio-secondary" onClick={copy}><Share2 size={14}/> {tr('Copiar enlace','Copy link')}</button></div><span role="status">{shareStatus}</span></div>}
   </section>;
 }

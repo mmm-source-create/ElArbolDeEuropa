@@ -35,14 +35,14 @@ function DayPicker({date, isToday, onChange, onToday, copy, locale}) {
     {/* Before the picker: the controls sit on the right, so the button grows leftwards and nothing else moves. */}
     {!isToday && <button type="button" className="home-onthisday-today" onClick={onToday}><RotateCcw size={14} aria-hidden="true"/> {copy.back}</button>}
     <div className="home-onthisday-picker" role="group" aria-label={copy.pick}>
-      <button type="button" onClick={() => onChange(stepDay(date, -1))} aria-label={copy.previous}><ChevronLeft size={17}/></button>
+      <button type="button" onClick={() => onChange(stepDay(date, -1))} aria-label={copy.previous}><ChevronLeft size={16}/></button>
       <Select label={copy.day} value={date.day} onChange={day => onChange({...date, day})} focus>
         {Array.from({length: LENGTH[date.month - 1]}, (_, i) => <option key={i} value={i + 1}>{i + 1}</option>)}
       </Select>
       <Select label={copy.month} value={date.month} onChange={month => onChange({month, day: Math.min(date.day, LENGTH[month - 1])})}>
         {MONTHS[locale].map((name, i) => <option key={name} value={i + 1}>{name}</option>)}
       </Select>
-      <button type="button" onClick={() => onChange(stepDay(date, 1))} aria-label={copy.next}><ChevronRight size={17}/></button>
+      <button type="button" onClick={() => onChange(stepDay(date, 1))} aria-label={copy.next}><ChevronRight size={16}/></button>
     </div>
   </div>;
 }

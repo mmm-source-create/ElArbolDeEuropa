@@ -1,0 +1,66 @@
+/* 15.1.0 y 15.2.0 · El lienzo del Atlas: tarjetas, líneas de familia y controles.
+   Va después de atlas-workspace.css; el triple `.wrap` iguala las capas anteriores y las del tema oscuro. */
+:root{--tree-line:#b3a78c;--tree-line-lineage:#a9724f;--tree-line-close:var(--eade-wine)}
+html[data-eade-theme="dark"]{--tree-line:#6d655a;--tree-line-lineage:#c58d68}
+
+/* 1 · Tarjetas: nombre, años y cargo, siempre en ese orden. La casa es la banda de la izquierda. */
+html[data-eade-theme] .wrap.wrap.wrap .box{border:1px solid var(--eade-border-strong);border-left:5px solid var(--house);border-radius:var(--r-sm);background:var(--eade-paper-bright);box-shadow:var(--shadow-rest);transition:border-color .15s,box-shadow .15s,opacity .2s}
+html[data-eade-theme] .wrap.wrap.wrap .box .box-main{gap:0;padding:2px 10px 2px 9px}
+html[data-eade-theme] .wrap.wrap.wrap .box .name{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;padding:0;color:var(--eade-ink);font:600 13.5px/1.2 var(--eade-sans);letter-spacing:-.005em;white-space:normal;text-wrap:balance;flex-shrink:0}
+html[data-eade-theme] .wrap.wrap.wrap .box .box-dates{display:block;margin:0;color:var(--eade-muted);font:500 12px/1.25 var(--eade-sans);font-variant-numeric:tabular-nums}
+html[data-eade-theme] .wrap.wrap.wrap .box .role{margin:0;color:var(--eade-muted);font:400 12px/1.25 var(--eade-sans)}
+/* The last line keeps clear of the button that closes the branch. */
+html[data-eade-theme] .wrap.wrap.wrap .box.has-descendants:not(.box-mini) .role{padding-right:18px}
+/* A partner in a low card: the name in one line, and the years only when both fit whole. */
+html[data-eade-theme] .wrap.wrap.wrap .box.box-mini{container:partner/size}
+html[data-eade-theme] .wrap.wrap.wrap .box.box-mini .box-main{flex-flow:row wrap;align-items:flex-start;align-content:flex-start;justify-content:space-between;gap:0 8px;padding:0 8px 0 7px;overflow:hidden}
+html[data-eade-theme] .wrap.wrap.wrap .box.box-mini :is(.name,.box-dates){display:block;max-width:100%;padding:0;line-height:100cqh;white-space:nowrap}
+html[data-eade-theme] .wrap.wrap.wrap .box.box-mini .name{font-size:12.5px;text-overflow:ellipsis}
+html[data-eade-theme] .wrap.wrap.wrap .box.box-mini .box-dates{font-size:11px}
+html[data-eade-theme] .wrap.wrap.wrap .box.box-mini :is(.role,.desc-toggle:not(.is-collapsed)){display:none}
+/* The popes keep their bar: one line for the name and the years. */
+html[data-eade-theme] .wrap.wrap.wrap .box.box-papal-compact .name{display:flex;font-size:12px}
+/* From afar only the name can be read, so it takes the whole card. */
+html[data-eade-theme] .wrap.wrap.wrap .tree-zoom-far .box:not(.box-mini,.box-papal-compact) .name{-webkit-line-clamp:3;font-size:17px;line-height:1.15}
+
+html[data-eade-theme] .wrap.wrap.wrap .box:is(:hover,.hovered):not(.selected){outline:0;border-color:var(--eade-wine);border-left-color:var(--house);box-shadow:var(--shadow-float)}
+html[data-eade-theme] .wrap.wrap.wrap .box.lineage:not(.selected){outline:0;border-color:var(--tree-line-lineage);border-left-color:var(--house)}
+html[data-eade-theme] .wrap.wrap.wrap .box.lover-related:not(.selected){box-shadow:var(--shadow-rest);border-style:dashed;border-left-style:solid;border-color:color-mix(in srgb,var(--eade-wine) 55%,transparent);border-left-color:var(--house)}
+html[data-eade-theme] .wrap.wrap.wrap .box.selected{outline:2px solid var(--eade-wine)!important;outline-offset:1px;border-color:transparent;border-left-color:var(--house);background:var(--eade-paper-bright);box-shadow:var(--shadow-float)}
+html[data-eade-theme] .wrap.wrap.wrap .box .box-main:focus-visible{outline:2px solid var(--eade-wine);outline-offset:-4px;border-radius:var(--r-sm)}
+
+/* The button that closes a branch waits until the card is in use. */
+html[data-eade-theme] .wrap.wrap.wrap .desc-toggle{top:auto;bottom:3px;right:3px;width:22px;height:22px;border:0;background:transparent;color:var(--eade-muted);opacity:0;transition:opacity .15s,background .15s,color .15s}
+html[data-eade-theme] .wrap.wrap.wrap :is(.box:is(:hover,:focus-within,.selected)>.desc-toggle,.desc-toggle.is-collapsed){opacity:1}
+html[data-eade-theme] .wrap.wrap.wrap .desc-toggle:is(:hover,:focus-visible,.is-collapsed){background:var(--ctl-tint);color:var(--eade-wine)}
+
+html[data-eade-theme] .wrap.wrap.wrap .box.year-inactive:not(:hover,.hovered,.selected){opacity:.42}
+
+/* 2 · Líneas: las de la persona elegida destacan y las demás se retiran. */
+.family-connector{stroke:var(--tree-line);transition:stroke .2s,opacity .2s}
+.family-connector.is-lineage{stroke:var(--tree-line-lineage)}
+.family-connector.is-close{stroke:var(--tree-line-close)}
+.has-choice .family-connector.is-rest{opacity:.55}
+
+/* 3 · Controles del lienzo: abajo a la izquierda, iguales en el árbol y en el mapa. */
+html[data-eade-theme] .wrap.wrap.wrap :is(.tree-toolbar,.mapa-toolbar){top:auto;right:auto;bottom:12px;left:12px;display:flex;flex-wrap:nowrap;align-items:center;gap:0;max-width:calc(100% - 24px);padding:3px;border:1px solid var(--eade-border);border-radius:var(--r-md);background:var(--eade-paper-bright);box-shadow:var(--shadow-float);opacity:1}
+html[data-eade-theme] .wrap.wrap.wrap :is(.tree-toolbar,.mapa-toolbar) .nav-btn{display:grid;place-items:center;box-sizing:border-box;width:32px;min-width:32px;height:32px;padding:0;border:0;border-radius:var(--r-sm);color:var(--eade-ink)}
+html[data-eade-theme] .wrap.wrap.wrap :is(.tree-toolbar,.mapa-toolbar) .nav-btn:is(:hover,:focus-visible):not(:disabled){background:var(--ctl-tint);color:var(--eade-wine)}
+html[data-eade-theme] .wrap.wrap.wrap :is(.tree-toolbar,.mapa-toolbar) .nav-btn:disabled{opacity:.35}
+html[data-eade-theme] .wrap.wrap.wrap .tree-toolbar .tree-zoom-level{width:52px;font:600 var(--fs-xs)/1 var(--eade-sans);font-variant-numeric:tabular-nums}
+html[data-eade-theme] .wrap.wrap.wrap .atlas-canvas-separator{flex:none;width:1px;height:18px;margin:0 4px;background:var(--eade-border)}
+html[data-eade-theme] .wrap.wrap.wrap .tree-scope-label{margin:0;padding:0 10px 0 8px;font-size:var(--fs-xs)}
+/* An empty tree has nothing to zoom. */
+html[data-eade-theme] .wrap.wrap.wrap .workspace-tree-stage:has(.atlas-start) .tree-toolbar{display:none}
+/* The bar that adds people sits above the controls; the key of the map, on the other side. */
+html[data-eade-theme] .wrap.wrap.wrap .atlas-growth-bar{bottom:62px}
+html[data-eade-theme] .wrap.wrap.wrap .minimap{top:auto;right:auto;bottom:62px;left:12px;border-color:var(--eade-border-strong);border-radius:var(--r-md);background:var(--eade-paper-bright);box-shadow:var(--shadow-float);opacity:1}
+html[data-eade-theme] .wrap.wrap.wrap .tree-outer:has(>.minimap)>.atlas-growth-bar{left:204px}
+html[data-eade-theme] .wrap.wrap.wrap .mapa-color-legend{left:auto;right:12px;bottom:12px}
+html[data-eade-theme] .wrap.wrap.wrap :is(.atlas-growth-bar,.workspace-main-ambos>.workspace-map-stage){box-shadow:var(--shadow-float)}
+/* With the filters open, the controls move beside them. */
+@media(min-width:701px){html[data-eade-theme] .wrap.wrap.wrap .workspace-grid:has(>.workspace-sidebar,>.connection-controls) :is(.tree-toolbar,.mapa-toolbar,.atlas-growth-bar,.minimap){left:312px}}
+@media(min-width:701px){html[data-eade-theme] .wrap.wrap.wrap .story-workspace.is-over :is(.tree-toolbar,.mapa-toolbar){left:342px}}
+.tree-scroll{touch-action:pan-x pan-y;overscroll-behavior:contain}
+@media (prefers-reduced-motion:reduce){html[data-eade-theme] .wrap.wrap.wrap :is(.box,.desc-toggle),.family-connector{transition:none}}
+html[data-eade-motion="reduce"] :is(.box,.desc-toggle,.family-connector){transition:none!important}

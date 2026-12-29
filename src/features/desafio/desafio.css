@@ -68,7 +68,7 @@
   align-items: center;
   gap: 12px;
   border: 1px solid var(--eade-border);
-  border-radius: var(--eade-radius-md, 7px);
+  border-radius: var(--r-md);
   background: var(--eade-paper-bright);
   text-align: left;
 }
@@ -109,7 +109,7 @@
   align-items: flex-start;
   gap: 7px;
   border: 1px solid var(--eade-border);
-  border-radius: var(--r-md, 10px);
+  border-radius: var(--r-md);
   background: var(--eade-paper-bright);
   color: var(--eade-ink);
   cursor: pointer;
@@ -171,7 +171,7 @@
   align-content: center;
   gap: 2px;
   border: 1px solid rgba(216,206,183,.9);
-  border-radius: var(--r-sm, 6px);
+  border-radius: var(--r-sm);
   background: rgba(255,255,255,.46);
 }
 .desafio-stat strong {
@@ -237,7 +237,7 @@
   align-items: center;
   gap: 4px;
   padding: 4px 7px;
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: #EFE8D9;
   color: #786B58;
   font-weight: 760;
@@ -250,7 +250,7 @@
   height: 4px;
   overflow: hidden;
   margin-bottom: 12px;
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: #E5DCC9;
 }
 .desafio-progress > span {
@@ -264,7 +264,7 @@
 .desafio-question-card {
   padding: clamp(18px, 3vw, 30px);
   border: 1px solid var(--eade-border);
-  border-radius: var(--r-md, 10px);
+  border-radius: var(--r-md);
   background: rgba(255,253,247,.96);
   box-shadow: var(--eade-shadow-card, 0 8px 30px rgba(74,59,40,.08));
 }
@@ -310,7 +310,7 @@
   align-items: center;
   gap: 12px;
   border: 1px solid var(--eade-border);
-  border-radius: var(--r-md, 10px);
+  border-radius: var(--r-md);
   background: var(--eade-paper-bright);
   color: var(--eade-ink);
   cursor: pointer;
@@ -358,7 +358,7 @@
   width: fit-content;
   margin-top: 2px;
   padding: 2px 5px;
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: var(--ctl-tint);
   color: var(--eade-wine);
   font-size: var(--fs-sm);
@@ -372,7 +372,7 @@
   flex: 0 0 auto;
   overflow: hidden;
   border: 1px solid #D7CCB5;
-  border-radius: var(--r-sm, 6px);
+  border-radius: var(--r-sm);
   background: #EFE6D5;
 }
 .desafio-option-portrait img {
@@ -403,7 +403,7 @@
   align-items: center;
   gap: 10px;
   border: 1px solid var(--eade-border);
-  border-radius: var(--r-md, 10px);
+  border-radius: var(--r-md);
   background: var(--eade-paper-bright);
   color: var(--eade-ink);
   cursor: pointer;
@@ -441,7 +441,7 @@
   gap: 8px;
   padding: 8px 10px;
   border: 1px solid #DDD1B9;
-  border-radius: var(--r-sm, 6px);
+  border-radius: var(--r-sm);
   background: #F8F2E5;
   color: #5E5547;
   font-size: var(--fs-xs, 11px);
@@ -465,7 +465,7 @@
   align-items: center;
   gap: 5px;
   border: 1px solid #D6C7AA;
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: transparent;
   color: #735E3B;
   font-size: var(--fs-2xs, 10px);
@@ -504,7 +504,7 @@
   justify-content: center;
   gap: 5px;
   border: 1px solid #D3C5A9;
-  border-radius: var(--r-sm, 6px);
+  border-radius: var(--r-sm);
   background: #F8F2E5;
   color: #645A4A;
   cursor: pointer;
@@ -519,7 +519,7 @@
   margin: 12px auto 0;
   padding: 10px 12px;
   border: 1px solid transparent;
-  border-radius: var(--r-sm, 6px);
+  border-radius: var(--r-sm);
   font-size: var(--fs-xs, 11px);
 }
 .desafio-fast-feedback.is-correct { border-color: #B8CFB2; background: #F0F7ED; color: #466240; }
@@ -543,7 +543,7 @@
   align-items: center;
   justify-content: center;
   gap: 6px;
-  border-radius: var(--r-sm, 6px);
+  border-radius: var(--r-sm);
   font: 750 var(--fs-2xs, 10px)/1 var(--eade-sans);
   cursor: pointer;
   text-decoration: none;
@@ -600,7 +600,7 @@
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: #EFE4C7;
   color: #725D2D;
   font-size: var(--fs-2xs, 10px);
@@ -611,7 +611,7 @@
   margin: 18px auto;
   padding: 13px;
   border: 1px solid var(--eade-border);
-  border-radius: var(--r-md, 10px);
+  border-radius: var(--r-md);
   background: rgba(255,253,247,.8);
 }
 .desafio-discovered > span {
@@ -628,7 +628,7 @@
   align-items: center;
   gap: 4px;
   border: 1px solid #D7CCB5;
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: var(--eade-paper-bright);
   color: var(--eade-muted);
   font-size: var(--fs-2xs, 10px);
@@ -642,7 +642,7 @@
   align-items: center;
   justify-content: center;
   gap: 5px;
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: #F4E2D2;
   color: #9A552F;
   font-weight: 850;
@@ -664,7 +664,7 @@
   display: grid;
   gap: 4px;
   border: 1px solid #D7B0AA;
-  border-radius: var(--r-sm, 6px);
+  border-radius: var(--r-sm);
   background: #FFF3EF;
   color: #5F5749;
   text-align: left;
@@ -686,12 +686,12 @@
 .desafio-daily-mini span,
 .desafio-daily-blocks span {
   display: block;
-  border-radius: var(--r-sm, 6px);
+  border-radius: var(--r-sm);
   background: #D9D0BE;
 }
 .desafio-daily-mini span { width: 12px; height: 12px; }
 .desafio-daily-blocks { margin: 18px 0 4px; gap: 6px; }
-.desafio-daily-blocks span { width: 34px; height: 34px; border-radius: var(--r-sm, 6px); }
+.desafio-daily-blocks span { width: 34px; height: 34px; border-radius: var(--r-sm); }
 .desafio-daily-mini .is-good,
 .desafio-daily-blocks .is-good { background: #6F9368; }
 .desafio-daily-mini .is-bad,
@@ -700,7 +700,7 @@
   width: fit-content;
   margin: 10px auto 0;
   padding: 5px 8px;
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: #EEE5D3;
   color: var(--eade-muted);
   font-size: var(--fs-2xs, 10px);
@@ -753,9 +753,9 @@
   display: grid;
   place-items: center;
   border: 1px solid #CFC1A6;
-  border-radius: var(--r-md, 10px);
+  border-radius: var(--r-md);
   background: #EDE4D3;
-  box-shadow: 0 12px 30px rgba(62, 49, 34, .12);
+  box-shadow: var(--shadow-over);
 }
 
 .desafio-portrait-stage img {
@@ -792,7 +792,7 @@
   align-items: center;
   gap: 9px;
   border: 1px solid #CFC4AA;
-  border-radius: var(--r-sm, 6px);
+  border-radius: var(--r-sm);
   background: var(--eade-paper-bright);
   color: var(--eade-wine);
   box-sizing: border-box;
@@ -826,9 +826,9 @@
   margin-top: 8px;
   overflow: hidden;
   border: 1px solid var(--eade-border);
-  border-radius: var(--r-sm, 6px);
+  border-radius: var(--r-sm);
   background: var(--eade-paper-bright);
-  box-shadow: 0 10px 24px rgba(65, 51, 34, .09);
+  box-shadow: var(--shadow-over);
 }
 
 .desafio-name-suggestions button {
@@ -861,7 +861,7 @@
   align-items: center;
   gap: 14px;
   border: 1px solid var(--eade-border);
-  border-radius: var(--r-md, 10px);
+  border-radius: var(--r-md);
   background: var(--eade-paper-bright);
   text-align: left;
   box-sizing: border-box;
@@ -871,7 +871,7 @@
   height: 92px;
   overflow: hidden;
   flex: 0 0 auto;
-  border-radius: var(--r-sm, 6px);
+  border-radius: var(--r-sm);
   background: #EDE4D3;
 }
 .desafio-portrait-result-image img { width: 100%; height: 100%; object-fit: cover; }
@@ -895,11 +895,11 @@
 .desafio-sources a { color: var(--eade-wine); overflow-wrap: anywhere; }
 .desafio-practice-label { font-size: var(--fs-xs, 11px); color: var(--eade-muted); }
 .desafio-learning-end p { font-size: var(--fs-md, 13px); line-height: 1.7; color: var(--eade-muted); }
-.desafio-share-panel { margin-top: 22px; padding: 16px; border: 1px solid var(--eade-border); border-radius: var(--r-sm, 6px); background: var(--eade-paper-soft); font-size: var(--fs-sm, 12px); }
+.desafio-share-panel { margin-top: 22px; padding: 16px; border: 1px solid var(--eade-border); border-radius: var(--r-sm); background: var(--eade-paper-soft); font-size: var(--fs-sm, 12px); }
 .desafio-share-panel p { color: var(--eade-muted); line-height: 1.6; }
 .desafio-share-panel > div { display: flex; flex-wrap: wrap; gap: 8px; }
-.desafio-share-panel input { flex: 1; min-width: 0; width: 100%; padding: 8px; font: inherit; border: 1px solid var(--eade-border); border-radius: var(--r-sm, 6px); background: var(--eade-paper-bright); color: inherit; }
+.desafio-share-panel input { flex: 1; min-width: 0; width: 100%; padding: 8px; font: inherit; border: 1px solid var(--eade-border); border-radius: var(--r-sm); background: var(--eade-paper-bright); color: inherit; }
 .desafio-share-panel [role=status] { display: block; margin-top: 8px; color: var(--eade-muted); }
-.desafio-review-portrait { display: block; width: 160px; height: 200px; object-fit: cover; margin: 16px auto; border-radius: var(--r-sm, 6px); }
+.desafio-review-portrait { display: block; width: 160px; height: 200px; object-fit: cover; margin: 16px auto; border-radius: var(--r-sm); }
 .desafio-question-card h2:focus { outline: none; }
 @media(max-width:760px) { .desafio-learning-grid { grid-template-columns: 1fr; } .desafio-share-panel input { flex-basis: 100%; } }

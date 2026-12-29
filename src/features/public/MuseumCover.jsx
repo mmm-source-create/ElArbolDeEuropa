@@ -75,8 +75,8 @@ export default function MuseumCover({item, locale, tr, index = false, children})
   return <section aria-label={label} className={`museum-cover${framed ? ' is-framed' : ''}${index ? ' is-gallery' : ''}`}>
     <div className="museum-guide">
       {index
-        ? <a href="#event-list"><ArrowDown size={17} aria-hidden="true"/>{tr('Ver índice', 'All events')}</a>
-        : <a href={EVENT_INDEX[locale]}><ArrowLeft size={17} aria-hidden="true"/>{tr('Acontecimientos', 'Events')}</a>}
+        ? <a href="#event-list"><ArrowDown size={16} aria-hidden="true"/>{tr('Ver índice', 'All events')}</a>
+        : <a href={EVENT_INDEX[locale]}><ArrowLeft size={16} aria-hidden="true"/>{tr('Acontecimientos', 'Events')}</a>}
       {image?.source && <ArtworkDetails image={image} tr={tr}/>}
     </div>
     {image && <img className="museum-image" key={item.id} alt={framed ? image.alt : ''}

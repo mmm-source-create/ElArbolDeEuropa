@@ -43,7 +43,7 @@
 .museum-guide > a {text-shadow:0 1px 5px #140b06}
 .museum-guide > a:hover {text-decoration:underline; text-underline-offset:4px}
 .museum-info, .museum-actions a {
-  padding:10px 19px; border:1px solid #fff9e780; border-radius:999px;
+  padding:10px 19px; border:1px solid #fff9e780; border-radius:var(--r-pill);
   background:#1a110ca8; font-size:13px;
 }
 .museum-copy {position:relative; width:min(100%, 840px); text-shadow:0 1px 9px #0f09068c}

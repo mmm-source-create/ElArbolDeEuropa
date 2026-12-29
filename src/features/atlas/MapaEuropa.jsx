@@ -14,8 +14,8 @@ import {
   ArrowRight,
   ArrowUp,
   RotateCcw,
-  ZoomIn,
-  ZoomOut,
+  Plus,
+  Minus,
   X,
 } from "lucide-react";
 // Atlas 2nd pass: browser copies written by generate-map-assets.mjs. The map
@@ -560,14 +560,14 @@ export function MapaEuropa({ seleccion, anioGlobal = null, fechaMes = null, onSe
       <div className="mapa-toolbar" inert={!mapReady || paintingLife} aria-label={tr('Controles del mapa','Map controls')}>
         {panorama && imperialOverlayIds.length>0 && <button type="button" className="mapa-imperial-control" aria-pressed={showEmpire}
           disabled={!mapReady} onClick={()=>setShowEmpire(value=>!value)}><span className="mapa-imperial-indicator" aria-hidden="true"/>{tr('Mostrar Sacro Imperio','Show Holy Roman Empire')}</button>}
-        <button type="button" className="nav-btn" disabled={!controlLimits.zoomOut} onClick={() => zoomBy(1 / MAP_ZOOM_FACTOR)} title={controlLimits.zoomOut ? tr('Alejar mapa','Zoom out') : tr('Límite del mapa de Europa','Europe map limit')} aria-label={tr('Alejar mapa','Zoom out')}><ZoomOut size={13} /></button>
-        <button type="button" className="nav-btn" onClick={resetView} title={tr('Volver a Europa','Return to Europe')} aria-label={tr('Volver a Europa','Return to Europe')}><RotateCcw size={12} /></button>
-        <button type="button" className="nav-btn" disabled={!controlLimits.zoomIn} onClick={() => zoomBy(MAP_ZOOM_FACTOR)} title={tr('Acercar mapa','Zoom in')} aria-label={tr('Acercar mapa','Zoom in')}><ZoomIn size={13} /></button>
+        <button type="button" className="nav-btn" disabled={!controlLimits.zoomOut} onClick={() => zoomBy(1 / MAP_ZOOM_FACTOR)} title={controlLimits.zoomOut ? tr('Alejar mapa','Zoom out') : tr('Límite del mapa de Europa','Europe map limit')} aria-label={tr('Alejar mapa','Zoom out')}><Minus size={16} aria-hidden="true"/></button>
+        <button type="button" className="nav-btn" onClick={resetView} title={tr('Volver a Europa','Return to Europe')} aria-label={tr('Volver a Europa','Return to Europe')}><RotateCcw size={16} aria-hidden="true"/></button>
+        <button type="button" className="nav-btn" disabled={!controlLimits.zoomIn} onClick={() => zoomBy(MAP_ZOOM_FACTOR)} title={tr('Acercar mapa','Zoom in')} aria-label={tr('Acercar mapa','Zoom in')}><Plus size={16} aria-hidden="true"/></button>
         <span className="mapa-toolbar-separator" aria-hidden="true" />
-        <button type="button" className="nav-btn" disabled={!controlLimits.left} onClick={() => panBy(-MAP_PAN_STEP, 0)} title={tr('Mover mapa a la izquierda','Pan map left')} aria-label={tr('Mover mapa a la izquierda','Pan map left')}><ArrowLeft size={13} /></button>
-        <button type="button" className="nav-btn" disabled={!controlLimits.up} onClick={() => panBy(0, -MAP_PAN_STEP)} title={tr('Mover mapa hacia arriba','Pan map up')} aria-label={tr('Mover mapa hacia arriba','Pan map up')}><ArrowUp size={13} /></button>
-        <button type="button" className="nav-btn" disabled={!controlLimits.down} onClick={() => panBy(0, MAP_PAN_STEP)} title={tr('Mover mapa hacia abajo','Pan map down')} aria-label={tr('Mover mapa hacia abajo','Pan map down')}><ArrowDown size={13} /></button>
-        <button type="button" className="nav-btn" disabled={!controlLimits.right} onClick={() => panBy(MAP_PAN_STEP, 0)} title={tr('Mover mapa a la derecha','Pan map right')} aria-label={tr('Mover mapa a la derecha','Pan map right')}><ArrowRight size={13} /></button>
+        <button type="button" className="nav-btn" disabled={!controlLimits.left} onClick={() => panBy(-MAP_PAN_STEP, 0)} title={tr('Mover mapa a la izquierda','Pan map left')} aria-label={tr('Mover mapa a la izquierda','Pan map left')}><ArrowLeft size={16} aria-hidden="true"/></button>
+        <button type="button" className="nav-btn" disabled={!controlLimits.up} onClick={() => panBy(0, -MAP_PAN_STEP)} title={tr('Mover mapa hacia arriba','Pan map up')} aria-label={tr('Mover mapa hacia arriba','Pan map up')}><ArrowUp size={16} aria-hidden="true"/></button>
+        <button type="button" className="nav-btn" disabled={!controlLimits.down} onClick={() => panBy(0, MAP_PAN_STEP)} title={tr('Mover mapa hacia abajo','Pan map down')} aria-label={tr('Mover mapa hacia abajo','Pan map down')}><ArrowDown size={16} aria-hidden="true"/></button>
+        <button type="button" className="nav-btn" disabled={!controlLimits.right} onClick={() => panBy(MAP_PAN_STEP, 0)} title={tr('Mover mapa a la derecha','Pan map right')} aria-label={tr('Mover mapa a la derecha','Pan map right')}><ArrowRight size={16} aria-hidden="true"/></button>
       </div>
       {panorama && <details className="mapa-color-legend" inert={!mapReady}>
         <summary>{tr('Cómo leer el mapa','How to read the map')}</summary>

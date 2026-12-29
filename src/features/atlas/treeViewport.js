@@ -36,7 +36,7 @@ export function uncoveredArea(tree) {
   const card = document.querySelector('#atlas-filters-panel,.connection-controls,.story-workspace.is-over>.story-atlas-guide')?.getBoundingClientRect();
   if (!card) {
     // The map in the corner and the bar at the foot also cover people: centre above them.
-    const tops = [...document.querySelectorAll('.workspace-main-ambos>.workspace-map-stage,.atlas-growth-bar')].map(node => node.getBoundingClientRect().top - box.top).filter(top => top > 160);
+    const tops = [...document.querySelectorAll('.workspace-main-ambos>.workspace-map-stage,.atlas-growth-bar,.workspace-inspector.is-sheet')].map(node => node.getBoundingClientRect().top - box.top).filter(top => top > 160);
     return {left: 0, width, height: Math.min(height, ...tops), margin};
   }
   const right = Math.max(0, card.right - box.left);

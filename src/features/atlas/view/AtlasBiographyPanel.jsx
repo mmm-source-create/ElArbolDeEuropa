@@ -7,11 +7,12 @@ import {gobiernosDe, territoriosDe} from '../../../domain/genealogy/personAccess
 import DocumentationNotes from '../../../components/DocumentationNotes.jsx';
 import {responsiveImage} from '../../../utils/responsiveImage.js';
 import React from 'react';
-import {ChevronDown, ChevronRight, ArrowLeft, ArrowRight, X, ExternalLink} from 'lucide-react';
+import {ChevronDown, ChevronRight, ArrowLeft, ArrowRight, Maximize2, Minimize2, X, ExternalLink} from 'lucide-react';
 import {listaReinados} from '../../../domain/government/reigns.js';
 import {PERSONAS} from '../../../data/personas.js';
 import {IMAGENES_PERSONAS} from '../../../data/imagenesPersonas.js';
 import {HISTORIAS} from '../../../data/historias.js';
+import {useProfileSheet} from '../useProfileSheet.js';
 import BioRelations from '../BioRelations.jsx';
 import BioDiscovery from '../BioDiscovery.jsx';
 import FavoriteStar from '../../../ui/FavoriteStar.jsx';
@@ -38,7 +39,7 @@ function BioSection({ title, open, onToggle, children }) {
     <section className={`bio-collapsible${open ? " is-open" : " is-collapsed"}`}>
       <button type="button" className="bio-collapsible-toggle" onClick={onToggle} aria-expanded={open}>
         <span>{title}</span>
-        {open ? <ChevronDown size={12} /> : <ChevronRight size={12} />}
+        {open ? <ChevronDown size={14} /> : <ChevronRight size={14} />}
       </button>
       {open && <div className="bio-collapsible-content">{children}</div>}
     </section>
@@ -69,30 +70,52 @@ function VenetianOfficeSequence({ persona, onSelect, locale='es' }) {
 }
 
 // Inspector biográfico de la persona seleccionada.
-export default function AtlasBiographyPanel({vm, bioMobileOpen, bioScrollRef, bioSection, personaAnteriorId, personaSiguienteId, scrollToBioSection, setBioMobileOpen, updateBioSectionOnScroll}) {
-  const {actualizarAnioDesdeRango, alternarFavorito, alternarSeccionBio, anioGlobal, bioSectionsOpen, cerrarSeleccion, fechaMes, favoritosSet, historiaActiva, hovered, iniciarHistoria, locale, navegarHistorialPersona, personHistory, personaBio, seleccion, seleccionarPersonaPorId, setFocoAlcance, setFocoId, setInfoProyecto, setMode} = vm;
+export default function AtlasBiographyPanel({vm, sheet = 'peek', setSheet, bioScrollRef, bioSection, personaAnteriorId, personaSiguienteId, scrollToBioSection, updateBioSectionOnScroll, mobile = false}) {
+  const {actualizarAnioDesdeRango, alternarFavorito, alternarSeccionBio, anioGlobal, bioSectionsOpen, cerrarSeleccion, fechaMes, favoritosSet, historiaActiva, iniciarHistoria, locale, navegarHistorialPersona, personHistory, personaBio, seleccion, seleccionarPersonaPorId, setFocoAlcance, setFocoId, setInfoProyecto, setMode} = vm;
   // 7.0.6: with a month of 1789–1815 chosen, the profile answers by its last day.
   const mesFicha = parseMonth(fechaMes) && Number(fechaMes.slice(0, 4)) === anioGlobal ? fechaMes : null;
   const diaFicha = mesFicha ? civilRange(mesFicha)?.last ?? null : null;
   const en=locale==='en',tr=(es,english)=>en?english:es,term=value=>en?englishLabel(value):value;
   const evidence=useEvidence(Boolean(personaBio));
   const portrait=personaBio ? (en ? localizedPortrait(personaBio.id,IMAGENES_PERSONAS[personaBio.id],englishProfilePortraits()) : IMAGENES_PERSONAS[personaBio.id]) : null;
+  const portraitPosition=portrait?.encuadre||portrait?.posicion||'50% 20%';
   const biographySummary=personaBio ? (en ? englishProfileFor(personaBio.id)?.summary || resumenCortoPersona(personaBio) : resumenCortoPersona(personaBio)) : '';
+  const sheetRef=React.useRef(null),headRef=React.useRef(null);
+  const open=sheet!=='peek';
+  const dragged=useProfileSheet(sheetRef,headRef,sheet,setSheet,mobile&&Boolean(personaBio));
+  const dates=personaBio&&(Number.isFinite(personaBio.nac)||Number.isFinite(personaBio.muer))?formatoFechas(personaBio).replace(/ [–-] /g,'–'):'';
   return (
-    <aside className={`workspace-inspector${personaBio ? ' has-person' : ''}${bioMobileOpen ? ' mobile-open' : ' mobile-collapsed'}`}>
-          {personaBio && <button type="button" className="bio-mobile-toggle" aria-expanded={bioMobileOpen} aria-controls="atlas-biography-panel" onClick={()=>setBioMobileOpen(open=>!open)}>{bioMobileOpen ? tr('Ocultar ficha','Hide profile') : `${tr('Ver ficha de','View profile of')} ${personaBio.nombre}`} <ChevronDown size={15}/></button>}
+    <aside ref={sheetRef} className={`workspace-inspector${personaBio ? ' has-person' : ''}${mobile ? ` is-sheet is-${sheet}` : ''}`}>
           <section id="atlas-biography-panel" className="panel workspace-fixed-panel workspace-bio-panel">
-            <div className="panel-head panel-head-static">
-              <span className="panel-title sk" style={{"--sk-index":3}}>{tr('Biografía','Biography')}</span>
-              <span className="panel-count sk" style={{"--sk-index":4}}>{personaBio ? tr('1 personaje','1 person') : tr('ninguno','none')}</span>
-            </div>
+            {personaBio && <header ref={headRef} className="bio-head">
+              {portrait && <span className="bio-portrait-frame" key={personaBio.id}><img
+                className="bio-portrait-image"
+                {...responsiveImage(portrait.archivo, "120px")}
+                alt={portrait.alt || `${tr('Retrato de','Portrait of')} ${personaBio.nombre}`}
+                decoding="async"
+                draggable="false"
+                style={{objectPosition: portraitPosition, transform: `scale(${Number.isFinite(portrait.zoom) && portrait.zoom > 0 ? portrait.zoom : 1})`, transformOrigin: portraitPosition}}
+              /></span>}
+              <div className="bio-head-text">
+                <h3 className="bio-nombre sk" style={{"--sk-index":2}}>{nombrePrincipal(personaBio)}</h3>
+                {sobrenombreDePersona(personaBio) && <div className="bio-sobrenombre">«{sobrenombreDePersona(personaBio)}»</div>}
+                <p className="bio-head-facts">{term(personaBio.titulo)}{personaBio.titulo && dates && <i aria-hidden="true"> · </i>}{dates && <span>{dates}</span>}</p>
+                {personaBio.dinastia && <span className="bio-house" style={{'--house': ACCENTS[personaBio.dinastia] || ACCENTS[getCategoriaDinastía(personaBio.dinastia)] || "#71717A"}}>{term(personaBio.dinastia)}</span>}
+              </div>
+              {mobile && <button type="button" className="bio-mobile-toggle" aria-expanded={open} aria-controls="atlas-biography-panel-body" onClick={() => { if (!dragged.current) setSheet(open ? 'peek' : 'half'); }}><span className="ui-sr-only">{open ? tr('Ocultar ficha','Hide profile') : `${tr('Ver ficha de','View profile of')} ${personaBio.nombre}`}</span></button>}
+              <div className="bio-head-actions" data-sheet-action>
+                {mobile && open && <button type="button" className="bio-sheet-size" aria-label={sheet==='full' ? tr('Reducir la ficha','Make the profile smaller') : tr('Ficha a pantalla completa','Full-screen profile')} onClick={() => setSheet(sheet==='full' ? 'half' : 'full')}>{sheet==='full' ? <Minimize2 size={16} aria-hidden="true"/> : <Maximize2 size={16} aria-hidden="true"/>}</button>}
+                <FavoriteStar className="bio-favorite-btn" active={favoritosSet.has(personaBio.id)} onToggle={() => alternarFavorito(personaBio.id)} name={personaBio.nombre}/>
+                {seleccion && <button type="button" className="close" aria-label={tr('Cerrar biografía','Close biography')} onClick={cerrarSeleccion}><X size={16} aria-hidden="true"/></button>}
+              </div>
+            </header>}
             {personaBio && <nav className="bio-tabs" aria-label={`${tr('Apartados de','Sections for')} ${personaBio.nombre}`}>
               <SegmentedControl current="location" label={tr('Apartados de la biografía','Biography sections')} options={bioOptions(en)} value={bioSection} onChange={scrollToBioSection}/>
             </nav>}
-            <div className="panel-body workspace-panel-scroll workspace-bio-scroll" ref={bioScrollRef} onScroll={updateBioSectionOnScroll}>
+            <div id="atlas-biography-panel-body" className="panel-body workspace-panel-scroll workspace-bio-scroll" ref={bioScrollRef} onScroll={updateBioSectionOnScroll}>
               {personaBio ? (
                 <div className="bio-panel">
-                  {seleccion && personHistory.ids.length > 0 && (
+                  {seleccion && personHistory.ids.length > 1 && (
                     <div className="bio-history-nav" aria-label={tr('Historial de personas consultadas','Viewed people history')}>
                       <button
                         type="button"
@@ -101,7 +124,7 @@ export default function AtlasBiographyPanel({vm, bioMobileOpen, bioScrollRef, bi
                         title={personaAnteriorId ? `${tr('Volver a','Back to')} ${BY_ID[personaAnteriorId]?.nombre || tr('la persona anterior','the previous person')}` : tr('No hay una persona anterior','There is no previous person')}
                         aria-label={tr('Persona anterior','Previous person')}
                       >
-                        <ArrowLeft size={12} />
+                        <ArrowLeft size={14} />
                       </button>
                       <span className="bio-history-position">
                         {personHistory.index >= 0 ? `${personHistory.index + 1} / ${personHistory.ids.length}` : "—"}
@@ -113,76 +136,12 @@ export default function AtlasBiographyPanel({vm, bioMobileOpen, bioScrollRef, bi
                         title={personaSiguienteId ? `${tr('Avanzar a','Forward to')} ${BY_ID[personaSiguienteId]?.nombre || tr('la persona siguiente','the next person')}` : tr('No hay una persona siguiente','There is no next person')}
                         aria-label={tr('Persona siguiente','Next person')}
                       >
-                        <ArrowRight size={12} />
+                        <ArrowRight size={14} />
                       </button>
                     </div>
                   )}
-                  <div className="bio-head">
-                    <div>
-                      <h3 className="bio-nombre sk" style={{"--sk-index":2}}>{nombrePrincipal(personaBio)}</h3>
-                      {sobrenombreDePersona(personaBio) && <div className="bio-sobrenombre">«{sobrenombreDePersona(personaBio)}»</div>}
-                      <span
-                        className="badge"
-                        style={{ background: ACCENTS[personaBio.dinastia] || ACCENTS[getCategoriaDinastía(personaBio.dinastia)] || "#71717A" }}
-                      >
-                        {term(personaBio.dinastia)}
-                      </span>
-                    </div>
-                    <div className="bio-head-actions">
-                      <FavoriteStar className="bio-favorite-btn" active={favoritosSet.has(personaBio.id)} onToggle={() => alternarFavorito(personaBio.id)} name={personaBio.nombre}/>
-                      {!hovered && seleccion && (
-                        <button type="button" className="close" aria-label={tr('Cerrar biografía','Close biography')} onClick={cerrarSeleccion}><X size={14} /></button>
-                      )}
-                    </div>
-                  </div>
-
                   <section id="bio-section-resumen" data-bio-section="resumen" className="bio-scroll-section" aria-labelledby="bio-heading-resumen" tabIndex={-1}>
-                    <h4 id="bio-heading-resumen" className="bio-section-heading">{tr('Resumen','Summary')}</h4>
-
-                  {portrait && (() => {
-                    const imagen = portrait;
-                    const objectPosition = imagen.encuadre || imagen.posicion || "50% 20%";
-                    const zoom = Number.isFinite(imagen.zoom) && imagen.zoom > 0 ? imagen.zoom : 1;
-                    return (
-                      <figure className="bio-portrait-card">
-                        <div className="bio-portrait-frame">
-                          <img
-                            className="bio-portrait-image"
-                            {...responsiveImage(imagen.archivo, "300px")}
-                            alt={imagen.alt || `${tr('Retrato de','Portrait of')} ${personaBio.nombre}`}
-                            loading="lazy"
-                            decoding="async"
-                            style={{
-                              objectPosition,
-                              transform: `scale(${zoom})`,
-                              transformOrigin: objectPosition,
-                            }}
-                          />
-                        </div>
-                        <figcaption className="bio-portrait-caption">
-                          <strong>{imagen.tipo}</strong>
-                          <span>{imagen.obra}</span>
-                          <span>{imagen.autor}{imagen.fecha ? ` · ${imagen.fecha}` : ""}</span>
-                          {imagen.institucion && <span>{imagen.institucion}</span>}
-                          <span className="bio-portrait-rights">
-                            {imagen.derechos}
-                            {imagen.fuenteUrl && (
-                              <>
-                                {" · "}
-                                <a href={imagen.fuenteUrl} target="_blank" rel="noreferrer">{tr('Fuente','Source')}</a>
-                              </>
-                            )}
-                            {imagen.derechosUrl && (
-                              <>
-                                {" · "}
-                                <a href={imagen.derechosUrl} target="_blank" rel="noreferrer">{tr('Derechos','Rights')}</a>
-                              </>
-                            )}
-                          </span>
-                        </figcaption>
-                      </figure>
-                    );
-                  })()}
+                    <h4 id="bio-heading-resumen" className="bio-section-heading ui-sr-only">{tr('Resumen','Summary')}</h4>
 
                   {biographySummary && <p className="bio-texto">{biographySummary}</p>}
                   <a
@@ -190,10 +149,22 @@ export default function AtlasBiographyPanel({vm, bioMobileOpen, bioScrollRef, bi
                     href={rutaEntidadLocalizada(locale, "persona", slugPersonaPorLocale(personaBio, locale))}
                     title={`${tr('Abrir la ficha pública completa de','Open the complete public profile of')} ${personaBio.nombre}`}
                   >
-                    {tr('Leer ficha completa','Read full profile')} <ExternalLink size={11} />
+                    {tr('Leer ficha completa','Read full profile')} <ExternalLink size={14} />
                   </a>
 
-                  {isNamedDynasty(personaBio.dinastia) && <a className="bio-full-profile-link" href={en?(translatedEquivalent(`/es/dinastia/${slugPublico(personaBio.dinastia)}`,'en')||`/es/dinastia/${slugPublico(personaBio.dinastia)}`):rutaEntidadLocalizada('es','dinastia',slugPublico(personaBio.dinastia))}>{tr('Explorar la casa de','Explore House')} {term(personaBio.dinastia)} <ExternalLink size={11}/></a>}
+                  {isNamedDynasty(personaBio.dinastia) && <a className="bio-full-profile-link" href={en?(translatedEquivalent(`/es/dinastia/${slugPublico(personaBio.dinastia)}`,'en')||`/es/dinastia/${slugPublico(personaBio.dinastia)}`):rutaEntidadLocalizada('es','dinastia',slugPublico(personaBio.dinastia))}>{tr('Explorar la casa de','Explore House')} {term(personaBio.dinastia)} <ExternalLink size={14}/></a>}
+                  {portrait && <details className="bio-portrait-caption">
+                    <summary>{tr('Sobre el retrato','About the portrait')}</summary>
+                    <strong>{portrait.tipo}</strong>
+                    <span>{portrait.obra}</span>
+                    <span>{portrait.autor}{portrait.fecha ? ` · ${portrait.fecha}` : ""}</span>
+                    {portrait.institucion && <span>{portrait.institucion}</span>}
+                    <span className="bio-portrait-rights">
+                      {portrait.derechos}
+                      {portrait.fuenteUrl && <>{" · "}<a href={portrait.fuenteUrl} target="_blank" rel="noreferrer">{tr('Fuente','Source')}</a></>}
+                      {portrait.derechosUrl && <>{" · "}<a href={portrait.derechosUrl} target="_blank" rel="noreferrer">{tr('Derechos','Rights')}</a></>}
+                    </span>
+                  </details>}
                   </section>
 
                   <section id="bio-section-familia" data-bio-section="familia" className="bio-scroll-section" aria-labelledby="bio-heading-familia" tabIndex={-1}>
@@ -284,7 +255,7 @@ export default function AtlasBiographyPanel({vm, bioMobileOpen, bioScrollRef, bi
                       onStartHistoria={iniciarHistoria}
                       locale={locale}
                     />
-                    <a className="bio-full-profile-link" href={en?'/en/stories':'/es/historias'}>{tr('Ver todas las historias','View all stories')} <ExternalLink size={11}/></a>
+                    <a className="bio-full-profile-link" href={en?'/en/stories':'/es/historias'}>{tr('Ver todas las historias','View all stories')} <ExternalLink size={14}/></a>
                   </section>
 
                   <section id="bio-section-fuentes" data-bio-section="fuentes" className="bio-scroll-section bio-source-tab" aria-labelledby="bio-heading-fuentes" tabIndex={-1}>
@@ -292,16 +263,13 @@ export default function AtlasBiographyPanel({vm, bioMobileOpen, bioScrollRef, bi
                     <DocumentationNotes persona={personaBio} locale={locale}/>
                     {evidence ? <EvidencePanel person={personaBio} claims={personaBio.localizedClaims||personaBio.localizeClaims?.()||evidence.personClaims(personaBio)} contextual={evidence.sourcesForPerson(personaBio.id)} personNameById={id=>BY_ID[id]?.nombre} compact locale={locale}/> : <p className="project-muted" role="status">{tr('Cargando las fuentes…','Loading the sources…')}</p>}
                     <p>{tr('Las fechas y relaciones incompletas se indican en la ficha. Consulta el método y la bibliografía general para interpretar los datos.','Incomplete dates and relationships are identified in the profile. Consult the methodology and general bibliography when interpreting the data.')}</p>
-                    <a className="bio-full-profile-link" href={en?'/en/methodology':'/es/fuentes'}>{tr('Fuentes y metodología','Sources and methodology')} <ExternalLink size={11}/></a>
-                    <button type="button" onClick={()=>setInfoProyecto('reportar')}>{tr('Sugerir una corrección documentada','Suggest a documented correction')}</button>
+                    <a className="bio-full-profile-link" href={en?'/en/methodology':'/es/fuentes'}>{tr('Fuentes y metodología','Sources and methodology')} <ExternalLink size={14}/></a>
+                    <button type="button" className="bio-correction-link" onClick={()=>setInfoProyecto('reportar')}>{tr('Sugerir una corrección documentada','Suggest a documented correction')}</button>
                   </section>
 
-                  {hovered && seleccion && hovered !== seleccion.id && (
-                    <div className="bio-hint">{tr('Vista previa de','Preview of')} {personaBio.nombre} — {tr('al quitar el ratón volverás a ver a','move the pointer away to return to')} {seleccion.nombre}.</div>
-                  )}
                 </div>
               ) : (
-                <div className="bio-empty">{tr('Pasa el ratón por encima de un personaje, o haz clic para dejarlo fijo, y su biografía aparecerá aquí.','Hover over a person, or select them to keep the profile open, and their biography will appear here.')}</div>
+                <div className="bio-empty">{tr('Elige a alguien en el árbol o búscalo por su nombre, y su biografía aparecerá aquí.','Choose someone in the tree or search for a name, and their biography will appear here.')}</div>
               )}
             </div>
           </section>

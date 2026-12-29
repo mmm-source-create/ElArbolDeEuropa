@@ -2,7 +2,7 @@ dialog.page-citation {
   width:min(34rem,92vw); max-height:90dvh; margin:auto; box-sizing:border-box;
   background:var(--eade-paper-soft); color:var(--eade-ink);
   padding:clamp(16px,4vw,28px); border:1px solid var(--eade-border-strong);
-  border-radius:14px; box-shadow:var(--eade-shadow-card);
+  border-radius:var(--r-md); box-shadow:var(--eade-shadow-card);
   text-align:left; font:400 15px/1.5 var(--eade-sans);
 }
 dialog.page-citation:not([open]) { display:none; }
@@ -19,12 +19,12 @@ dialog.page-citation:not([open]) { display:none; }
 .page-citation :is(textarea, select) {
   display:block; box-sizing:border-box; width:100%; padding:12px; margin:6px 0 16px;
   font:400 15px/1.5 var(--eade-sans); background:var(--eade-paper-bright);
-  color:var(--eade-ink); border:1px solid var(--eade-border-strong); border-radius:8px;
+  color:var(--eade-ink); border:1px solid var(--eade-border-strong); border-radius:var(--r-sm);
 }
 .page-citation textarea { resize:vertical; overflow-wrap:anywhere; }
 .site-footer dialog.page-citation :is(button,a) {
   display:inline-flex; align-items:center; justify-content:center; gap:7px; color:var(--eade-wine);
-  background:transparent; min-height:38px; padding:0 14px; border-radius:999px;
+  background:transparent; min-height:38px; padding:0 14px; border-radius:var(--r-pill);
   border:1px solid var(--eade-border-strong); font:600 14px var(--eade-sans); text-decoration:none; cursor:pointer;
 }
 .site-footer dialog.page-citation .citation-heading button { padding:0; width:38px; }

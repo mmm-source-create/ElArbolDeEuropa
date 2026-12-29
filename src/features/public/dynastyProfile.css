@@ -1,5 +1,5 @@
 /* V13 · Full profile of a house: chapters, branches, lands by year, marriages and timeline. */
-.house-founder { padding:16px 18px; border:1px solid var(--eade-border); border-radius:var(--r-md,10px); background:var(--eade-paper-soft); }
+.house-founder { padding:16px 18px; border:1px solid var(--eade-border); border-radius:var(--r-md); background:var(--eade-paper-soft); }
 .house-founder > span { display:block; margin-bottom:10px; color:var(--eade-muted); font:650 var(--fs-xs,11px)/1.4 var(--eade-sans); }
 .house-founder > p { margin:12px 0 0; font-size:var(--fs-md,13px); line-height:1.65; }
 .house-chart { margin:22px 0 26px; font-size:var(--fs-sm,12px); }
@@ -10,12 +10,12 @@
 .house-chart-row { display:grid; grid-template-columns:218px minmax(0,1fr); gap:12px; align-items:center; padding:3px 0; }
 .house-chart-row a { overflow:hidden; color:var(--eade-ink); text-decoration:none; text-overflow:ellipsis; white-space:nowrap; }
 .house-chart-row a:hover { text-decoration:underline; }
-.house-chart-track { position:relative; height:12px; border-radius:6px; background:var(--eade-paper-soft); }
-.house-chart-track i { position:absolute; inset-block:0; border-radius:6px; background:var(--eade-wine); }
+.house-chart-track { position:relative; height:12px; border-radius:var(--r-sm); background:var(--eade-paper-soft); }
+.house-chart-track i { position:absolute; inset-block:0; border-radius:var(--r-sm); background:var(--eade-wine); }
 /* Ten branch colours: far apart in hue and lightness, readable on the paper and on the dark theme. */
 .dynasty-page { --branch-1:#8c2f39; --branch-2:#2f6f9f; --branch-3:#c98a1b; --branch-4:#4f7d4a; --branch-5:#7a559c; --branch-6:#d0694a; --branch-7:#2f8f8a; --branch-8:#a3527f; --branch-9:#6b6a2f; --branch-10:#5b6f8f; }
 .house-map { max-width:820px; margin:0 0 18px; }
-.house-map > svg,.house-map-wait { display:block; width:100%; height:auto; aspect-ratio:4/3; border:1px solid var(--eade-border); border-radius:var(--r-md,10px); background:color-mix(in srgb,var(--eade-paper) 72%,#7fa3ad); }
+.house-map > svg,.house-map-wait { display:block; width:100%; height:auto; aspect-ratio:4/3; border:1px solid var(--eade-border); border-radius:var(--r-md); background:color-mix(in srgb,var(--eade-paper) 72%,#7fa3ad); }
 .house-map-wait { display:grid; place-items:center; color:var(--eade-muted); font-size:var(--fs-md,13px); }
 .house-map-land { fill:var(--eade-paper-bright); }
 .house-map path { fill-opacity:.88; stroke-linejoin:round; }
@@ -41,7 +41,7 @@
 }
 
 /* Moving Polygons keeps its own controls and dimensions. Local maps use the atlas cuts. */
-.hr-land-grid { display:grid; grid-template-columns:minmax(0,1.6fr) minmax(290px,1fr); align-items:start; border:1px solid var(--eade-border); border-radius:8px; background:var(--eade-paper-soft); }
+.hr-land-grid { display:grid; grid-template-columns:minmax(0,1.6fr) minmax(290px,1fr); align-items:start; border:1px solid var(--eade-border); border-radius:var(--r-sm); background:var(--eade-paper-soft); }
 .hr-scale { padding:24px; min-width:0; }
 .hr-scale strong { margin-right:auto; font:600 52px/1 var(--eade-display); }
 .hr-scale footer { justify-content:space-between; color:var(--eade-muted); font:13px var(--eade-sans); }
@@ -95,13 +95,13 @@
 .hr-family,.hr-vow,.hr-chapters { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.25fr); gap:5%; align-items:start; }
 .hr-tree ul,.hr-branch ul { margin:0; padding:0; list-style:none; }
 .hr-tree ul ul { margin-left:14px; padding-left:18px; border-left:1px solid var(--eade-border); }
-.hr-tree button,.hr-chapters button { display:flex; width:100%; align-items:center; gap:12px; padding:13px; text-align:left; border-radius:4px; font:600 15px/1.35 var(--eade-sans); }
+.hr-tree button,.hr-chapters button { display:flex; width:100%; align-items:center; gap:12px; padding:13px; text-align:left; border-radius:var(--r-xs); font:600 15px/1.35 var(--eade-sans); }
 .hr-tree button { justify-content:space-between; position:relative; }
 .hr-tree ul ul button:before { content:''; position:absolute; width:18px; left:-18px; top:50%; border-top:1px solid var(--eade-border); }
 .hr-tree small,.hr-branch li small { font:500 13px/1.5 var(--eade-sans); font-variant-numeric:tabular-nums; white-space:nowrap; }
 .hr-tree button:hover,.hr-chapters button:hover,.hr-weddings button:hover { background:var(--eade-paper-soft); }
 .hr-tree button[aria-pressed=true],.hr-chapters button[aria-pressed=true] { background:var(--eade-wine-fill); color:#fff7e7; }
-.hr-branch { background:var(--eade-paper-soft); padding:clamp(18px,3vw,34px); border:1px solid var(--eade-border); border-radius:6px; }
+.hr-branch { background:var(--eade-paper-soft); padding:clamp(18px,3vw,34px); border:1px solid var(--eade-border); border-radius:var(--r-sm); }
 .hr-branch h4 { margin:24px 0 10px; font:650 14px var(--eade-sans); }
 .hr-branch ul { max-height:335px; overflow:auto; margin-bottom:20px; }
 .hr-branch li { display:flex; gap:12px; align-items:center; padding:10px 4px; border-top:1px solid var(--eade-border); }

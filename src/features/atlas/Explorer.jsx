@@ -48,11 +48,18 @@ import { useSavedViews } from "./useSavedViews.js";
 import { describeView } from "./savedViews.js";
 import { useShareStatus } from "./useShareStatus.js";
 import { useDragScroll } from "./useDragScroll.js";
+import {TREE_ZOOM, clampZoom, useTreeZoom} from './useTreeZoom.js';
 import { useEvidence } from "./useEvidence.js";
 import {applyEnglishPersonPresentation,englishLabel,englishPresentationReady,loadEnglishPresentation} from '../english/v6/englishRuntime.js';
 
 // Largest tree that keeps its people on screen while a connection is drawn.
 const CONNECTION_TREE_LIMIT = 150;
+// Three kinds of family line. Their colours follow the theme (atlas-tree.css).
+const FAMILY_LINE = {
+  rest: {tone: 'is-rest', order: 0, strokeWidth: 1.05},
+  lineage: {tone: 'is-lineage', order: 1, strokeWidth: 1.65},
+  close: {tone: 'is-close', order: 2, strokeWidth: 2.05},
+};
 const SEARCH_TEXT_BY_ID = Object.fromEntries(PERSONAS.map(persona => [persona.id, normalizaTexto([textoBusquedaPersona(persona), nombrePrincipal(persona)].join(" "))]));
 
 export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loading = false, loadError = false, onRetry, ready = true }) {
@@ -109,7 +116,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
   const [seleccion, setSeleccion] = useState(() => BY_ID[savedSession?.selectedId]
     || BY_ID[new URLSearchParams(window.location.search).get('persona')] || null);
   const [currentSearchIndex, setCurrentSearchIndex] = useState(savedSession?.currentSearchIndex ?? -1);
-  const [zoom, setZoom] = useState(savedSession?.zoom ?? 0.8);
+  const [zoom, setZoom] = useState(savedSession?.zoom ?? TREE_ZOOM.base);
   const [mode, setMode] = useState(savedSession?.mode ?? "view");
   const [connectionIds, setConnectionIds] = useState(() => (savedSession?.connectionIds || []).filter(id => BY_ID[id]));
   const [connectionCriterion, setConnectionCriterion] = useState(savedSession?.connectionCriterion || "matrimonio");
@@ -363,7 +370,8 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     };
   }, []);
 
-  const personaBio = hovered ? BY_ID[hovered] : seleccion;
+  // The profile stays on the chosen person: a pointer crossing the tree only lights up the family lines.
+  const personaBio = seleccion || (hovered ? BY_ID[hovered] : null);
 
   const toggle = (setter, arr, v) => setter(arr.includes(v) ? arr.filter((x) => x !== v) : [...arr, v]);
 
@@ -748,10 +756,10 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     );
 
     // While connecting people, only the path between them stands out.
-    if (connectionSet) return { stroke: "#B9AF98", strokeWidth: 1.05 };
-    if (isImmediate) return { stroke: "#7A2E2E", strokeWidth: 2.05 };
-    if (isLineage) return { stroke: "#A9724F", strokeWidth: 1.65 };
-    return { stroke: "#B9AF98", strokeWidth: 1.05 };
+    if (connectionSet) return FAMILY_LINE.rest;
+    if (isImmediate) return FAMILY_LINE.close;
+    if (isLineage) return FAMILY_LINE.lineage;
+    return FAMILY_LINE.rest;
   };
 
   // Mantener el SVG montado permite actualizar colores sin recrear todas las líneas.
@@ -773,13 +781,14 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     return <path key={`connection-${edge.from}-${edge.to}`} className={`connection-line is-${edge.type}`} d={d || edgePath(edge, positions, i)} fill="none"/>;
   });
 
-  const connectors = routing.families.map((family) => {
-    const sharedStyle = styleForFamilyLine(family);
+  // The lines of the chosen person's family go last, so that no other line crosses over them.
+  const connectors = routing.families.map(family => ({family, sharedStyle: styleForFamilyLine(family)}))
+    .sort((a, b) => a.sharedStyle.order - b.sharedStyle.order).map(({family, sharedStyle: {order: _order, tone, ...sharedStyle}}) => {
     return (
       <React.Fragment key={`family-${family.key}`}>
         {family.trunkD && (
           <path
-            className="family-connector family-connector-trunk"
+            className={`family-connector family-connector-trunk ${tone}`}
             d={family.trunkD}
             fill="none"
             strokeLinecap="round"
@@ -790,7 +799,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
         {(family.busDs || []).map((busD, index) => (
           <path
             key={`family-${family.key}-bus-${index}`}
-            className="family-connector family-connector-bus"
+            className={`family-connector family-connector-bus ${tone}`}
             d={busD}
             fill="none"
             strokeLinecap="round"
@@ -799,11 +808,11 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
           />
         ))}
         {family.branches.map((branch) => {
-          const branchStyle = styleForFamilyLine({ ...family, childId: branch.childId });
+          const {order: _branchOrder, tone: branchTone, ...branchStyle} = styleForFamilyLine({ ...family, childId: branch.childId });
           return (
             <path
               key={`family-${family.key}-${branch.childId}`}
-              className="family-connector family-connector-branch"
+              className={`family-connector family-connector-branch ${branchTone}`}
               d={branch.d}
               fill="none"
               strokeLinecap="round"
@@ -822,9 +831,9 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     const a = positions[upper], b = positions[lower];
     if (!a || !b) return null;
     const focus = relacionFocoId === upper || relacionFocoId === lower;
-    return <path key={`partners-${key}`} className="family-connector family-connector-partners"
+    return <path key={`partners-${key}`} className={`family-connector family-connector-partners ${focus ? FAMILY_LINE.close.tone : FAMILY_LINE.rest.tone}`}
       d={`M ${a.x + a.w / 2} ${a.y + a.h} L ${b.x + b.w / 2} ${b.y}`} fill="none" strokeDasharray="6 5"
-      stroke={focus ? "#7A2E2E" : "#B9AF98"} strokeWidth={focus ? 2.05 : 1.25}/>;
+      strokeWidth={focus ? 2.05 : 1.25}/>;
   });
 
   const papalLines = connectionSet && connectionVisible === connectionSet ? [] : papalSuccessionPaths(positions).map(({from, to, kind, d}) =>
@@ -839,6 +848,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
 
   const scrollBy = (dx, dy) => scrollRef.current?.scrollBy({ left: dx, top: dy, behavior: "smooth" });
   const { onPointerDown, onPointerMove, endDrag } = useDragScroll(scrollRef);
+  useTreeZoom(scrollRef, zoom, setZoom, mostrarArbol && ready);
 
   const centerOn = id => queueViewport({ treeId: id, treeCenter: null, fit: null });
 
@@ -852,7 +862,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
 
   const cambiarZoomArbol = (objetivo) => {
     const scrollEl = scrollRef.current;
-    const zoomNuevo = Math.max(0.4, Math.min(1.4, Number(objetivo.toFixed?.(2) ?? objetivo)));
+    const zoomNuevo = clampZoom(Number(objetivo.toFixed?.(2) ?? objetivo));
     if (!Number.isFinite(zoomNuevo) || zoomNuevo === zoom) return;
 
     if (scrollEl) {
@@ -1481,7 +1491,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
         onEnter={h.onEnter}
         onLeave={h.onLeave}
         onClick={h.onClick}
-        showDates={zoom >= 1.05}
+        showDates={zoom >= 0.65}
         hasDescendants={mode !== "conexion" && (HIJOS_POR_ID[id] || []).length > 0}
         descendantsCollapsed={collapsedSet.has(id)}
         onToggleDescendants={() => toggleDescendants(id)}

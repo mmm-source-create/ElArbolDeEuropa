@@ -61,12 +61,14 @@ export const PersonBox = React.memo(function PersonBox({
     candidates[0].card.click();
   };
   return (
-    <div ref={setRef} className={`${cls}${hasDescendants ? " has-descendants" : ""}`} style={{ borderLeft: `6px solid ${accent}`, ...style }}
+    <div ref={setRef} className={`${cls}${hasDescendants ? " has-descendants" : ""}`} style={{ '--house': accent, ...style }}
       onMouseEnter={onEnter} onMouseLeave={onLeave}>
       <button type="button" className="box-main" data-person-id={p.id} onClick={onClick} onKeyDown={navigateCard} aria-label={`${p.nombre} · ${roleText}`} aria-pressed={cls.includes('selected')}>
         <span className="name" title={p.nombre}><span className={papalCompact?'papal-name':undefined}>{p.id==='AMEDEO8SAB'?(papalCompact?(en?'Felix V':'Félix V'):(en?'Felix V · Amadeus VIII':'Félix V · Amadeo VIII')):p.nombre}</span>{papalCompact && <small className="papal-years">{pontificateYears(p.id)}</small>}</span>
-        {papalCompact ? <span className="papal-year-bar" title={pontificateTitle} aria-label={pontificateTitle}><span style={{width:`${Math.max(3,Math.min(100,(historicalDay(pontificate.fin)-historicalDay(pontificate.inicio))/365.25/35*100))}%`}}/></span> : <span className="role" title={roleText}>{roleText}</span>}
-        {showDates && !papalCompact && <span className="box-dates">{Number.isFinite(p.nac) ? p.nac : '?'}–{Number.isFinite(p.muer) ? p.muer : '?'}</span>}
+        {papalCompact ? <span className="papal-year-bar" title={pontificateTitle} aria-label={pontificateTitle}><span style={{width:`${Math.max(3,Math.min(100,(historicalDay(pontificate.fin)-historicalDay(pontificate.inicio))/365.25/35*100))}%`}}/></span> : <>
+          {showDates && (Number.isFinite(p.nac) || Number.isFinite(p.muer)) && <span className="box-dates">{Number.isFinite(p.nac) ? p.nac : '?'}–{Number.isFinite(p.muer) ? p.muer : '?'}</span>}
+          <span className="role" title={roleText}>{roleText}</span>
+        </>}
       </button>
       {hasDescendants && (
         <button
@@ -78,7 +80,7 @@ export const PersonBox = React.memo(function PersonBox({
           aria-label={`${descendantsCollapsed ? (en ? "Show" : "Abrir") : (en ? "Hide" : "Cerrar")} ${en ? "descendants of" : "descendencia de"} ${p.nombre}`}
           title={`${descendantsCollapsed ? (en ? "Show" : "Abrir") : (en ? "Hide" : "Cerrar")} ${en ? "descendants" : "descendencia"}`}
         >
-          {descendantsCollapsed ? <ChevronRight size={10} /> : <ChevronDown size={10} />}
+          {descendantsCollapsed ? <ChevronRight size={12} /> : <ChevronDown size={12} />}
         </button>
       )}
     </div>

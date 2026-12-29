@@ -55,15 +55,15 @@ export default function TerritoryTimeline({territory: t, name = t.nombre, en = f
           {!original && <path d={situacion.d} className="territory-map-reference" fillRule="evenodd"/>}
           {(extent || extent === null) && <path d={extent ?? situacion.d} className="territory-map-area" data-waiting={extent === null || undefined} fillRule="evenodd"/>}
         </svg>
-        <figcaption><span>{caption}</span>{!original && <span className="territory-map-key">{tr('En puntos, hacia', 'Dotted, around')} {situacion.anio}</span>}<a href={atlas}>{tr('Ver toda Europa en ese año', 'See all of Europe that year')} <ArrowRight size={13} aria-hidden="true"/></a></figcaption>
+        <figcaption><span>{caption}</span>{!original && <span className="territory-map-key">{tr('En puntos, hacia', 'Dotted, around')} {situacion.anio}</span>}<a href={atlas}>{tr('Ver toda Europa en ese año', 'See all of Europe that year')} <ArrowRight size={14} aria-hidden="true"/></a></figcaption>
       </figure>}
     </header>
     {line && <div className="territory-time" onPointerEnter={load} onFocus={load}>
       <div className="territory-time-year"><output htmlFor="territory-year">{year}</output>
         <div role="group" aria-label={tr('Recorrer los años', 'Move through the years')}>
-          <button type="button" onClick={() => step(previous)} disabled={previous === undefined} aria-label={tr('Cambio anterior', 'Previous change')}><ChevronLeft size={18} aria-hidden="true"/></button>
+          <button type="button" onClick={() => step(previous)} disabled={previous === undefined} aria-label={tr('Cambio anterior', 'Previous change')}><ChevronLeft size={16} aria-hidden="true"/></button>
           <button type="button" onClick={play} aria-pressed={playing} aria-label={playing ? tr('Parar', 'Stop') : tr('Reproducir la evolución', 'Play the evolution')}>{playing ? <Pause size={16} aria-hidden="true"/> : <Play size={16} aria-hidden="true"/>}</button>
-          <button type="button" onClick={() => step(next)} disabled={next === undefined} aria-label={tr('Cambio siguiente', 'Next change')}><ChevronRight size={18} aria-hidden="true"/></button>
+          <button type="button" onClick={() => step(next)} disabled={next === undefined} aria-label={tr('Cambio siguiente', 'Next change')}><ChevronRight size={16} aria-hidden="true"/></button>
         </div>
       </div>
       <div className="territory-time-line">

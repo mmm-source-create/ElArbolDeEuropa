@@ -9,7 +9,7 @@
 /* 9.x · Governments of the members, written like the reigns of a person's profile:
    rows on a soft paper background, and a vertical carousel with arrows and a counter
    when the house has more than six. */
-.dynasty-governments h2 small { margin-left: 6px; padding: 2px 8px; border: 1px solid var(--eade-border); border-radius: 999px; color: var(--eade-muted); font: 600 var(--fs-xs, 11px)/1.4 var(--eade-sans); vertical-align: middle; }
+.dynasty-governments h2 small { margin-left: 6px; padding: 2px 8px; border: 1px solid var(--eade-border); border-radius: var(--r-pill); color: var(--eade-muted); font: 600 var(--fs-xs, 11px)/1.4 var(--eade-sans); vertical-align: middle; }
 .dynasty-governments > p { margin: 0 0 12px; font-size: var(--fs-sm, 12px); line-height: 1.6; }
 .public-site .dynasty-reigns { margin-top: 4px; gap: 6px; }
 .public-site .dynasty-reigns .public-reigns-head > strong { font-size: var(--fs-xs, 11px); }
@@ -54,7 +54,7 @@ html[data-eade-theme="dark"] .public-site .dynasty-reigns .dynasty-reign-row { b
 .dynasty-counts > *+* { border-left:1px solid var(--eade-border); padding-left:14px; }
 .dynasty-counts b { font:600 36px/.9 var(--eade-display); color:var(--eade-wine); }
 .dynasty-counts a:hover,.hr-link:hover { text-decoration:underline; text-underline-offset:4px; }
-.hr-actions a,.dynasty-page button.hr-more { padding:12px 19px; min-height:46px; border:1px solid var(--eade-border); border-radius:6px; font:650 14px/1.4 var(--eade-sans); }
+.hr-actions a,.dynasty-page button.hr-more { padding:12px 19px; min-height:46px; border:1px solid var(--eade-border); border-radius:var(--r-sm); font:650 14px/1.4 var(--eade-sans); }
 .hr-actions a:first-child { background:var(--eade-wine-fill); color:#fffaed; border-color:transparent; }
 html[data-eade-theme="dark"] .hr-actions a:first-child { background:#ffbda9; color:#361a14; }
 .hr-actions a:hover,.dynasty-page button.hr-more:hover { border-color:currentColor; }
@@ -75,7 +75,7 @@ html[data-eade-theme="dark"] .hr-actions a:first-child { background:#ffbda9; col
 .dynasty-page :is(.hr-pager,.hr-scale>div:first-child) button,.dynasty-page button:is(.hr-close,.hr-enlarge){
   display:grid; place-items:center; border-radius:50%; border:1px solid var(--eade-border); width:42px; height:42px; flex-shrink:0;
 }
-.hr-viewer { width:min(940px,94vw); max-height:90dvh; padding:0; background:var(--eade-paper); color:var(--eade-ink); border:1px solid var(--eade-border); border-radius:10px; }
+.hr-viewer { width:min(940px,94vw); max-height:90dvh; padding:0; background:var(--eade-paper); color:var(--eade-ink); border:1px solid var(--eade-border); border-radius:var(--r-md); }
 .hr-viewer::backdrop { background:#18120ecc; }
 .hr-viewer>div { display:grid; grid-template-columns:42% minmax(0,1fr); align-items:center; gap:5%; padding:56px 5%; font:14px/1.5 var(--eade-sans); }
 .hr-viewer>div>img { width:100%; height:auto; max-height:64vh; object-fit:contain; }
@@ -91,7 +91,7 @@ html[data-eade-theme="dark"] .hr-actions a:first-child { background:#ffbda9; col
 .hr-members strong,.hr-couple b { display:block; margin:12px 0 6px; font:650 clamp(15px,1.6vw,18px)/1.2 var(--eade-title); }
 .hr-members small,.hr-couple small { font:500 13px/1.4 var(--eade-sans); color:var(--eade-muted); }
 .hr-filters { margin:0 0 26px; }
-.hr-filters label,.hr-filters select { display:flex; align-items:center; gap:10px; min-width:0; max-width:100%; padding:0 14px; height:46px; color:inherit; background:var(--eade-paper-bright); border:1px solid var(--eade-border); border-radius:5px; font:15px var(--eade-sans); }
+.hr-filters label,.hr-filters select { display:flex; align-items:center; gap:10px; min-width:0; max-width:100%; padding:0 14px; height:46px; color:inherit; background:var(--eade-paper-bright); border:1px solid var(--eade-border); border-radius:var(--r-sm); font:15px var(--eade-sans); }
 .hr-filters label { flex:1; }
 .hr-filters input { font:inherit; color:inherit; background:none; border:0; width:100%; min-width:0; height:38px; }
 .dynasty-page button.hr-more { display:block; margin:30px auto 0; }

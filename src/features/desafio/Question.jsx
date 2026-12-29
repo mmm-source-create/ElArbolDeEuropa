@@ -97,11 +97,11 @@ export function Explicacion({correcta, pregunta, onContinue, onAtlas, puedeAtlas
     <div className="desafio-fast-feedback-head">{correcta ? <Check size={16}/> : <X size={16}/>}<strong>{correcta ? (en?'Correct':'Correcto') : (en?'Not this time':'No esta vez')}</strong></div>
     <div className="desafio-fast-feedback-detail">
       <p>{pregunta.explicacion}</p>
-      {!!pregunta.fuentes?.length && <details className="desafio-sources"><summary>{en?'Sources for this explanation':'Fuentes de esta explicación'}</summary><ul>{pregunta.fuentes.map(url=><li key={url}><a href={url} target="_blank" rel="noreferrer">{new URL(url).hostname.replace(/^www\./,'')} <ExternalLink size={11}/></a></li>)}</ul></details>}
+      {!!pregunta.fuentes?.length && <details className="desafio-sources"><summary>{en?'Sources for this explanation':'Fuentes de esta explicación'}</summary><ul>{pregunta.fuentes.map(url=><li key={url}><a href={url} target="_blank" rel="noreferrer">{new URL(url).hostname.replace(/^www\./,'')} <ExternalLink size={14}/></a></li>)}</ul></details>}
       <div>
-        {pregunta.territorio && <a className="desafio-secondary" href={pregunta.atlasUrl} target="_blank" rel="noreferrer">{en?'Succession of':'Sucesión de'} {en?englishLabel(pregunta.territorio):pregunta.territorio} <ExternalLink size={13}/></a>}
-        {puedeAtlas && <button type="button" className="desafio-secondary" onClick={onAtlas}>{en?'View in Atlas':'Ver en el Atlas'} <ExternalLink size={13}/></button>}
-        <button type="button" className="desafio-primary" onClick={onContinue}>{en?'Continue':'Continuar'} <ArrowRight size={13}/></button>
+        {pregunta.territorio && <a className="desafio-secondary" href={pregunta.atlasUrl} target="_blank" rel="noreferrer">{en?'Succession of':'Sucesión de'} {en?englishLabel(pregunta.territorio):pregunta.territorio} <ExternalLink size={14}/></a>}
+        {puedeAtlas && <button type="button" className="desafio-secondary" onClick={onAtlas}>{en?'View in Atlas':'Ver en el Atlas'} <ExternalLink size={14}/></button>}
+        <button type="button" className="desafio-primary" onClick={onContinue}>{en?'Continue':'Continuar'} <ArrowRight size={14}/></button>
       </div>
     </div>
   </div>;

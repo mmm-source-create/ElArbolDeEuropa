@@ -39,7 +39,7 @@ function ShareView({year,month=null,locale='es'}) {
     } catch { setStatus(url.href); }
     setTimeout(() => setStatus(''), 4000);
   };
-  return <span className="europe-share"><button type="button" onClick={share}><Share2 size={13} aria-hidden="true"/> {en?'Share this view':'Compartir esta vista'}</button><span role="status">{status}</span></span>;
+  return <span className="europe-share"><button type="button" onClick={share}><Share2 size={14} aria-hidden="true"/> {en?'Share this view':'Compartir esta vista'}</button><span role="status">{status}</span></span>;
 }
 
 const JUMPS=[['europe-events-title','Cronología',CalendarDays],['europe-protagonists-title','Protagonistas',Users],['europe-governments-title','Gobernantes',Crown]];
@@ -66,7 +66,7 @@ export default function EuropeYearView({year,month=null,onSelect,onEvent,onYearC
  const shownMonth=month?effectiveMonth(year,month):null;
  const changeDate=onDateChange||(({year:next})=>onYearChange(next));
  return <main className="europe-panorama" aria-labelledby="europe-panorama-title">
-  <header className="europe-heading"><div><h1 id="europe-panorama-title">{tr('Europa en','Europe in')} <em>{shownMonth?formatMonth(shownMonth,locale):year}</em></h1></div><div className="europe-heading-actions"><nav className="europe-jump" aria-label={tr('Secciones de esta vista','Sections in this view')}>{JUMPS.map(([target,label,Icon])=><button key={target} type="button" onClick={()=>jumpTo(target)}><Icon size={13} aria-hidden="true"/>{term(label)}</button>)}</nav><ShareView year={year} month={shownMonth} locale={locale}/></div></header>
+  <header className="europe-heading"><div><h1 id="europe-panorama-title">{tr('Europa en','Europe in')} <em>{shownMonth?formatMonth(shownMonth,locale):year}</em></h1></div><div className="europe-heading-actions"><nav className="europe-jump" aria-label={tr('Secciones de esta vista','Sections in this view')}>{JUMPS.map(([target,label,Icon])=><button key={target} type="button" onClick={()=>jumpTo(target)}><Icon size={14} aria-hidden="true"/>{term(label)}</button>)}</nav><ShareView year={year} month={shownMonth} locale={locale}/></div></header>
   <EuropeDateBar year={year} month={shownMonth} onDateChange={changeDate} locale={locale}/>
   <div className="europe-overview">
    <section className="europe-map" aria-label={`${tr('Mapa político de Europa en','Political map of Europe in')} ${year}`}>

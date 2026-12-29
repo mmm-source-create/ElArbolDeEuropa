@@ -25,7 +25,7 @@ export default function EnglishTerritory({data:d}){
   <TerritoryTimeline territory={d} name={d.key} en>
    <span>{rankLabel(d.clase)} · {kind}</span><h1>{d.nombre}</h1>
    <p>{d.resumen?.trim()?<LinkedText parts={resumenParts}/>:d.nota||`This page gathers the governments and connections recorded for ${d.nombre}. The series may be incomplete: a missing record does not mean that the territory had no government.`}</p>
-   <div className="territory-actions"><a className="public-primary" href={d.path?`${d.path}?atlas=1`:`/en?atlas=1&territorio=${encodeURIComponent(d.key)}`}>Open in the Atlas <ArrowRight size={15}/></a>{!!d.gobiernos.length&&<a className="public-secondary" href="#succession">Explore succession <ArrowRight size={15}/></a>}</div>
+   <div className="territory-actions"><a className="public-primary" href={d.path?`${d.path}?atlas=1`:`/en?atlas=1&territorio=${encodeURIComponent(d.key)}`}>Open in the Atlas <ArrowRight size={16}/></a>{!!d.gobiernos.length&&<a className="public-secondary" href="#succession">Explore succession <ArrowRight size={16}/></a>}</div>
   </TerritoryTimeline>
   <TerritoryFacts en rango={rankLabel(d.clase)} etapas={(d.etapas||[]).map(e=>({...e,rango:e.clase}))} gobiernos={d.gobiernos} casas={casas} partes={partes}/>
   <TerritoryNav en items={[['#succession','Succession',d.gobiernos.length],['#history','History',d.historia],['#who-governed','Who governed',d.instituciones?.length],['#timeline','Political evolution',d.evolucion?.length],['#members','People',d.personas.length],['#sources','Sources',d.fuentes?.length]]}/>

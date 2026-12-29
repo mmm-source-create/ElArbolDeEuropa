@@ -212,7 +212,7 @@ function TarjetaEstadistica({ valor, etiqueta }) {
 function Corazones({ vidas, locale='es' }) {
   return (
     <span className="desafio-lives" aria-label={`${vidas} ${locale==='en'?'lives':'vidas'}`}>
-      {[0, 1, 2].map((i) => <Heart key={i} size={15} className={i < vidas ? "is-live" : "is-lost"} fill={i < vidas ? "currentColor" : "none"} />)}
+      {[0, 1, 2].map((i) => <Heart key={i} size={16} className={i < vidas ? "is-live" : "is-lost"} fill={i < vidas ? "currentColor" : "none"} />)}
     </span>
   );
 }
@@ -742,9 +742,9 @@ export default function Desafio({ personas = [], locale = 'es' }) {
 
         <SegmentedControl id={hubId} tabs label={tr('Modos del desafío','Challenge modes')} options={en?[{value:'jugar',label:'Play'},{value:'aprender',label:'Learn'}]:HUB_TABS} value={hubTab} onChange={setHubTab}/>
         <div id={`${hubId}-panel-jugar`} role="tabpanel" aria-labelledby={`${hubId}-tab-jugar`} hidden={hubTab!=='jugar'} className="desafio-mode-grid desafio-mode-grid-v2">
-          <button type="button" className="desafio-mode-card is-daily" onClick={()=>{setModo('dinastle');const url=new URL(window.location.href);url.searchParams.set('juego','dinastle');window.history.replaceState(null,'',url);}}><span className="desafio-mode-icon"><Search size={21}/></span><em>{tr('Un personaje al día','One person a day')}</em><strong>Dinastle</strong><span>{tr('8 intentos · pistas con cada propuesta','8 attempts · clues after every guess')}</span><small>{tr('Casa, territorios, función, época y vínculos. Descubre al personaje de hoy o juega una partida libre.','House, territories, role, period and relationships. Find today’s person or play a free game.')}</small></button>
+          <button type="button" className="desafio-mode-card is-daily" onClick={()=>{setModo('dinastle');const url=new URL(window.location.href);url.searchParams.set('juego','dinastle');window.history.replaceState(null,'',url);}}><span className="desafio-mode-icon"><Search size={20}/></span><em>{tr('Un personaje al día','One person a day')}</em><strong>Dinastle</strong><span>{tr('8 intentos · pistas con cada propuesta','8 attempts · clues after every guess')}</span><small>{tr('Casa, territorios, función, época y vínculos. Descubre al personaje de hoy o juega una partida libre.','House, territories, role, period and relationships. Find today’s person or play a free game.')}</small></button>
           <button type="button" className="desafio-mode-card is-path" onClick={iniciarCamino}>
-            <span className="desafio-mode-icon"><Sparkles size={21} /></span>
+            <span className="desafio-mode-icon"><Sparkles size={20} /></span>
             <em>{tr('Modo principal','Main mode')}</em>
             <strong>{tr('El Camino','The Path')}</strong>
             <span>{tr('3 vidas · dificultad progresiva · partida abierta','3 lives · progressive difficulty · open game')}</span>
@@ -752,7 +752,7 @@ export default function Desafio({ personas = [], locale = 'es' }) {
           </button>
 
           <button type="button" className="desafio-mode-card is-streak" onClick={iniciarRacha}>
-            <span className="desafio-mode-icon"><Flame size={21} /></span>
+            <span className="desafio-mode-icon"><Flame size={20} /></span>
             <em>{tr('Récord personal','Personal best')}</em>
             <strong>{tr('Racha','Streak')}</strong>
             <span>{tr('2 opciones · el ganador continúa','2 choices · the winner continues')}</span>
@@ -760,7 +760,7 @@ export default function Desafio({ personas = [], locale = 'es' }) {
           </button>
 
           <button type="button" className="desafio-mode-card is-portrait" onClick={iniciarRetratos}>
-            <span className="desafio-mode-icon"><Search size={21} /></span>
+            <span className="desafio-mode-icon"><Search size={20} /></span>
             <em>{tr('Reconocimiento visual','Visual recognition')}</em>
             <strong>{tr('Retratos','Portraits')}</strong>
             <span>{tr('Escribe · elige sugerencia · encadena aciertos','Type · choose a suggestion · build a streak')}</span>
@@ -768,7 +768,7 @@ export default function Desafio({ personas = [], locale = 'es' }) {
           </button>
 
           <button type="button" className="desafio-mode-card is-daily" onClick={iniciarDiario}>
-            <span className="desafio-mode-icon"><CalendarDays size={21} /></span>
+            <span className="desafio-mode-icon"><CalendarDays size={20} /></span>
             <em>{resultadoHoy ? tr('Completado hoy','Completed today') : tr('Una vez al día','Once a day')}</em>
             <strong>{tr('Desafío diario','Daily challenge')}</strong>
             <span>{resultadoHoy ? `${resultadoHoy.score}/5 ${tr('hoy','today')}` : tr('5 preguntas · iguales para todos','5 questions · the same for everyone')}</span>
@@ -777,9 +777,9 @@ export default function Desafio({ personas = [], locale = 'es' }) {
         </div>
 
         <div id={`${hubId}-panel-aprender`} role="tabpanel" aria-labelledby={`${hubId}-tab-aprender`} hidden={hubTab!=='aprender'} className="desafio-mode-grid desafio-learning-grid">
-          <button type="button" className="desafio-mode-card" onClick={()=>startLesson('sucesiones')}><span className="desafio-mode-icon"><Swords size={21}/></span><em>{tr('Historia documentada','Documented history')}</em><strong>{tr('Resolver una sucesión','Solve a succession')}</strong><span>{tr('5 preguntas · personas y motivos','5 questions · people and reasons')}</span><small>{tr('Herencia, elección, regencia o conquista: descubre cómo cambió el gobierno y consulta su explicación.','Inheritance, election, regency or conquest: discover how government changed and read the explanation.')}</small></button>
-          <button type="button" className="desafio-mode-card" onClick={()=>startLesson('repaso')}><span className="desafio-mode-icon"><RotateCcw size={21}/></span><em>{tr('Práctica sin presión','Pressure-free practice')}</em><strong>{tr('Repasar errores','Review mistakes')}</strong><span>{review.length} {tr('preguntas pendientes','questions pending')}</span><small>{tr('Vuelve a las preguntas que te han costado. Sin vidas, puntos ni cambios en tus récords.','Return to difficult questions, without lives, points or changes to your records.')}</small></button>
-          <button type="button" className="desafio-mode-card" onClick={()=>startLesson('compartido')}><span className="desafio-mode-icon"><Share2 size={21}/></span><em>{tr('Para jugar con amigos','Play with friends')}</em><strong>{tr('Desafío compartido','Shared challenge')}</strong><span>{tr('Un enlace · la misma partida','One link · the same game')}</span><small>{tr('Comparte cinco preguntas de sucesiones en el mismo orden y compara los aciertos.','Share five succession questions in the same order and compare scores.')}</small></button>
+          <button type="button" className="desafio-mode-card" onClick={()=>startLesson('sucesiones')}><span className="desafio-mode-icon"><Swords size={20}/></span><em>{tr('Historia documentada','Documented history')}</em><strong>{tr('Resolver una sucesión','Solve a succession')}</strong><span>{tr('5 preguntas · personas y motivos','5 questions · people and reasons')}</span><small>{tr('Herencia, elección, regencia o conquista: descubre cómo cambió el gobierno y consulta su explicación.','Inheritance, election, regency or conquest: discover how government changed and read the explanation.')}</small></button>
+          <button type="button" className="desafio-mode-card" onClick={()=>startLesson('repaso')}><span className="desafio-mode-icon"><RotateCcw size={20}/></span><em>{tr('Práctica sin presión','Pressure-free practice')}</em><strong>{tr('Repasar errores','Review mistakes')}</strong><span>{review.length} {tr('preguntas pendientes','questions pending')}</span><small>{tr('Vuelve a las preguntas que te han costado. Sin vidas, puntos ni cambios en tus récords.','Return to difficult questions, without lives, points or changes to your records.')}</small></button>
+          <button type="button" className="desafio-mode-card" onClick={()=>startLesson('compartido')}><span className="desafio-mode-icon"><Share2 size={20}/></span><em>{tr('Para jugar con amigos','Play with friends')}</em><strong>{tr('Desafío compartido','Shared challenge')}</strong><span>{tr('Un enlace · la misma partida','One link · the same game')}</span><small>{tr('Comparte cinco preguntas de sucesiones en el mismo orden y compara los aciertos.','Share five succession questions in the same order and compare scores.')}</small></button>
         </div>
         {reviewWarning && <p className="desafio-fineprint" role="status">{reviewWarning}</p>}
         <div className="desafio-stats-grid desafio-stats-grid-wide" aria-label={tr('Estadísticas del desafío','Challenge statistics')}>
@@ -822,7 +822,7 @@ export default function Desafio({ personas = [], locale = 'es' }) {
               <span>{tr('Hoy has descubierto','Today you discovered')}</span>
               <div>{camino.descubiertos.slice(0, 3).map((id) => (
                 <button type="button" key={id} onClick={() => abrirAtlas(id)}>
-                  {byId[id]?.nombre || id} <ExternalLink size={11} />
+                  {byId[id]?.nombre || id} <ExternalLink size={14} />
                 </button>
               ))}</div>
             </div>
@@ -860,7 +860,7 @@ export default function Desafio({ personas = [], locale = 'es' }) {
             <div className="desafio-clues">
               {pregunta.pistas.slice(0, camino.pistasVisibles).map((pista, index) => <div key={`${pista}-${index}`}><b>{index + 1}</b><span>{pista}</span></div>)}
               {!camino.respondida && camino.pistasVisibles < pregunta.pistas.length && (
-                <button type="button" onClick={otraPista}><Lightbulb size={13} /> {tr('Otra pista','Another clue')} <small>−15% {tr('puntos','points')}</small></button>
+                <button type="button" onClick={otraPista}><Lightbulb size={14} /> {tr('Otra pista','Another clue')} <small>−15% {tr('puntos','points')}</small></button>
               )}
             </div>
           )}
@@ -901,7 +901,7 @@ export default function Desafio({ personas = [], locale = 'es' }) {
           />
         )}
 
-        <button type="button" className="desafio-back desafio-back-bottom" onClick={volverAModos}><ArrowLeft size={13} /> {tr('Salir del Camino','Leave the Path')}</button>
+        <button type="button" className="desafio-back desafio-back-bottom" onClick={volverAModos}><ArrowLeft size={14} /> {tr('Salir del Camino','Leave the Path')}</button>
       </section>
     );
   }
@@ -962,7 +962,7 @@ export default function Desafio({ personas = [], locale = 'es' }) {
         </div>
         {seleccionRacha!==null && <Explicacion correcta={seleccionRacha===preguntaRacha.correctaId} pregunta={preguntaVisible} onContinue={continuarRacha} puedeAtlas={!!byId[preguntaRacha.atlasPersonId]} onAtlas={()=>abrirAtlas(preguntaRacha.atlasPersonId)} locale={locale}/>}
         <div className="desafio-racha-rule">{tr('La respuesta correcta se queda para el siguiente duelo. Si fallas, la racha termina.','The correct answer stays for the next duel. One mistake ends the streak.')}</div>
-        <button type="button" className="desafio-back desafio-back-bottom" onClick={volverAModos}><ArrowLeft size={13} /> {tr('Salir de Racha','Leave Streak')}</button>
+        <button type="button" className="desafio-back desafio-back-bottom" onClick={volverAModos}><ArrowLeft size={14} /> {tr('Salir de Racha','Leave Streak')}</button>
       </section>
     );
   }
@@ -995,7 +995,7 @@ export default function Desafio({ personas = [], locale = 'es' }) {
           <p className="desafio-intro">{resumenCortoPersona(personaRetrato)}</p>
           <div className="desafio-final-actions">
             <button type="button" className="desafio-primary" onClick={iniciarRetratos}><RotateCcw size={14} /> {tr('Nueva racha de retratos','New portrait streak')}</button>
-            <button type="button" className="desafio-secondary" onClick={() => abrirAtlas(personaRetrato.id)}>{tr('Ver en el atlas','View in the Atlas')} <ExternalLink size={13} /></button>
+            <button type="button" className="desafio-secondary" onClick={() => abrirAtlas(personaRetrato.id)}>{tr('Ver en el atlas','View in the Atlas')} <ExternalLink size={14} /></button>
             <button type="button" className="desafio-secondary" onClick={volverAModos}>{tr('Cambiar de modo','Change mode')}</button>
           </div>
         </section>
@@ -1066,7 +1066,7 @@ export default function Desafio({ personas = [], locale = 'es' }) {
         </div>
         {seleccionRetratoId===personaRetrato.id && <Explicacion correcta pregunta={{explicacion:`${personaRetrato.nombre}. ${resumenCortoPersona(personaRetrato)}`}} onContinue={continuarRetrato} puedeAtlas onAtlas={()=>abrirAtlas(personaRetrato.id)} locale={locale}/>}
         <div className="desafio-racha-rule">{tr('Cada acierto trae un nuevo retrato. La dificultad visual aumenta poco a poco y el primer fallo cierra la racha.','Each correct answer reveals a new portrait. Visual difficulty rises gradually, and the first mistake ends the streak.')}</div>
-        <button type="button" className="desafio-back desafio-back-bottom" onClick={volverAModos}><ArrowLeft size={13} /> {tr('Salir de Retratos','Leave Portraits')}</button>
+        <button type="button" className="desafio-back desafio-back-bottom" onClick={volverAModos}><ArrowLeft size={14} /> {tr('Salir de Retratos','Leave Portraits')}</button>
       </section>
     );
   }
@@ -1117,7 +1117,7 @@ export default function Desafio({ personas = [], locale = 'es' }) {
         {respondida && (
           <Explicacion correcta={daily.aciertoActual} pregunta={pregunta} onContinue={()=>avanzarDiario(daily)} puedeAtlas={!!byId[pregunta.atlasPersonId]} onAtlas={()=>abrirAtlas(pregunta.atlasPersonId)} locale={locale}/>
         )}
-        <button type="button" className="desafio-back desafio-back-bottom" onClick={volverAModos}><ArrowLeft size={13} /> {tr('Salir','Leave')}</button>
+        <button type="button" className="desafio-back desafio-back-bottom" onClick={volverAModos}><ArrowLeft size={14} /> {tr('Salir','Leave')}</button>
       </section>
     );
   }
@@ -1125,7 +1125,7 @@ export default function Desafio({ personas = [], locale = 'es' }) {
   return (
     <section className="desafio-shell">
       <div className="desafio-error" role="alert">{tr('No se ha podido abrir este modo.','This mode could not be opened.')}</div>
-      <button type="button" className="desafio-secondary" onClick={volverAModos}><RefreshCw size={13} /> {tr('Volver','Back')}</button>
+      <button type="button" className="desafio-secondary" onClick={volverAModos}><RefreshCw size={14} /> {tr('Volver','Back')}</button>
     </section>
   );
 }

@@ -1,7 +1,8 @@
 import {useLayoutEffect, useRef, useState} from 'react';
 import AtlasGrowth from '../AtlasGrowth.jsx';
 import TreeExport from '../../connections/TreeExport.jsx';
-import {Map as MapIcon, Crosshair, ZoomOut, RotateCcw, ZoomIn} from 'lucide-react';
+import {Map as MapIcon, Crosshair, Minus, Plus} from 'lucide-react';
+import {TREE_ZOOM} from '../useTreeZoom.js';
 import {PERSONAS} from '../../../data/personas.js';
 import {ACCENTS} from '../atlasModel.js';
 import {getCategoriaDinastía} from '../../../domain/genealogy/dynasties.js';
@@ -27,14 +28,15 @@ export default function AtlasTreeStage({vm, setGuideOpen, treeListOpen, showMap}
   }, []);
   return (
     <section className={`workspace-stage sk dim workspace-tree-stage${showMap ? " tree-with-map" : ""}${historiaActiva ? " story-tree-stage" : ""}${treeListOpen ? " showing-list" : ""}`} aria-label={tr('Árbol genealógico','Family tree')}>
-              <div className="tree-toolbar" aria-label={tr('Controles del árbol','Tree controls')}>
-                <span className="tree-scope-label sk" style={{"--sk-index":2}}>{visiblePeople.length} {visiblePeople.length===1?tr('persona','person'):tr('personas','people')}</span>
+              <div className="tree-toolbar atlas-canvas-controls" role="group" aria-label={tr('Controles del árbol','Tree controls')}>
+                <button type="button" className="nav-btn" disabled={zoom <= TREE_ZOOM.min} onClick={() => cambiarZoomArbol(zoom - 0.1)} title={tr('Alejar árbol (−)','Zoom tree out (−)')} aria-label={tr('Alejar árbol','Zoom tree out')}><Minus size={16} aria-hidden="true"/></button>
+                <button type="button" className="nav-btn tree-zoom-level" onClick={() => cambiarZoomArbol(TREE_ZOOM.base)} title={tr('Volver al 100 % (0)','Back to 100% (0)')} aria-label={tr(`Restablecer árbol. Ahora, ${Math.round(zoom * 100)} %`,`Reset tree. Now ${Math.round(zoom * 100)}%`)}>{Math.round(zoom * 100)}{en ? '%' : ' %'}</button>
+                <button type="button" className="nav-btn" disabled={zoom >= TREE_ZOOM.max} onClick={() => cambiarZoomArbol(zoom + 0.1)} title={tr('Acercar árbol (+)','Zoom tree in (+)')} aria-label={tr('Acercar árbol','Zoom tree in')}><Plus size={16} aria-hidden="true"/></button>
+                {!treeListOpen && <><i className="atlas-canvas-separator" aria-hidden="true"/>
+                <button type="button" className="nav-btn tree-center-btn" disabled={!seleccion} onClick={centrarSeleccion} title={tr('Centrar persona','Centre person')} aria-label={tr('Centrar persona seleccionada','Centre the selected person')}><Crosshair size={16} aria-hidden="true"/></button>
+                <button type="button" className="nav-btn tree-overview-btn" aria-pressed={overviewOpen} onClick={() => setOverviewOpen(open => !open)} title={tr('Vista general del árbol','Tree overview')} aria-label={tr('Vista general del árbol','Tree overview')}><MapIcon size={16} aria-hidden="true"/></button></>}
+                <span className="tree-scope-label sk" style={{"--sk-index":2}}>{visiblePeople.length.toLocaleString(en?'en-GB':'es-ES')} {visiblePeople.length===1?tr('persona','person'):tr('personas','people')}</span>
                 {modoTrabajo && <TreeExport getSelection={getExportSelection} label={tr('Exportar árbol','Export tree')} locale={locale} />}
-                {!treeListOpen && <button type="button" className="nav-btn" aria-pressed={overviewOpen} onClick={() => setOverviewOpen(open => !open)} title={tr('Vista general del árbol','Tree overview')} aria-label={tr('Vista general del árbol','Tree overview')}><MapIcon size={13} aria-hidden="true"/></button>}
-                {!treeListOpen && <button type="button" className="nav-btn tree-center-btn" disabled={!seleccion} onClick={centrarSeleccion} title={tr('Centrar persona','Centre person')} aria-label={tr('Centrar persona seleccionada','Centre the selected person')}><Crosshair size={13} aria-hidden="true"/></button>}
-                <button type="button" className="nav-btn" onClick={() => cambiarZoomArbol(zoom - 0.1)} title={tr('Alejar árbol','Zoom tree out')} aria-label={tr('Alejar árbol','Zoom tree out')}><ZoomOut size={13} /></button>
-                <button type="button" className="nav-btn" onClick={() => cambiarZoomArbol(0.8)} title={tr('Restablecer árbol','Reset tree')} aria-label={tr('Restablecer árbol','Reset tree')}><RotateCcw size={12} /></button>
-                <button type="button" className="nav-btn" onClick={() => cambiarZoomArbol(zoom + 0.1)} title={tr('Acercar árbol','Zoom tree in')} aria-label={tr('Acercar árbol','Zoom tree in')}><ZoomIn size={13} /></button>
               </div>
 
 
@@ -66,16 +68,18 @@ export default function AtlasTreeStage({vm, setGuideOpen, treeListOpen, showMap}
                 </div>}
 
                 <div
-                  className={`tree-scroll tree-zoom-${zoom < 0.65 ? 'far' : zoom < 1.05 ? 'middle' : 'near'}`}
+                  className={`tree-scroll tree-zoom-${zoom < 0.65 ? 'far' : 'near'}${seleccion ? ' has-choice' : ''}`}
                   hidden={treeListOpen}
                   inert={treeListOpen ? true : undefined}
                   ref={scrollRef}
                   tabIndex={0}
-                  aria-label={tr('Árbol genealógico. Usa las flechas para desplazarte; Tab para recorrer las personas visibles.','Family tree. Use the arrow keys to move; use Tab to visit visible people.')}
+                  aria-label={tr('Árbol genealógico. Usa las flechas para desplazarte; + y − para acercar y alejar; Tab para recorrer las personas visibles.','Family tree. Use the arrow keys to move; + and − to zoom; use Tab to visit visible people.')}
                   onKeyDown={(event) => {
                     if (event.target !== event.currentTarget) return;
                     const offsets = { ArrowLeft: [-200, 0], ArrowRight: [200, 0], ArrowUp: [0, -150], ArrowDown: [0, 150] };
                     if (offsets[event.key]) { event.preventDefault(); scrollBy(...offsets[event.key]); }
+                    const scale = event.ctrlKey || event.metaKey || event.altKey ? null : { '+': zoom + 0.1, '=': zoom + 0.1, '-': zoom - 0.1, 0: TREE_ZOOM.base }[event.key];
+                    if (scale) { event.preventDefault(); cambiarZoomArbol(scale); }
                   }}
                   onMouseDown={onPointerDown}
                   onMouseMove={onPointerMove}

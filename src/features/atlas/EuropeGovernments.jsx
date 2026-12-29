@@ -160,7 +160,7 @@ export default function GovernmentsTable({people,year,month=null,onSelect=()=>{}
  const pick=event=>{const id=event.target.closest('button[data-person]')?.dataset.person;if(id)onSelect(id);};
  return <section className="europe-governments" aria-labelledby="europe-governments-title">
   <div className="europe-section-heading"><h2 id="europe-governments-title">{tr('Quién gobernaba','Who ruled')}</h2>
-   <label className="europe-government-search"><Search size={15} aria-hidden="true"/><input type="search" aria-label={tr('Buscar un territorio o un gobernante','Search for a territory or a ruler')} value={query} onChange={e=>update({governmentQuery:e.target.value})} placeholder={tr('Buscar territorio o gobernante','Search territory or ruler')}/></label></div>
+   <label className="europe-government-search"><Search size={16} aria-hidden="true"/><input type="search" aria-label={tr('Buscar un territorio o un gobernante','Search for a territory or a ruler')} value={query} onChange={e=>update({governmentQuery:e.target.value})} placeholder={tr('Buscar territorio o gobernante','Search territory or ruler')}/></label></div>
   <div onClick={pick}>
    {crowns.length>0&&<><h3 className="europe-government-group">{tr('Reinos e imperios','Kingdoms and empires')} <span>{crowns.length}</span></h3>
     <div className="europe-ruler-grid">{cards.map(row=><EntityCard key={row.id} row={row} en={en}/>)}</div>

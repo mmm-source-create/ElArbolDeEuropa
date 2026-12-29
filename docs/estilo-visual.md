@@ -62,3 +62,5 @@ Los colores están en `src/styles/theme.css` y los del tema oscuro en
 - Los colores del mapa y de las casas no siguen esta tabla: significan algo.
 
 `tests/estilo-visual.test.mjs` impide que vuelvan letras o colores sueltos.
+
+Las medidas, formas y estados están en `sistema-diseno.md`.
