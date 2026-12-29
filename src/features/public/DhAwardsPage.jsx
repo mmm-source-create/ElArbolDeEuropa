@@ -19,7 +19,7 @@ const FACES = {
 const COPY = {
   en: {
     for: 'For DH Awards 2026 voters',
-    lead: 'A free atlas of European dynasties, mostly from 1200 to 1815, in English and Spanish. Family trees, a political map that changes with the year, and the sources behind the facts, all in one place.',
+    lead: 'A free atlas of European dynasties, launched in 2026 in English and Spanish. It covers mostly 1200 to 1815. Family trees, a political map that changes with the year, and the sources behind the facts, all in one place.',
     open: 'Open the Habsburg tree',
     lineTitle: 'Five kings, from father to son',
     ties: {cousin: 'Married his first cousin', niece: 'Married his niece', removed: 'Married his first cousin once removed'},
@@ -39,7 +39,7 @@ const COPY = {
   },
   es: {
     for: 'Para quienes votan en los DH Awards 2026',
-    lead: 'Un atlas gratuito de las dinastías europeas, sobre todo de 1200 a 1815, en español y en inglés. Árboles genealógicos, un mapa político que cambia con el año y las fuentes de los datos, todo en el mismo sitio.',
+    lead: 'Un atlas gratuito de las dinastías europeas, publicado en 2026 en español y en inglés. Abarca sobre todo de 1200 a 1815. Árboles genealógicos, un mapa político que cambia con el año y las fuentes de los datos, todo en el mismo sitio.',
     open: 'Abrir el árbol de los Austrias',
     lineTitle: 'Cinco reyes, de padres a hijos',
     ties: {cousin: 'Se casó con su prima hermana', niece: 'Se casó con su sobrina', removed: 'Se casó con una prima hermana de su madre'},
