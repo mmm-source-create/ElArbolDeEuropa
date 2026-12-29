@@ -9,6 +9,7 @@
 //    /sitemap-lastmod.json, and every build writes public/sitemap-lastmod.json.
 // 3. public/sitemap-full.xml (every URL, read by the static build) with lastmod,
 //    one sitemap per type in public/sitemaps/ and public/sitemap.xml as index.
+import '../../src/features/public/tables/all.js';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -19,6 +20,7 @@ import {STATIC_FOLDERS, staticRoute} from '../../src/features/public/staticData.
 import {lifeDates} from '../../src/features/public/seoText.js';
 import {isNamedDynasty} from '../../src/data/dynastyNames.js';
 import {INFO_META} from '../../src/features/public/infoPages.js';
+import {infoSections} from '../../src/features/public/infoContent.js';
 import {isThinTerritory} from '../../src/features/public/thinPages.js';
 import {statisticsPageData} from '../lib/statistics.mjs';
 import {STATISTICS_SLUG} from '../../src/features/public/statisticsRoutes.js';
@@ -42,9 +44,9 @@ for (const [slug, nombre] of Object.entries(names)) {
   const data = await read(`catalogos/${slug}.json`);
   await write(`catalogos/${slug}.json`, {...data, nombre, slug});
 }
-// 7.19.0: the Spanish information pages; their text lives in PublicSite.jsx.
+// 7.19.0: the Spanish information pages; their text lives in infoContent.js and travels with the page.
 // The About page shows the current counts, so they also date its lastmod.
-for (const [slug, {title}] of Object.entries(INFO_META)) await write(`catalogos/${slug}.json`, {nombre: title, slug, ...(slug === 'proyecto' ? {stats: home.stats} : {})});
+for (const [slug, {title}] of Object.entries(INFO_META)) await write(`catalogos/${slug}.json`, {nombre: title, slug, sections: infoSections(slug), ...(slug === 'proyecto' ? {stats: home.stats} : {})});
 const compare = locale => (a, b) => a.n.localeCompare(b.n, locale, {sensitivity: 'base'});
 const esPeople = (await read('catalogos/personas.json')).items;
 await write('catalogos/indice.json', {nombre: 'Índice de personas de la A a la Z', slug: 'indice', items: esPeople.map(p => ({n: p.nombre, p: `/es/persona/${p.slug}`, d: lifeDates(p), c: isNamedDynasty(p.dinastia) ? p.dinastia : ''})).sort(compare('es'))});

@@ -7,7 +7,7 @@ import {V642_RECORDS} from '../src/content/v642/people.js';
 import {SOURCES,SOURCE_PUBLICATIONS,sourcesForPerson} from '../src/content/sources.js';
 import {TERRITORIOS} from '../src/data/territorios.js';
 import {auditarTerritorios} from '../scripts/audits/lib/auditTerritorios.js';
-import {sucesionDe} from '../src/domain/government/sucesion.js';
+import {sucesionDeTerritorio as sucesionDe} from './fixtures/sucesion.mjs';
 import {RELEVOS_ALPES} from '../src/content/sucesiones/alpes-v213.js';
 const by=Object.fromEntries(PERSONAS.map(p=>[p.id,p]));
 test('las cincuenta biografías alpinas tienen contenido y referencias individuales únicas',()=>{

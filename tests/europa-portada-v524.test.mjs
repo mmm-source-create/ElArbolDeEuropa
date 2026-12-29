@@ -43,9 +43,9 @@ test('la cabecera ofrece el otro idioma y un acceso directo al tema en ambas edi
 
 // src/generated is produced by the build and is not in the repository.
 test('portada: mapa y buscador, soberanos del año, dinastías, línea de padres a hijos, historias y el día', () => {
-  // HomePage.jsx needs the bundler (JSON imports), so the order is checked on its source.
-  const source = fs.readFileSync(new URL('../src/features/public/HomePage.jsx', import.meta.url), 'utf8');
-  const home = source.slice(source.indexOf('export function HomeContent'));
+  // HomeContent.jsx needs the bundler (JSON imports), so the order is checked on its source.
+  const source = fs.readFileSync(new URL('../src/features/public/HomeContent.jsx', import.meta.url), 'utf8');
+  const home = source.slice(source.indexOf('export default function HomeContent'));
   const order = ['home-atlas-map', '<HomeSearch ', '<YearPanel ', '<Dynasties ', '<FamilyLine ', '<Stories ', '<OnThisDay ', 'home-about'].map(token => home.indexOf(token));
   assert.ok(order.every(i => i > 0), order.join(','));
   assert.deepEqual([...order].sort((a, b) => a - b), order);

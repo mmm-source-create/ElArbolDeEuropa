@@ -1,5 +1,5 @@
 import {gobiernosDe,territoriosDe,conyugesDe} from '../../domain/genealogy/personAccessors.js';
-import {gobiernoEfectivo} from '../../data/territorios.js';
+import {gobiernoEfectivo} from '../../domain/government/effectiveGovernment.js';
 import {GRUPOS_DINASTICOS_GENEALOGICOS} from '../../domain/genealogy/dynasties.js';
 import {canonicalDynasty} from '../../data/dynastyAliases.js';
 import {TERRITORIOS_SUB} from '../../domain/filters/territoryFilters.js';

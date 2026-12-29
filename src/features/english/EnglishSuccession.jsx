@@ -57,7 +57,7 @@ export default function EnglishSuccession({territory: d}) {
     }
     return [...byId.values()];
   }, [d]);
-  const rows = useMemo(() => sucesionDe(people, d.key, {disputas: disputes}), [people, d.key, disputes]);
+  const rows = useMemo(() => sucesionDe(people, {...d, nombre: d.key}, {disputas: disputes}), [people, d, disputes]);
   const groups = [...new Set(rows.map(r => r.gobierno.territorio))];
   const relevos = d.sucesiones?.relevos || [];
   return <section id="succession" className="territory-succession" aria-labelledby="territory-succession-title">

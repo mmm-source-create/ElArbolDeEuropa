@@ -7,7 +7,8 @@ import {ArrowUpRight, Shield, ZoomIn} from 'lucide-react';
 import LinkedText from './LinkedText.jsx';
 import {PersonaMiniCard, SectionHeading} from './publicShared.jsx';
 import DynastyArms, {ArmsCredit, ArmsSources} from '../../components/DynastyArms.jsx';
-import {escudoDe, esEmblemaNoHeraldico, nombreEmblema} from '../../content/dinastias/escudos.js';
+import {esEmblemaNoHeraldico, nombreEmblema} from '../../content/dinastias/emblemas.js';
+import {armsOf} from '../../components/armsOf.js';
 import {HISTORIC_ARMS} from '../../content/dinastias/escudosHistoricos.js';
 import {englishCredit, englishReference} from '../english/imageCredits.js';
 import {HOUSE_MAPS} from '../../domain/genealogy/animatedHouses.js';
@@ -19,7 +20,7 @@ function ShieldCredit({image, en}) {
 
 export function HouseHero({house, name, summary, count, relations, ficha, gallery, href, en=false}) {
   const [zoom,setZoom]=useState(false);
-  const arms=escudoDe(house), locale=en?'en':'es', sign=esEmblemaNoHeraldico(arms);
+  const arms=armsOf(house), locale=en?'en':'es', sign=esEmblemaNoHeraldico(arms);
   const label=sign ? nombreEmblema(arms,locale) : en?'Coat of arms':'Escudo';
   const n=ficha?.ramas?.length, plates=gallery?.length || (arms?.imagen?1:0);
   const stats=[
@@ -51,7 +52,7 @@ export function HouseSummary({founder, parts, en}) {
 }
 
 export function Opening({d,house,href,relations,summary,history,en=false}) {
-  const f=d.ficha, gallery=f?.armas||d.armas, shield=escudoDe(house);
+  const f=d.ficha, gallery=f?.armas||d.armas, shield=armsOf(house);
   const links=[];
   const add=(when,es,english)=>{if(when)links.push(en?english:es);};
   add(f?.cortes?.length||HOUSE_MAPS[house],['#tierras','Mapa y tierras'],['#lands','Map and lands']);
@@ -68,7 +69,7 @@ export function Opening({d,house,href,relations,summary,history,en=false}) {
   </>;
 }
 
-const artwork = item=>item.lamina?HISTORIC_ARMS[item.lamina]:escudoDe(item.escudo).imagen;
+const artwork = item=>item.lamina?HISTORIC_ARMS[item.lamina]:armsOf(item.escudo).imagen;
 // The authors' surnames and the short title: enough to recognise the book, whose full reference is in the bibliography.
 const shortSource = title=>title.replace('J. Woodward y G. Burnett','Woodward y Burnett').replace(', British and Foreign','');
 function ArmsGallery({items,parts,en}) {
@@ -107,7 +108,7 @@ function ArmsGallery({items,parts,en}) {
 }
 
 export function HouseArms({house, blazon, note, gallery, parts, credit = null, en = false}) {
-  const escudo = escudoDe(house);
+  const escudo = armsOf(house);
   if (!escudo?.imagen && !gallery?.length) return null;
   const locale = en ? 'en' : 'es', sign = esEmblemaNoHeraldico(escudo);
   return <section id={en ? 'arms-of-the-house' : 'escudo'} className={gallery?.length?"hr-block hr-armorial":"hr-block"}>

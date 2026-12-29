@@ -9,7 +9,7 @@ import {homonymYears} from '../src/domain/genealogy/homonyms.js';
 import {personClaims} from '../src/evidence/claims.js';
 import {ENGLISH_DYNASTIES, ENGLISH_TERRITORIES} from '../src/features/english/entityTranslations.js';
 import {COMPLETE_ENGLISH_PROFILES} from '../src/features/english/fullProfiles.js';
-import {TRANSLATED_PEOPLE} from '../src/features/english/routes.js';
+import {TRANSLATED_PEOPLE} from '../src/features/english/translatedRoutes.js';
 import {englishNameText} from '../src/features/english/nameCorrections.js';
 import {PROFILE_NOTES} from '../src/features/english/profileVocabulary.js';
 

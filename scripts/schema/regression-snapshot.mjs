@@ -1,3 +1,4 @@
+import '../../src/features/public/tables/all.js';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import {canonicalJson, digest} from './canonical.mjs';

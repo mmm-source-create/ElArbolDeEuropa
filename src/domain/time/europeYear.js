@@ -2,7 +2,7 @@ import {territoriosDe} from '../genealogy/personAccessors.js';
 import {documentaryBounds,documentaryDate} from './documentaryDates.js';
 import {gobiernosDe} from '../genealogy/personAccessors.js';
 import {mandatoEn} from '../government/crowns.js';
-import {gobiernoEfectivo} from '../../data/territorios.js';
+import {gobiernoEfectivo} from '../government/effectiveGovernment.js';
 
 export function vidaEnAnio(p,anio) {
  if(!Number.isInteger(anio))return null;

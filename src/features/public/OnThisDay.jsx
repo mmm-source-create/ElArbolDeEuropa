@@ -7,7 +7,8 @@ import {ArrowRight, ChevronDown, ChevronLeft, ChevronRight, Map as MapIcon, Rota
 import {useJson} from './publicShared.jsx';
 import {pickOfTheDay, todayKey} from './dailyPick.js';
 import Portrait from './Portrait.jsx';
-import {IMAGENES_PERSONAS} from '../../data/imagenesPersonas.js';
+import {useTables} from '../../utils/useTables.js';
+import {portraitOf} from './portraitEntry.js';
 import {documentaryLife} from '../../domain/time/documentaryDates.js';
 import {LENGTH, MONTHS, datesToShow, dayKey, dayPath, formatDay, stepDay} from './onThisDayDates.js';
 import './on-this-day.css';
@@ -48,9 +49,10 @@ function DayPicker({date, isToday, onChange, onToday, copy, locale}) {
 }
 
 // A skeleton with the shape of the finished block: what is already known (label and buttons) can be read from the start.
-function DailyPerson({dayOfYear, copy, locale}) {
-  const {data, error} = useJson('/catalogos/recomendaciones.json');
-  const person = dayOfYear && pickOfTheDay(data?.items, dayOfYear), text = person?.[locale];
+function DailyPerson({picks, dayOfYear, copy, locale}) {
+  const pick = dayOfYear ? pickOfTheDay(picks, dayOfYear) : null;
+  const {data, error} = useJson(pick && `/catalogos/recomendaciones/${pick.block}.json`);
+  const person = pick && data?.items[pick.index], text = person?.[locale];
   if (error) return null;
   const dates = person ? documentaryLife(person, locale).replace(/\s*–\s*/, '–').replace(/^\?–\?$/, '') : '';
   return <div className="home-daily" aria-busy={!person}>
@@ -76,13 +78,14 @@ function DailyPerson({dayOfYear, copy, locale}) {
 }
 
 function Dates({date, isToday, copy, locale}) {
-  const {data, error} = useJson(`/catalogos/efemerides/${pad(date?.month || 1)}.json`);
+  useTables();
+  const {data, error} = useJson(date && `/catalogos/efemerides/${pad(date.month)}.json`);
   if (error) return null;
   const entries = date && data ? data[dayKey(date)] || [] : null;
   return <div className="home-onthisday" aria-busy={!entries}>
     <h3>{isToday ? copy.today : copy.another}</h3>
     {!entries ? <ol aria-hidden="true">{[0, 1, 2, 3, 4].map(i => <li key={i}><span className="home-onthisday-art home-sk"/><span className="home-sk home-sk-line"/></li>)}</ol>
-      : <ol>{datesToShow(entries, id => Boolean(IMAGENES_PERSONAS[id])).map(entry => {
+      : <ol>{datesToShow(entries, id => Boolean(portraitOf(id))).map(entry => {
         const text = entry[locale];
         return <li key={`${entry.k}:${entry.id}:${entry.v}:${entry.es.t}`}><a href={text.e || text.p}>
           <Portrait id={entry.id} locale={locale} className="home-onthisday-art" sizes="56px"/><strong>{entry.y}</strong><span>{text.t}</span>
@@ -92,7 +95,7 @@ function Dates({date, isToday, copy, locale}) {
   </div>;
 }
 
-export default function OnThisDay({locale = 'es'}) {
+export default function OnThisDay({locale = 'es', picks}) {
   const copy = COPY[locale];
   const [today, setToday] = useState(null);
   const [chosen, setChosen] = useState(null);
@@ -106,7 +109,7 @@ export default function OnThisDay({locale = 'es'}) {
         : <button type="button" className="home-link" onClick={() => setOpen(true)}>{copy.other}</button>}
     </div>
     <div className="home-day-body">
-      <DailyPerson dayOfYear={date && `${today.year}-${dayKey(date)}`} copy={copy} locale={locale}/>
+      <DailyPerson picks={picks} dayOfYear={date && `${today.year}-${dayKey(date)}`} copy={copy} locale={locale}/>
       <Dates date={date} isToday={isToday} copy={copy} locale={locale}/>
     </div>
   </section>;

@@ -7,7 +7,7 @@
 import fs from 'node:fs';
 import {PERSONAS} from '../../../src/data/personas.js';
 import {HISTORICAL_EVENTS as EARLIER} from '../../../src/data/historicalEvents.js';
-import {TRANSLATED_PEOPLE} from '../../../src/features/english/routes.js';
+import {TRANSLATED_PEOPLE} from '../../../src/features/english/translatedRoutes.js';
 import {historicalDate,validHistoricalEvent,formatHistoricalDate,calendarLabel} from '../../../src/domain/time/historicalDates.js';
 const dir='scripts/research/release646/';
 const people=new Map(PERSONAS.map(p=>[p.id,p])),routes=new Map(TRANSLATED_PEOPLE.map(p=>[p.id,p]));

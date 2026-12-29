@@ -4,7 +4,7 @@ import {PERSONAS} from '../../src/data/personas.js';
 import {PERSON_NAME_REVIEWS,CURRENT_PERSON_NAME_REVIEWS} from '../../src/data/personNameReviews.js';
 import {nameReviewIssues,HISTORICAL_NAME_EXCEPTIONS} from '../../src/domain/people/personNaming.js';
 import {COMPLETE_ENGLISH_PROFILES} from '../../src/features/english/fullProfiles.js';
-import {TRANSLATED_PEOPLE} from '../../src/features/english/routes.js';
+import {TRANSLATED_PEOPLE} from '../../src/features/english/translatedRoutes.js';
 
 const issues=PERSONAS.flatMap(p=>nameReviewIssues(p).map(issue=>`${p.id}: ${issue}`));
 for(const review of CURRENT_PERSON_NAME_REVIEWS){const p=PERSONAS.find(p=>p.id===review.id);

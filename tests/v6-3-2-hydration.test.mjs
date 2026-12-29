@@ -7,7 +7,8 @@ import {renderToStaticMarkup} from 'react-dom/server';
 import {PERSONAS} from '../src/data/personas.js';
 import {personClaims} from '../src/evidence/claims.js';
 import {slugBasePersona, slugPublico} from '../src/domain/people/personPresentation.js';
-import {TRANSLATED_PEOPLE} from '../src/features/english/routes.js';
+import {TRANSLATED_PEOPLE} from '../src/features/english/translatedRoutes.js';
+import {PAGES, pageKey} from '../src/app/pages.js';
 import CrownTimeline from '../src/components/CrownTimeline.jsx';
 import CrownTimelineView, {staticCrownModel} from '../src/components/CrownTimelineView.jsx';
 
@@ -36,8 +37,7 @@ test('la ficha estática se hidrata sin la base de personas, la evidencia ni las
     'src/data/imagenesPersonas.js', 'src/data/imageVariants.js', 'src/data/territorios.js', 'src/domain/government/governmentPresentation.js']) {
     assert.ok(!modules.has(heavy), `${heavy} no debe cargarse al hidratar una ficha`);
   }
-  const main = fs.readFileSync('src/app/main.jsx', 'utf8');
-  assert.match(main, /persona:page=>import\('\.\.\/features\/public\/PersonPage\.jsx'\)/);
+  assert.equal(PAGES[pageKey({kind: 'persona'})].source, 'src/features/public/PersonPage.jsx');
 });
 
 test('cada ficha lleva sus afirmaciones, su retrato, sus miniaturas y sus etapas de gobierno', () => {

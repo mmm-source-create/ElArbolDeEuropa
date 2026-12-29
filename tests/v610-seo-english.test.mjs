@@ -124,9 +124,17 @@ test('the person of the day is the same for a given date and comes from a painte
   const {dailyIndex, pickOfTheDay, todayKey} = await import('../src/features/public/dailyPick.js');
   assert.equal(dailyIndex('2026-11-20', 95), dailyIndex('2026-11-20', 95));
   assert.notEqual(dailyIndex('2026-11-20', 95), dailyIndex('2026-11-21', 95));
-  assert.equal(pickOfTheDay([], '2026-11-20'), null);
+  assert.equal(pickOfTheDay({total: 0, size: 25}, '2026-11-20'), null);
   assert.match(todayKey(new Date('2026-11-20T23:30:00Z')), /^2026-11-21$/); // Madrid time
-  const pool = JSON.parse(fs.readFileSync(new URL('../public/catalogos/recomendaciones.json', import.meta.url))).items;
+  const folder = new URL('../public/catalogos/recomendaciones/', import.meta.url);
+  const blocks = fs.readdirSync(folder).sort((a, b) => parseInt(a) - parseInt(b)).map(file => JSON.parse(fs.readFileSync(new URL(file, folder))));
+  const pool = blocks.flatMap(block => block.items);
+  const {picks} = JSON.parse(fs.readFileSync(new URL('../src/generated/home.json', import.meta.url)));
+  assert.equal(picks.total, pool.length);
+  const pick = pickOfTheDay(picks, '2026-11-20'), chosen = blocks[pick.block].items[pick.index];
+  assert.equal(chosen.id, pool[dailyIndex('2026-11-20', pool.length)].id);
+  // 16.2.0: each block brings the portraits of its people, so the home page does not download the complete list.
+  for (const block of blocks) assert.deepEqual(Object.keys(block.tables.portraits).sort(), block.items.map(p => p.id).sort());
   const {IMAGENES_PERSONAS} = await import('../src/data/imagenesPersonas.js');
   assert.ok(pool.length >= 30);
   for (const person of pool) {

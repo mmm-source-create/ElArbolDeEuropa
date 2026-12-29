@@ -6,7 +6,7 @@ import MANIFEST from '../src/content/v860/manifest.json' with {type:'json'};
 import {personClaims} from '../src/evidence/claims.js';
 import {RELEASE_860_REVIEWS} from '../src/evidence/release860Reviews.js';
 import {biografiaExtensaPersona} from '../src/content/biografias-extensas.js';
-import {TRANSLATED_PEOPLE} from '../src/features/english/routes.js';
+import {TRANSLATED_PEOPLE} from '../src/features/english/translatedRoutes.js';
 import {HISTORICAL_EVENTS} from '../src/data/historicalEvents.js';
 import {validHistoricalEvent} from '../src/domain/time/historicalDates.js';
 import {HOUSES_860,HOUSES_860_EN,CONNECTIONS_860,CONNECTIONS_860_EN} from '../src/content/dinastias/houses860.js';

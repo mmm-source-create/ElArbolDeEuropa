@@ -70,7 +70,7 @@ function HouseArms({persona, locale}) {
   </figure>;
 }
 
-export function PersonPage({ slug, legacyId, onExplore, initialData = null }) {
+export default function PersonPage({ slug, legacyId, onExplore, initialData = null }) {
   const [resolvedSlug, setResolvedSlug] = useState(slug || null);
   const [state, setState] = useState(() => ({ loading: !initialData, persona: initialData, error: false }));
 

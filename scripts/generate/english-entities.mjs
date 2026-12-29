@@ -1,3 +1,4 @@
+import '../../src/features/public/tables/all.js';
 import {ARMAS_GALERIAS,armsGallery} from '../../src/content/dinastias/armasGalerias.js';
 import {CONNECTIONS_830_EN} from '../../src/content/dinastias/houses830.js';
 import {CONNECTIONS_860_EN} from '../../src/content/dinastias/houses860.js';

@@ -13,7 +13,12 @@ export function dailyIndex(key, count) {
   return hash % count;
 }
 
-export const pickOfTheDay = (items, key = todayKey()) => items?.length ? items[dailyIndex(key, items.length)] : null;
+// The people are kept in blocks of `size` (public/catalogos/recomendaciones/<block>.json): where the person of a day is.
+export function pickOfTheDay({total, size} = {}, key = todayKey()) {
+  if (!total) return null;
+  const index = dailyIndex(key, total);
+  return {block: Math.floor(index / size), index: index % size};
+}
 
 // The stories of the day: a run of `size` in a fixed shuffled order that moves on by a whole run each day,
 // so two days in a row share no story and every story comes round in turn.

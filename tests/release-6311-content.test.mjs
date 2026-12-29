@@ -9,7 +9,8 @@ import {V607_BIOGRAPHIES,V607_PERSON_CONTENT} from '../src/content/v607People.js
 import {COMPLETE_ENGLISH_PROFILES} from '../src/features/english/fullProfiles.js';
 import {HISTORIA_DINASTIAS} from '../src/content/dinastias/index.js';
 import {ENGLISH_DYNASTIES} from '../src/features/english/entityTranslations.js';
-import {englishPaths,TRANSLATED_PEOPLE,translatedEquivalent} from '../src/features/english/routes.js';
+import {englishPaths,TRANSLATED_PEOPLE} from '../src/features/english/translatedRoutes.js';
+import {translatedEquivalent} from '../src/features/english/routes.js';
 import {PORTRAITS_6311} from '../src/data/imagenesPersonas6311.js';
 import {PORTRAITS_6311_EN} from '../src/features/english/portraits6311.js';
 import {IMAGENES_PERSONAS} from '../src/data/imagenesPersonas.js';

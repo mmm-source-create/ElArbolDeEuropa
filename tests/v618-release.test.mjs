@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {ENGLISH_SLUGS_618} from '../src/data/englishSlugs618.js';
-import {TRANSLATED_PEOPLE, TRANSLATED_DYNASTIES, TRANSLATED_TERRITORIES} from '../src/features/english/routes.js';
+import {TRANSLATED_PEOPLE,TRANSLATED_DYNASTIES,TRANSLATED_TERRITORIES} from '../src/features/english/translatedRoutes.js';
 import {ENGLISH_DYNASTIES, ENGLISH_TERRITORIES} from '../src/features/english/entityTranslations.js';
 import {ENGLISH_UNION_TEXTS} from '../src/features/english/territoryUnions618.js';
 import {REVIEWS_617} from '../src/evidence/reviews617.js';

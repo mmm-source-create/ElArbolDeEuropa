@@ -10,6 +10,7 @@ let vite, PersonContent, familyBranches, axisYears, lifeYears;
 before(async () => {
   vite = await createServer({configFile: false, publicDir: false, appType: 'custom', logLevel: 'error', server: {middlewareMode: true, hmr: false, ws: false}, optimizeDeps: {noDiscovery: true}});
   const load = file => vite.ssrLoadModule(`/src/features/public/${file}`);
+  await load('tables/all.js');
   ({PersonContent} = await load('PersonPage.jsx'));
   ({familyBranches} = await load('person/FamilyTree.jsx'));
   ({axisYears} = await load('person/ReignChart.jsx'));

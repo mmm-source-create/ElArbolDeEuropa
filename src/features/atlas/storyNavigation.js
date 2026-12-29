@@ -1,4 +1,4 @@
-import { TRANSLATED_STORIES } from '../english/routes.js';
+import {TRANSLATED_STORIES} from '../english/translatedRoutes.js';
 import { slugPublico } from '../../domain/people/personPresentation.js';
 import { safeStoryReturn, storyPeopleIds, storyStepIds, stepMonth } from '../stories/storyModel.js';
 

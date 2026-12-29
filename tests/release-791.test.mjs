@@ -11,7 +11,7 @@ const byId = new Map(PERSONAS.map(p => [p.id, p]));
 const read = path => readFileSync(new URL(path, import.meta.url), 'utf8');
 
 test('7.9.1: both home pages and both story catalogues show the same things in the same order', () => {
-  const home = read('../src/features/public/HomePage.jsx');
+  const home = read('../src/features/public/HomeContent.jsx');
   assert.doesNotMatch(home, /searched|masBuscados|mostSearched/);
   assert.doesNotMatch(read('../scripts/generate/generate-home.mjs'), /SEARCHED_PEOPLE/);
   // The English stories follow the Spanish order (HISTORIAS) in generate-english.

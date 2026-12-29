@@ -15,3 +15,5 @@ registerHooks({
     return nextLoad(url,context);
   },
 });
+// The shared tables of the pages (utils/pageTables.js), complete, as the generators use them.
+await import('../src/features/public/tables/all.js');

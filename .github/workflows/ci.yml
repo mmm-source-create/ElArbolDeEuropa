@@ -43,6 +43,8 @@ jobs:
           jq -r '"Web · \(.files) de \(.freeFileLimit) archivos. Retratos · \(.portraits.files) de \(.portraits.freeFileLimit)."' .cloudflare/report.json >> "$GITHUB_STEP_SUMMARY"
       - name: Peso del arranque del Atlas
         run: node scripts/audits/peso-atlas.mjs
+      - name: Peso de cada página por idioma
+        run: node scripts/audits/peso-paginas.mjs
       # 9.0.0 · Regresión contra main (scripts/audits/regresion.mjs, docs/cambios/README.md).
       - name: Foto de regresión de este commit
         run: node --import ./tests/jsx-loader.mjs scripts/audits/regresion.mjs --foto .cache/regresion/actual.json

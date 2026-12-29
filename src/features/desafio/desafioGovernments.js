@@ -1,5 +1,5 @@
 import {gobiernosDe} from '../../domain/genealogy/personAccessors.js';
-import {gobiernoEfectivo} from '../../data/territorios.js';
+import {gobiernoEfectivo} from '../../domain/government/effectiveGovernment.js';
 
 export function reinadosEfectivos(persona) {
   const governments=gobiernosDe(persona);

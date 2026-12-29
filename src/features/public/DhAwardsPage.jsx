@@ -4,7 +4,7 @@ import {usePublicMeta} from './publicShared.jsx';
 import SiteHeader from '../../components/SiteHeader.jsx';
 import SiteFooter from '../../components/SiteFooter.jsx';
 import Portrait from './Portrait.jsx';
-import {connectionUrl} from '../connections/connectionTree.js';
+import {connectionUrl} from '../connections/connectionUrl.js';
 import {DH_META, dhTreeUrl} from './dhAwards.js';
 import './dhAwards.css';
 

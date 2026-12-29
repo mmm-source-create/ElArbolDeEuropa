@@ -1,3 +1,4 @@
+import '../public/tables/atlas.js';
 import {scrollBehavior} from '../../ui/motion.js';
 import {formatHistoricalDate, calendarLabel} from '../../domain/time/historicalDates.js';
 import {papalSuccessionPaths, papalVacancyMarkers} from '../../domain/genealogy/papalSuccession.js';

@@ -5,7 +5,7 @@ import {RELEVOS,CRISIS} from '../src/content/sucesiones/index.js';
 import {TERRITORIOS} from '../src/data/territorios.js';
 import {SOURCES} from '../src/content/sources.js';
 import {auditarSucesiones,parentescoRegistrado,prepararSucesiones,coincideMandato} from '../src/domain/government/successionHistory.js';
-import {sucesionDe} from '../src/domain/government/sucesion.js';
+import {sucesionDeTerritorio as sucesionDe} from './fixtures/sucesion.mjs';
 import {slugBasePersona} from '../src/domain/people/personPresentation.js';
 import React from 'react';
 import {renderToStaticMarkup} from 'react-dom/server';

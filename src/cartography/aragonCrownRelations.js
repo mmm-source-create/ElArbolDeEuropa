@@ -3,7 +3,7 @@ import franceReview from './regions/franceLowCountriesRouteData.json' with {type
 import iberiaReview from './regions/iberiaItalyRouteData.json' with {type:'json'};
 import balkansReview from './regions/balkansFullRouteData.json' with {type:'json'};
 import {gobiernosDe} from '../domain/genealogy/personAccessors.js';
-import {gobiernoEfectivo} from '../data/territorios.js';
+import {gobiernoEfectivo} from '../domain/government/effectiveGovernment.js';
 import {territorialIdentity} from './territorialIdentity.js';
 import {reviewedMapLayers,reviewedLayerLocations,reviewedLayerEvidence} from './locationMapPilot.js';
 import {aragonVassalColor} from './mapColors.js';

@@ -20,7 +20,7 @@ import './public.css';
 import '../../styles/theme.css';
 const claseTexto=c=>String(c||'Territorio').replaceAll('_',' ').replace('historico','histórico').replace('historica','histórica');
 const rangoTexto=c=>claseTexto(c).replace(/^./,l=>l.toUpperCase());
-export function TerritoryPage({slug,initialData=null}) {
+export default function TerritoryPage({slug,initialData=null}) {
  const {data:t,loading,error}=useJson(`/territorios-meta/${encodeURIComponent(slug)}.json`,initialData);
   usePublicMeta(entityMeta('territorio',t,slug));
  useEffect(()=>{

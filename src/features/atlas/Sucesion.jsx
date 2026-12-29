@@ -17,7 +17,7 @@ export default function Sucesion({territorio}) {
     }
     return [...porId.values()];
   }, [territorio]);
-  const filas = useMemo(() => sucesionDe(personas, territorio.nombre, {disputas}), [personas, territorio.nombre, disputas]);
+  const filas = useMemo(() => sucesionDe(personas, territorio, {disputas}), [personas, territorio, disputas]);
   const grupos = [...new Set(filas.map(f => f.gobierno.territorio))];
   return <section id="sucesion" className="territory-succession" aria-labelledby="territory-succession-title">
     <div className="territory-succession-head">

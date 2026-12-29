@@ -6,7 +6,7 @@ import {PERSONAS} from '../src/data/personas.js';
 import {V622_RECORDS} from '../src/content/v622/index.js';
 import {contenidoPersona} from '../src/content/personas/index.js';
 import {COMPLETE_ENGLISH_PROFILES} from '../src/features/english/fullProfiles.js';
-import {TRANSLATED_PEOPLE,TRANSLATED_DYNASTIES} from '../src/features/english/routes.js';
+import {TRANSLATED_PEOPLE,TRANSLATED_DYNASTIES} from '../src/features/english/translatedRoutes.js';
 import {IMAGENES_PERSONAS} from '../src/data/imagenesPersonas.js';
 import {PORTRAITS_622_EN} from '../src/features/english/portraits622.js';
 import {personClaims} from '../src/evidence/claims.js';

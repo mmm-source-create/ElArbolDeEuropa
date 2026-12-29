@@ -1,5 +1,5 @@
 import test from 'node:test';
-import {TRANSLATED_PEOPLE} from '../src/features/english/routes.js';
+import {TRANSLATED_PEOPLE} from '../src/features/english/translatedRoutes.js';
 import {completeEnglishProfile} from '../scripts/generate/complete-english-profile.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';

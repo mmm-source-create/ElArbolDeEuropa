@@ -2,7 +2,8 @@ import {useMemo} from 'react';
 import {Shield} from 'lucide-react';
 import {SITE_NAME, SITE_NAME_EN} from '../../../app/siteConfig.js';
 import DynastyArms from '../../../components/DynastyArms.jsx';
-import {escudoDe} from '../../../content/dinastias/escudos.js';
+import {armsOf} from '../../../components/armsOf.js';
+import {useTables} from '../../../utils/useTables.js';
 import ReadingSkeleton from '../../stories/ReadingSkeleton.jsx';
 import {englishLabel} from '../../english/presentationLabels.js';
 import {centuryLabel} from '../centuries.js';
@@ -27,8 +28,9 @@ const PARAMS = {
 
 // The arms of the house; without published arms, the portrait of its best known person.
 function Emblem({item, locale, size}) {
+  useTables();
   const key = item.key || item.nombre;
-  if (escudoDe(key)?.imagen) return <span className="catalog-emblem"><DynastyArms dinastia={key} size={size} locale={locale}/></span>;
+  if (armsOf(key)?.imagen) return <span className="catalog-emblem"><DynastyArms dinastia={key} size={size} locale={locale}/></span>;
   const image = (item.miembros || []).map(person => personThumbnail(person.id)).find(Boolean);
   return <span className={`catalog-emblem ${image ? 'is-portrait' : 'is-empty'}`} aria-hidden="true">{image
     ? <img src={image.src} srcSet={image.srcSet} sizes={`${size * 1.2}px`} alt="" loading="lazy" decoding="async" style={{objectPosition: image.position}}/> : <Shield size={size / 2} strokeWidth={1.2}/>}</span>;

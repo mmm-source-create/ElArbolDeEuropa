@@ -21,7 +21,7 @@ const heavy = files => [...files].filter(f => /locationMapPilot\.js$|cartography
 test('la portada y App no cargan las fichas, el Atlas ni las evidencias al arrancar', () => {
   for (const entry of ['src/app/App.jsx', 'src/features/public/HomePage.jsx']) {
     const files = reach(entry);
-    for (const module of ['src/features/public/PublicSite.jsx', 'src/features/atlas/Explorer.jsx', 'src/evidence/claims.js'])
+    for (const module of ['src/features/public/PersonPage.jsx', 'src/features/atlas/Explorer.jsx', 'src/evidence/claims.js'])
       assert.ok(!files.has(module), `${entry} alcanza ${module}`);
     assert.deepEqual(heavy(files), [], `${entry} alcanza cartografía pesada`);
   }
@@ -31,11 +31,11 @@ test('las fichas ligeras no cargan evidencias ni cartografía', () => {
   for (const page of ['public/DynastyPage', 'public/TerritoryPage', 'stories/StoryPage']) {
     const files = reach(`src/features/${page}.jsx`);
     assert.ok(!files.has('src/evidence/claims.js'), `${page} alcanza las evidencias`);
-    assert.ok(!files.has('src/features/public/PublicSite.jsx'), `${page} alcanza PublicSite`);
+    assert.ok(!files.has('src/features/public/PersonPage.jsx'), `${page} alcanza la ficha de persona`);
     assert.deepEqual(heavy(files), [], `${page} alcanza cartografía pesada`);
   }
 });
 
 test('la ficha de persona no carga el piloto del mapa ni las rutas regionales', () => {
-  assert.deepEqual(heavy(reach('src/features/public/PublicSite.jsx')), []);
+  assert.deepEqual(heavy(reach('src/features/public/PersonPage.jsx')), []);
 });

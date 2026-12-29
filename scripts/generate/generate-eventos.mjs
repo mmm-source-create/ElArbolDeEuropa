@@ -1,3 +1,4 @@
+import '../../src/features/public/tables/all.js';
 import {HOUSE_MAPS} from '../../src/domain/genealogy/animatedHouses.js';
 import {EXHIBITED} from '../../src/content/eventos/exhibit.js';
 import {MARRIAGE_MILESTONES} from '../../src/data/datedEvents1020.js';
@@ -22,7 +23,8 @@ import {HISTORICAL_EVENTS} from '../../src/data/historicalEvents.js';
 import {TERRITORIOS} from '../../src/data/territorios.js';
 import {isNamedDynasty} from '../../src/data/dynastyNames.js';
 import {profileEntityPath} from '../../src/features/english/profilePresentation.js';
-import {TRANSLATED_PEOPLE, TRANSLATED_STORIES, englishRoute} from '../../src/features/english/routes.js';
+import {TRANSLATED_PEOPLE,TRANSLATED_STORIES} from '../../src/features/english/translatedRoutes.js';
+import {englishRoute} from '../../src/features/english/routes.js';
 import {buildBiographyLinkIndex, biographyLinks} from '../../src/domain/people/biographyLinks.js';
 import {eventMentions} from '../../src/domain/events/eventMentions.js';
 

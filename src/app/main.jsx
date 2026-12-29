@@ -35,23 +35,9 @@ const root=document.getElementById("root");
 const renderApp=()=>import("./App.jsx").then(({default:App})=>{
   createRoot(root).render(<React.StrictMode><App/></React.StrictMode>);
 });
-const loaders={
-  english:async page=>{
-    const {default:Component}=page.data.type==='dynasty'||page.data.type==='territory'
-      ? await import('../features/english/EnglishEntityPage.jsx')
-      : await import('../features/english/EnglishPage.jsx');
-    return {Component,props:{page}};
-  },
-  historia:page=>import('../features/stories/StoryPage.jsx').then(module=>({Component:module.default,props:{slug:page.slug,chapter:page.chapter,initialData:page.data}})),
-  persona:page=>import('../features/public/PersonPage.jsx').then(module=>({Component:module.PersonPage,props:{slug:page.slug,initialData:page.data,onExplore:()=>window.location.assign(`${page.path}?atlas=1`)}})),
-  dinastia:page=>import('../features/public/DynastyPage.jsx').then(module=>({Component:module.default,props:{slug:page.slug,initialData:page.data}})),
-  catalogo:page=>import('../features/public/CatalogStaticPage.jsx').then(module=>({Component:module.default,props:{page}})),
-  territorio:page=>import('../features/public/TerritoryPage.jsx').then(module=>({Component:module.TerritoryPage,props:{slug:page.slug,initialData:page.data}})),
-};
-// 6.3.0: the entry point imports no page module. staticData.js reaches the
-// English routes and their data (about 800 KB compressed); it loads with the
-// page code, after the page itself (portrait and stylesheet). The static page
-// is complete without JavaScript.
+// 6.3.0: the entry point imports no page module. Its code loads
+// after the page itself (portrait and stylesheet). The static page is complete
+// without JavaScript. pages.js knows the module of each page.
 const params=new URLSearchParams(window.location.search);
 const homePanel=/^\/es\/?$/.test(window.location.pathname)&&(params.has('panel')||params.has('persona'));
 const staticPage=Boolean(document.getElementById('eade-initial-page'))&&params.get('atlas')!=='1'&&!homePanel;
@@ -59,12 +45,12 @@ if(staticPage) {
   // The full validation of the embedded data comes with its code; an invalid
   // page falls back to the application. The Atlas and the home panels open the
   // application at once, as before.
-  const hydrate=()=>import('../features/public/staticData.js').then(({readInitialPage})=>{
+  const hydrate=()=>Promise.all([import('../features/public/staticData.js'),import('./pages.js')]).then(async([{readInitialPage},{PAGES,pageKey,pageElement}])=>{
     const page=readInitialPage(document,window.location);
-    if(!page||!loaders[page.kind])return renderApp();
-    return loaders[page.kind](page).then(({Component,props})=>{
-      if(Component)hydrateRoot(root,<React.StrictMode><Component {...props}/></React.StrictMode>);
-    });
+    if(!page)return renderApp();
+    const [module]=await Promise.all([PAGES[pageKey(page)].load(),import('../utils/pageTables.js').then(({seedTables})=>seedTables(page.tables))]);
+    const {Component,props}=pageElement(module.default,page);
+    hydrateRoot(root,<React.StrictMode><Component {...props}/></React.StrictMode>);
   });
   // 6.3.1: and only after a frame has been painted. On a fast connection the
   // page loads before its first paint, and hydrating at once delayed the

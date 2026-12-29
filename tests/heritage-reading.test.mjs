@@ -7,7 +7,7 @@ import {dynastyOrderCounts} from '../src/domain/genealogy/dynastyOrder.js';
 import {PERSONAS} from '../src/data/personas.js';
 import {HISTORIAS} from '../src/data/historias.js';
 import {ENGLISH_STORIES} from '../src/features/english/content.js';
-import {TRANSLATED_STORIES,englishPaths} from '../src/features/english/routes.js';
+import {TRANSLATED_STORIES,englishPaths} from '../src/features/english/translatedRoutes.js';
 import {normalizeStoryProgress,saveStoryProgress,readStoryProgress} from '../src/features/stories/storyModel.js';
 import {storyRecommendations} from '../src/features/stories/storyRecommendations.js';
 import StoryRecommendations from '../src/features/stories/StoryRecommendations.jsx';

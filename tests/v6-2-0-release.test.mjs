@@ -53,7 +53,7 @@ test('the Cloudflare upload leaves out every record file its page reproduces', (
   assert.match(source, /if\(fromHtml\.has\(relative\)\)continue;/);
   assert.match(read('src/utils/loadAsset.js'), /recordFromHtml\(await loadTextAsset\(record \+ query\), record\)/);
   // The person page no longer fetches the JSON directly, so it follows the same path.
-  assert.doesNotMatch(read('src/features/public/PublicSite.jsx'), /fetch\(`\/personas-meta/);
+  assert.doesNotMatch(read('src/features/public/PersonPage.jsx'), /fetch\(`\/personas-meta/);
 });
 
 test('one share card per language; the per-person and per-house cards are gone', () => {

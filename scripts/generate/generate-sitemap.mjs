@@ -1,5 +1,5 @@
 import {isNamedDynasty} from '../../src/data/dynastyNames.js';
-import {englishPaths} from '../../src/features/english/routes.js';
+import {englishPaths} from '../../src/features/english/translatedRoutes.js';
 import {loadEnv} from "vite";
 import {resolveSiteUrl} from "../../src/app/siteConfig.js";
 import { TERRITORIOS } from "../../src/data/territorios.js";

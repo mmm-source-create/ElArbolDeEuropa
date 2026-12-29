@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 import React from 'react';
 import {renderToStaticMarkup} from 'react-dom/server';
 import DynastyArms,{ArmsCredit} from '../src/components/DynastyArms.jsx';
-import {escudoDe,nombreEmblema} from '../src/content/dinastias/escudos.js';
+import {escudoDe} from '../src/content/dinastias/escudos.js';
+import {nombreEmblema} from '../src/content/dinastias/emblemas.js';
 import {buildDynastyPages} from '../src/domain/genealogy/dynastyModel.js';
 import {PERSONAS} from '../src/data/personas.js';
 

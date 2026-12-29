@@ -37,5 +37,5 @@ test('8.4.0: los textos de casas y territorios enlazan la primera mención', () 
   assert.match(read('src/domain/genealogy/dynastyTexts.js'), /\[data\?\.resumen \|\| '', data\?\.origen, data\?\.trayectoria, data\?\.legado\]/);
   assert.match(read('src/features/public/DynastyPage.jsx'), /linkedParts\(dynastyTexts\(d\),d\?\.enlaces\)/);
   assert.match(read('src/features/public/TerritoryPage.jsx'), /linkedParts\(territoryTexts\(t\),t\?\.enlaces\)/);
-  assert.match(read('src/features/english/EnglishEntity.jsx'), /<LinkedText parts=\{historyParts\[title\]\}\/>/);
+  assert.match(read('src/features/english/EnglishDynasty.jsx'), /<LinkedText parts=\{historyParts\[title\]\}\/>/);
 });

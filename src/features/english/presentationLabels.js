@@ -1,2 +1,2 @@
-import labels from '../../generated/englishLabelsRuntime.json' with {type:'json'};
-export const englishLabel=value=>value==null?value:labels[value]||value;
+import {readTable} from '../../utils/pageTables.js';
+export const englishLabel=value=>value==null?value:readTable('labels',value)||value;

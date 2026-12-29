@@ -6,7 +6,7 @@ import {IMAGENES_PERSONAS} from '../src/data/imagenesPersonas.js';
 import {IMAGE_VARIANTS} from '../src/data/imageVariants.js';
 import {ENGLISH_DYNASTIES} from '../src/features/english/entityTranslations.js';
 import {COMPLETE_ENGLISH_PROFILES} from '../src/features/english/fullProfiles.js';
-import {TRANSLATED_PEOPLE} from '../src/features/english/routes.js';
+import {TRANSLATED_PEOPLE} from '../src/features/english/translatedRoutes.js';
 import {englishNameText} from '../src/features/english/nameCorrections.js';
 import {PROFILE_NOTES} from '../src/features/english/profileVocabulary.js';
 import {mapAuthoritiesForPerson} from '../src/cartography/mapAuthorities.js';

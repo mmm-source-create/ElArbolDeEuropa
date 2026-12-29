@@ -1,6 +1,6 @@
 import {resolverRuta} from "./routing.js";
 import { lazy, Suspense, useCallback, useEffect, useMemo, useState } from "react";
-import { HomePage } from "../features/public/HomePage.jsx";
+import {PAGES, pageKey} from "./pages.js";
 
 import AtlasSkeleton from "../features/atlas/AtlasSkeleton.jsx";
 import ReadingSkeleton from "../features/stories/ReadingSkeleton.jsx";
@@ -12,19 +12,15 @@ import "../styles/theme.css";
 
 const EmbedPage = lazy(() => import("../features/embed/EmbedPage.jsx"));
 const EnglishPage = lazy(() => import("../features/english/EnglishPage.jsx"));
-const StoryPage = lazy(() => import("../features/stories/StoryPage.jsx"));
-const DynastyPage = lazy(() => import("../features/public/DynastyPage.jsx"));
-const TerritoryPage = lazy(() => import("../features/public/TerritoryPage.jsx").then(m => ({ default: m.TerritoryPage })));
+// Each page loads its own module: the Atlas downloads none of them.
+const publicPage = key => lazy(PAGES[key].load);
+const HomePage = publicPage("home"), StoryPage = publicPage("story"), DynastyPage = publicPage("dynasty"), TerritoryPage = publicPage("territory"), PersonPage = publicPage("person"), InfoPage = publicPage("info");
+const CATALOGS = Object.fromEntries(["personas", "dinastias", "territorios", "historias"].map(slug => [slug, publicPage(pageKey({kind: "catalogo", slug}))]));
 const Explorer = lazy(() => import("../features/atlas/AtlasLoader.jsx"));
 const MovingPolygonsLab = lazy(() => import("../features/labs/MovingPolygonsLab.jsx"));
 const CharlesVMapLab = lazy(() => import("../features/labs/CharlesVMapLab.jsx"));
 const LabIndex = lazy(() => import("../features/labs/LabIndex.jsx"));
 const DesafioPage = lazy(() => import("../features/desafio/DesafioPage.jsx"));
-// Fichas, índices y páginas informativas cargan su propio chunk: la portada no los necesita.
-const publicPage = name => lazy(() => import("../features/public/PublicSite.jsx").then(m => ({ default: m[name] })));
-const PersonPage = publicPage("PersonPage");
-const CatalogPage = publicPage("CatalogPage");
-const InfoPage = publicPage("InfoPage");
 // Mientras llega el chunk, el esqueleto tiene la forma de la página que se abre.
 const readingFallback = (kind, locale = "es") => <div className="public-site"><SiteHeader locale={locale}/><main className={`public-main${kind === "story" ? " story-page" : ""}`}><ReadingSkeleton locale={locale} kind={kind}/></main></div>;
 
@@ -82,9 +78,12 @@ export default function App() {
     );
   }
   if (!explorerRequested && initial.view === "person") return <Suspense fallback={readingFallback("person")}><PersonPage slug={initial.personSlug} legacyId={initial.legacyPersonId} onExplore={() => entrarAtlas(null)} /></Suspense>;
-  if (!explorerRequested && initial.view === "catalog") return <Suspense fallback={readingFallback("catalog")}><CatalogPage tipo={initial.catalog} /></Suspense>;
+  if (!explorerRequested && initial.view === "catalog") {
+    const CatalogPage = CATALOGS[initial.catalog] || CATALOGS.personas;
+    return <Suspense fallback={readingFallback("catalog")}><CatalogPage /></Suspense>;
+  }
   if (!explorerRequested && initial.view === "info") return <Suspense fallback={readingFallback("methodology")}><InfoPage tipo={initial.info} /></Suspense>;
-  if (!explorerRequested && initial.view === "home") return <HomePage onEnterAtlas={entrarAtlas} onOpenPanel={entrarAtlas} />;
+  if (!explorerRequested && initial.view === "home") return <Suspense fallback={readingFallback("home")}><HomePage onEnterAtlas={entrarAtlas} /></Suspense>;
 
   return (
     <Suspense fallback={<AtlasSkeleton locale={initial.locale}/>}>

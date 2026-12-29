@@ -7,7 +7,7 @@ import MANIFEST from '../src/content/v830/manifest.json' with {type:'json'};
 import {personClaims} from '../src/evidence/claims.js';
 import {RELEASE_830_REVIEWS} from '../src/evidence/release830Reviews.js';
 import {biografiaExtensaPersona} from '../src/content/biografias-extensas.js';
-import {TRANSLATED_PEOPLE} from '../src/features/english/routes.js';
+import {TRANSLATED_PEOPLE} from '../src/features/english/translatedRoutes.js';
 import {HISTORICAL_EVENTS} from '../src/data/historicalEvents.js';
 import {validHistoricalEvent} from '../src/domain/time/historicalDates.js';
 import {onThisDayDays} from '../src/domain/time/onThisDay.js';

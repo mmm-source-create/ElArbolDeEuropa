@@ -2,7 +2,7 @@
 import fs from 'node:fs';
 import {PERSONAS} from '../../../src/data/personas.js';
 import {EVENTOS_HISTORICOS} from '../../../src/data/historias.js';
-import {TRANSLATED_PEOPLE} from '../../../src/features/english/routes.js';
+import {TRANSLATED_PEOPLE} from '../../../src/features/english/translatedRoutes.js';
 import {historicalDate,validHistoricalEvent,formatHistoricalDate,calendarLabel} from '../../../src/domain/time/historicalDates.js';
 const people=new Map(PERSONAS.map(p=>[p.id,p])),routes=new Map(TRANSLATED_PEOPLE.map(p=>[p.id,p]));
 const legacy=new Set(EVENTOS_HISTORICOS.map(e=>e.id));

@@ -1,3 +1,4 @@
+import '../../src/features/public/tables/all.js';
 import React from 'react';
 import {renderToStaticMarkup} from 'react-dom/server';
 import EventPage, {EventsIndexPage} from '../../src/features/public/EventPage.jsx';

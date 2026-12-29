@@ -52,6 +52,9 @@ await fs.writeFile(new URL('../../src/generated/englishVocabularyRuntime.json',i
 const {PROFILE_LABELS}=await import('../../src/features/english/profileVocabulary.js');
 await fs.writeFile(new URL('../../src/generated/englishLabelsRuntime.json',import.meta.url),JSON.stringify(PROFILE_LABELS));
 
+// Only this table exists by now; the others are written below.
+const [{provideTable},{default:labels}]=await Promise.all([import('../../src/utils/pageTables.js'),import('../../src/features/public/tables/labels.js')]);
+provideTable('labels',labels);
 const {ENGLISH_STORIES}=await import('../../src/features/english/content.js');
 await fs.writeFile(new URL('../../src/generated/englishStoryContentRuntime.json',import.meta.url),JSON.stringify({stories:repairEnglishPresentation(ENGLISH_STORIES)}));
 

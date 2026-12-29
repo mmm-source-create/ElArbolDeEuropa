@@ -9,7 +9,7 @@ import {HISTORICAL_EVENTS} from '../src/data/historicalEvents.js';
 import {IMAGENES_PERSONAS} from '../src/data/imagenesPersonas.js';
 import {PORTRAITS_7100} from '../src/data/imagenesPersonas7100.js';
 import {PORTRAITS_7100_EN} from '../src/features/english/portraits7100.js';
-import {TRANSLATED_PEOPLE} from '../src/features/english/routes.js';
+import {TRANSLATED_PEOPLE} from '../src/features/english/translatedRoutes.js';
 const byId=new Map(PERSONAS.map(p=>[p.id,p]));
 function ancestors(id){const seen=new Set(),queue=[id];while(queue.length){const p=byId.get(queue.pop());for(const parent of [p?.padre,p?.madre])if(parent&&!seen.has(parent)){seen.add(parent);queue.push(parent);}}return seen;}
 test('7.10.0: existing Luxembourg branches reach Ermesinde and Charles IV',()=>{

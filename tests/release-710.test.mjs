@@ -41,8 +41,8 @@ test('7.1.0: one file per month and a picker on a leap-year calendar', () => {
   assert.deepEqual(stepDay({month: 1, day: 1}, -1), {month: 12, day: 31});
   assert.equal(formatDay({month: 7, day: 14}, 'es'), '14 de julio');
   assert.equal(formatDay({month: 7, day: 14}, 'en'), '14 July');
-  const home = fs.readFileSync(new URL('../src/features/public/HomePage.jsx', import.meta.url), 'utf8');
-  assert(home.includes('<OnThisDay locale={locale}/>'));
+  const home = fs.readFileSync(new URL('../src/features/public/HomeContent.jsx', import.meta.url), 'utf8');
+  assert(home.includes('<OnThisDay locale={locale} picks={data?.picks}/>'));
   const generator = fs.readFileSync(new URL('../scripts/generate/generate-home.mjs', import.meta.url), 'utf8');
   assert(generator.includes('public/catalogos/efemerides/'));
 });

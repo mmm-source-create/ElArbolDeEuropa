@@ -1,3 +1,4 @@
+import '../../../src/features/public/tables/all.js';
 import fs from 'node:fs/promises';import {gzipSync} from 'node:zlib';import assert from 'node:assert/strict';
 import {packPage,unpackPage} from '../../../src/features/public/pageTransport.js';
 import {serializePage} from '../../../src/features/public/staticData.js';

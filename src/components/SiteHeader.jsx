@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 
 import {translatedEquivalent} from '../features/english/routes.js';
+import {useTables} from '../utils/useTables.js';
 import {CHALLENGE_PUBLIC} from '../features/desafio/visibility.js';
 import {SITE_NAME, SITE_NAME_EN} from "../app/siteConfig.js";
 import SiteLogo from './SiteLogo.jsx';
@@ -13,6 +14,7 @@ export default function SiteHeader({
   pathname,
   prerendered = false,
 }) {
+  useTables();
   const isAtlas = variant === "atlas";
   const path = pathname || (typeof window === "undefined" ? "/es/" : window.location.pathname);
   const active = locale === "en" ? (/\/story(?:\/|$)|\/stories/.test(path) ? "historias" : /\/person(?:\/|$)|\/people/.test(path) ? "personas" : /\/dynast(?:y|ies)/.test(path)?"dinastias":/\/territor(?:y|ies)/.test(path)?"territorios":/\/events?(?:\/|$)/.test(path)?"acontecimientos":/\/challenge/.test(path)?"desafio":null) : isAtlas ? "atlas" : /\/persona(?:s|\/|$)/.test(path) ? "personas" : /\/dinastia(?:s|\/|$)/.test(path) ? "dinastias" : /\/territorio(?:s|\/|$)/.test(path) ? "territorios" : /\/historia(?:s|\/|$)/.test(path) ? "historias" : /\/eventos?(?:\/|$)/.test(path) ? "acontecimientos" : /\/desafio/.test(path) ? "desafio" : null;

@@ -1,5 +1,5 @@
 import {gobiernosDe} from '../genealogy/personAccessors.js';
-import {gobiernoEfectivo} from '../../data/territorios.js';
+import {gobiernoEfectivo} from './effectiveGovernment.js';
 import {coincideMandato,MOTIVOS_SUCESION} from './successionHistory.js';
 export const mandatoEn = (g, anio) => Number.isInteger(anio) && Number.isInteger(g.desde) && Number.isInteger(g.hasta) && g.desde <= anio && anio <= g.hasta;
 export const claveMandato = g => `${g.territorio}|${g.desde}|${g.clase}`;

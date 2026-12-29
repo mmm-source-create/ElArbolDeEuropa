@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {profileEntityPath} from '../src/features/english/profilePresentation.js';
 import {repairEnglishPresentation} from '../src/features/english/nameCorrections.js';
-import {TRANSLATED_PEOPLE} from '../src/features/english/routes.js';
+import {TRANSLATED_PEOPLE} from '../src/features/english/translatedRoutes.js';
 import {isNamedDynasty} from '../src/data/dynastyNames.js';
 
 // Five houses had their key translated in the English record, so the link of 54 people led to an address that does not exist.

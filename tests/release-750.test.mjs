@@ -46,7 +46,7 @@ test('7.5.0: the pages are generated, listed in the sitemap, linked from the hom
   assert.match(read('../scripts/generate/generate-sitemap.mjs'), /\.\.\.diaUrls/);
   assert.match(read('../scripts/generate/generate-seo.mjs'), /'efemerides'/);
   assert.match(read('../src/features/public/OnThisDay.jsx'), /href=\{dayPath\(date, locale\)\}/);
-  assert.match(read('../src/features/public/CatalogStaticPage.jsx'), /<DayPage /);
+  assert.match(read('../src/app/pages.js'), /\/DayPage\.jsx/);
   assert.match(read('../scripts/prepare-cloudflare.mjs'), /\(dia\|day\)-\\d\\d-\\d\\d\\\.json/);
 });
 

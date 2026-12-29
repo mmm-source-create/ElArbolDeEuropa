@@ -1,4 +1,5 @@
 // The figures of the Statistics page (/es/estadisticas, /en/statistics), taken from the same data as the Atlas.
+import '../../src/features/public/tables/all.js';
 import {PERSONAS} from '../../src/data/personas.js';
 import {TERRITORIOS} from '../../src/data/territorios.js';
 import {HISTORIAS} from '../../src/data/historias.js';
