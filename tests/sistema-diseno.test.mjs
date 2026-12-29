@@ -76,3 +76,14 @@ test('personas, dinastías y territorios comparten el índice de secciones', () 
   for (const file of ['PersonPage.jsx', 'DynastyParts.jsx', 'TerritoryProfile.jsx'])
     assert.match(fs.readFileSync(`src/features/public/${file}`, 'utf8'), /<SectionNav /, file);
 });
+
+test('las barras de desplazamiento siguen el tema de la página', () => {
+  for (const file of files.filter(file => /styles[\\/]app\.css$|index\.css$/.test(file)))
+    for (const [, selector] of read(file).matchAll(/([^{}]*)\{[^{}]*color-scheme:\s*light/g))
+      assert.doesNotMatch(selector, /\bbody\b/, file);
+});
+
+test('la línea del año global no cambia de largo con el texto', () => {
+  const css = read('src/features/atlas/view/atlas-workspace.css');
+  assert.match(css, /\.atlas-year-dock \.workspace-toolbar-year\s*\{[^}]*grid-template-columns:\s*var\(--year-heading,\s*\d+px\) minmax\(0,\s*1fr\)/);
+});
