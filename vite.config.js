@@ -1,5 +1,7 @@
 import {defineConfig} from 'vite';
+import {readFileSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
+import {isDeepStrictEqual} from 'node:util';
 
 // Research data is kept indented in the repository for review; `?url` emits
 // it verbatim. The Atlas downloads and parses it on load, so ship it compact.
@@ -36,11 +38,53 @@ const lightCards = () => ({
   },
 });
 
+// 15.6.0 · Data that the browser needs in part, or that can be written shorter. The repository, the generators and
+// the tests keep reading the whole files; each piece checks that nothing the browser uses is lost.
+// - Stories: their chapters without the text, which the Atlas asks for when a story opens (public/historias-meta).
+// - Portraits: the sizes of each file, instead of the address of every size.
+// - German territories: the entities of a cartographic review, without its map assignments.
+const browserModule = async file => import(new URL(file, import.meta.url));
+export const slimStories = stories => stories.map(story => ({...story, pasos: story.pasos?.map(({texto: _texto, ...step}) => step)}));
+export const shortVariants = variants => Object.entries(variants).map(([src, {width, height, variants: sizes}]) => [src, width, height, sizes.map(size => size.width)]);
+export const fullVariants = list => Object.fromEntries(list.map(([src, width, height, sizes]) => [src, {width, height,
+  variants: sizes.map(size => ({src: src.replace('/personas-img/', '/personas-img/responsive/').replace(/\.[^.]+$/, `-${size}.webp`), width: size}))}]));
+const lightData = () => ({
+  name: 'light-data',
+  apply: 'build',
+  enforce: 'pre',
+  resolveId(id, importer, options) {
+    if (options?.ssr || !/\/german(yCompletion|Swiss)Territories\.js$/.test(importer || '') || !id.endsWith('-review.json')) return null;
+    return `\0entities:${id.split('/').at(-1)}.js`;
+  },
+  load(id) {
+    if (!id.startsWith('\0entities:')) return null;
+    const review = JSON.parse(readFileSync(new URL(`./data/cartography/${id.slice('\0entities:'.length, -'.js'.length)}`, import.meta.url), 'utf8'));
+    return `export default ${JSON.stringify({entities: review.entities})};`;
+  },
+  async transform(code, id, options) {
+    if (options?.ssr) return null;
+    const file = id.replaceAll('\\', '/');
+    const json = value => `JSON.parse(${JSON.stringify(JSON.stringify(value))})`;
+    if (file.endsWith('/src/data/historias.js')) {
+      const {HISTORIAS, EVENTOS_HISTORICOS} = await browserModule('./src/data/historias.js');
+      const functions = value => typeof value === 'function' || Boolean(value) && typeof value === 'object' && Object.values(value).some(functions);
+      if (functions(HISTORIAS) || functions(EVENTOS_HISTORICOS)) throw new Error('Las historias ya no son solo datos: revisar light-data en vite.config.js');
+      return {code: `export const EVENTOS_HISTORICOS=${json(EVENTOS_HISTORICOS)};export const HISTORIAS=${json(slimStories(HISTORIAS))};`, map: null};
+    }
+    if (file.endsWith('/src/data/imageVariants.js')) {
+      const {IMAGE_VARIANTS} = await browserModule('./src/data/imageVariants.js'), short = shortVariants(IMAGE_VARIANTS);
+      if (!isDeepStrictEqual(fullVariants(short), IMAGE_VARIANTS)) return null;
+      return {code: `const fullVariants=${fullVariants};export const IMAGE_VARIANTS=fullVariants(${json(short)});`, map: null};
+    }
+    return null;
+  },
+});
+
 // The cartographic laboratory is a real published entry, with its source
 // imports and map assets bundled by the same build as the Atlas.
 export default defineConfig({
   publicDir: process.env.VITE_HOSTING_PROVIDER === 'cloudflare' ? false : 'public',
-  plugins: [minifyJsonAssets(), lightCards()],
+  plugins: [minifyJsonAssets(), lightCards(), lightData()],
   build: {
     // Public profiles and the Atlas share chunks. Keep module initialization
     // in source order so a lazy profile cannot call an uninitialized icon factory.

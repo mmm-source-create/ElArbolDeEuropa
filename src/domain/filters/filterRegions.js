@@ -1,6 +1,7 @@
 import SILESIAN_DUCHIES from '../../data/silesianDuchies.json' with {type:'json'};
-import completion from '../../../data/cartography/germany-completion-review.json' with {type:'json'};
-import review from '../../../data/cartography/german-swiss-expansion-review.json' with {type:'json'};
+// Only the names of the two German cartographic reviews: whole, they weigh more than all the filters
+// (tests/arranque-atlas.test.mjs keeps this list up to date).
+import GERMAN_TERRITORIES from './germanTerritories.json' with {type:'json'};
 // Shared geographic regions for filters and public indexes. Plain module (no
 // JSX imports) so the build generators can use it too.
 export const FILTER_REGIONS=['Península ibérica','Francia y Países Bajos','Islas Británicas','Sacro Imperio y Europa central','Italia y Mediterráneo','Escandinavia y Báltico','Europa oriental','Balcanes y Bizancio','Fuera de Europa','Otros'];
@@ -23,8 +24,8 @@ export const TERRITORY_REGION={
  'Estados del príncipe primado':3,'Gran Ducado de Fráncfort':3,'Principado de Benevento':4,
  // 7.0.1: the Grand Duchy of Finland.
  'Gran Ducado de Finlandia':5,
- ...Object.fromEntries(Object.keys(review.entities).map(name => [name,3])),
- ...Object.fromEntries(Object.entries(completion.entities).map(([name,entity]) => [name,entity.sourceKeys.includes('eastPrussia')?5:3])),
+ ...Object.fromEntries(GERMAN_TERRITORIES.center.map(name => [name,3])),
+ ...Object.fromEntries(GERMAN_TERRITORIES.baltic.map(name => [name,5])),
  "Arzobispado de Riga":5,
  "Bulgaria del Volga":6,
  "Ciudad libre de Riga":5,

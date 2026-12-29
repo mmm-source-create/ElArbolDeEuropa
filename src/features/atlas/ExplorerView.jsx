@@ -15,7 +15,6 @@ import React from "react";
 import {createPortal} from 'react-dom';
 import {useAtlasMobile} from './useAtlasLayout.js';
 import { X } from "lucide-react";
-import "./MapaEuropa.jsx";
 import { TERRITORIOS } from "../../data/territorios.js";
 import { PERSONAS } from "../../data/personas.js";
 import { EVENTOS_HISTORICOS, HISTORIAS } from "../../data/historias.js";
@@ -28,7 +27,7 @@ import { normalizaTexto } from "./atlasModel.js";
 import { ModalProyecto } from "./ExplorerPrimitives.jsx";
 import AtlasGuide from "./AtlasGuide.jsx";
 import { atlasSearch } from "./atlasSearch.js";
-import '../../components/EvidencePanel.jsx';
+import '../../components/evidence.css';
 // 9.3: the coverage report reads all the evidence; it is downloaded when opened.
 import {readPreferences} from '../settings/preferences.js';
 import "./atlas-controls.css";
@@ -46,13 +45,14 @@ import {AtlasYearBar} from './view/AtlasTopbar.jsx';
 import FocusBar from './view/FocusBar.jsx';
 import AtlasFiltersPanel from './view/AtlasFiltersPanel.jsx';
 import AtlasTreeStage from './view/AtlasTreeStage.jsx';
-import AtlasMapStage from './view/AtlasMapStage.jsx';
 import AtlasBiographyPanel from './view/AtlasBiographyPanel.jsx';
 import {englishLabel,englishNote} from '../english/v6/englishRuntime.js';
 
 const SEARCH_DYNASTIES = [...new Set(PERSONAS.map(persona => persona.dinastia).filter(isNamedDynasty))];
 const SEARCH_TERRITORIES = Object.keys(TERRITORIOS);
 
+// The map brings its own borders and rules: the tree does not wait for them.
+const AtlasMapStage = React.lazy(() => import('./view/AtlasMapStage.jsx'));
 const loadEuropeYearView = () => import('./EuropeYearView.jsx');
 const EuropeYearView = React.lazy(loadEuropeYearView);
 
@@ -223,10 +223,12 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
       const position = header && window.getComputedStyle?.(header).position;
       // On a phone the site header opens from the crown, above the Atlas, and takes no room.
       const sticky = !mobile && (position === 'sticky' || position === 'fixed');
-      root.style.setProperty('--atlas-header-offset', sticky ? `${header.getBoundingClientRect().height}px` : '0px');
-      root.style.setProperty('--atlas-toolbar-height', toolbar ? `${toolbar.getBoundingClientRect().height}px` : '0px');
+      // Measure everything first and write only what changes: each write makes the whole page be laid out again.
       // The months of 1789–1815 add a row to the year bar.
-      if (dock) root.style.setProperty('--atlas-dock-height', `${dock.getBoundingClientRect().height}px`);
+      const sizes = {'--atlas-header-offset': sticky ? `${header.getBoundingClientRect().height}px` : '0px',
+        '--atlas-toolbar-height': toolbar ? `${toolbar.getBoundingClientRect().height}px` : '0px',
+        ...(dock ? {'--atlas-dock-height': `${dock.getBoundingClientRect().height}px`} : {})};
+      for (const [name, size] of Object.entries(sizes)) if (root.style.getPropertyValue(name) !== size) root.style.setProperty(name, size);
     };
     update();
     const observer = typeof ResizeObserver === 'function' ? new ResizeObserver(update) : null;
@@ -314,7 +316,7 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
 
 
       <StoryWorkspace active={Boolean(historiaActiva)} over={atlasScene==='atlas'}>
-      {historiaActiva && <StoryAtlasGuide story={historiaActiva} index={historiaPasoIndex} returnPath={vm.storyReturn} count={vm.growth.ids?.length || 0} onStep={cambiarPasoHistoria} onCenter={()=>aplicarPasoHistoria(historiaActiva,historiaPasoIndex,{replace:true})} onExit={salirHistoria} onPerson={()=>{if(atlasScene==='europa')vm.changeAtlasScene('atlas');if(!mostrarBiografia)alternarPanelAuxiliar('biografia');setBioMobileOpen(true);}}/>}
+      {historiaActiva && <StoryAtlasGuide locale={locale} story={historiaActiva} index={historiaPasoIndex} returnPath={vm.storyReturn} count={vm.growth.ids?.length || 0} onStep={cambiarPasoHistoria} onCenter={()=>aplicarPasoHistoria(historiaActiva,historiaPasoIndex,{replace:true})} onExit={salirHistoria} onPerson={()=>{if(atlasScene==='europa')vm.changeAtlasScene('atlas');if(!mostrarBiografia)alternarPanelAuxiliar('biografia');setBioMobileOpen(true);}}/>}
       {/* V5.20 · Atlas y Europa comparten URL y se deslizan como dos paneles contiguos. */}
       <div className={`atlas-scenes is-${atlasScene}${sceneSliding ? ' is-sliding' : ''}`}>
       <div className="atlas-scenes-track">
@@ -335,7 +337,7 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
           {showTree && <AtlasTreeStage vm={vm} setGuideOpen={openGuide} treeListOpen={treeListOpen} showMap={showMap} />}
 
           {/* With both views, the map sits in the corner of the tree, once there is a person to show. */}
-          {showMap && atlasScene === 'atlas' && (!showTree || (seleccion && vm.visiblePeople.length > 0)) && <AtlasMapStage vm={vm} inset={showTree} />}
+          {showMap && atlasScene === 'atlas' && (!showTree || (seleccion && vm.visiblePeople.length > 0)) && <React.Suspense fallback={<section className="workspace-stage workspace-map-stage" aria-busy="true"/>}><AtlasMapStage vm={vm} inset={showTree} /></React.Suspense>}
         </main>
 
         {!mobile && biography}

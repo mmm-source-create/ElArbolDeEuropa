@@ -16,7 +16,7 @@ const generatedInputs = () => ({
   name: 'production-client-generated-inputs', enforce: 'pre',
   resolveId(id) {
     if (/generated\/(home|siteMeta)\.json$/.test(id)) return '\0client-data:' + id + '.js';
-    if (/generated\/treeBase\.json\?url$/.test(id)) return '\0client-tree-url';
+    if (/generated\/treeBasePacked\.json\?url$/.test(id)) return '\0client-tree-url';
   },
   load(id) {
     if (id.startsWith('\0client-data:')) return 'export default {buildVersion:"client-test"};';

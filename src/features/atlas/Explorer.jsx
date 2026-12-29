@@ -36,7 +36,7 @@ import {connectionTree,connectionFromSearch,connectionUrl,routeConnection,CONNEC
 import {selectionEdges,edgePath} from "../connections/selectionLayout.js";
 import ExplorerView from "./ExplorerView.jsx";
 import { useTreeViewport } from "./useTreeViewport.js";
-import { fitPeople, intersectsViewport, uncoveredArea } from "./treeViewport.js";
+import { fitPeople, intersectsViewport, pathBounds, uncoveredArea } from "./treeViewport.js";
 import { useVirtualRows } from "./useVirtualRows.js";
 import { useViewportTask } from "./useViewportTask.js";
 import { centeredScroll, personToReveal } from "./virtualRows.js";
@@ -559,10 +559,9 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     return true;
   };
 
-  // 9.3: the evidence arrives after the first paint; requesting it here starts
-  // the download as soon as the Atlas has painted. Until then the «documented»
-  // filter shows nobody rather than everybody.
-  const evidence = useEvidence();
+  // 15.6.0: the evidence comes with whatever shows it: here, the «documented» filter,
+  // which shows nobody rather than everybody until it arrives.
+  const evidence = useEvidence(soloDocumentados);
   const documentedPeopleSet = useMemo(() => soloDocumentados
     ? new Set(evidence ? PERSONAS.filter(evidence.hasDocumentedClaim).map(person => person.id) : []) : null, [soloDocumentados, evidence]);
   const visiblePeople = useMemo(() => PERSONAS.filter(matches), [atlasSet, connectionVisible, hiddenByCollapse, focoSet, soloFavoritos, favoritosSet, soloDocumentados, documentedPeopleSet, territorios, dinastias, titulos, siglos, relaciones, opciones.otrasDinastias,anioGlobal,territorialFilterMode]);
@@ -782,49 +781,26 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
     return <path key={`connection-${edge.from}-${edge.to}`} className={`connection-line is-${edge.type}`} d={d || edgePath(edge, positions, i)} fill="none"/>;
   });
 
+  // Only the lines that cross the part of the tree in view are drawn: the whole tree has more than five thousand.
+  const connectorBounds = useMemo(() => new Map(), [routing]);
+  const lineInView = d => {
+    if (!d) return false;
+    if (!connectorBounds.has(d)) connectorBounds.set(d, pathBounds(d));
+    return intersectsViewport(connectorBounds.get(d), treeViewport);
+  };
+  const familyLine = (key, part, d, {order: _order, tone, ...lineStyle}) => <path key={`family-${key}-${part}`}
+    className={`family-connector family-connector-${part.split('-')[0]} ${tone}`} d={d} fill="none" strokeLinecap="round" strokeLinejoin="round" {...lineStyle}/>;
+
   // The lines of the chosen person's family go last, so that no other line crosses over them.
-  const connectors = routing.families.map(family => ({family, sharedStyle: styleForFamilyLine(family)}))
-    .sort((a, b) => a.sharedStyle.order - b.sharedStyle.order).map(({family, sharedStyle: {order: _order, tone, ...sharedStyle}}) => {
-    return (
-      <React.Fragment key={`family-${family.key}`}>
-        {family.trunkD && (
-          <path
-            className={`family-connector family-connector-trunk ${tone}`}
-            d={family.trunkD}
-            fill="none"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            {...sharedStyle}
-          />
-        )}
-        {(family.busDs || []).map((busD, index) => (
-          <path
-            key={`family-${family.key}-bus-${index}`}
-            className={`family-connector family-connector-bus ${tone}`}
-            d={busD}
-            fill="none"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            {...sharedStyle}
-          />
-        ))}
-        {family.branches.map((branch) => {
-          const {order: _branchOrder, tone: branchTone, ...branchStyle} = styleForFamilyLine({ ...family, childId: branch.childId });
-          return (
-            <path
-              key={`family-${family.key}-${branch.childId}`}
-              className={`family-connector family-connector-branch ${branchTone}`}
-              d={branch.d}
-              fill="none"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              {...branchStyle}
-            />
-          );
-        })}
-      </React.Fragment>
-    );
-  });
+  const connectors = routing.families.flatMap(family => {
+    const trunk = lineInView(family.trunkD), buses = (family.busDs || []).map((d, index) => [d, index]).filter(([d]) => lineInView(d));
+    const branches = family.branches.filter(branch => lineInView(branch.d));
+    return trunk || buses.length || branches.length ? [{family, trunk, buses, branches, shared: styleForFamilyLine(family)}] : [];
+  }).sort((a, b) => a.shared.order - b.shared.order).map(({family, trunk, buses, branches, shared}) => <React.Fragment key={`family-${family.key}`}>
+    {trunk && familyLine(family.key, 'trunk', family.trunkD, shared)}
+    {buses.map(([d, index]) => familyLine(family.key, `bus-${index}`, d, shared))}
+    {branches.map(branch => familyLine(family.key, `branch-${branch.childId}`, branch.d, styleForFamilyLine({...family, childId: branch.childId})))}
+  </React.Fragment>);
 
   // 6.3.2: una pareja que la selección deja en filas contiguas se une con una
   // línea discontinua entre sus fichas.
@@ -837,13 +813,13 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
       strokeWidth={focus ? 2.05 : 1.25}/>;
   });
 
-  const papalLines = connectionSet && connectionVisible === connectionSet ? [] : papalSuccessionPaths(positions).map(({from, to, kind, d}) =>
+  const papalLines = connectionSet && connectionVisible === connectionSet ? [] : papalSuccessionPaths(positions).filter(({d}) => lineInView(d)).map(({from, to, kind, d}) =>
     <path key={`papal-${from}-${to}`} className="papal-succession-connector" d={d}
       fill="none" stroke="#9B8246" strokeWidth={2} strokeDasharray="7 5">
       <title>{({roman:locale==='en'?'Papal succession':'Sucesión pontificia',succession:locale==='en'?'Succession within an obedience':'Sucesión dentro de una obediencia',split:locale==='en'?'Rival obedience':'Obediencia rival',council:locale==='en'?'Conciliar settlement':'Resolución conciliar',deposition:locale==='en'?'Deposition at Constance; Benedict XIII continued his claim':'Deposición en Constanza; Benedicto XIII mantuvo su pretensión',reconciliation:locale==='en'?'Felix V’s resignation and recognition of Nicholas V, 1449':'Renuncia de Félix V y reconocimiento de Nicolás V, 1449'})[kind]}</title>
     </path>);
 
-  const vacancyLabels = connectionSet ? [] : papalVacancyMarkers(positions).map(v => <div key={`vacancy-${v.from}`} className="papal-vacancy" role="note" aria-label={`${v.romanOnly?(locale==='en'?'Roman see vacant':'Sede romana vacante'):'Sede vacante'} · ${formatHistoricalDate(v.inicio,locale)} – ${formatHistoricalDate(v.fin,locale)} · ${calendarLabel(v.inicio.calendario,locale)}`} style={{left:v.x,top:v.y,width:v.w,height:v.h}} title={`${formatHistoricalDate(v.inicio,locale)} – ${formatHistoricalDate(v.fin,locale)} · ${calendarLabel(v.inicio.calendario,locale)}`}>
+  const vacancyLabels = connectionSet ? [] : papalVacancyMarkers(positions).filter(v => intersectsViewport({x:v.x,y:v.y,width:v.w,height:v.h}, treeViewport)).map(v => <div key={`vacancy-${v.from}`} className="papal-vacancy" role="note" aria-label={`${v.romanOnly?(locale==='en'?'Roman see vacant':'Sede romana vacante'):'Sede vacante'} · ${formatHistoricalDate(v.inicio,locale)} – ${formatHistoricalDate(v.fin,locale)} · ${calendarLabel(v.inicio.calendario,locale)}`} style={{left:v.x,top:v.y,width:v.w,height:v.h}} title={`${formatHistoricalDate(v.inicio,locale)} – ${formatHistoricalDate(v.fin,locale)} · ${calendarLabel(v.inicio.calendario,locale)}`}>
     <span>{v.romanOnly ? (locale==='en'?'Roman line vacant':'Sede romana vacante') : (locale==='en'?'Sede vacante':'Sede vacante')}</span><small>{v.inicio.valor.slice(0,4)}–{v.fin.valor.slice(0,4)}</small>
   </div>);
 
