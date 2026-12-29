@@ -1,16 +1,19 @@
 import { useCallback, useEffect, useState, useSyncExternalStore } from "react";
 import { PANELES_STORAGE_KEY } from "./atlasModel.js";
-import { MOBILE_ATLAS_QUERY, readPanelLayout } from './panelLayout.js';
+import { MOBILE_ATLAS_QUERY, SHEET_ATLAS_QUERY, readPanelLayout } from './panelLayout.js';
 
 const MOBILE_PANELS_KEY = `${PANELES_STORAGE_KEY}.mobile`;
-const isMobile = () => typeof window !== 'undefined' && Boolean(window.matchMedia?.(MOBILE_ATLAS_QUERY).matches);
-const subscribeViewport = (notify) => {
-  const media = window.matchMedia?.(MOBILE_ATLAS_QUERY);
+const matches = query => typeof window !== 'undefined' && Boolean(window.matchMedia?.(query).matches);
+const subscribeTo = query => notify => {
+  const media = window.matchMedia?.(query);
   media?.addEventListener('change', notify);
   return () => media?.removeEventListener('change', notify);
 };
+const isMobile = () => matches(MOBILE_ATLAS_QUERY), isSheet = () => matches(SHEET_ATLAS_QUERY);
+const subscribeViewport = subscribeTo(MOBILE_ATLAS_QUERY), subscribeSheet = subscribeTo(SHEET_ATLAS_QUERY);
 const serverViewport = () => false;
 export const useAtlasMobile = () => useSyncExternalStore(subscribeViewport, isMobile, serverViewport);
+export const useAtlasSheet = () => useSyncExternalStore(subscribeSheet, isSheet, serverViewport);
 
 const ATLAS_LAYOUT_STORAGE_KEY = "eade.atlasLayout.v24";
 const DEFAULT_FILTER_SECTIONS = Object.freeze({

@@ -60,9 +60,9 @@
 .succession-portrait { display:grid; place-items:center; width:56px; height:70px; overflow:hidden; border-radius:var(--r-sm); background:var(--eade-paper-soft); color:var(--eade-muted-soft); }
 .succession-portrait img { display:block; width:100%; height:100%; object-fit:cover; }
 .territory-succession-card { min-width:0; }
-.territory-succession-card h4 { margin:2px 0 0; font:600 var(--fs-lg)/1.2 var(--eade-title); }
-.territory-page .territory-succession-card h4 a { color:var(--eade-ink); text-decoration:none; overflow-wrap:anywhere; }
-.territory-page .territory-succession-card h4 a:hover { color:var(--eade-wine); text-decoration:underline; text-underline-offset:3px; }
+.territory-succession-card h3 { margin:2px 0 0; font:600 var(--fs-lg)/1.2 var(--eade-title); }
+.territory-page .territory-succession-card h3 a { color:var(--eade-ink); text-decoration:none; overflow-wrap:anywhere; }
+.territory-page .territory-succession-card h3 a:hover { color:var(--eade-wine); text-decoration:underline; text-underline-offset:3px; }
 .territory-succession-card p { margin:4px 0 0; font-size:var(--fs-md); line-height:1.5; }
 .territory-succession-condition { color:var(--eade-muted); }
 .territory-succession-condition::before { content:' · '; }

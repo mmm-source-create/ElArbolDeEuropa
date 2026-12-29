@@ -71,7 +71,7 @@ export default function EnglishSuccession({territory: d}) {
     <p className="territory-succession-count" role="status">{rows.length ? `${rows.length} recorded ${rows.length === 1 ? 'term' : 'terms'}` : 'No governments are recorded for this selection.'}</p>
     <div className="territory-succession-columns" data-single={groups.length === 1 || undefined}>{groups.map(t => <SuccessionHouses key={t} en rows={rows.filter(r => r.gobierno.territorio === t)} title={(groups.length > 1 || t !== d.key) && (rows.find(r => r.gobierno.territorio === t)?.gobierno.englishTerritory || t)} first={groups.length > 1 ? 6 : undefined} houseLink={(house, g) => ({nombre: g.englishDynasty || house, href: entityPath('dinastia', house)})}>
       {({persona: p, gobierno: g, solapados, contextoDesde}) => <>
-          <h4><Person persona={p}/></h4>
+          <h3><Person persona={p}/></h3>
           <p>{g.englishTitle}{g.condicion !== 'efectivo' && <span className="territory-succession-condition">{g.englishCondition}</span>}</p>
           {contextoDesde > g.desde && <p className="territory-succession-meta">In this group from {contextoDesde}; the term began earlier.</p>}
           {g.englishNote && <p className="territory-succession-meta">{g.englishNote}</p>}

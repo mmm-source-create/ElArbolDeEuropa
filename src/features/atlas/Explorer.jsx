@@ -604,6 +604,15 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
   const positions = treeLayout.positions;
   const treeViewport = useTreeViewport(scrollRef, zoom, mostrarArbol);
   const renderedTreeUnits = useMemo(() => treeLayout.units.filter(unit => intersectsViewport(unit, treeViewport)), [treeLayout.units, treeViewport]);
+  // One card at a time takes part in Tab: the chosen person or, if it is out of view, the one nearest the centre.
+  // The arrows go to the others, so leaving the tree takes a single key and not hundreds.
+  const tabStopId = useMemo(() => {
+    const boxes = renderedTreeUnits.flatMap(unit => unit.boxes.map(box => ({id: box.id, x: unit.x + unit.width / 2, y: unit.y + unit.height / 2})));
+    if (boxes.some(box => box.id === seleccion?.id)) return seleccion.id;
+    const x = treeViewport ? treeViewport.x + treeViewport.width / 2 : 0, y = treeViewport ? treeViewport.y + treeViewport.height / 2 : 0;
+    const far = box => Math.hypot(box.x - x, box.y - y);
+    return boxes.reduce((near, box) => !near || far(box) < far(near) ? box : near, null)?.id;
+  }, [renderedTreeUnits, seleccion?.id, treeViewport]);
   // The canvas has a minimum width; `people` is where the last person ends.
   const canvasSize = { w: treeLayout.width, h: treeLayout.height, people: treeLayout.units.reduce((end, unit) => Math.max(end, unit.x + unit.width), 0) };
 
@@ -1468,6 +1477,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
         onEnter={h.onEnter}
         onLeave={h.onLeave}
         onClick={h.onClick}
+        tabStop={id === tabStopId}
         showDates={zoom >= 0.65}
         hasDescendants={mode !== "conexion" && (HIJOS_POR_ID[id] || []).length > 0}
         descendantsCollapsed={collapsedSet.has(id)}

@@ -75,7 +75,7 @@ export default function AtlasTreeStage({vm, setGuideOpen, treeListOpen, showMap}
                   inert={treeListOpen ? true : undefined}
                   ref={scrollRef}
                   tabIndex={0}
-                  aria-label={tr('Árbol genealógico. Usa las flechas para desplazarte; + y − para acercar y alejar; Tab para recorrer las personas visibles.','Family tree. Use the arrow keys to move; + and − to zoom; use Tab to visit visible people.')}
+                  aria-label={tr('Árbol genealógico. Usa las flechas para desplazarte; + y − para acercar y alejar; Tab para entrar en una persona y las flechas para pasar a las que tiene cerca.','Family tree. Use the arrow keys to move; + and − to zoom; press Tab to enter a person and the arrow keys to move to those nearby.')}
                   onKeyDown={(event) => {
                     if (event.target !== event.currentTarget) return;
                     const offsets = { ArrowLeft: [-200, 0], ArrowRight: [200, 0], ArrowUp: [0, -150], ArrowDown: [0, 150] };

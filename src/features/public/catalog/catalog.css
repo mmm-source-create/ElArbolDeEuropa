@@ -37,7 +37,7 @@ html[data-eade-catalog="list"] .catalog-view[data-pending] button:last-child { b
 .catalog-tools[data-folded] .catalog-bar { grid-template-columns:minmax(0,1fr) auto auto auto; }
 
 .catalog-filters { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
-.catalog-filters :is(select,input) { box-sizing:border-box; min-width:0; max-width:230px; height:36px; padding:0 30px 0 14px; border:1px solid var(--eade-border-strong); border-radius:var(--r-pill); background-color:transparent; color:var(--eade-ink); font-size:var(--fs-sm); font-weight:600; field-sizing:content; text-overflow:ellipsis; transition:border-color .18s,background-color .18s; }
+.catalog-filters :is(select,input) { box-sizing:border-box; min-width:0; max-width:230px; height:var(--ctl-small); padding:0 30px 0 14px; border:1px solid var(--eade-border-strong); border-radius:var(--r-pill); background-color:transparent; color:var(--eade-ink); font-size:var(--fs-sm); font-weight:600; field-sizing:content; text-overflow:ellipsis; transition:border-color .18s,background-color .18s; }
 .catalog-filters input { width:92px; padding-right:10px; appearance:textfield; }
 .catalog-filters input::placeholder { color:var(--eade-ink); opacity:1; }
 .catalog-filters :is(select,input):hover { border-color:var(--eade-wine); }

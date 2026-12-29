@@ -13,7 +13,7 @@ import ConnectionControls from "../connections/ConnectionControls.jsx";
 import "../connections/TreeExport.jsx";
 import React from "react";
 import {createPortal} from 'react-dom';
-import {useAtlasMobile} from './useAtlasLayout.js';
+import {useAtlasMobile, useAtlasSheet} from './useAtlasLayout.js';
 import { X } from "lucide-react";
 import { TERRITORIOS } from "../../data/territorios.js";
 import { PERSONAS } from "../../data/personas.js";
@@ -57,7 +57,7 @@ const loadEuropeYearView = () => import('./EuropeYearView.jsx');
 const EuropeYearView = React.lazy(loadEuropeYearView);
 
 export default function ExplorerView({ vm, loading = false, loadError = false, onRetry, ready = true }) {
-  const mobile = useAtlasMobile();
+  const mobile = useAtlasMobile(), sheetProfile = useAtlasSheet();
   const [searchOpen,setSearchOpen] = React.useState(false);
   const [guideOpen,setGuideOpen] = React.useState(() => typeof window !== "undefined" && new URLSearchParams(window.location.search).get("tutorial") === "1");
   const [bioSection,setBioSection] = React.useState('resumen');
@@ -105,11 +105,11 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
   }, [siteMenuOpen]);
   // With the profile over half the screen, the person moves to the part of the tree that is left.
   React.useEffect(() => {
-    if (!mobile || sheet !== 'half' || !showTree) return undefined;
+    if (!sheetProfile || sheet !== 'half' || !showTree) return undefined;
     const timer = setTimeout(centrarSeleccion, 340);
     return () => clearTimeout(timer);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [mobile, sheet]);
+  }, [sheetProfile, sheet]);
   const openGuide = () => { guideOpenerRef.current = document.activeElement; setGuideOpen(true); };
   const closeGuide = () => { setGuideOpen(false); requestAnimationFrame(() => (guideOpenerRef.current?.isConnected ? guideOpenerRef.current : toolsMenuRef.current?.querySelector('summary'))?.focus()); };
   const {
@@ -282,7 +282,7 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
     closeOtherToolbarMenus(event.currentTarget);
     setFavoritosOpen(false);
   };
-  const biography = mostrarBiografia && <AtlasBiographyPanel vm={vm} sheet={sheet} setSheet={setSheet} mobile={mobile} bioScrollRef={bioScrollRef} bioSection={bioSection} personaAnteriorId={personaAnteriorId} personaSiguienteId={personaSiguienteId} scrollToBioSection={scrollToBioSection} updateBioSectionOnScroll={updateBioSectionOnScroll} />;
+  const biography = mostrarBiografia && <AtlasBiographyPanel vm={vm} sheet={sheet} setSheet={setSheet} mobile={sheetProfile} bioScrollRef={bioScrollRef} bioSection={bioSection} personaAnteriorId={personaAnteriorId} personaSiguienteId={personaSiguienteId} scrollToBioSection={scrollToBioSection} updateBioSectionOnScroll={updateBioSectionOnScroll} />;
   return (
     <div className={`atlas-loading${siteMenuOpen && mobile ? ' is-site-menu-open' : ''} ${loading ? "loading" : ready ? "loaded" : ""}`} aria-busy={loading}>
       {loading && <span className="atlas-loading-status" role="status">{en ? 'Loading the Atlas…' : 'Cargando el atlas…'}</span>}
@@ -294,6 +294,7 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
       {/* Una sola barra fija: buscar, elegir vista, filtrar y «Más opciones». */}
       <AtlasToolbar vm={vm} mobile={mobile} showTree={showTree} showMap={showMap} closeOtherToolbarMenus={closeOtherToolbarMenus} onToolbarMenuToggle={onToolbarMenuToggle} openGuide={openGuide} toolsMenuRef={toolsMenuRef} filterCount={filterCount} searchOpen={searchOpen} searchResults={searchResults} setSearchOpen={setSearchOpen} siteMenuOpen={siteMenuOpen} onSiteMenu={() => setSiteMenuOpen(open => !open)} />
 
+      {atlasScene !== 'europa' && <h1 className="atlas-visually-hidden">{en ? 'Family tree and map of Europe' : 'Árbol genealógico y mapa de Europa'}</h1>}
       <p className="atlas-visually-hidden" role="status" aria-live="polite">
         {seleccion ? `${en ? 'Selected person' : 'Persona seleccionada'}: ${seleccion.nombre}.` : en ? 'No person selected.' : 'No hay persona seleccionada.'}
         {Number.isFinite(anioGlobal) ? ` ${en ? 'Year' : 'Año'} ${anioGlobal}.` : en ? ' All years.' : ' Todos los años.'}
@@ -322,7 +323,7 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
       <div className="atlas-scenes-track">
       <div className="atlas-traditional" hidden={atlasScene !== 'atlas' && !sceneSliding}>
       <div
-        className={`workspace-grid ${mostrarBiografia && !mobile ? "workspace-layout-right" : "workspace-layout-center"} workspace-no-timeline`}
+        className={`workspace-grid ${mostrarBiografia && !sheetProfile ? "workspace-layout-right" : "workspace-layout-center"} workspace-no-timeline`}
         style={{
           // V5.20 · Anchos fijos: sin redimensionar, sin saltos ni marcos de arrastre.
           "--workspace-right-width": "330px",
@@ -340,7 +341,7 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
           {showMap && atlasScene === 'atlas' && (!showTree || (seleccion && vm.visiblePeople.length > 0)) && <React.Suspense fallback={<section className="workspace-stage workspace-map-stage" aria-busy="true"/>}><AtlasMapStage vm={vm} inset={showTree} /></React.Suspense>}
         </main>
 
-        {!mobile && biography}
+        {!sheetProfile && biography}
 
       </div>
       {mostrarCronologia && atlasScene === 'atlas' && <AtlasTimeline vm={vm}/>}
@@ -353,7 +354,7 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
 
       </StoryWorkspace>
       <AtlasYearBar vm={vm} mobile={mobile}>{mobile && <><AtlasViews vm={vm} mobile showTree={showTree} showMap={showMap}/><AtlasFiltersToggle vm={vm} filterCount={filterCount}/></>}</AtlasYearBar>
-      {mobile && biography && createPortal(<div className="wrap atlas-mobile-profile-root"><div className="workspace-grid">{biography}</div></div>,document.body)}
+      {sheetProfile && biography && createPortal(<div className="wrap atlas-mobile-profile-root"><div className="workspace-grid">{biography}</div></div>,document.body)}
 
       {guideOpen && <AtlasGuide locale={locale} onClose={closeGuide} onAction={tutorialAction} selectedId={seleccion?.id} selectedInTree={Boolean(vm.positions[seleccion?.id])} canExpand={canAddFamily} exampleReady={!historiaActiva && mode === 'view' && atlasScene === 'atlas'} hasFilters={filterCount > 0} onClearFilters={vm.limpiarSoloFiltros} getExportSelection={vm.getExportSelection} favoriteSaved={vm.favoritos.includes('CARLOS5')} shareStatus={vm.shareStatus} ready={ready} />}
       {infoProyecto && createPortal(<ModalProyecto seccion={infoProyecto} onClose={() => setInfoProyecto(null)} persona={seleccion} onStartHistoria={iniciarHistoria} locale={locale} />,
