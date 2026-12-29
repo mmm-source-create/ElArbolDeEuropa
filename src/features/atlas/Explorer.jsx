@@ -49,7 +49,7 @@ import { useSavedViews } from "./useSavedViews.js";
 import { describeView } from "./savedViews.js";
 import { useShareStatus } from "./useShareStatus.js";
 import { useDragScroll } from "./useDragScroll.js";
-import {TREE_ZOOM, clampZoom, useTreeZoom} from './useTreeZoom.js';
+import {TREE_ZOOM, clampZoom, useTreeZoom, zoomFromSearch} from './useTreeZoom.js';
 import { useEvidence } from "./useEvidence.js";
 import {applyEnglishPersonPresentation,englishLabel,englishPresentationReady,loadEnglishPresentation} from '../english/v6/englishRuntime.js';
 
@@ -117,7 +117,7 @@ export default function Explorer({ initialPanel = null, treeBase: TREE_BASE, loa
   const [seleccion, setSeleccion] = useState(() => BY_ID[savedSession?.selectedId]
     || BY_ID[new URLSearchParams(window.location.search).get('persona')] || null);
   const [currentSearchIndex, setCurrentSearchIndex] = useState(savedSession?.currentSearchIndex ?? -1);
-  const [zoom, setZoom] = useState(savedSession?.zoom ?? TREE_ZOOM.base);
+  const [zoom, setZoom] = useState(() => savedSession?.zoom ?? zoomFromSearch(window.location.search) ?? TREE_ZOOM.base);
   const [mode, setMode] = useState(savedSession?.mode ?? "view");
   const [connectionIds, setConnectionIds] = useState(() => (savedSession?.connectionIds || []).filter(id => BY_ID[id]));
   const [connectionCriterion, setConnectionCriterion] = useState(savedSession?.connectionCriterion || "matrimonio");

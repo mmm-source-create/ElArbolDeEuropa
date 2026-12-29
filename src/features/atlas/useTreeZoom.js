@@ -2,6 +2,11 @@ import {useEffect, useRef} from 'react';
 
 export const TREE_ZOOM = {min: 0.4, max: 1.4, base: 1};
 export const clampZoom = value => Math.max(TREE_ZOOM.min, Math.min(TREE_ZOOM.max, value));
+// A link can open the tree at a given size: ?zoom=55, in per cent.
+export const zoomFromSearch = search => {
+  const value = new URLSearchParams(search).get('zoom');
+  return /^\d{2,3}$/.test(value || '') ? clampZoom(Number(value) / 100) : null;
+};
 
 // Scroll that keeps the point under the fingers (or the pointer) still while the scale changes.
 export const anchoredScroll = ({left, top}, point, from, to) => ({
