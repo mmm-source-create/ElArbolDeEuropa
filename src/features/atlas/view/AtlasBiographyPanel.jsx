@@ -23,9 +23,9 @@ import {BY_ID, listaConyuges, listaAmantes, HIJOS_POR_ID, siglosDePersona} from 
 import {rutaEntidadLocalizada, slugPersonaPorLocale} from '../atlasRoutes.js';
 import {slugPublico} from '../../../domain/people/personLabels.js';
 import {nombrePrincipal, sobrenombreDePersona, formatoFechas, nRomano} from '../timelineUtils.js';
-import {useEvidence} from '../useEvidence.js';
+import {usePersonRecord} from '../usePersonRecord.js';
 import SegmentedControl from '../../../ui/SegmentedControl.jsx';
-import {englishLabel,englishProfileFor,englishProfilePortraits} from '../../english/v6/englishRuntime.js';
+import {englishLabel} from '../../english/v6/englishRuntime.js';
 import {localizedPortrait} from '../../english/imageCredits.js';
 import {translatedEquivalent} from '../../english/routes.js';
 
@@ -46,13 +46,15 @@ function BioSection({ title, open, onToggle, children }) {
   );
 }
 
-const DOGES_IN_ORDER = PERSONAS.flatMap(persona => gobiernosDe(persona)
+let doges = null;
+const dogesInOrder = () => doges ||= PERSONAS.flatMap(persona => gobiernosDe(persona)
   .filter(gobierno => gobierno.territorio === 'Venecia' && gobierno.titulo === 'Dogo' && gobierno.condicion === 'efectivo')
   .map(gobierno => ({ persona, gobierno })))
   .sort((a, b) => a.gobierno.desde - b.gobierno.desde || a.gobierno.hasta - b.gobierno.hasta);
 
 function VenetianOfficeSequence({ persona, onSelect, locale='es' }) {
   const en=locale==='en';
+  const DOGES_IN_ORDER = dogesInOrder();
   const index = DOGES_IN_ORDER.findIndex(item => item.persona.id === persona.id);
   if (index < 0) return null;
   const current = DOGES_IN_ORDER[index];
@@ -76,13 +78,16 @@ export default function AtlasBiographyPanel({vm, sheet = 'peek', setSheet, bioSc
   const mesFicha = parseMonth(fechaMes) && Number(fechaMes.slice(0, 4)) === anioGlobal ? fechaMes : null;
   const diaFicha = mesFicha ? civilRange(mesFicha)?.last ?? null : null;
   const en=locale==='en',tr=(es,english)=>en?english:es,term=value=>en?englishLabel(value):value;
-  const portrait=personaBio ? (en ? localizedPortrait(personaBio.id,IMAGENES_PERSONAS[personaBio.id],englishProfilePortraits()) : IMAGENES_PERSONAS[personaBio.id]) : null;
-  const portraitPosition=portrait?.encuadre||portrait?.posicion||'50% 20%';
-  const biographySummary=personaBio ? (en ? englishProfileFor(personaBio.id)?.summary || resumenCortoPersona(personaBio) : resumenCortoPersona(personaBio)) : '';
-  const sheetRef=React.useRef(null),headRef=React.useRef(null);
   const open=sheet!=='peek';
-  // The sources come last: they are asked for once the reader goes past the summary.
-  const evidence=useEvidence(Boolean(personaBio)&&(open||!mobile)&&bioSection!=='resumen');
+  // The record of the person brings their claims and sources, which come last: it is asked for once the reader goes
+  // past the summary. In English it also brings the summary and the credit of the portrait.
+  const {record,failed}=usePersonRecord(personaBio,locale,en||((open||!mobile)&&bioSection!=='resumen'));
+  // The English notes of their crowns and dates are in the record too.
+  const noted=React.useMemo(()=>en&&record?.englishNotes?{...personaBio,englishNotes:record.englishNotes}:personaBio,[en,personaBio,record]);
+  const portrait=personaBio ? (en ? localizedPortrait(personaBio.id,IMAGENES_PERSONAS[personaBio.id],record?.portrait?{[personaBio.id]:record.portrait}:{}) : IMAGENES_PERSONAS[personaBio.id]) : null;
+  const portraitPosition=portrait?.encuadre||portrait?.posicion||'50% 20%';
+  const biographySummary=personaBio ? (en ? record?.summary || (failed ? resumenCortoPersona(personaBio) : '') : resumenCortoPersona(personaBio)) : '';
+  const sheetRef=React.useRef(null),headRef=React.useRef(null);
   const dragged=useProfileSheet(sheetRef,headRef,sheet,setSheet,mobile&&Boolean(personaBio));
   const dates=personaBio&&(Number.isFinite(personaBio.nac)||Number.isFinite(personaBio.muer))?formatoFechas(personaBio).replace(/ [–-] /g,'–'):'';
   return (
@@ -209,7 +214,7 @@ export default function AtlasBiographyPanel({vm, sheet = 'peek', setSheet, bioSc
                   <section id="bio-section-coronas" data-bio-section="coronas" className="bio-scroll-section" aria-labelledby="bio-heading-coronas" tabIndex={-1}>
                     <h4 id="bio-heading-coronas" className="bio-section-heading">{tr('Coronas','Crowns')}</h4>
                   <VenetianOfficeSequence persona={personaBio} onSelect={seleccionarPersonaPorId} locale={locale}/>
-                  <React.Suspense fallback={null}><AtlasCrowns key={personaBio.id} persona={personaBio} anio={anioGlobal} dia={diaFicha} mes={mesFicha} onYearChange={actualizarAnioDesdeRango} locale={locale}/></React.Suspense>
+                  <React.Suspense fallback={null}><AtlasCrowns key={personaBio.id} persona={noted} anio={anioGlobal} dia={diaFicha} mes={mesFicha} onYearChange={actualizarAnioDesdeRango} locale={locale}/></React.Suspense>
                   <BioSection
                     title={tr('Datos y reinados','Data and reigns')}
                     open={bioSectionsOpen.datos}
@@ -260,8 +265,9 @@ export default function AtlasBiographyPanel({vm, sheet = 'peek', setSheet, bioSc
 
                   <section id="bio-section-fuentes" data-bio-section="fuentes" className="bio-scroll-section bio-source-tab" aria-labelledby="bio-heading-fuentes" tabIndex={-1}>
                     <h4 id="bio-heading-fuentes" className="bio-section-heading">{tr('Fuentes','Sources')}</h4>
-                    <DocumentationNotes persona={personaBio} locale={locale}/>
-                    {evidence ? <React.Suspense fallback={<p className="project-muted" role="status">{tr('Cargando las fuentes…','Loading the sources…')}</p>}><EvidencePanel person={personaBio} claims={personaBio.localizedClaims||personaBio.localizeClaims?.()||evidence.personClaims(personaBio)} contextual={evidence.sourcesForPerson(personaBio.id)} personNameById={id=>BY_ID[id]?.nombre} compact locale={locale}/></React.Suspense> : <p className="project-muted" role="status">{tr('Cargando las fuentes…','Loading the sources…')}</p>}
+                    <DocumentationNotes persona={noted} locale={locale}/>
+                    {record ? <React.Suspense fallback={<p className="project-muted" role="status">{tr('Cargando las fuentes…','Loading the sources…')}</p>}><EvidencePanel person={personaBio} claims={en&&record.localizedClaims||record.claims} contextual={record.fuentes} personNameById={id=>BY_ID[id]?.nombre} compact locale={locale}/></React.Suspense>
+                      : <p className="project-muted" role="status">{failed ? tr('No se han podido cargar las fuentes. Están en la ficha completa.','The sources could not be loaded. They are in the full profile.') : tr('Cargando las fuentes…','Loading the sources…')}</p>}
                     <p>{tr('Las fechas y relaciones incompletas se indican en la ficha. Consulta el método y la bibliografía general para interpretar los datos.','Incomplete dates and relationships are identified in the profile. Consult the methodology and general bibliography when interpreting the data.')}</p>
                     <a className="bio-full-profile-link" href={en?'/en/methodology':'/es/fuentes'}>{tr('Fuentes y metodología','Sources and methodology')} <ExternalLink size={14}/></a>
                     <button type="button" className="bio-correction-link" onClick={()=>setInfoProyecto('reportar')}>{tr('Sugerir una corrección documentada','Suggest a documented correction')}</button>

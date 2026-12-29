@@ -18,21 +18,21 @@ export function intersectsViewport(rect, viewport) {
     && rect.y + rect.height >= viewport.y && rect.y <= viewport.y + viewport.height);
 }
 
-// The space that a line of the tree takes, from its path. The router only writes absolute M, L, H, V, C and Q.
+// The space that a line of the tree takes, from its path. The router only writes absolute M, L, H, V, C and Q,
+// with a space between every piece.
 export function pathBounds(d) {
-  let x = 0, y = 0, left = Infinity, top = Infinity, right = -Infinity, bottom = -Infinity;
-  for (const [, command, values] of d.matchAll(/([MLHVCQ])([^MLHVCQ]*)/g)) {
-    const numbers = values.match(/-?\d*\.?\d+(?:e-?\d+)?/g)?.map(Number) || [];
-    const step = command === 'H' || command === 'V' ? 1 : 2;
-    for (let i = 0; i + step <= numbers.length; i += step) {
-      if (command === 'H') x = numbers[i];
-      else if (command === 'V') y = numbers[i];
-      else { x = numbers[i]; y = numbers[i + 1]; }
-      if (x < left) left = x;
-      if (x > right) right = x;
-      if (y < top) top = y;
-      if (y > bottom) bottom = y;
-    }
+  let command = 'M', x = 0, y = 0, second = false, left = Infinity, top = Infinity, right = -Infinity, bottom = -Infinity;
+  for (const token of d.split(' ')) {
+    const number = Number(token);
+    if (Number.isNaN(number)) { command = token; continue; }
+    if (command === 'H') x = number;
+    else if (command === 'V' || second) y = number;
+    else { x = number; second = true; continue; }
+    second = false;
+    if (x < left) left = x;
+    if (x > right) right = x;
+    if (y < top) top = y;
+    if (y > bottom) bottom = y;
   }
   return {x: left, y: top, width: right - left, height: bottom - top};
 }

@@ -6,6 +6,7 @@ import SavedViewsMenu from './SavedViewsMenu.jsx';
 import {SiteMark} from '../../../components/SiteLogo.jsx';
 import {viewTransition} from '../../../ui/motion.js';
 import useReducedMotion from '../../../ui/useReducedMotion.js';
+import {prepareEurope} from '../loadEuropeYearView.js';
 import AtlasSearch from './AtlasTopbar.jsx';
 
 // Tree, map, both or Europe. At the top on a computer; within reach of the thumb on a phone.
@@ -18,7 +19,7 @@ export function AtlasViews({vm, mobile, showTree, showMap}) {
     {value: 'mapa', label: tr('Mapa', 'Map')},
     // A phone shows one canvas at a time.
     ...(mobile ? [] : [{value: 'ambos', label: tr('Los dos', 'Both')}]),
-    {value: 'europa', label: tr('Europa', 'Europe')},
+    {value: 'europa', label: tr('Europa', 'Europe'), onIntent: prepareEurope},
   ];
   const changeView = value => {
     if (value === 'europa') { changeAtlasScene('europa'); return; }

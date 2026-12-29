@@ -4,7 +4,8 @@
 // que se pide después con import()). Falla si pasa del presupuesto o si vuelve
 // a entrar en ese arranque algo que debe llegar aparte:
 //   - src/evidence/atlasEvidence.js (revisiones y fuentes, tras la primera pintura)
-//   - src/features/english/v6/atlasPresentation.js (vocabulario inglés, solo en /en/)
+//   - src/features/english/v6/atlasPresentation.js y atlasNotes.js (textos ingleses: resúmenes y notas)
+//   - src/content/sources.js (bibliografía completa, solo en su ventana)
 // Lee dist/.vite/manifest.json: ejecutar después de `npm run build`.
 // Uso: node scripts/audits/peso-atlas.mjs [--json]
 import fs from 'node:fs';
@@ -15,7 +16,7 @@ import zlib from 'node:zlib';
 // cambios (docs/cambios/) de la rama que lo suba.
 // 15.6.0: bajó de 2,75 a 2,05 (docs/audits/v15-rendimiento.md).
 export const PRESUPUESTO_GZIP_MB = 2.05;
-const APARTE = ['src/evidence/atlasEvidence.js', 'src/features/english/v6/atlasPresentation.js'];
+const APARTE = ['src/evidence/atlasEvidence.js', 'src/evidence/claims.js', 'src/features/english/v6/atlasPresentation.js', 'src/features/english/v6/atlasNotes.js', 'src/features/english/v6/atlasNames.js', 'src/content/sources.js'];
 
 const root = path.resolve(import.meta.dirname, '../..');
 const dist = path.join(root, 'dist');

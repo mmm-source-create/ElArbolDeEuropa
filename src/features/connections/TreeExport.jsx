@@ -4,6 +4,7 @@ import {createPortal} from 'react-dom';
 import {Download,X} from 'lucide-react';
 import {treeSvg,svgToPng,downloadBlob} from './treeExport.js';
 import {exportFilename,openPrint,educationalDocuments,embedCode} from './printExport.js';
+import {loadEnglishProfiles} from '../english/v6/englishRuntime.js';
 import {loadEvidence} from '../../evidence/evidenceRuntime.js';
 import './connections.css';
 export default function TreeExport({getSelection,label,locale='es'}){
@@ -21,7 +22,7 @@ export default function TreeExport({getSelection,label,locale='es'}){
  },[selection,margin,count]);
  async function save(format){setBusy(true);setStatus('');try{if(!scene)throw Error(tr('No hay una vista preparada.','No view is ready.'));const blob=format==='svg'?new Blob([scene.svg],{type:'image/svg+xml;charset=utf-8'}):await svgToPng(scene);downloadBlob(blob,`${exportFilename(selection.title)}.${format}`);setStatus(`${tr('Archivo','File')} ${format.toUpperCase()} ${tr('preparado.','ready.')}`);}catch(error){setStatus(error.message);}finally{setBusy(false);}}
  // 9.3: the bibliography of the documents comes with the evidence, downloaded apart.
- async function educational(part){try{await loadEvidence();const docs=educationalDocuments(selection,locale);downloadBlob(new Blob([docs[part]],{type:'text/html;charset=utf-8'}),`${exportFilename(selection.title)}-${part==='activity'?(en?'activity':'actividad'):(en?'answers':'respuestas')}.html`);setStatus(tr('Documento preparado para abrir e imprimir o guardar como PDF.','Document ready to open, print, or save as PDF.'));}catch(e){setStatus(e.message);}}
+ async function educational(part){try{await Promise.all([loadEvidence(),en?loadEnglishProfiles():null]);const docs=educationalDocuments(selection,locale);downloadBlob(new Blob([docs[part]],{type:'text/html;charset=utf-8'}),`${exportFilename(selection.title)}-${part==='activity'?(en?'activity':'actividad'):(en?'answers':'respuestas')}.html`);setStatus(tr('Documento preparado para abrir e imprimir o guardar como PDF.','Document ready to open, print, or save as PDF.'));}catch(e){setStatus(e.message);}}
  return <><button className="nav-btn" type="button" title={tr('Exportar el árbol','Export the tree')} aria-label={tr('Exportar el árbol','Export the tree')} onClick={open}><Download size={14} aria-hidden="true"/>{label && <span>{label}</span>}</button>{typeof document!=='undefined'&&createPortal(<dialog className="tree-export-dialog" ref={dialog} aria-labelledby="tree-export-title">
   <button className="tree-export-close" aria-label={tr('Cerrar exportación','Close export')} onClick={()=>dialog.current.close()}><X size={16}/></button>
   <h2 id="tree-export-title">{tr('Guardar, enseñar y compartir','Save, teach and share')}</h2><p>{tr('Revisa el contenido antes de descargar. Los archivos incluyen nombres completos, fechas y una leyenda.','Review the content before downloading. Files include full names, dates and a legend.')}</p>

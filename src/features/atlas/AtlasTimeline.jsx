@@ -7,6 +7,7 @@ import {BY_ID} from '../../domain/genealogy/relations.js';
 import {TIMELINE_SCALES} from './atlasModel.js';
 import {governmentSummary} from '../../domain/government/governmentPresentation.js';
 import './atlas-timeline.css';
+import {useEnglishNotes} from '../english/v6/useEnglishNotes.js';
 import {englishLabel,englishNote} from '../english/v6/englishRuntime.js';
 import {eventPagesByAtlasId} from '../../content/eventos/eventLinks.js';
 // 8.2.0: the chronology events that have a page of their own link it from their detail.
@@ -19,6 +20,7 @@ const TOUCH=()=>typeof window!=='undefined'&&Boolean(window.matchMedia?.('(point
 export default function AtlasTimeline({vm}) {
  const {timelineMode:mode,setTimelineMode, timelineScaleIndex:scaleIndex,setTimelineScaleIndex,tlScrollRef:scrollRef,timelineListRef:listRef,timelineVirtual:virtual,anioGlobal:year,actualizarAnioDesdeRango:onYear,locale,seleccion,seleccionarPersonaPorId,seleccionarEvento:onEvent,eventoSeleccionado:event,setEventoSeleccionadoId,timelinePeople,eventosOrdenados:allEvents,timelinePxPerYear:scale,timelineTrackWidth:width}=vm;
  const en=locale==='en',tr=(es,english)=>en?english:es,term=value=>en?englishLabel(value):value,note=value=>en?englishNote(value):value;
+ useEnglishNotes(en&&Boolean(event));
  const modes=en?MODES.map((item,index)=>({...item,label:['People','Events','Both'][index]})):MODES;
  const onSelect=id=>seleccionarPersonaPorId(id,{abrirAtlas:vm.atlasScene==='europa'});
  const [hidden,setHidden]=useState(()=>new Set()),[cursor,setCursor]=useState(null);

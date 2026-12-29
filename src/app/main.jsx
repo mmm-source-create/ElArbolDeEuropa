@@ -33,6 +33,8 @@ window.addEventListener('vite:preloadError', event => {
 
 const root=document.getElementById("root");
 const renderApp=()=>import("./App.jsx").then(({default:App})=>{
+  // An Atlas link hid the static page of its address (preferences-bootstrap.js): it goes before the place is shown.
+  if(document.documentElement.dataset.eadeBoot){root.replaceChildren();delete document.documentElement.dataset.eadeBoot;}
   createRoot(root).render(<React.StrictMode><App/></React.StrictMode>);
 });
 // 6.3.0: the entry point imports no page module. Its code loads

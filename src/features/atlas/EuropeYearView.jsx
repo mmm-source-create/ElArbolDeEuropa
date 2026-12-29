@@ -21,6 +21,7 @@ import {governmentSummary} from '../../domain/government/governmentPresentation.
 import {IMAGENES_PERSONAS} from '../../data/imagenesPersonas.js';
 import {responsiveImage} from '../../utils/responsiveImage.js';
 import {slugPublico} from '../../domain/people/personLabels.js';
+import {useEnglishNotes} from '../english/v6/useEnglishNotes.js';
 import {englishLabel,englishNote} from '../english/v6/englishRuntime.js';
 import {translatedEquivalent} from '../english/routes.js';
 import {englishStoryTitle, englishProtagonistReason} from '../english/europePresentation.js';
@@ -48,6 +49,7 @@ const jumpTo=id=>document.getElementById(id)?.closest('section')?.scrollIntoView
 
 export default function EuropeYearView({year,month=null,onSelect,onEvent,onYearChange,onDateChange,timeline,locale='es',viewState,onViewStateChange}) {
  const en=locale==='en',tr=(es,english)=>en?english:es,term=value=>en?englishLabel(value):value,note=value=>en?englishNote(value):value;
+ useEnglishNotes(en);
  const [localView,setLocalView]=useState({peopleLimit:8,eventCategory:'all',governmentQuery:'',governmentRegion:'all'});
  const view=viewState || localView;
  const updateView=patch=>onViewStateChange ? onViewStateChange(patch) : setLocalView(value=>({...value,...patch}));

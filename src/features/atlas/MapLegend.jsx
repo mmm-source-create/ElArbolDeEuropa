@@ -5,6 +5,7 @@ import {SATELLITE_CLASSES, SATELLITE_OVERLORD} from '../../cartography/napoleoni
 import {SPHERES, SPHERE_CLASSES} from '../../cartography/sphereRelations.js';
 import {MAP_READING_GUIDE} from '../../content/mapReadingGuide.js';
 import {formatMonth} from '../../domain/time/atlasDate.js';
+import {useEnglishNotes} from '../english/v6/useEnglishNotes.js';
 import {englishLabel,englishNote} from '../english/v6/englishRuntime.js';
 
 // What each sign means, with the kinds of authority that are drawn with it.
@@ -23,6 +24,7 @@ const wide = () => typeof window !== 'undefined' && Boolean(window.matchMedia?.(
 export default function MapLegend({side, inert, panorama, locale, seleccion, anioGlobal, month, lands, showEmpire, mosaicCounts, activeGroups, showDependencies, setShowDependencies, imperialReferenceActive, hasImperialOffice}) {
   const en=locale==='en',tr=(es,english)=>en?english:es,term=value=>en?englishLabel(value):value,note=value=>en?englishNote(value):value;
   const [open, setOpen] = useState(() => !panorama && wide());
+  useEnglishNotes(en&&open);
   const kinds = new Set(lands.flatMap(land => land.kinds));
   const signs = SIGNS.filter(([id, used]) => panorama ? !['delegated', 'mixed'].includes(id) : id !== 'solid' && used.some(kind => kinds.has(kind)));
   return <details className={`mapa-color-legend is-${side}`} inert={inert} open={open} onToggle={event => { if (event.target === event.currentTarget) setOpen(event.currentTarget.open); }}>

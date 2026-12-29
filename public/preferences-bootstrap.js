@@ -17,6 +17,7 @@
   // 7.9.0: a link that opens the Atlas (?atlas=1, or a panel of the home page)
   // is served the static page of its path. Hide that page until the application
   // replaces it, so the home page or a profile no longer flashes for an instant.
+  // Out of the layout, its images are not downloaded either.
   try {
     const params = new URLSearchParams(location.search);
     // The indexes open in the reader's last view, as a list or a gallery, from the first paint.
@@ -40,7 +41,7 @@
     if (params.get('atlas') === '1' || homePanel) {
       root.dataset.eadeBoot = 'atlas';
       const style = document.createElement('style');
-      style.textContent = 'html[data-eade-boot="atlas"] #root{visibility:hidden}';
+      style.textContent = 'html[data-eade-boot="atlas"] #root{display:none}';
       document.head.appendChild(style);
       // Never leave the page hidden if the application fails to start.
       setTimeout(() => { delete root.dataset.eadeBoot; }, 8000);

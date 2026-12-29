@@ -1069,7 +1069,6 @@ function computeColumnCandidates(rowsData, positions, canvasWidth, rowStart, row
 function claimColumn(candidates, targetX, claims, yStart, yEnd, familyKey) {
   const lo = Math.min(yStart, yEnd);
   const hi = Math.max(yStart, yEnd);
-  const sorted = candidates.slice().sort((a, b) => Math.abs(a - targetX) - Math.abs(b - targetX));
 
   // Una columna visual pertenece a UNA sola familia. La única excepción son
   // los grupos del mismo familyKey: hermanos completos que han quedado en
@@ -1088,9 +1087,23 @@ function claimColumn(candidates, targetX, claims, yStart, yEnd, familyKey) {
     return conflicts;
   };
 
-  let selected = sorted.find((x) => conflictsFor(x) === 0);
+  const isFree = (x) => !claims.some((claim) => claim.familyKey !== familyKey && Math.abs(x - claim.x) < TREE_COLUMN_STEP * 0.82);
+
+  // The candidates come in order, so the nearest free one is found walking outwards from the target.
+  let right = 0;
+  for (let end = candidates.length; right < end;) {
+    const middle = (right + end) >>> 1;
+    if (candidates[middle] < targetX) right = middle + 1;
+    else end = middle;
+  }
+  let left = right - 1, selected;
+  while (selected === undefined && (left >= 0 || right < candidates.length)) {
+    const takeLeft = right >= candidates.length || (left >= 0 && targetX - candidates[left] <= candidates[right] - targetX);
+    const x = takeLeft ? candidates[left--] : candidates[right++];
+    if (isFree(x)) selected = x;
+  }
   if (!Number.isFinite(selected)) {
-    selected = sorted
+    selected = candidates.slice().sort((a, b) => Math.abs(a - targetX) - Math.abs(b - targetX))
       .map((x) => ({ x, conflicts: conflictsFor(x), distance: Math.abs(x - targetX) }))
       .sort((a, b) => a.conflicts - b.conflicts || a.distance - b.distance)[0]?.x;
   }
@@ -1146,6 +1159,13 @@ export function routeFamilyConnectors({ groupsByRow, positions, pairContacts, ge
   });
 
   const verticalClaims = [];
+  // The free columns depend only on the rows that the line crosses.
+  const columnsByRows = new Map();
+  const columnsBetween = (from, to) => {
+    const key = `${from}:${to}`;
+    if (!columnsByRows.has(key)) columnsByRows.set(key, computeColumnCandidates(rows, positions, canvasWidth, from, to));
+    return columnsByRows.get(key);
+  };
   Object.values(groupsByFamily).forEach((familyGroups) => {
     const first = familyGroups[0];
     const parentCenters = first.parentIds.map((id) => positions[id].x + positions[id].w / 2);
@@ -1182,7 +1202,7 @@ export function routeFamilyConnectors({ groupsByRow, positions, pairContacts, ge
     // su referencia es exclusivamente el anclaje real de los progenitores.
     const deepestChildRow = Math.max(...nonDirect.map((group) => group.childRow));
     const deepestGroup = nonDirect.find((group) => group.childRow === deepestChildRow) || nonDirect[nonDirect.length - 1];
-    const candidates = computeColumnCandidates(rows, positions, canvasWidth, first.parentRow + 1, deepestChildRow - 1);
+    const candidates = columnsBetween(first.parentRow + 1, deepestChildRow - 1);
     const sharedTrunkX = claimColumn(
       candidates,
       anchorX,

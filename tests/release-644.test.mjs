@@ -14,9 +14,9 @@ import {COLLECTIVE_AUTHORITIES} from '../src/cartography/politicalMapIndex.js';
 import {englishLabel, englishNote} from '../src/features/english/v6/atlasPresentation.js';
 import {englishStoryTitle, englishProtagonistReason} from '../src/features/english/europePresentation.js';
 import {HISTORIAS} from '../src/data/historias.js';
-import {loadEnglishPresentation} from '../src/features/english/v6/englishRuntime.js';
+import {loadEnglishPresentation, loadEnglishNotes} from '../src/features/english/v6/englishRuntime.js';
 // 9.3: the Atlas views read the English vocabulary once it has been loaded.
-await loadEnglishPresentation();
+await Promise.all([loadEnglishPresentation(), loadEnglishNotes()]);
 import {TRANSLATED_STORIES} from '../src/features/english/translatedRoutes.js';
 import {englishRoute} from '../src/features/english/routes.js';
 

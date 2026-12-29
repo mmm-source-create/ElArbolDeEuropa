@@ -1,7 +1,7 @@
 import {Check, X, ArrowRight, ExternalLink} from "lucide-react";
 import {IMAGENES_PERSONAS} from "../../data/imagenesPersonas.js";
 import {responsiveImage} from "../../utils/responsiveImage.js";
-import {englishLabel} from '../english/v6/atlasPresentation.js';
+import {englishLabel} from '../english/v6/atlasNames.js';
 function RetratoOpcion({ persona }) {
   const imagen = persona ? IMAGENES_PERSONAS[persona.id] : null;
   if (!imagen) return <span className="desafio-option-monogram">{persona?.nombre?.slice(0, 1) || "?"}</span>;

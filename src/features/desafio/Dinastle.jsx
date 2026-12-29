@@ -5,7 +5,7 @@ import {normalizarBusquedaPublica} from '../../domain/people/personLabels.js';
 import {buildDinastleModel,dinastleDay,dayNumber,restoreDinastle,submitDinastle,compareDinastle,dinastleShare,DINASTLE_MAX} from './dinastleEngine.js';
 import './dinastle.css';
 import {rutaEntidadLocalizada,slugPersonaPorLocale} from '../atlas/atlasRoutes.js';
-import {englishLabel} from '../english/v6/atlasPresentation.js';
+import {englishLabel} from '../english/v6/atlasNames.js';
 
 const STORAGE_KEY='eade.dinastle.v1';
 const columns=['Casa','Territorios vinculados','Función','Nacimiento','Vínculo'];
