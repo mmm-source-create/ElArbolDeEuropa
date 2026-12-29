@@ -31,7 +31,10 @@ html[data-eade-theme] .wrap.wrap.wrap .atlas-tools-menu>summary:is(:hover,:focus
 
 /* 2 · Año al pie */
 html[data-eade-theme] .wrap.wrap.wrap .atlas-year-dock{position:sticky;bottom:0;z-index:30;min-height:56px;box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr);align-items:center;padding:8px 0;background:var(--eade-paper)}
-html[data-eade-theme] .wrap.wrap.wrap .atlas-year-dock .workspace-toolbar-year{grid-column:1;margin:0;padding:0;border:0;background:none;box-shadow:none;grid-template-columns:auto minmax(0,1fr)}
+html[data-eade-theme] .wrap.wrap.wrap .atlas-year-dock .workspace-toolbar-year{grid-column:1;margin:0;padding:0;border:0;background:none;box-shadow:none;grid-template-columns:var(--year-heading,262px) minmax(0,1fr)}
+/* The heading has a fixed width, that of its longest date, so the line of years never changes its length. */
+html[data-eade-theme] .wrap.wrap.wrap .atlas-year-dock .toolbar-label{white-space:nowrap}
+html[data-eade-theme] .wrap.wrap.wrap .atlas-year-dock .global-year-header-date{font-weight:500;color:var(--eade-muted)}
 html[data-eade-theme] .wrap.wrap.wrap .atlas-year-dock .global-year-heading-row{gap:1px}
 html[data-eade-theme] .wrap.wrap.wrap .atlas-year-dock .global-year-header-summary{font-size:var(--fs-xs);white-space:nowrap}
 html[data-eade-theme] .wrap.wrap.wrap .atlas-year-dock .global-year-control-inline{grid-template-columns:minmax(0,1fr) auto auto;grid-template-rows:auto;align-items:center;gap:8px;margin:0;padding:0;border:0;background:none}

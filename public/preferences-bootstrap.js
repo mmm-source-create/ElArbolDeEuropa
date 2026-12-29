@@ -21,6 +21,19 @@
     const params = new URLSearchParams(location.search);
     // The indexes open in the reader's last view, as a list or a gallery, from the first paint.
     if ((params.get('vista') || localStorage.getItem('eade.catalog.view')) === 'list') root.dataset.eadeCatalog = 'list';
+    // The stories open with the one being read, or with the filters of the address. The static page knows neither:
+    // it keeps their place empty until the application fills it, instead of showing other stories first.
+    if (/^\/(es\/historias|en\/stories)\/?$/.test(location.pathname)) {
+      let progress = null;
+      try { progress = JSON.parse(localStorage.getItem('eade.storyProgress.v1')); } catch { /* Nothing under way. */ }
+      const reading = Object.values(progress || {}).some(story => Array.isArray(story?.read) && story.read.length);
+      const filtered = ['coleccion', 'q', 'siglo', 'lectura', 'orden'].some(key => params.has(key));
+      if (reading || filtered) {
+        root.dataset.eadeStories = filtered ? 'filtered' : 'reading';
+        // Never leave them hidden if the application fails to start.
+        setTimeout(() => { delete root.dataset.eadeStories; }, 8000);
+      }
+    }
     // The statistics left the Atlas for a page of their own.
     if (['estadisticas', 'cobertura'].includes(params.get('panel'))) location.replace(/^\/en(\/|$)/.test(location.pathname) ? '/en/statistics' : '/es/estadisticas');
     const homePanel = /^\/(es|en)?\/?$/.test(location.pathname) && (params.has('panel') || params.has('persona'));

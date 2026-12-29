@@ -43,11 +43,11 @@ export function AtlasYearBar({vm, mobile = false, children}) {
           <button type="button" className="atlas-year-chip" aria-expanded={yearOpen} aria-controls="atlas-year-controls" aria-label={`${en?'Year':'Año'}: ${Number.isFinite(anioGlobal) ? anioGlobal : en?'all':'todos'}`} onClick={() => setYearOpen(open => !open)}><CalendarDays size={16} aria-hidden="true"/><span>{Number.isFinite(anioGlobal) ? anioGlobal : en?'Year':'Año'}</span></button></div>}
         <section id="atlas-year-controls" className="workspace-toolbar-year" hidden={mobile && !yearOpen}>
           <div className="global-year-heading-row">
-            <div className="toolbar-label sk" style={{"--sk-index":0}}>{en?'Global year':'Año global'}</div>
+            <div className="toolbar-label sk" style={{"--sk-index":0}}>{en?'Global year':'Año global'}{showMonths&&fechaMes?<span className="global-year-header-date"> · {en?'end of':'a final de'} {formatMonth(fechaMes,locale)}</span>:null}</div>
 
             {Number.isFinite(anioGlobal) && (
               <span className="global-year-header-summary">
-                {personasVivasEnAnio.length} {en?'alive':'vivas'} · {gobernantesActivosEnAnio.length} {en?'ruling':'gobernando'}{showMonths&&fechaMes?<> · <b>{en?'end of':'a final de'} {formatMonth(fechaMes,locale)}</b></>:null}
+                {personasVivasEnAnio.length} {en?'alive':'vivas'} · {gobernantesActivosEnAnio.length} {en?'ruling':'gobernando'}
               </span>
             )}
           </div>
