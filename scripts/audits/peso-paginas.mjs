@@ -16,7 +16,7 @@ export const BUDGETS_KB = {
   person: 220, story: 170, dynasty: 190, territory: 175, home: 175, info: 130,
   englishPerson: 220, englishStory: 170, englishDynasty: 190, englishTerritory: 175, englishHome: 175, englishInfo: 130, englishChallenge: 150,
   people: 160, dynasties: 160, territories: 160, stories: 160, peopleIndex: 130, statistics: 140, dhAwards: 140,
-  day: 140, event: 150, events: 150, year: 150, years: 150,
+  day: 140, event: 150, events: 150, year: 150, years: 150, question: 150, questions: 150,
 };
 // The large databases, complete lists and evidence: a page brings its part in its own data.
 const FORBIDDEN = [

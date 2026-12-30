@@ -8,6 +8,7 @@ import {statisticsLocale} from '../features/public/statisticsRoutes.js';
 import {dhLocale} from '../features/public/dhAwards.js';
 import {eventFromCatalogSlug, EVENT_INDEX_SLUG} from '../content/eventos/rutas.js';
 import {yearFromCatalogSlug, YEAR_INDEX_SLUG} from '../content/anios/rutas.js';
+import {questionFromCatalogSlug, QUESTION_INDEX_SLUG} from '../content/preguntas/rutas.js';
 
 const record = ({slug, chapter, data}) => ({slug, chapter, initialData: data});
 const localized = ({data, path}) => ({data, locale: /^\/en(\/|$)/.test(path) ? 'en' : 'es'});
@@ -39,6 +40,8 @@ export const PAGES = {
   events: {source: 'src/features/public/EventPage.jsx', load: () => import('../features/public/EventPage.jsx').then(module => ({default: module.EventsIndexPage})), props: localized},
   year: {source: 'src/features/public/YearPage.jsx', load: () => import('../features/public/YearPage.jsx'), props: localized},
   years: {source: 'src/features/public/YearPage.jsx', load: () => import('../features/public/YearPage.jsx').then(module => ({default: module.YearsIndexPage})), props: localized},
+  question: {source: 'src/features/public/QuestionPage.jsx', load: () => import('../features/public/QuestionPage.jsx'), props: localized},
+  questions: {source: 'src/features/public/QuestionPage.jsx', load: () => import('../features/public/QuestionPage.jsx').then(module => ({default: module.QuestionsIndexPage})), props: localized},
 };
 
 const KINDS = {persona: 'person', historia: 'story', dinastia: 'dynasty', territorio: 'territory'};
@@ -66,5 +69,7 @@ function catalogKey(slug) {
   if (Object.values(EVENT_INDEX_SLUG).includes(slug)) return 'events';
   if (yearFromCatalogSlug(slug)) return 'year';
   if (Object.values(YEAR_INDEX_SLUG).includes(slug)) return 'years';
+  if (questionFromCatalogSlug(slug)) return 'question';
+  if (Object.values(QUESTION_INDEX_SLUG).includes(slug)) return 'questions';
   return null;
 }

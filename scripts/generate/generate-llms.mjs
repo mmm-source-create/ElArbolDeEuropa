@@ -57,6 +57,7 @@ Data caveats: a missing person or relationship does not mean it did not exist; i
 - [Territories](${url('/en/territories')}): kingdoms, duchies and other polities with their rulers.
 - [Stories](${url('/en/stories')}): guided historical journeys.
 - [Today in History](${url('/en/today-in-history/1-january')}): births, deaths and events for each day of the year.
+- [Questions of history](${url('/en/questions')}): short answers with a family tree and sources, such as how two monarchs were related or how a throne was inherited.
 - [Interactive Atlas](${url('/en?atlas=1')}): family tree, map of Europe by year and timeline (requires JavaScript).
 
 ## Explorar (español)
@@ -65,6 +66,7 @@ Data caveats: a missing person or relationship does not mean it did not exist; i
 - [Personas](${url('/es/personas')}): catálogo con buscador; [índice de la A a la Z](${url('/es/personas/indice')}).
 - [Dinastías](${url('/es/dinastias')}), [Territorios](${url('/es/territorios')}) e [Historias](${url('/es/historias')}).
 - [Hoy en la Historia](${url('/es/hoy-en-la-historia/1-de-enero')}): efemérides de cada día del año.
+- [Preguntas de historia](${url('/es/preguntas')}): respuestas breves con su árbol y sus fuentes.
 - [Atlas interactivo](${url('/es?atlas=1')}): árbol genealógico, mapa de Europa por años y cronología.
 
 ## About and sources

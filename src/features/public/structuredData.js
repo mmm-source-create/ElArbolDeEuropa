@@ -8,6 +8,7 @@ import {INFO_META} from './infoPages.js';
 import {STATISTICS_META, statisticsLocale} from './statisticsRoutes.js';
 import {DH_META, dhLocale} from './dhAwards.js';
 import {yearFromCatalogSlug, YEAR_INDEX_SLUG} from '../../content/anios/rutas.js';
+import {questionFromCatalogSlug, QUESTION_INDEX, QUESTION_INDEX_SLUG} from '../../content/preguntas/rutas.js';
 import {homeMapImage} from './homeMapAssets.js';
 import {authorityLinks} from './authorityLinks.js';
 
@@ -203,6 +204,8 @@ export function pageJsonLd(page, meta, site) {
   if (kind === 'catalogo' && /^(evento|event)-/.test(page.slug) && data?.path) return eventJsonLd(data, options);
   if (kind === 'catalogo' && yearFromCatalogSlug(page.slug) && data?.path) return yearJsonLd(data, options);
   if (kind === 'catalogo' && (page.slug === YEAR_INDEX_SLUG.es || page.slug === YEAR_INDEX_SLUG.en)) return yearsIndexJsonLd(data, {...options, name: meta.title});
+  if (kind === 'catalogo' && questionFromCatalogSlug(page.slug) && data?.path) return questionJsonLd(data, options);
+  if (kind === 'catalogo' && Object.values(QUESTION_INDEX_SLUG).includes(page.slug)) return yearsIndexJsonLd(data, {...options, name: meta.title});
   if (kind === 'catalogo') {
     const date = dayFromPath(meta.path);
     if (date) return dayJsonLd(data, options, date);
@@ -263,6 +266,19 @@ export function yearJsonLd(data, {path, description, siteUrl}) {
       ...(people.length ? {mentions: people} : {}),
     }}),
     breadcrumbs([[en ? 'Home' : 'Inicio', en ? '/en' : '/es'], [en ? 'Europe year by year' : 'Europa por años', en ? '/en/europe' : '/es/europa'], [String(data.anio), path]], siteUrl),
+  ]};
+}
+// V17: a question page answers one question. It is a web page with its question and its short answer, not a list of
+// frequent questions nor a forum, so it does not claim to be a FAQPage or a QAPage.
+export function questionJsonLd(data, {path, description, siteUrl}) {
+  const en = path.startsWith('/en/'), url = absolute(path, siteUrl);
+  const people = relatives(data.personas, en ? 'en' : 'es', siteUrl);
+  return {'@context': 'https://schema.org', '@graph': [
+    webPage('WebPage', {url, name: data.nombre, description, locale: en ? 'en' : 'es', cited: citations(data.fuentes), siteUrl, extra: {
+      mainEntity: {'@type': 'Question', name: data.nombre, acceptedAnswer: {'@type': 'Answer', text: data.resumen, url}},
+      ...(people.length ? {mentions: people} : {}),
+    }}),
+    breadcrumbs([[en ? 'Home' : 'Inicio', en ? '/en' : '/es'], [en ? 'Questions' : 'Preguntas', QUESTION_INDEX[en ? 'en' : 'es']], [data.nombre, path]], siteUrl),
   ]};
 }
 export function yearsIndexJsonLd(data, {path, description, siteUrl, name}) {
