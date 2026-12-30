@@ -52,7 +52,7 @@ export function validatePage(page) {
  if(page.kind==='catalogo'&&dhLocale(page.slug))return Array.isArray(page.data.line)&&page.data.line.length>0&&page.data.places>page.data.ancestors;
  if(page.kind==='catalogo'&&eventFromCatalogSlug(page.slug))return Array.isArray(page.data.secciones)&&page.data.secciones.length>0&&Array.isArray(page.data.fuentes)&&page.data.fuentes.length>0&&typeof page.data.fecha?.valor==='string';
  if(page.kind==='catalogo'&&yearFromCatalogSlug(page.slug))return Array.isArray(page.data.secciones)&&page.data.secciones.length>0&&Array.isArray(page.data.fuentes)&&page.data.fuentes.length>0&&Array.isArray(page.data.gobernantes)&&page.data.anio===yearFromCatalogSlug(page.slug).year;
- if(page.kind==='catalogo'&&questionFromCatalogSlug(page.slug))return ['secciones','fuentes','figuras','personas'].every(k=>Array.isArray(page.data[k])&&page.data[k].length>0)&&Array.isArray(page.data.grafico?.nodes);
+ if(page.kind==='catalogo'&&questionFromCatalogSlug(page.slug))return ['secciones','fuentes','figuras','personas'].every(k=>Array.isArray(page.data[k])&&page.data[k].length>0)&&Array.isArray(page.data.grafico?.nodes||page.data.grafico?.filas);
  if(page.kind==='catalogo')return page.slug==='inicio'?typeof page.data.stats==='object'&&page.data.stats!==null:Array.isArray(page.data.items)&&page.data.items.length>0;
  if(page.kind==='persona')return typeof page.data.id==='string'&&Array.isArray(page.data.gobiernos)&&Array.isArray(page.data.fuentes)&&!['reinados','reinado','conyuge','conyuge2'].some(field=>Object.hasOwn(page.data,field));
  if(page.kind==='dinastia')return ['miembros','ramas','gobiernos','fuentes','territorios','protagonistas'].every(k=>Array.isArray(page.data[k]));

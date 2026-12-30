@@ -106,6 +106,7 @@ const EN = {
 };
 const joinEs = ([one, two]) => two ? `${one} ${/^h?[ií](?![aeo])/i.test(two) ? 'e' : 'y'} ${two}` : one;
 const joinEn = ([one, two]) => two ? `${one} and ${two}` : one;
+export const joinNames = (names, locale) => (locale === 'en' ? joinEn : joinEs)(names);
 
 // The words of a tie. `name` and `sex` take an identifier. Returns {short, text}: the answer in one line, and the
 // sentence that explains it.

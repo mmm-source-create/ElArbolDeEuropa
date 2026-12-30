@@ -19,6 +19,8 @@ export const QUESTION_INDEX = Object.freeze({es: '/es/preguntas', en: '/en/quest
 export const QUESTION_INDEX_SLUG = Object.freeze({es: 'preguntas', en: 'questions'});
 export const questionPath = (route, locale) => `${QUESTION_BASE[locale]}/${route[locale]}`;
 export const questionCatalogSlug = (route, locale) => `${locale === 'en' ? 'question' : 'pregunta'}-${route[locale]}`;
+// The picture shown when the page is shared, drawn by scripts/assets/question-cards.mjs.
+export const questionCard = (route, locale) => `/preguntas-img/${route.id}-${locale}.jpg`;
 export const questionRouteById = id => QUESTION_ROUTES.find(route => route.id === id) || null;
 
 // The question a path names, with its locale, or null.

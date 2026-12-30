@@ -15,7 +15,8 @@ const loadImage = src => new Promise(resolve => { const image = new Image(); ima
 
 // Words into lines that fit, balanced so that the last one is never a single word when it can be avoided.
 export function wrapText(measure, text, width) {
-  const words = String(text).split(/\s+/).filter(Boolean);
+  // «Eduardo III» never breaks before its number.
+  const words = String(text).replace(/ (?=[IVX]+\b)/g, '\u00a0').split(/[ \n]+/).filter(Boolean);
   const fill = limit => { const lines = []; for (const word of words) { const line = lines.at(-1); if (line !== undefined && measure(`${line} ${word}`) <= limit) lines[lines.length - 1] = `${line} ${word}`; else lines.push(word); } return lines; };
   const lines = fill(width);
   if (lines.length < 2) return lines;
@@ -58,11 +59,14 @@ function drawTree(ctx, card, x, y, w, h) {
   }
   ctx.setLineDash([]);
   const boxW = cellW - Math.max(24, Math.min(48, cellW * .16)), boxH = Math.min(cellH * .7, 92);
+  const labelOf = (node, size) => fitText(ctx, people.get(node.id).corto || people.get(node.id).nombre, {family: SANS, size, min: 13, width: boxW - 16, max: boxH > 52 ? 2 : 1});
+  // One size for every name of the tree.
+  const size = Math.max(14, Math.min(...scene.nodes.map(node => labelOf(node, Math.min(30, Math.round(boxH * .42))).size)));
   for (const node of scene.nodes) {
-    const person = people.get(node.id), end = scene.ends.includes(node.id);
+    const end = scene.ends.includes(node.id);
     const bx = left + (node.x + .5) * cellW - boxW / 2, by = top + (node.y + .5) * cellH - boxH / 2;
     box(ctx, bx, by, boxW, boxH, 8); ctx.fillStyle = end ? C.wine : C.bright; ctx.fill(); ctx.lineWidth = 2; ctx.strokeStyle = end ? C.wine : C.border; ctx.stroke();
-    const label = fitText(ctx, person.corto || person.nombre, {family: SANS, size: Math.min(30, Math.round(boxH * .42)), min: 14, width: boxW - 20, max: boxH > 52 ? 2 : 1});
+    const label = labelOf(node, size);
     writeLines(ctx, label, bx + boxW / 2, by + (boxH - label.lines.length * label.size * 1.15) / 2 + label.size * .06, 1.15, end ? C.cream : C.ink);
   }
 }
@@ -88,14 +92,22 @@ export async function drawConnectionCard(canvas, card, format = 'post') {
   };
   if (wide) {
     drawLogo(M, 44, 48); url(W - M, 78, 'right');
-    const half = tree ? 560 : W - 2 * M, title = fitText(ctx, card.title, {family: DISPLAY, size: 58, min: 34, width: half, max: 3});
+    const half = 560, title = fitText(ctx, card.title, {family: DISPLAY, size: 58, min: 34, width: half, max: 3});
     let y = writeLines(ctx, title, M, 128, 1.02, C.ink, 'left') + 18;
+    const answerText = fitText(ctx, `${card.answer}.`, {family: SANS, size: 28, min: 18, width: half, max: tree ? 3 : 4});
+    if (!tree) {
+      // Without a tree the two portraits take its place.
+      const pw = 226, ph = 288, gap = 28, left = W - M - 2 * pw - gap;
+      card.ends.forEach((person, i) => { const x = left + i * (pw + gap); drawPortrait(ctx, person, portraits[i], x, 142, pw, ph); caption(person, x + pw / 2, 142 + ph + 16, pw, 22); });
+      writeLines(ctx, answerText, M, y + 6, 1.3, C.wine, 'left');
+      return canvas;
+    }
     const pw = 128, ph = 162;
     card.ends.forEach((person, i) => { const x = M + i * 270; drawPortrait(ctx, person, portraits[i], x, y, pw, ph); });
     card.ends.forEach((person, i) => { const x = M + i * 270 + pw + 14, name = fitText(ctx, person.corto || person.nombre, {family: SANS, size: 20, min: 14, width: 116, max: 4}); const end = writeLines(ctx, name, x, y + 8, 1.2, C.ink, 'left'); ctx.font = `400 16px ${SANS}`; ctx.fillStyle = C.muted; ctx.fillText(person.fechas, x, end + 18); });
     y += ph + 26;
-    writeLines(ctx, fitText(ctx, `${card.answer}.`, {family: SANS, size: 28, min: 18, width: half, max: 3}), M, y, 1.25, C.wine, 'left');
-    if (tree) drawTree(ctx, card, M + half + 20, 118, W - 2 * M - half - 20, H - 118 - 44);
+    writeLines(ctx, answerText, M, y, 1.25, C.wine, 'left');
+    drawTree(ctx, card, M + half + 20, 118, W - 2 * M - half - 20, H - 118 - 44);
     return canvas;
   }
   drawLogo(W / 2, story ? 190 : 64, 66, true);

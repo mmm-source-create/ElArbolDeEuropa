@@ -8,7 +8,7 @@ import {INFO_META} from './infoPages.js';
 import {STATISTICS_META, statisticsLocale} from './statisticsRoutes.js';
 import {DH_META, dhLocale} from './dhAwards.js';
 import {yearFromCatalogSlug, YEAR_INDEX_SLUG} from '../../content/anios/rutas.js';
-import {questionFromCatalogSlug, QUESTION_INDEX, QUESTION_INDEX_SLUG} from '../../content/preguntas/rutas.js';
+import {questionFromCatalogSlug, questionCard, QUESTION_INDEX, QUESTION_INDEX_SLUG} from '../../content/preguntas/rutas.js';
 import {homeMapImage} from './homeMapAssets.js';
 import {authorityLinks} from './authorityLinks.js';
 
@@ -275,6 +275,7 @@ export function questionJsonLd(data, {path, description, siteUrl}) {
   const people = relatives(data.personas, en ? 'en' : 'es', siteUrl);
   return {'@context': 'https://schema.org', '@graph': [
     webPage('WebPage', {url, name: data.nombre, description, locale: en ? 'en' : 'es', cited: citations(data.fuentes), siteUrl, extra: {
+      primaryImageOfPage: {'@type': 'ImageObject', url: absolute(questionCard(questionFromCatalogSlug(data.slug).route, en ? 'en' : 'es'), siteUrl)},
       mainEntity: {'@type': 'Question', name: data.nombre, acceptedAnswer: {'@type': 'Answer', text: data.resumen, url}},
       ...(people.length ? {mentions: people} : {}),
     }}),

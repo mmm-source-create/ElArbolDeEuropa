@@ -10,6 +10,7 @@ import {uniqueSources} from '../../content/uniqueSources.js';
 import {QUESTION_INDEX, QUESTION_INDEX_SLUG} from '../../content/preguntas/rutas.js';
 import Linked, {linkedParts} from './LinkedText.jsx';
 import KinChart from '../kinship/KinChart.jsx';
+import KinList from '../kinship/KinList.jsx';
 import ShareCard from '../kinship/ShareCard.jsx';
 import './events.css';
 import './questions.css';
@@ -46,7 +47,7 @@ export default function QuestionPage({data, locale = 'es'}) {
       <div className="question-actions"><ShareCard card={data.tarjeta} url={data.path} locale={locale}/>
         {data.arbol && <a className="question-tree" href={data.arbol}>{tr('Ver en el árbol', 'See it in the tree')}</a>}</div>
     </header>
-    <KinChart scene={data.grafico} people={data.figuras} caption={data.pie} locale={locale}/>
+    {data.grafico.tipo === 'arbol' ? <KinChart scene={data.grafico} people={data.figuras} caption={data.pie} locale={locale}/> : <KinList chart={data.grafico} people={data.figuras} caption={data.pie}/>}
     <div className="event-page-body question-body">
       <article className="public-long-bio event-page-text">
         {data.secciones.map((part, index) => <section key={part.titulo}>
