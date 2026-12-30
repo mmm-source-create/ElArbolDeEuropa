@@ -2,14 +2,13 @@ import {useEffect, useMemo, useId, useRef, useState} from 'react';
 import {ArrowRight, Search, X} from 'lucide-react';
 import {loadJsonAsset} from '../../utils/loadAsset.js';
 import Crowny from '../../components/crowny/Crowny.jsx';
-import duda from '../../components/crowny/poses/duda.js';
 import SITE_META from '../../generated/siteMeta.json';
 import {homeSearchResults} from './homeSearch.js';
 import './home-search.css';
 
 const COPY = {
-  es: {label:'Buscar en el Atlas',placeholder:'Personas, dinastías, territorios o historias…',hint:'Busca por nombre o por una de sus variantes.',loading:'Buscando…',error:'No se pudo cargar el buscador.',retry:'Reintentar',empty:'Sin coincidencias. Prueba otro nombre o variante.',clear:'Borrar búsqueda',results:'Resultados de búsqueda',types:{person:'Persona',dynasty:'Dinastía',territory:'Territorio',story:'Historia'}},
-  en: {label:'Search the Atlas',placeholder:'People, dynasties, territories or stories…',hint:'Search by name or an alternative spelling.',loading:'Searching…',error:'Search could not load.',retry:'Try again',empty:'No matches. Try another name or spelling.',clear:'Clear search',results:'Search results',types:{person:'Person',dynasty:'Dynasty',territory:'Territory',story:'Story'}},
+  es: {label:'Buscar en el Atlas',placeholder:'Personas, dinastías, territorios o historias…',hint:'Busca por nombre o por una de sus variantes.',loading:'Buscando…',error:'No se pudo cargar el buscador.',retry:'Reintentar',empty:'Sin coincidencias. Prueba otro nombre o variante.',clear:'Borrar búsqueda',results:'Resultados de búsqueda',types:{person:'Persona',dynasty:'Dinastía',territory:'Territorio',story:'Historia',event:'Acontecimiento',question:'Pregunta',year:'Año'}},
+  en: {label:'Search the Atlas',placeholder:'People, dynasties, territories or stories…',hint:'Search by name or an alternative spelling.',loading:'Searching…',error:'Search could not load.',retry:'Try again',empty:'No matches. Try another name or spelling.',clear:'Clear search',results:'Search results',types:{person:'Person',dynasty:'Dynasty',territory:'Territory',story:'Story',event:'Event',question:'Question',year:'Year'}},
 };
 export default function HomeSearch({locale = 'es'}) {
   const language = locale === 'en' ? 'en' : 'es', copy = COPY[language], id = useId(), input = useRef(null);
@@ -24,6 +23,9 @@ export default function HomeSearch({locale = 'es'}) {
     return () => {cancelled = true;};
   },[shouldLoad,url,retry]);
   const results = useMemo(()=>index ? homeSearchResults(index,query) : [],[index,query]);
+  // The drawing of an empty search arrives only when a search is empty.
+  const empty = active && status === 'ready' && !results.length, [duda,setDuda] = useState(null);
+  useEffect(() => {if (empty) import('../../components/crowny/poses/duda.js').then(module => setDuda(module.default)).catch(() => {});},[empty]);
   return <section className={`home-search${active ? ' is-active' : ''}`} aria-label={copy.label}>
     <form action={language === 'en' ? '/en/people' : '/es/personas'} method="get" role="search" onSubmit={event => {if (results.length) {event.preventDefault();window.location.assign(results[0].path);} else if (status === 'loading') event.preventDefault();}}>
       <label htmlFor={id}>{copy.label}</label>
@@ -31,7 +33,7 @@ export default function HomeSearch({locale = 'es'}) {
       <p id={`${id}-hint`} className="home-search-hint">{copy.hint}</p>
     </form>
     {active && <div className="home-search-results" aria-busy={status === 'loading'}>
-      <p role="status" className={status === 'ready' && !results.length ? 'crowny-empty' : undefined}>{status === 'ready' && !results.length && <Crowny pose={duda} size={88}/>}<span>{status === 'error' ? copy.error : status !== 'ready' ? copy.loading : results.length ? `${copy.results} · ${results.length}` : copy.empty}</span></p>
+      <p role="status" className={empty ? 'crowny-empty' : undefined}>{empty && duda && <Crowny pose={duda} size={88}/>}<span>{status === 'error' ? copy.error : status !== 'ready' ? copy.loading : results.length ? `${copy.results} · ${results.length}` : copy.empty}</span></p>
       {status === 'error' && <button className="public-secondary" type="button" onClick={() => setRetry(value => value + 1)}>{copy.retry}</button>}
       {!!results.length && <ul aria-label={copy.results}>{results.map(item => <li key={item.path}><a href={item.path}><span><small>{copy.types[item.type]}</small><strong>{item.name}</strong>{item.collections?.length ? <span className="home-search-collections">{item.collections.map(label=><span key={label}>{label}</span>)}</span> : item.context && <span>{item.context}</span>}</span><ArrowRight size={16} aria-hidden="true"/></a></li>)}</ul>}
     </div>}

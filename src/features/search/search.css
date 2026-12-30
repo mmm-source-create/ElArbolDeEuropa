@@ -1,0 +1,46 @@
+/* V17 · Search of the whole site (SearchDialog.jsx). A window near the top, so the list grows downwards under the field. */
+.site-search { box-sizing: border-box; width: min(680px, calc(100vw - 32px)); max-width: none; max-height: none; margin: min(12vh, 110px) auto auto; padding: 0; overflow: visible; border: 0; background: none; color: var(--eade-ink); font-family: var(--eade-sans); }
+.site-search::backdrop { background: rgba(37,37,30,.38); }
+.site-search-box { display: flex; flex-direction: column; max-height: min(640px, calc(100dvh - min(12vh, 110px) - 32px)); overflow: hidden; border: 1px solid var(--eade-border-strong); border-radius: var(--r-md); background: var(--eade-paper-bright); box-shadow: var(--shadow-over); }
+html[data-eade-text-size="large"] .site-search-box { zoom: 1.1; }
+html[data-eade-text-size="larger"] .site-search-box { zoom: 1.2; }
+
+.site-search-field { flex: none; display: flex; align-items: center; gap: 12px; padding: 6px 8px 6px 20px; border-bottom: 1px solid var(--eade-border); }
+.site-search-field > svg { flex: none; color: var(--eade-muted); }
+.site-search-field input { flex: 1; min-width: 0; height: 48px; padding: 0; border: 0; outline: 0; background: none; color: var(--eade-ink); font: 500 var(--fs-xl)/1.3 var(--eade-sans); }
+.site-search-field input::placeholder { color: var(--eade-muted); opacity: 1; }
+.site-search-field button { flex: none; display: grid; place-items: center; min-width: 44px; height: 44px; padding: 0 10px; border: 0; border-radius: var(--r-sm); background: none; color: var(--eade-muted); font: 600 var(--fs-sm)/1 var(--eade-sans); cursor: pointer; }
+.site-search-field button:hover { background: var(--ctl-tint); color: var(--eade-wine); }
+.site-search button:focus-visible { outline: 2px solid var(--eade-wine); outline-offset: -2px; }
+
+.site-search-results { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 4px 8px 12px; }
+.site-search-results h2 { margin: 0; padding: 14px 12px 6px; color: var(--eade-muted); font: 600 var(--fs-sm)/1.4 var(--eade-sans); letter-spacing: 0; }
+.site-search-results a { display: flex; align-items: center; gap: 14px; min-height: 56px; box-sizing: border-box; padding: 7px 12px; border-radius: var(--r-sm); color: var(--eade-ink); text-decoration: none; }
+.site-search-results a > svg { flex: none; margin-left: auto; color: var(--eade-wine); opacity: 0; }
+.site-search-results a[aria-selected="true"] { background: var(--ctl-tint); }
+.site-search-results a[aria-selected="true"] > svg { opacity: 1; }
+.site-search-results a.is-all { min-height: 44px; padding-left: 66px; color: var(--eade-wine); font: 600 var(--fs-md)/1.4 var(--eade-sans); }
+.search-picture { flex: none; display: grid; place-items: center; width: 40px; height: 40px; overflow: hidden; border-radius: var(--r-sm); background: var(--eade-paper); color: var(--eade-wine); }
+.search-picture img { width: 100%; height: 100%; object-fit: cover; }
+.search-picture.is-dynasty img { object-fit: contain; padding: 3px; box-sizing: border-box; }
+.search-text { display: grid; gap: 1px; min-width: 0; }
+.search-text strong { overflow: hidden; font: 600 var(--fs-lg)/1.35 var(--eade-title); text-overflow: ellipsis; white-space: nowrap; }
+.search-text small { overflow: hidden; color: var(--eade-muted); font: 400 var(--fs-sm)/1.4 var(--eade-sans); text-overflow: ellipsis; white-space: nowrap; }
+.site-search-note { margin: 0; padding: 22px 12px 14px; color: var(--eade-muted); font: 400 var(--fs-md)/1.5 var(--eade-sans); }
+/* Read out, not shown. */
+.site-search-status { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.site-search-retry { min-height: 44px; margin: 0 12px 8px; padding: 0 18px; border: 1px solid var(--eade-border-strong); border-radius: var(--r-sm); background: none; color: var(--eade-ink); font: 650 var(--fs-md)/1 var(--eade-sans); cursor: pointer; }
+
+.site-search-keys { flex: none; display: flex; gap: 22px; margin: 0; padding: 10px 20px; border-top: 1px solid var(--eade-border); color: var(--eade-muted); font: 500 var(--fs-xs)/1.5 var(--eade-sans); }
+.site-search-keys span { display: inline-flex; align-items: center; gap: 4px; }
+.site-search-keys kbd { min-width: 20px; box-sizing: border-box; padding: 1px 5px; border: 1px solid var(--eade-border-strong); border-radius: var(--r-xs); font: 500 var(--fs-xs)/1.4 var(--eade-sans); text-align: center; }
+
+@media (hover: none), (max-width: 650px) { .site-search-keys { display: none; } }
+/* On a phone it takes the whole screen: the keyboard already covers half of it. */
+@media (max-width: 650px) {
+  .site-search { width: 100vw; height: 100dvh; margin: 0; }
+  .site-search-box { height: 100%; max-height: none; box-sizing: border-box; border: 0; border-radius: 0; }
+  .site-search-field { padding-left: 16px; padding-top: max(6px, env(safe-area-inset-top)); }
+}
+html:not([data-eade-motion="reduce"]) .site-search[open] .site-search-box { animation: site-search-in var(--move-quick) var(--ease); }
+@keyframes site-search-in { from { opacity: 0; transform: translateY(-6px); } }

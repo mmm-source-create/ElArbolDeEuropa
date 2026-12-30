@@ -86,6 +86,8 @@ En el mapa solo cambian de color, poco a poco, las tierras que cambian de manos.
 | Favorito | `src/ui/FavoriteStar.jsx` |
 | Fuentes de una ficha | `SourcesCard` y `EvidencePanel` |
 | Logotipo y corona | `src/components/SiteLogo.jsx` |
+| Buscador de toda la web (⌘K o Ctrl K) | `src/features/search/SiteSearch.jsx` |
+| Ficha breve al pasar por un nombre, y panel inferior en el móvil | `src/features/previews/NamePreviews.jsx` |
 
 ## El Atlas
 

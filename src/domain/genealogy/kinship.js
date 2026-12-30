@@ -197,3 +197,40 @@ export function kinshipWords(kin, {name, sex, locale = 'es'}) {
     text: en ? 'They were related by marriage, not by blood.' : 'Era un parentesco por matrimonio, no de sangre.',
     distant: kin.blood ? distant(kin.blood, kin.a, kin.b) : ''};
 }
+
+// What `a` was to `b`, in two or three words: «Tía de Carlos V», «Suegro de Enrique VIII». Only ties that a reader
+// recognises at once; null for the rest, and when it is not recorded whether `a` was a man or a woman.
+const CHILD = {
+  es: [null, ['hijo', 'hija'], ['nieto', 'nieta'], ['bisnieto', 'bisnieta'], ['tataranieto', 'tataranieta']],
+  en: [null, ['son', 'daughter'], ['grandson', 'granddaughter'], ['great-grandson', 'great-granddaughter'], ['great-great-grandson', 'great-great-granddaughter']],
+};
+const NEPHEW = {
+  es: [null, null, ['sobrino', 'sobrina'], ['sobrino nieto', 'sobrina nieta'], ['sobrino bisnieto', 'sobrina bisnieta']],
+  en: [null, null, ['nephew', 'niece'], ['great-nephew', 'great-niece'], ['great-great-nephew', 'great-great-niece']],
+};
+const IN_LAW = {
+  es: {spouse: ['esposo', 'esposa'], sibling: ['cuñado', 'cuñada'], parent: ['suegro', 'suegra'], child: ['yerno', 'nuera'], stepparent: ['padrastro', 'madrastra'], stepchild: ['hijastro', 'hijastra']},
+  en: {spouse: ['husband', 'wife'], sibling: ['brother-in-law', 'sister-in-law'], parent: ['father-in-law', 'mother-in-law'], child: ['son-in-law', 'daughter-in-law'], stepparent: ['stepfather', 'stepmother'], stepchild: ['stepson', 'stepdaughter']},
+};
+export function kinLabel(byId, a, b, {name, sex, locale = 'es'}) {
+  if (!byId[a] || !byId[b] || a === b || !sex(a)) return null;
+  const en = locale === 'en', words = en ? EN : ES, own = CHILD[locale], law = IN_LAW[locale];
+  const say = pair => {
+    if (!pair) return null;
+    const word = typeof pair === 'string' ? pair : pair[sex(a) === 'f' ? 1 : 0];
+    return `${word[0].toUpperCase()}${word.slice(1)} ${en ? 'of' : 'de'} ${name(b)}`;
+  };
+  const partners = id => listaConyuges(byId[id]).filter(other => byId[other]);
+  if (partners(a).includes(b)) return say(law.spouse);
+  const tie = bloodTie(byId, a, b), {da, db} = tie || {};
+  const blood = !tie ? null : !da ? words.parent[db] : !db ? own[da]
+    : da === 1 && db === 1 ? (tie.half ? (en ? ['half-brother', 'half-sister'] : ['medio hermano', 'media hermana']) : en ? ['brother', 'sister'] : ['hermano', 'hermana'])
+    : da === 1 ? words.uncle[db] : db === 1 ? NEPHEW[locale][da] : da === db && da <= 3 ? words.cousin[da] : null;
+  if (blood && da + db <= 3) return say(blood);
+  // Through a marriage, before a remote cousin.
+  const between = (one, two) => { const found = bloodTie(byId, one, two); return found && found.da + found.db <= 2 ? `${found.da}-${found.db}` : ''; };
+  const ties = [...partners(a).map(spouse => ({'0-1': 'stepparent', '1-0': 'child', '1-1': 'sibling'})[between(spouse, b)]),
+    ...partners(b).map(spouse => ({'0-1': 'parent', '1-0': 'stepchild', '1-1': 'sibling'})[between(a, spouse)])].filter(Boolean);
+  const near = ['parent', 'child', 'stepparent', 'stepchild', 'sibling'].find(kind => ties.includes(kind));
+  return say(near ? law[near] : blood);
+}
