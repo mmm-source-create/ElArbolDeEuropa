@@ -91,6 +91,7 @@ export const TERRITORY_NAMES_607 = Object.freeze({
   'Epiro de los Tocco':'Epirus under the Tocco',
   // 6.0.9: territories 201–288 and a sweep for machine translations.
   'Groninga':'Groningen',
+  'Mecklemburgo-Strelitz':'Mecklenburg-Strelitz',
   'Oldemburgo':'Oldenburg',
   'Sajonia-Coburgo-Eisenach':'Saxe-Coburg-Eisenach',
   'Sajonia-Coburgo':'Saxe-Coburg',

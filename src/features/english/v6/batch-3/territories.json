@@ -4187,7 +4187,7 @@
           "titulo": "Count",
           "clase": "county",
           "condicion": "jure uxoris",
-          "nota": "Count of Flanders and Hainaut for their marriage to Countess Joan, until her death.",
+          "nota": "Count of Flanders and Hainaut by his marriage to Countess Joan, until her death.",
           "persona": {
             "id": "TOMAS2SAB",
             "nombre": "St. Thomas II of Savoy",
@@ -4233,7 +4233,7 @@
           "titulo": "Count",
           "clase": "county",
           "condicion": "disputed",
-          "nota": "Rights defended against Margaret and the Dampierre; it does not replace a peaceful and exclusive government.",
+          "nota": "Rights defended against Margaret and the Dampierres; this was not peaceful and exclusive rule.",
           "persona": {
             "id": "JOHN1AVES",
             "nombre": "John I of Avesnes",
@@ -6193,7 +6193,7 @@
           "titulo": "State",
           "clase": "Stadtholderate",
           "condicion": "Government",
-          "ambito": "Provinces with dated commissions: Drente, Groninga, Guelders, Holland, Overijssel, Utrecht, Zeeland",
+          "ambito": "Provinces with dated commissions: Drenthe, Groningen, Guelders, Holland, Overijssel, Utrecht, Zeeland",
           "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "MAURICEORANGE",
@@ -6370,7 +6370,7 @@
           "titulo": "State",
           "clase": "Stadtholderate",
           "condicion": "Government",
-          "ambito": "Provinces with dated commissions: Drente, Frisia, Groninga",
+          "ambito": "Provinces with dated commissions: Drenthe, Friesland, Groningen",
           "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "ERNSTCASIMIRNASSAU",
@@ -6484,7 +6484,7 @@
           "titulo": "State",
           "clase": "Stadtholderate",
           "condicion": "Government",
-          "ambito": "Provinces with dated commissions: Drente, Groninga, Guelders, Holland, Overijssel, Utrecht, Zeeland",
+          "ambito": "Provinces with dated commissions: Drenthe, Groningen, Guelders, Holland, Overijssel, Utrecht, Zeeland",
           "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "FREDERICKHENRYORANGE",
@@ -6501,7 +6501,7 @@
           "titulo": "State",
           "clase": "Stadtholderate",
           "condicion": "Government",
-          "ambito": "Provinces with dated commissions: Drente, Frisia, Groninga",
+          "ambito": "Provinces with dated commissions: Drenthe, Friesland, Groningen",
           "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "HENRYCASIMIR1",
@@ -6518,7 +6518,7 @@
           "titulo": "State",
           "clase": "Stadtholderate",
           "condicion": "Government",
-          "ambito": "Provinces with dated commissions: Drente, Frisia, Groninga",
+          "ambito": "Provinces with dated commissions: Drenthe, Friesland, Groningen",
           "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "WILLIAMFREDNASSAU",
@@ -6535,7 +6535,7 @@
           "titulo": "State",
           "clase": "Stadtholderate",
           "condicion": "Government",
-          "ambito": "Provinces with dated commissions: Drente, Groninga, Guelders, Holland, Overijssel, Utrecht, Zeeland",
+          "ambito": "Provinces with dated commissions: Drenthe, Groningen, Guelders, Holland, Overijssel, Utrecht, Zeeland",
           "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "WILLIAM2ORANGE",
@@ -6552,7 +6552,7 @@
           "titulo": "State",
           "clase": "Stadtholderate",
           "condicion": "Government",
-          "ambito": "Provinces with dated commissions: Drente, Frisia, Groninga",
+          "ambito": "Provinces with dated commissions: Drenthe, Friesland, Groningen",
           "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "HENRYCASIMIR2",
@@ -6649,7 +6649,7 @@
           "titulo": "State",
           "clase": "Stadtholderate",
           "condicion": "Government",
-          "ambito": "Provinces with dated commissions: Drente, Guelders, Holland, Overijssel, Utrecht, Zeeland",
+          "ambito": "Provinces with dated commissions: Drenthe, Guelders, Holland, Overijssel, Utrecht, Zeeland",
           "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "WILLIAM3ORANGE",
@@ -6666,7 +6666,7 @@
           "titulo": "State",
           "clase": "Stadtholderate",
           "condicion": "Government",
-          "ambito": "Provinces with dated commissions: Frisia, Groninga",
+          "ambito": "Provinces with dated commissions: Friesland, Groningen",
           "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "JOHNWILLIAMFRISO",
@@ -7004,7 +7004,7 @@
           "titulo": "State",
           "clase": "Stadtholderate",
           "condicion": "Government",
-          "ambito": "Provinces with dated commissions: Drente, Frisia, Groninga, Guelders, Holland, Overijssel, Utrecht, Zeeland",
+          "ambito": "Provinces with dated commissions: Drenthe, Friesland, Groningen, Guelders, Holland, Overijssel, Utrecht, Zeeland",
           "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "WILLIAM4ORANGE",
@@ -7055,7 +7055,7 @@
           "clase": "Stadtholderate",
           "condicion": "Government",
           "nota": "Personal exercise of the provincial office from 1766 to the revolution of 1795, with scope limited to the provinces of the Republic.",
-          "ambito": "Provinces with dated commissions: Drente, Frisia, Groninga, Guelders, Holland, Overijssel, Utrecht, Zeeland",
+          "ambito": "Provinces with dated commissions: Drenthe, Friesland, Groningen, Guelders, Holland, Overijssel, Utrecht, Zeeland",
           "persona": {
             "id": "WILLIAM5ORANGE",
             "nombre": "William V of Orange-Nassau",
@@ -10096,7 +10096,7 @@
           "titulo": "Count",
           "clase": "county",
           "condicion": "jure uxoris",
-          "nota": "Count of Flanders and Hainaut for their marriage to Countess Joan, until her death.",
+          "nota": "Count of Flanders and Hainaut by his marriage to Countess Joan, until her death.",
           "persona": {
             "id": "TOMAS2SAB",
             "nombre": "St. Thomas II of Savoy",
@@ -18853,7 +18853,7 @@
           "titulo": "State",
           "clase": "Stadtholderate",
           "condicion": "Government",
-          "ambito": "Provinces with dated commissions: Drente, Groninga, Guelders, Holland, Overijssel, Utrecht, Zeeland",
+          "ambito": "Provinces with dated commissions: Drenthe, Groningen, Guelders, Holland, Overijssel, Utrecht, Zeeland",
           "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "MAURICEORANGE",
@@ -18902,7 +18902,7 @@
           "titulo": "State",
           "clase": "Stadtholderate",
           "condicion": "Government",
-          "ambito": "Provinces with dated commissions: Drente, Frisia, Groninga",
+          "ambito": "Provinces with dated commissions: Drenthe, Friesland, Groningen",
           "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "ERNSTCASIMIRNASSAU",
@@ -18937,7 +18937,7 @@
           "titulo": "State",
           "clase": "Stadtholderate",
           "condicion": "Government",
-          "ambito": "Provinces with dated commissions: Drente, Groninga, Guelders, Holland, Overijssel, Utrecht, Zeeland",
+          "ambito": "Provinces with dated commissions: Drenthe, Groningen, Guelders, Holland, Overijssel, Utrecht, Zeeland",
           "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "FREDERICKHENRYORANGE",
@@ -18954,7 +18954,7 @@
           "titulo": "State",
           "clase": "Stadtholderate",
           "condicion": "Government",
-          "ambito": "Provinces with dated commissions: Drente, Frisia, Groninga",
+          "ambito": "Provinces with dated commissions: Drenthe, Friesland, Groningen",
           "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "HENRYCASIMIR1",
@@ -18971,7 +18971,7 @@
           "titulo": "State",
           "clase": "Stadtholderate",
           "condicion": "Government",
-          "ambito": "Provinces with dated commissions: Drente, Frisia, Groninga",
+          "ambito": "Provinces with dated commissions: Drenthe, Friesland, Groningen",
           "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "WILLIAMFREDNASSAU",
@@ -18988,7 +18988,7 @@
           "titulo": "State",
           "clase": "Stadtholderate",
           "condicion": "Government",
-          "ambito": "Provinces with dated commissions: Drente, Groninga, Guelders, Holland, Overijssel, Utrecht, Zeeland",
+          "ambito": "Provinces with dated commissions: Drenthe, Groningen, Guelders, Holland, Overijssel, Utrecht, Zeeland",
           "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "WILLIAM2ORANGE",
@@ -19005,7 +19005,7 @@
           "titulo": "State",
           "clase": "Stadtholderate",
           "condicion": "Government",
-          "ambito": "Provinces with dated commissions: Drente, Frisia, Groninga",
+          "ambito": "Provinces with dated commissions: Drenthe, Friesland, Groningen",
           "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "HENRYCASIMIR2",
@@ -19022,7 +19022,7 @@
           "titulo": "State",
           "clase": "Stadtholderate",
           "condicion": "Government",
-          "ambito": "Provinces with dated commissions: Drente, Guelders, Holland, Overijssel, Utrecht, Zeeland",
+          "ambito": "Provinces with dated commissions: Drenthe, Guelders, Holland, Overijssel, Utrecht, Zeeland",
           "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "WILLIAM3ORANGE",
@@ -19039,7 +19039,7 @@
           "titulo": "State",
           "clase": "Stadtholderate",
           "condicion": "Government",
-          "ambito": "Provinces with dated commissions: Frisia, Groninga",
+          "ambito": "Provinces with dated commissions: Friesland, Groningen",
           "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "JOHNWILLIAMFRISO",
@@ -19107,7 +19107,7 @@
           "titulo": "State",
           "clase": "Stadtholderate",
           "condicion": "Government",
-          "ambito": "Provinces with dated commissions: Drente, Frisia, Groninga, Guelders, Holland, Overijssel, Utrecht, Zeeland",
+          "ambito": "Provinces with dated commissions: Drenthe, Friesland, Groningen, Guelders, Holland, Overijssel, Utrecht, Zeeland",
           "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "WILLIAM4ORANGE",
@@ -19158,7 +19158,7 @@
           "clase": "Stadtholderate",
           "condicion": "Government",
           "nota": "Personal exercise of the provincial office from 1766 to the revolution of 1795, with scope limited to the provinces of the Republic.",
-          "ambito": "Provinces with dated commissions: Drente, Frisia, Groninga, Guelders, Holland, Overijssel, Utrecht, Zeeland",
+          "ambito": "Provinces with dated commissions: Drenthe, Friesland, Groningen, Guelders, Holland, Overijssel, Utrecht, Zeeland",
           "persona": {
             "id": "WILLIAM5ORANGE",
             "nombre": "William V of Orange-Nassau",
@@ -23792,8 +23792,8 @@
           "id": "BEATRIZSICILIAPAL",
           "nombre": "Beatrice of Sicily",
           "slug": "beatriz-de-sicilia-beatrizsiciliapal",
-          "dinastia": "Barcelona- Sicily",
-          "resumen": "Consort of the Barcelona- Sicily dynasty. Associated with Palatinate, Trinacria."
+          "dinastia": "Barcelona-Sicily",
+          "resumen": "Consort of the Barcelona-Sicily dynasty. Associated with the Palatinate and Trinacria."
         },
         {
           "id": "RUPERTO2PAL",
@@ -24983,7 +24983,7 @@
           "titulo": "Count",
           "clase": "county",
           "condicion": "jure uxoris",
-          "nota": "For his marriage to Matilda de Borbón, Countess de Nevers.",
+          "nota": "By his marriage to Matilda of Bourbon, countess of Nevers.",
           "persona": {
             "id": "ODONBORG",
             "nombre": "Odo of Burgundy",

@@ -5285,7 +5285,7 @@
           "titulo": "Elective",
           "clase": "electorate",
           "condicion": "Cash",
-          "nota": "Hereda Bavaria at the death of Maximilian III Joseph (December 1777) and gathers the electorate of Pfalzbayern until his death in February 1799.",
+          "nota": "He inherited Bavaria on the death of Maximilian III Joseph (December 1777) and united the electorate of Palatinate-Bavaria until his death in February 1799.",
           "persona": {
             "id": "CARLOSTEODOROPAL",
             "nombre": "Carlos Teodoro del Palatinate-Neoburg",
@@ -6793,7 +6793,7 @@
           "nombre": "Beatriz de Sicilia",
           "slug": "beatriz-de-sicilia-beatrizsiciliapal",
           "dinastia": "Barcelona-Sicily",
-          "resumen": "Consort of the Barcelona-Sicily dynasty. Associated with Palatinate, Trinacria."
+          "resumen": "Consort of the Barcelona-Sicily dynasty. Associated with the Palatinate and Trinacria."
         },
         {
           "id": "RUPERTO2PAL",
@@ -11282,7 +11282,7 @@
         "nombre": "Beatrice of Sicily",
         "slug": "beatriz-de-sicilia-beatrizsiciliapal",
         "dinastia": "Barcelona-Sicily",
-        "resumen": "Consort of the Barcelona-Sicily dynasty. Associated with Palatinate, Trinacria."
+        "resumen": "Consort of the Barcelona-Sicily dynasty. Associated with the Palatinate and Trinacria."
       },
       {
         "id": "RUPERTO2PAL",
@@ -23626,7 +23626,7 @@
           "titulo": "King",
           "clase": "reign",
           "condicion": "Cash",
-          "nota": "Minor king upon access; regency of his mother, Margarita Sambiria.",
+          "nota": "He succeeded as a minor, under the regency of his mother, Margaret Sambiria.",
           "persona": {
             "id": "ERIK5DEN",
             "nombre": "Erik V of Denmark",
@@ -23674,13 +23674,13 @@
           "titulo": "King",
           "clase": "reign",
           "condicion": "Cash",
-          "nota": "Minor King installed by his tutor, Gerardo III of Holstein. The delegated government differs from the royal title.",
+          "nota": "A minor made king by his guardian, Gerhard III of Holstein. Delegated government is distinguished from the royal title.",
           "persona": {
             "id": "VALDEMAR3DEN",
             "nombre": "Valdemar III of Denmark",
             "slug": "valdemar-iii-de-dinamarca",
             "dinastia": "Estridsen",
-            "resumen": "Duke of Schleswig, was imposed as king of Denmark between 1326 and 1329 by his uncle, Count Gerardo III of Holstein, during the expulsion of Christopher II. He renounced the crown and retained Schleswig."
+            "resumen": "Duke of Schleswig, imposed as king of Denmark between 1326 and 1329 by his uncle, Count Gerhard III of Holstein, during the expulsion of Christopher II. He gave up the crown and kept Schleswig."
           }
         },
         {
@@ -24427,7 +24427,7 @@
           "nombre": "Valdemar III of Denmark",
           "slug": "valdemar-iii-de-dinamarca",
           "dinastia": "Estridsen",
-          "resumen": "Duke of Schleswig, was imposed as king of Denmark between 1326 and 1329 by his uncle, Count Gerardo III of Holstein, during the expulsion of Christopher II. He renounced the crown and retained Schleswig."
+          "resumen": "Duke of Schleswig, imposed as king of Denmark between 1326 and 1329 by his uncle, Count Gerhard III of Holstein, during the expulsion of Christopher II. He gave up the crown and kept Schleswig."
         }
       ],
       "eventos": [
@@ -24959,7 +24959,7 @@
         "nombre": "Valdemar III of Denmark",
         "slug": "valdemar-iii-de-dinamarca",
         "dinastia": "Estridsen",
-        "resumen": "Duke of Schleswig was imposed as king of Denmark between 1326 and 1329 by his uncle, Count Gerardo III of Holstein, during the expulsion of Christopher II. He gave up the crown and kept Schleswig."
+        "resumen": "Duke of Schleswig, imposed as king of Denmark between 1326 and 1329 by his uncle, Count Gerhard III of Holstein, during the expulsion of Christopher II. He gave up the crown and kept Schleswig."
       }
     ]
   },
@@ -38991,7 +38991,7 @@
           "titulo": "Governor",
           "clase": "Government",
           "condicion": "delegated Government",
-          "nota": "Count of Temes and commander in the service of Fernando. The government is limited to the core of Temesvár documented by the orders of 1530 and ends with its relief on September 13; it does not attribute the entire Banato to Fernando.",
+          "nota": "Count of Temes and commander in Ferdinand’s service. His government is limited to the core of Temesvár documented by the orders of 1530 and ends with his replacement on 13 September; it does not assign the whole Banat to Ferdinand.",
           "soberano": "FERN1EMP",
           "persona": {
             "id": "BALINTTOROK",

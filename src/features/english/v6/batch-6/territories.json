@@ -479,7 +479,7 @@
             "id": "FEDERICO2SIC",
             "nombre": "Frederick II of Sicily",
             "slug": "federico-ii-de-sicilia",
-            "dinastia": "Barcelona-Sicilia",
+            "dinastia": "Barcelona-Sicily",
             "resumen": "The Sicilians elected him in the face of the resignation of his brother James II. The peace of Caltabellotta recognized his life-long rule as king of Trinacria, but it did not definitively resolve the succession: the permanence of his lineage reopened the conflict with the Anjou."
           }
         },
@@ -674,7 +674,7 @@
             "id": "PEDRO2SIC",
             "nombre": "Peter II of Sicily",
             "slug": "pedro-ii-de-sicilia",
-            "dinastia": "Barcelona-Sicilia",
+            "dinastia": "Barcelona-Sicily",
             "resumen": "Associated to the throne by Frederick, he inherited a monarchy that the Anjou continued to claim. His brief independent government left the crown to a child, Louis, and opened a period of regency and competition among the Sicilian barons."
           }
         },
@@ -705,7 +705,7 @@
             "id": "LOUIS1SIC",
             "nombre": "Louis I of Sicily",
             "slug": "luis-i-de-sicilia",
-            "dinastia": "Barcelona-Sicilia",
+            "dinastia": "Barcelona-Sicily",
             "resumen": "It happened to Peter II during his childhood. Rivality between baronial families and Neapolitan pressure weakened the kingdom; his death during an epidemic left the crown to his brother Frederick."
           }
         },
@@ -797,7 +797,7 @@
             "id": "FEDERICO3SIC",
             "nombre": "Frederick III of Sicily",
             "slug": "federico-iii-de-sicilia",
-            "dinastia": "Barcelona-Sicilia",
+            "dinastia": "Barcelona-Sicily",
             "resumen": "He ruled a Sicily weakened by nobility conflicts and by Neapolitan pressure. The agreement of Avignon of 1372 gave a new framework to the recognition of the island crown. His daughter Mary inherited the kingdom and became the center of the struggle to control the succession."
           }
         },
@@ -827,7 +827,7 @@
             "id": "MARIA1SIC",
             "nombre": "Mary of Sicily",
             "slug": "maria-de-sicilia",
-            "dinastia": "Barcelona-Sicilia",
+            "dinastia": "Barcelona-Sicily",
             "resumen": "She inherited the kingdom as a minor and was subject to the struggles of the great lords. Her marriage to Martin the Younger and the expedition of 1392 restored the royal power with Aragonese support, without erasing the identity of the island crown."
           }
         },
@@ -3743,7 +3743,7 @@
           "id": "FEDERICO2SIC",
           "nombre": "Frederick II of Sicily",
           "slug": "federico-ii-de-sicilia",
-          "dinastia": "Barcelona-Sicilia",
+          "dinastia": "Barcelona-Sicily",
           "resumen": "The Sicilians elected him in the face of the resignation of his brother James II. The peace of Caltabellotta recognized his life-long rule as king of Trinacria, but it did not definitively resolve the succession: the permanence of his lineage reopened the conflict with the Anjou."
         },
         {
@@ -3757,7 +3757,7 @@
           "id": "PEDRO2SIC",
           "nombre": "Peter II of Sicily",
           "slug": "pedro-ii-de-sicilia",
-          "dinastia": "Barcelona-Sicilia",
+          "dinastia": "Barcelona-Sicily",
           "resumen": "Associated to the throne by Frederick, he inherited a monarchy that the Anjou continued to claim. His brief independent government left the crown to a child, Louis, and opened a period of regency and competition among the Sicilian barons."
         },
         {
@@ -3771,7 +3771,7 @@
           "id": "BEATRIZSICILIAPAL",
           "nombre": "Beatrice of Sicily",
           "slug": "beatriz-de-sicilia-beatrizsiciliapal",
-          "dinastia": "Barcelona-Sicilia",
+          "dinastia": "Barcelona-Sicily",
           "resumen": "Consort of the Barcelona-Sicilia dynasty. Associated with Palatinate, Trinacria."
         },
         {
@@ -3862,7 +3862,7 @@
           "id": "FEDERICO3SIC",
           "nombre": "Frederick III of Sicily",
           "slug": "federico-iii-de-sicilia",
-          "dinastia": "Barcelona-Sicilia",
+          "dinastia": "Barcelona-Sicily",
           "resumen": "He ruled a Sicily weakened by nobility conflicts and by Neapolitan pressure. The agreement of Avignon of 1372 gave a new framework to the recognition of the island crown. His daughter Mary inherited the kingdom and became the center of the struggle to control the succession."
         },
         {
@@ -4198,14 +4198,14 @@
           "id": "LOUIS1SIC",
           "nombre": "Louis I of Sicily",
           "slug": "luis-i-de-sicilia",
-          "dinastia": "Barcelona-Sicilia",
+          "dinastia": "Barcelona-Sicily",
           "resumen": "It happened to Peter II during his childhood. Rivality between baronial families and Neapolitan pressure weakened the kingdom; his death during an epidemic left the crown to his brother Frederick."
         },
         {
           "id": "MARIA1SIC",
           "nombre": "Mary of Sicily",
           "slug": "maria-de-sicilia",
-          "dinastia": "Barcelona-Sicilia",
+          "dinastia": "Barcelona-Sicily",
           "resumen": "She inherited the kingdom as a minor and was subject to the struggles of the great lords. Her marriage to Martin the Younger and the expedition of 1392 restored the royal power with Aragonese support, without erasing the identity of the island crown."
         },
         {
@@ -4460,7 +4460,7 @@
             "FEL2ESP",
             "CHARLESMAYENNE"
           ],
-          "descripcion": "The death of Francis of Anjou makes Henry of Navarre a presumed heir. Henry of Guisa reorganizes the Catholic League, backed by Spain, to prevent a Protestant from inheriting the French crown."
+          "descripcion": "The death of Francis of Anjou makes Henry of Navarre a presumed heir. Henry of Guise reorganizes the Catholic League, backed by Spain, to prevent a Protestant from inheriting the French crown."
         },
         {
           "id": "BENEVENTO_1266",
@@ -5714,7 +5714,7 @@
           "titulo": "King",
           "clase": "Kingship",
           "condicion": "Effective rule",
-          "nota": "King minor at the time of his accession; regency of his mother, Margarita Sambiria.",
+          "nota": "He succeeded as a minor, under the regency of his mother, Margaret Sambiria.",
           "persona": {
             "id": "ERIK5DEN",
             "nombre": "Erik V of Denmark",
@@ -5867,7 +5867,7 @@
           "titulo": "King",
           "clase": "Kingship",
           "condicion": "Effective rule",
-          "nota": "King minor installed by his tutor, Gerard III of Holstein. The delegated government is distinct from the royal title.",
+          "nota": "A minor made king by his guardian, Gerhard III of Holstein. Delegated government is distinguished from the royal title.",
           "persona": {
             "id": "VALDEMAR3DEN",
             "nombre": "Valdemar III of Denmark",
@@ -13385,7 +13385,7 @@
             "FEL2ESP",
             "CHARLESMAYENNE"
           ],
-          "descripcion": "The death of Francis of Anjou makes Henry of Navarre a presumed heir. Henry of Guisa reorganizes the Catholic League, backed by Spain, to prevent a Protestant from inheriting the French crown."
+          "descripcion": "The death of Francis of Anjou makes Henry of Navarre a presumed heir. Henry of Guise reorganizes the Catholic League, backed by Spain, to prevent a Protestant from inheriting the French crown."
         },
         {
           "id": "TRATADO_GRANADA_1500",
@@ -15163,7 +15163,7 @@
             "FEL2ESP",
             "CHARLESMAYENNE"
           ],
-          "descripcion": "The death of Francis of Anjou makes Henry of Navarre a presumed heir. Henry of Guisa reorganizes the Catholic League, backed by Spain, to prevent a Protestant from inheriting the French crown."
+          "descripcion": "The death of Francis of Anjou makes Henry of Navarre a presumed heir. Henry of Guise reorganizes the Catholic League, backed by Spain, to prevent a Protestant from inheriting the French crown."
         },
         {
           "id": "LIGA_SANTA_1571",
@@ -18282,7 +18282,7 @@
             "FEL2ESP",
             "CHARLESMAYENNE"
           ],
-          "descripcion": "The death of Francis of Anjou makes Henry of Navarre a presumed heir. Henry of Guisa reorganizes the Catholic League, backed by Spain, to prevent a Protestant from inheriting the French crown."
+          "descripcion": "The death of Francis of Anjou makes Henry of Navarre a presumed heir. Henry of Guise reorganizes the Catholic League, backed by Spain, to prevent a Protestant from inheriting the French crown."
         },
         {
           "id": "LIGA_SANTA_1571",
@@ -22590,7 +22590,7 @@
             "FEL2ESP",
             "CHARLESMAYENNE"
           ],
-          "descripcion": "The death of Francis of Anjou makes Henry of Navarre a presumed heir. Henry of Guisa reorganizes the Catholic League, backed by Spain, to prevent a Protestant from inheriting the French crown."
+          "descripcion": "The death of Francis of Anjou makes Henry of Navarre a presumed heir. Henry of Guise reorganizes the Catholic League, backed by Spain, to prevent a Protestant from inheriting the French crown."
         },
         {
           "id": "LIGA_SANTA_1571",
@@ -24259,7 +24259,7 @@
             "FEL2ESP",
             "CHARLESMAYENNE"
           ],
-          "descripcion": "The death of Francis of Anjou makes Henry of Navarre a presumed heir. Henry of Guisa reorganizes the Catholic League, backed by Spain, to prevent a Protestant from inheriting the French crown."
+          "descripcion": "The death of Francis of Anjou makes Henry of Navarre a presumed heir. Henry of Guise reorganizes the Catholic League, backed by Spain, to prevent a Protestant from inheriting the French crown."
         },
         {
           "id": "FEDERICO_SICILIA_1296",
@@ -26185,7 +26185,7 @@
             "FEL2ESP",
             "CHARLESMAYENNE"
           ],
-          "descripcion": "The death of Francis of Anjou makes Henry of Navarre a presumed heir. Henry of Guisa reorganizes the Catholic League, backed by Spain, to prevent a Protestant from inheriting the French crown."
+          "descripcion": "The death of Francis of Anjou makes Henry of Navarre a presumed heir. Henry of Guise reorganizes the Catholic League, backed by Spain, to prevent a Protestant from inheriting the French crown."
         },
         {
           "id": "LIGA_SANTA_1571",
@@ -27851,7 +27851,7 @@
           "titulo": "Countess",
           "clase": "County",
           "condicion": "Effective rule",
-          "nota": "He succeeded his mother, Countess Beatriz III.",
+          "nota": "She succeeded her mother, Countess Beatrice III.",
           "persona": {
             "id": "PETRONILABIGORRA",
             "nombre": "Petronila de Bigorra",
@@ -28090,7 +28090,7 @@
             "FEL2ESP",
             "CHARLESMAYENNE"
           ],
-          "descripcion": "The death of Francis of Anjou makes Henry of Navarre a presumed heir. Henry of Guisa reorganizes the Catholic League, backed by Spain, to prevent a Protestant from inheriting the French crown."
+          "descripcion": "The death of Francis of Anjou makes Henry of Navarre a presumed heir. Henry of Guise reorganizes the Catholic League, backed by Spain, to prevent a Protestant from inheriting the French crown."
         },
         {
           "id": "ASESINATO_ENRIQUE3_1589",
@@ -29147,7 +29147,7 @@
           "titulo": "Landgrave",
           "clase": "landgraviate",
           "condicion": "Effective rule",
-          "nota": "He succeeded his half-brother Louis VII in 1678; his mother, Isabel Dorotea of Saxe-Gotha, exercised the regency until 6 February 1688.",
+          "nota": "He succeeded his half-brother Louis VII in 1678; his mother, Elisabeth Dorothea of Saxe-Gotha, was regent until 6 February 1688.",
           "persona": {
             "id": "ERNSTLUDWIGHESSEDARM",
             "nombre": "Ernest Louis of Hesse-Darmstadt",
