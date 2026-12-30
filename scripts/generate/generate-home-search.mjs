@@ -1,22 +1,54 @@
+// The index of the search of the site (src/features/search) and of the box of the home page, in
+// public/catalogos/search-<language>.json: names and addresses only, never the records. The people whom the
+// other biographies and stories mention most go first, and that order settles equal matches («Isabel»). Runs last among the pages, whose catalogues it reads.
+import '../../src/features/public/tables/all.js';
+import fs from 'node:fs/promises';
+import {PERSONAS} from '../../src/data/personas.js';
 import {dynastyAliasesFor} from '../../src/data/dynastyNames.js';
 import {collectionLabels} from '../../src/features/stories/storyThemes.js';
-import fs from 'node:fs/promises';
-import {HOMONYM_YEARS} from '../../src/data/homonyms.js';
-// 6.0.9: people who share a name show their years in the results.
-const withYears = (context, id) => [context, HOMONYM_YEARS[id]].filter(Boolean).join(' · ');
-const read = async file => JSON.parse(await fs.readFile(file,'utf8'));
-const es = [];
-for (const [catalogue,type,singular] of [['personas','person','persona'],['dinastias','dynasty','dinastia'],['territorios','territory','territorio'],['historias','story','historia']]) {
-  const data = await read(`public/catalogos/${catalogue}.json`);
-  for (const item of data.items) {
-    if (type === 'story' && !item.disponible) continue;
-    es.push({name:item.nombre || item.titulo,path:`/es/${singular}/${item.slug}`,type,aliases:[...(item.aliases || []),...(type==='person'?dynastyAliasesFor(item.dinastia):[]),...(item.searchAliases || []),...(item.sobrenombre ? [item.sobrenombre] : [])],collections:type==='story'?collectionLabels(item,'es'):[],context:type === 'person' ? withYears(item.dinastia || '', item.id) : type==='story'?collectionLabels(item,'es').join(' · '):''});
-  }
+import {shortLife} from '../../src/domain/time/shortLife.js';
+import {smallPortrait} from '../../src/features/public/portraitEntry.js';
+import {armsOf} from '../../src/components/armsOf.js';
+import {armsImage} from '../../src/components/armsImage.js';
+import {TERRITORY_CLASSES, territoryLabel} from '../../src/features/public/territoryCatalog.js';
+
+const read = async file => JSON.parse(await fs.readFile(`public/${file}.json`, 'utf8'));
+const byId = new Map(PERSONAS.map(person => [person.id, person]));
+// Spanish names stay searchable in English, but a name never repeats itself as its own alias.
+const entry = ({aliases = [], ...item}) => {
+  const others = [...new Set(aliases.filter(alias => alias && alias !== item.name))];
+  return Object.fromEntries(Object.entries({...item, aliases: others}).filter(([, value]) => Array.isArray(value) ? value.length : value));
+};
+
+const mentions = new Map();
+for (const dir of ['personas-meta', 'historias-meta']) await Promise.all((await fs.readdir(`public/${dir}`)).filter(file => file.endsWith('.json') && file !== 'index.json').map(async file => {
+  const record = await read(`${dir}/${file.slice(0, -5)}`);
+  for (const {p} of [...(record.enlacesBio || []), ...(record.pasos || []).flatMap(step => step.enlaces || [])]) mentions.set(p, (mentions.get(p) || 0) + 1);
+}));
+const weights = new Map((await read('catalogos/personas')).items.map(p => [p.id, 2 * (mentions.get(`/es/persona/${p.slug}`) || 0) + (p.relevancia || 0) / 4]));
+
+async function index(locale) {
+  const en = locale === 'en', items = async (es, english) => (await read(`catalogos/${en ? english : es}`)).items;
+  const people = await items('personas', 'people-en'), stories = en ? (await read('english-meta/stories')).stories : await items('historias');
+  return [
+    ...people.toSorted((a, b) => weights.get(b.id) - weights.get(a.id)).map(p => {
+      const portrait = smallPortrait(p.id, 96), years = shortLife(byId.get(p.id), locale);
+      return entry({name: p.nombre, path: p.path || `/es/persona/${p.slug}`, type: 'person', context: [en ? p.role : byId.get(p.id).dinastia, years].filter(Boolean).join(' · '),
+        aliases: [...(p.aliases || []), ...dynastyAliasesFor(p.dinastia), ...(p.searchAliases || []), p.sobrenombre], image: portrait?.src, position: portrait?.position});
+    }),
+    ...(await items('dinastias', 'dynasties-en')).map(d => {
+      const arms = armsOf(d.key || d.nombre)?.imagen?.archivo;
+      return entry({name: d.nombre, path: d.path || `/es/dinastia/${d.slug}`, type: 'dynasty', context: en ? `${d.total} ${d.total === 1 ? 'person' : 'people'}` : `${d.total} ${d.total === 1 ? 'persona' : 'personas'}`, aliases: [...(d.aliases || []), ...(d.searchAliases || [])], image: arms && armsImage(arms, 40)});
+    }),
+    ...(await items('territorios', 'territories-en')).map(t => entry({name: t.nombre, path: t.path || `/es/territorio/${t.slug}`, type: 'territory', context: territoryLabel(TERRITORY_CLASSES, t.clase, locale), aliases: [...(t.aliases || []), ...(t.searchAliases || [])]})),
+    ...(await items('eventos', 'events-en')).map(e => entry({name: e.nombre, path: e.path, type: 'event', year: e.anio, context: [e.anio, e.lugar].filter(Boolean).join(' · ')})),
+    ...stories.filter(s => s.disponible !== false).map(s => { const collections = collectionLabels(s, locale); return entry({name: s.nombre || s.titulo, path: s.path || `/es/historia/${s.slug}`, type: 'story', aliases: s.searchAliases || [], collections, context: collections.join(' · ')}); }),
+    ...(await items('preguntas', 'questions')).map(q => entry({name: q.nombre, path: q.path, type: 'question', context: q.corta})),
+    ...(await items('europa-por-anos', 'europe-by-year')).map(y => entry({name: y.nombre, path: y.path, type: 'year', year: y.anio, context: en ? `${y.estados} states and lands on the map` : `${y.estados} Estados y tierras en el mapa`})),
+  ];
 }
-// The people index remains complete even though the home carousel is curated.
-const en = [];
-// Use full catalogues: english-meta contains only the first 120 entries.
-const source=Object.fromEntries(await Promise.all(['people','dynasties','territories','stories'].map(async field=>[field,field==='stories'?(await read('public/english-meta/stories.json')).stories:(await read(`public/catalogos/${field}-en.json`)).items])));
-for (const [field,type] of [['people','person'],['dynasties','dynasty'],['territories','territory'],['stories','story']]) for (const item of source[field].filter(item=>item.disponible!==false)) en.push({name:item.nombre,path:item.path,type,aliases:[...(item.aliases || []),...(type==='person'?dynastyAliasesFor(item.dinastia):[]),...(item.searchAliases || []),...(item.sobrenombre ? [item.sobrenombre] : [])],collections:type==='story'?collectionLabels(item,'en'):[],context:type === 'person' ? withYears(item.role || '', item.id) : type==='story'?collectionLabels(item,'en').join(' · '):''});
-await Promise.all([fs.writeFile('public/catalogos/search-es.json',JSON.stringify({items:es})),fs.writeFile('public/catalogos/search-en.json',JSON.stringify({items:en}))]);
-console.log(`Buscador de portada: ${es.length} entradas ES · ${en.length} entradas EN.`);
+for (const locale of ['es', 'en']) {
+  const list = await index(locale);
+  await fs.writeFile(`public/catalogos/search-${locale}.json`, JSON.stringify({items: list}));
+  console.log(`Buscador ${locale}: ${list.length} entradas.`);
+}

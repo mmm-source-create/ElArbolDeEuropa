@@ -15,7 +15,7 @@ El cuadrado con la corona, el nombre y el subtítulo son una sola pieza, en los 
   logotipo con texto ni se cambian por separado el tamaño, el color o la separación de sus partes.
 - En la web se usa `SiteLogo.jsx`. Fuera de ella, los archivos de `public/brand/`:
   `lockup-<idioma>-claro.svg` sobre crema y `-oscuro.svg` sobre fondo oscuro.
-- Alto: 36 px en ordenador, 30 px en móvil y 26 px en los móviles estrechos. Por debajo de 340 px de
+- Alto: 36 px en ordenador, 30 px en móvil y 26 px en los móviles estrechos. Por debajo de 358 px de
   pantalla, y en los iconos, queda solo el cuadrado con la corona.
 - En inglés, la H de «Historical» entra un poco respecto a la T: pegada al borde parece salirse.
 - Al compartir un enlace sale el logotipo solo sobre burdeos, sin cuadrado (`tarjeta-es.png` y `tarjeta-en.png`).

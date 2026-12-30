@@ -22,6 +22,7 @@ import "../../ui/FavoriteStar.jsx";
 import "../../ui/HoldButton.jsx";
 import useReducedMotion from "../../ui/useReducedMotion.js";
 import SiteHeader from "../../components/SiteHeader.jsx";
+import SiteSearch from "../search/SiteSearch.jsx";
 import SiteFooter from "../../components/SiteFooter.jsx";
 import { normalizaTexto } from "./atlasModel.js";
 import { ModalProyecto } from "./ExplorerPrimitives.jsx";
@@ -282,7 +283,7 @@ export default function ExplorerView({ vm, loading = false, loadError = false, o
       {loading && <span className="atlas-loading-status" role="status">{en ? 'Loading the Atlas…' : 'Cargando el atlas…'}</span>}
       {loadError && <AtlasLoadError onRetry={onRetry} locale={locale}/>}
       {siteMenuOpen && mobile && <div className="atlas-site-menu-backdrop" onClick={() => setSiteMenuOpen(false)}/>}
-      {!modoTrabajo && <SiteHeader variant="atlas" locale={locale} onLanguageChange={cambiarIdioma} />}
+      {!modoTrabajo ? <SiteHeader variant="atlas" locale={locale} onLanguageChange={cambiarIdioma} /> : <SiteSearch locale={locale} button={false}/>}
       {loading && <AtlasSkeletonSurface locale={locale} person={Boolean(seleccion) && showTree && showMap}/>}
     <div className={`wrap atlas-scene-${atlasScene}${historiaActiva ? " story-reading-active" : ""}${modoTrabajo ? " atlas-work-mode" : ""}`} inert={!ready}>
       {/* Una sola barra fija: buscar, elegir vista, filtrar y «Más opciones». */}

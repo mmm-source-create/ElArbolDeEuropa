@@ -1,0 +1,41 @@
+/* V17 · The card of a linked name: beside it with a pointer, at the foot of the screen with a finger (NamePreviews.jsx). */
+.name-preview { position: absolute; z-index: 70; top: 0; left: 0; width: 360px; max-width: calc(100vw - 24px); }
+/* The way from the name to the card does not close it. */
+.name-preview::before { content: ''; position: absolute; inset: -10px 0; z-index: -1; }
+.name-preview > a, .name-sheet-content { display: grid; grid-template-columns: auto minmax(0,1fr); gap: 12px 16px; align-items: start; color: var(--eade-ink); font: 400 var(--fs-md)/1.4 var(--eade-sans); text-align: left; text-decoration: none; }
+.name-preview > a { padding: 16px; border: 1px solid var(--eade-border-strong); border-radius: var(--r-md); background: var(--eade-paper-bright); box-shadow: var(--shadow-over); }
+.name-preview > a:hover strong { color: var(--eade-wine); }
+html[data-eade-text-size="large"] :is(.name-preview > a, .name-sheet-box) { zoom: 1.1; }
+html[data-eade-text-size="larger"] :is(.name-preview > a, .name-sheet-box) { zoom: 1.2; }
+html:not([data-eade-motion="reduce"]) .name-preview > a { animation: name-preview-in var(--move-quick) var(--ease); }
+@keyframes name-preview-in { from { opacity: 0; transform: translateY(4px); } }
+
+.preview-picture { display: grid; place-items: center; width: 84px; height: 108px; overflow: hidden; border-radius: var(--r-sm); background: var(--eade-paper); color: var(--eade-wine); }
+.preview-picture img { width: 100%; height: 100%; object-fit: cover; }
+.preview-picture.is-arms { height: 96px; }
+.preview-picture.is-arms img { box-sizing: border-box; padding: 8px; object-fit: contain; }
+.preview-picture.is-territory { width: 112px; height: 84px; background: color-mix(in srgb, var(--eade-paper) 72%, #7fa3ad); }
+.preview-picture svg { display: block; }
+.preview-land { fill: var(--eade-paper-bright); }
+.preview-area { fill: var(--eade-wine); fill-opacity: .85; stroke: var(--eade-wine); stroke-width: .8; stroke-linejoin: round; }
+/* Without a picture the text takes the whole width. */
+.preview-text:first-child { grid-column: 1 / -1; }
+.preview-text { display: grid; gap: 3px; min-width: 0; }
+.preview-text strong { font: 650 var(--fs-title)/1.25 var(--eade-title); overflow-wrap: anywhere; transition: color var(--move-quick); }
+.preview-facts { color: var(--eade-muted); font-size: var(--fs-md); font-variant-numeric: lining-nums; }
+.preview-kin { margin-top: 4px; color: var(--eade-wine); font-weight: 600; }
+.preview-summary { grid-column: 1 / -1; display: -webkit-box; overflow: hidden; font: 400 var(--fs-lg)/1.5 var(--eade-serif); -webkit-box-orient: vertical; -webkit-line-clamp: 4; }
+
+.name-sheet { box-sizing: border-box; width: 100vw; max-width: 560px; max-height: 80dvh; margin: auto auto 0; padding: 0; border: 0; border-radius: var(--r-sheet) var(--r-sheet) 0 0; background: var(--eade-paper-bright); color: var(--eade-ink); box-shadow: var(--shadow-over); }
+.name-sheet::backdrop { background: rgba(37,37,30,.38); }
+.name-sheet-box { position: relative; padding: 20px 20px max(20px, env(safe-area-inset-bottom)); }
+.name-sheet .preview-text { padding-right: 36px; }
+.name-sheet .preview-summary { -webkit-line-clamp: 6; }
+.name-sheet-close { position: absolute; z-index: 1; top: 8px; right: 8px; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; background: none; color: var(--eade-muted); cursor: pointer; }
+.name-sheet-actions { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; margin-top: 18px; }
+.name-sheet-actions > * { display: flex; align-items: center; justify-content: center; gap: 8px; box-sizing: border-box; min-height: 44px; padding: 0 14px; border: 1px solid var(--eade-border-strong); border-radius: var(--r-sm); background: none; color: var(--eade-ink); font: 650 var(--fs-md)/1.2 var(--eade-sans); text-align: center; text-decoration: none; cursor: pointer; }
+.name-sheet-actions > a { border-color: var(--eade-wine-fill); background: var(--eade-wine-fill); color: #fff8e8; }
+html[data-eade-theme="dark"] .name-sheet-actions > a { border-color: #ffbfa9; background: #ffbfa9; color: #34201d; }
+.name-sheet :is(a, button):focus-visible { outline: 2px solid var(--eade-wine); outline-offset: 2px; }
+html:not([data-eade-motion="reduce"]) .name-sheet[open] { animation: name-sheet-in var(--move) var(--ease); }
+@keyframes name-sheet-in { from { transform: translateY(100%); } }
