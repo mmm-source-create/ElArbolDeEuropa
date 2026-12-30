@@ -2,7 +2,7 @@
 // its static metadata (publicMeta.js) and the data written by generate-seo.mjs.
 export const INFO_META = Object.freeze({
   proyecto: {eyebrow: 'El proyecto', title: 'Acerca de El Árbol de Europa', description: 'Qué es el atlas, para qué sirve y cómo leer sus datos.'},
-  fuentes: {eyebrow: 'Fuentes y metodología', title: 'Cómo se construye la base', description: 'Repertorios genealógicos, biografías académicas, archivos e instituciones consultados.'},
+  fuentes: {eyebrow: 'Fuentes y metodología', title: 'Fuentes y metodología', description: 'Cómo decide el Atlas qué recoge, qué certeza tiene cada dato y qué fuentes utiliza.'},
   licencias: {eyebrow: 'Licencias', title: 'Derechos y materiales de terceros', description: 'Qué partes del proyecto son originales y qué materiales conservan licencias propias.'},
   agradecimientos: {eyebrow: 'Agradecimientos', title: 'Gracias a quienes mejoran el proyecto', description: 'Lectores, herramientas y proyectos que han ayudado a mejorar el atlas.'},
 });

@@ -44,15 +44,6 @@ export const ENGLISH_PEOPLE = {
  MARIABORG:{name:'Mary of Burgundy',role:'Duchess of Burgundy',summary:'Only daughter and heir of Charles the Bold. After her father’s death in 1477, she defended a disputed inheritance. Her marriage to Maximilian of Habsburg linked much of the Burgundian Netherlands to the Habsburg dynasty.'},
  MAXIM1:{name:'Maximilian I',role:'Holy Roman Emperor',summary:'Habsburg ruler whose marriage to Mary of Burgundy brought a major Burgundian inheritance into his family’s political network. His descendants connected that inheritance with the Iberian crowns and the wider monarchy of Charles V.'},
 };
-export const ENGLISH_METHOD = [
- ['Bibliography','This page gathers the general bibliography. The sources for each person, house or territory are in its profile; a general reference does not by itself verify every detail.'],
- ['Dates','Dates are usually given by year, and “c.” marks approximate ones. Where only a range is known, the profile shows it as such and the year filter includes the compatible years.'],
- ['Authority files','Dates, parentage, marriages and some offices are checked against the authority files of the Deutsche Nationalbibliothek (GND). A fact counts as documented only if the file agrees with it.'],
- ['Auxiliary references','Wikipedia and Wikidata are used for orientation and to locate records; they are not cited as sources.'],
- ['Dynastic lines','Cadet branches are kept apart from transfers by inheritance or marriage. A shared house name does not prove descent.'],
- ['Government','A nominal title or a claim is not the same as ruling: each government states its territory, title and condition. Two governments in the same year need not coincide on the same day.'],
- ['Cartography and coverage','The map is a simplified representation. A missing relationship means that it is not recorded in this database.'],
-];
 // 7.19.0: generate-english.mjs puts a plain summary with the current counts before these sections.
 export const ENGLISH_ABOUT_USES = ['What it is for','See how two kings, queens, popes or nobles were related.','Follow a dynasty, such as the Habsburgs, the Bourbons or the Plantagenets, generation by generation.','Find out who ruled each kingdom, duchy or city of Europe in a given year.','Prepare a lesson or check a genealogical fact against its source.'];
 export const ENGLISH_ABOUT = [

@@ -4,6 +4,7 @@ import {dayFromPath, daySlug, dayPath} from './onThisDayDates.js';
 import {INFO_SLUGS} from './infoPages.js';
 import {STATISTICS_PATH, STATISTICS_SLUG, statisticsLocale} from './statisticsRoutes.js';
 import {DH_PATH, DH_SLUG, dhLocale} from './dhAwards.js';
+import {disputesLocale, disputesSlugLocale, DISPUTES_PATH, DISPUTES_SLUG} from '../../content/disputas/rutas.js';
 import {questionFromPath, questionFromCatalogSlug, questionCatalogSlug, questionPath, questionIndexLocale, QUESTION_INDEX, QUESTION_INDEX_SLUG} from '../../content/preguntas/rutas.js';
 import {yearFromPath, yearFromCatalogSlug, yearCatalogSlug, yearPath, yearIndexLocale, YEAR_INDEX, YEAR_INDEX_SLUG} from '../../content/anios/rutas.js';
 import {eventFromPath, eventCatalogSlug, eventPath, eventFromCatalogSlug, EVENT_INDEX, EVENT_INDEX_SLUG} from '../../content/eventos/rutas.js';
@@ -34,6 +35,7 @@ export function staticRoute(pathname) {
  // V17: the question pages and their two indexes.
  {const question=questionFromPath(pathname);if(question)return {kind:'catalogo',slug:questionCatalogSlug(question.route,question.locale),chapter:null,path:questionPath(question.route,question.locale)};}
  {const locale=questionIndexLocale(clean);if(locale)return {kind:'catalogo',slug:QUESTION_INDEX_SLUG[locale],chapter:null,path:QUESTION_INDEX[locale]};}
+ {const locale=disputesLocale(clean);if(locale)return {kind:'catalogo',slug:DISPUTES_SLUG[locale],chapter:null,path:DISPUTES_PATH[locale]};}
  const english=englishRoute(pathname);if(english)return english;
  const story=String(pathname).match(/^\/es\/historia\/([a-z0-9]+(?:-[a-z0-9]+)*)(?:\/capitulo\/([1-9][0-9]*))?\/?$/);
  if(story)return {kind:'historia',slug:story[1],chapter:story[2]?Number(story[2]):null,path:`/es/historia/${story[1]}${story[2]?`/capitulo/${story[2]}`:''}`};
@@ -53,6 +55,7 @@ export function validatePage(page) {
  if(page.kind==='catalogo'&&eventFromCatalogSlug(page.slug))return Array.isArray(page.data.secciones)&&page.data.secciones.length>0&&Array.isArray(page.data.fuentes)&&page.data.fuentes.length>0&&typeof page.data.fecha?.valor==='string';
  if(page.kind==='catalogo'&&yearFromCatalogSlug(page.slug))return Array.isArray(page.data.secciones)&&page.data.secciones.length>0&&Array.isArray(page.data.fuentes)&&page.data.fuentes.length>0&&Array.isArray(page.data.gobernantes)&&page.data.anio===yearFromCatalogSlug(page.slug).year;
  if(page.kind==='catalogo'&&questionFromCatalogSlug(page.slug))return ['secciones','fuentes','figuras','personas'].every(k=>Array.isArray(page.data[k])&&page.data[k].length>0)&&Array.isArray(page.data.grafico?.nodes||page.data.grafico?.filas);
+ if(page.kind==='catalogo'&&disputesSlugLocale(page.slug))return Array.isArray(page.data.casos)&&page.data.casos.length>0;
  if(page.kind==='catalogo')return page.slug==='inicio'?typeof page.data.stats==='object'&&page.data.stats!==null:Array.isArray(page.data.items)&&page.data.items.length>0;
  if(page.kind==='persona')return typeof page.data.id==='string'&&Array.isArray(page.data.gobiernos)&&Array.isArray(page.data.fuentes)&&!['reinados','reinado','conyuge','conyuge2'].some(field=>Object.hasOwn(page.data,field));
  if(page.kind==='dinastia')return ['miembros','ramas','gobiernos','fuentes','territorios','protagonistas'].every(k=>Array.isArray(page.data[k]));

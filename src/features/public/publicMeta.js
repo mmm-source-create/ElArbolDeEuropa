@@ -9,6 +9,7 @@ import {STATISTICS_META,statisticsLocale} from './statisticsRoutes.js';
 import {DH_META,dhLocale} from './dhAwards.js';
 import {withSeoOverride} from './seoOverrides.js';
 import {yearFromCatalogSlug,yearPath,YEAR_INDEX,YEAR_INDEX_SLUG} from '../../content/anios/rutas.js';
+import {DISPUTES_PATH, DISPUTES_SLUG} from '../../content/disputas/rutas.js';
 import {questionFromCatalogSlug, questionPath, questionCard, QUESTION_INDEX, QUESTION_INDEX_SLUG} from '../../content/preguntas/rutas.js';
 import {personTitle,personDescription,dynastyTitle,territoryTitle,entityDescription,clip,limitTitle} from './seoText.js';
 export {DEFAULT_SITE_URL} from '../../app/siteConfig.js';
@@ -88,6 +89,8 @@ export function catalogMeta(slug,data) {
  {const question=questionFromCatalogSlug(slug);if(question){const en=question.locale==='en',name=data?.nombre||question.route[question.locale],full=`${name} — ${en?SITE_NAME_EN:SITE_NAME}`;return {title:full.length<=70?full:name,description:clip(data?.resumen||'',155),path:questionPath(question.route,question.locale),card:questionCard(question.route,question.locale),imageAlt:name};}}
  if(slug===QUESTION_INDEX_SLUG.es)return {title:`Preguntas de historia de Europa — ${SITE_NAME}`,description:'Qué parentesco tenían dos reyes, cómo se heredó un trono o qué territorios cambiaron de manos: respuestas breves con su árbol y sus fuentes.',path:QUESTION_INDEX.es};
  if(slug===QUESTION_INDEX_SLUG.en)return {title:`Questions of European history — ${SITE_NAME_EN}`,description:'How two monarchs were related, how a throne was inherited or which lands changed hands: short answers with their family tree and their sources.',path:QUESTION_INDEX.en};
+ if(slug===DISPUTES_SLUG.es)return {title:`Genealogías discutidas de reyes y nobles — ${SITE_NAME}`,description:'Ocho filiaciones que los historiadores discuten, de Eduardo IV a Pablo I de Rusia: las hipótesis, sus pruebas y lo que recoge el Atlas.',path:DISPUTES_PATH.es};
+ if(slug===DISPUTES_SLUG.en)return {title:`Disputed royal genealogies — ${SITE_NAME_EN}`,description:'Eight parentages that historians dispute, from Edward IV to Paul I of Russia: the hypotheses, their evidence and what the Atlas records.',path:DISPUTES_PATH.en};
  if(slug==='indice')return {title:`Índice de personas de la A a la Z — ${SITE_NAME}`,description:`Las ${data.items.length} personas del Atlas por orden alfabético, con sus fechas y su casa.`,path:'/es/personas/indice'};
  if(slug==='index-en')return {title:'People from A to Z — The Tree of Europe',description:`All ${data.items.length} people in the Atlas in alphabetical order, with their dates and house.`,path:'/en/people/a-z'};
  // 6.2.4: the people catalogue describes what it lists, with the current count.

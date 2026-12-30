@@ -54,7 +54,7 @@ import {CONFIRMED_PEOPLE_REFERENCES} from './confirmedPeopleReferences.js';
 import {HOUSE_CLEANUP_SOURCES} from './sources-house-cleanup.js';
 import {HERITAGE_EDITORIAL_SOURCES} from '../data/historiasHerencias.js';
 import {TREINTA_CASAS_SOURCES} from './sources-treinta-casas.js';
-import {PERSON_NAMING_POLICY} from './personNamingPolicy.js';
+import {METHOD_SECTIONS} from './metodologia.js';
 import {CONNECTION_SOURCES} from './dinastias/conexiones-casas.js';
 import {LOUIS_HUNGARY_SOURCES} from './sources-louis-hungary.js';
 import {DURAZZO_SOURCES} from './sources-durazzo.js';
@@ -1610,9 +1610,8 @@ export const SOURCE_METHOD = [
   'El mapa es una representación simplificada. Si falta una relación, significa que no está registrada en esta base.',
 ];
 export const SOURCE_SECTIONS = [
+  ...METHOD_SECTIONS.es,
   ...SOURCE_GROUPS.map(group => ({title: group.title, links: group.sources.map(source => [source.titulo, source.url])})),
-  { title: 'Criterios de trabajo', paragraphs: SOURCE_METHOD },
-  PERSON_NAMING_POLICY.es,
 ];
 export const FUENTES_TERRITORIOS = Object.fromEntries([...new Set(SOURCES.flatMap(source => source.territorios))].map(territorio => [
   territorio, SOURCES.filter(source => source.territorios.includes(territorio)).map(({titulo, url}) => ({titulo, url})),

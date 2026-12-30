@@ -30,7 +30,7 @@ export default function InfoPage({ tipo, initialData = null }) {
               <h2>{section.title}</h2>
               {(section.paragraphs || []).map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
               {!!section.people?.length && <AckPeople people={section.people} />}
-              {!!section.links?.length && (section.links.length > 5 ? <SourceList links={section.links} title={section.title} locale="es" credits={section.id === "escudos"}/> : <div className="public-info-links">{section.links.map(([label, href]) => <a key={href} href={href} target="_blank" rel="noreferrer">{label} <ExternalLink size={14} /></a>)}</div>)}
+              {!!section.links?.length && (section.links.length > 5 ? <SourceList links={section.links} title={section.title} locale="es" credits={section.id === "escudos"}/> : <div className="public-info-links">{section.links.map(([label, href]) => href.startsWith('/') ? <a key={href} href={href}>{label}</a> : <a key={href} href={href} target="_blank" rel="noreferrer">{label} <ExternalLink size={14} /></a>)}</div>)}
             </section>
           ))}
           {error && <p role="alert">No se ha podido cargar esta página.</p>}

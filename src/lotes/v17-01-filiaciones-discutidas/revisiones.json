@@ -1,0 +1,50 @@
+{
+ "person:EDUARDO4ING:father": {
+  "reviewedAt": "2026-12-30",
+  "editor": "El Árbol de Europa",
+  "certainty": "disputed",
+  "amplia": true,
+  "note": "Ricardo de York lo trató como a su heredero. Una acusación de ilegitimidad circuló en el siglo XV y Michael K. Jones la reabrió en 2003; la filiación se mantiene.",
+  "sources": [
+   {
+    "title": "Michael K. Jones · The Alleged Illegitimacy of Edward IV (Foundations, 2004)",
+    "url": "https://fmg.ac/phocadownload/userupload/foundations1/issue4/292EdwardIV.pdf",
+    "locator": "Volumen 1, número 4, páginas 292 y 293: ausencia del duque entre el 14 de julio y el 20 de agosto de 1441",
+    "locatorEn": "Volume 1, number 4, pages 292 and 293: absence of the duke between 14 July and 20 August 1441"
+   }
+  ],
+  "noteEn": "Richard of York treated him as his heir. An accusation of illegitimacy circulated in the fifteenth century and Michael K. Jones reopened it in 2003; the parentage is kept."
+ },
+ "person:PAUL1RUS:father": {
+  "reviewedAt": "2026-12-30",
+  "editor": "El Árbol de Europa",
+  "certainty": "disputed",
+  "amplia": true,
+  "note": "Pedro III fue el padre legal. Algunas biografías consideran más probable a Serguéi Saltykov; la cuestión sigue abierta.",
+  "sources": [
+   {
+    "title": "Encyclopedia.com · Paul I (Russia)",
+    "url": "https://www.encyclopedia.com/people/history/russian-soviet-and-cis-history-biographies/paul-i",
+    "locator": "Primeros años: filiación oficial y atribución a Saltykov",
+    "locatorEn": "Early life: official parentage and attribution to Saltykov"
+   }
+  ],
+  "noteEn": "Peter III was the legal father. Some biographies consider Sergei Saltykov more probable; the question remains open."
+ },
+ "person:RICARDOCONISBURGH:father": {
+  "reviewedAt": "2026-12-30",
+  "editor": "El Árbol de Europa",
+  "certainty": "disputed",
+  "amplia": true,
+  "note": "Edmundo de Langley era el marido de su madre y figura como padre en las genealogías inglesas. T. B. Pugh conjeturó en 1986 que el padre pudo ser John Holland.",
+  "sources": [
+   {
+    "title": "Some notes on medieval English genealogy · Complete Peerage, volume 2: Cambridge",
+    "url": "https://medievalgenealogy.org.uk/cp/p_cambridge.shtml",
+    "locator": "Página 494: conjetura de T. B. Pugh",
+    "locatorEn": "Page 494: conjecture of T. B. Pugh"
+   }
+  ],
+  "noteEn": "Edmund of Langley was his mother’s husband and appears as the father in English genealogies. In 1986 T. B. Pugh conjectured that the father may have been John Holland."
+ }
+}
