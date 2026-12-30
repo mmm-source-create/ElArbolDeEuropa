@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import {DISPUTAS} from '../src/content/disputas/disputas.js';
 import {DISPUTES_PATH, DISPUTES_SLUG} from '../src/content/disputas/rutas.js';
 import {METHOD_SECTIONS} from '../src/content/metodologia.js';
+import {SOURCE_SECTIONS} from '../src/content/sources.js';
 import {CLAIM_REVIEWS} from '../src/evidence/claims.js';
 import {staticRoute, validatePage, STATIC_SCHEMA} from '../src/features/public/staticData.js';
 import {catalogMeta, publicMeta} from '../src/features/public/publicMeta.js';
@@ -43,6 +44,6 @@ test('page, routes, metadata and links from the profiles', () => {
 test('the method comes before the bibliography and is the same in both languages', () => {
   const {es, en} = METHOD_SECTIONS;
   assert.deepEqual(es.map(part => [part.paragraphs.length, part.links?.length || 0]), en.map(part => [part.paragraphs.length, part.links?.length || 0]));
-  assert.equal(read('catalogos/fuentes.json').sections[0].title, es[0].title);
+  assert.equal(SOURCE_SECTIONS[0].title, es[0].title);
   assert.equal(read('english-meta/methodology.json').sections[0].title, en[0].title);
 });
