@@ -248,3 +248,9 @@ html[data-eade-theme="dark"] .kin-card { box-shadow: var(--eade-shadow-card); }
   .reign-axis b { font-size: var(--fs-xs); }
 }
 @media (prefers-reduced-motion: reduce) { .public-person-page * { transition: none; } }
+/* V17 · Questions about a person. */
+.person-questions { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 12px; margin: 22px 0 0; padding: 0; list-style: none; }
+.public-site .person-questions a { display: grid; align-content: start; gap: 5px; box-sizing: border-box; height: 100%; padding: 14px 16px; border: 1px solid var(--eade-border); border-radius: var(--r-md); background: var(--eade-paper-bright); color: var(--eade-ink); text-decoration: none; }
+.public-site .person-questions a:is(:hover, :focus-visible) { border-color: var(--eade-wine); }
+.person-questions strong { font: 600 var(--fs-lg)/1.3 var(--eade-title); text-wrap: balance; }
+.person-questions span { color: var(--eade-muted); font: 400 var(--fs-md)/1.45 var(--eade-sans); }

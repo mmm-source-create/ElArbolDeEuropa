@@ -9,19 +9,21 @@ import {STATISTICS_META,statisticsLocale} from './statisticsRoutes.js';
 import {DH_META,dhLocale} from './dhAwards.js';
 import {withSeoOverride} from './seoOverrides.js';
 import {yearFromCatalogSlug,yearPath,YEAR_INDEX,YEAR_INDEX_SLUG} from '../../content/anios/rutas.js';
+import {questionFromCatalogSlug, questionPath, questionCard, QUESTION_INDEX, QUESTION_INDEX_SLUG} from '../../content/preguntas/rutas.js';
 import {personTitle,personDescription,dynastyTitle,territoryTitle,entityDescription,clip,limitTitle} from './seoText.js';
 export {DEFAULT_SITE_URL} from '../../app/siteConfig.js';
 // 6.0.10: Cloudflare serves both homes without the trailing slash (/es/ answers
 // with a redirect), so the canonical URLs and alternates use /es and /en.
 export const canonicalPath=path=>path==='/es/'?'/es':path==='/en/'?'/en':path;
 // 6.2.0: every page shares the site card in its language.
-export function publicMeta({title,description,path='/es/',imageAlt},siteUrl=DEFAULT_SITE_URL) {
+// V17: only the question pages have a card of their own (`card`).
+export function publicMeta({title,description,path='/es/',imageAlt,card},siteUrl=DEFAULT_SITE_URL) {
  // 8.3.4: no title over 70 characters (Bing), whatever page builds it.
  title=limitTitle(title);
  const canonical=new URL(canonicalPath(path),siteUrl).href;
  const lang=path.startsWith('/en/')||path==='/en'?'en':'es';
- const imageUrl=new URL(lang==='en'?OG_DEFAULT_IMAGE_EN:OG_DEFAULT_IMAGE,siteUrl).href;
- imageAlt=lang==='en'?SITE_NAME_EN:SITE_NAME;
+ const imageUrl=new URL(card||(lang==='en'?OG_DEFAULT_IMAGE_EN:OG_DEFAULT_IMAGE),siteUrl).href;
+ imageAlt=card?imageAlt:lang==='en'?SITE_NAME_EN:SITE_NAME;
  const equivalent=translatedEquivalent(path,lang==='en'?'es':'en');
  const alternates=[{hreflang:lang,href:canonical},...(equivalent?[{hreflang:lang==='en'?'es':'en',href:new URL(canonicalPath(equivalent),siteUrl).href}]:[]),{hreflang:'x-default',href:lang==='en'&&equivalent?new URL(canonicalPath(equivalent),siteUrl).href:canonical}];
  return {title,description,path,canonical,lang,meta:[
@@ -82,6 +84,10 @@ export function catalogMeta(slug,data) {
  {const year=yearFromCatalogSlug(slug);if(year){const en=year.locale==='en';return {title:en?`Europe in ${year.year}: map, rulers and events — ${SITE_NAME_EN}`:`Europa en ${year.year}: mapa, gobernantes y hechos — ${SITE_NAME}`,description:clip(data?.resumen||'',155),path:yearPath(year.year,year.locale)};}}
  if(slug===YEAR_INDEX_SLUG.es)return {title:`Europa por años: mapas de 1250 a 1789 — ${SITE_NAME}`,description:'El mapa político de Europa en ocho años clave, de 1250 a 1789, con quién gobernaba, qué estaba ocurriendo y las fuentes de cada dato.',path:YEAR_INDEX.es};
  if(slug===YEAR_INDEX_SLUG.en)return {title:`Europe year by year: maps from 1250 to 1789 — ${SITE_NAME_EN}`,description:'The political map of Europe in eight key years, from 1250 to 1789, with who ruled, what was happening and the sources for each fact.',path:YEAR_INDEX.en};
+ // V17: the question pages.
+ {const question=questionFromCatalogSlug(slug);if(question){const en=question.locale==='en',name=data?.nombre||question.route[question.locale],full=`${name} — ${en?SITE_NAME_EN:SITE_NAME}`;return {title:full.length<=70?full:name,description:clip(data?.resumen||'',155),path:questionPath(question.route,question.locale),card:questionCard(question.route,question.locale),imageAlt:name};}}
+ if(slug===QUESTION_INDEX_SLUG.es)return {title:`Preguntas de historia de Europa — ${SITE_NAME}`,description:'Qué parentesco tenían dos reyes, cómo se heredó un trono o qué territorios cambiaron de manos: respuestas breves con su árbol y sus fuentes.',path:QUESTION_INDEX.es};
+ if(slug===QUESTION_INDEX_SLUG.en)return {title:`Questions of European history — ${SITE_NAME_EN}`,description:'How two monarchs were related, how a throne was inherited or which lands changed hands: short answers with their family tree and their sources.',path:QUESTION_INDEX.en};
  if(slug==='indice')return {title:`Índice de personas de la A a la Z — ${SITE_NAME}`,description:`Las ${data.items.length} personas del Atlas por orden alfabético, con sus fechas y su casa.`,path:'/es/personas/indice'};
  if(slug==='index-en')return {title:'People from A to Z — The Tree of Europe',description:`All ${data.items.length} people in the Atlas in alphabetical order, with their dates and house.`,path:'/en/people/a-z'};
  // 6.2.4: the people catalogue describes what it lists, with the current count.

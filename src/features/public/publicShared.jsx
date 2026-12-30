@@ -34,17 +34,17 @@ function textoFechas(persona, locale='es') { return persona ? documentaryLife(pe
 export function personaDates(persona, locale) { return locale === 'en' ? textoFechas(persona, locale).replaceAll('antes de ', 'before ').replaceAll('después de ', 'after ').replace('Fechas no documentadas', 'Dates not recorded') : textoFechas(persona); }
 
 
-export function usePublicMeta({ title, description, path, image, imageAlt }) {
+export function usePublicMeta({ title, description, path, image, imageAlt, card }) {
   const tables = useTables();
   useEffect(() => {
     if (typeof document === "undefined" || typeof window === "undefined") return;
-    const metadata=publicMeta({title,description,path,...(image?{image,imageAlt}:{})},PUBLIC_SITE_URL);
+    const metadata=publicMeta({title,description,path,...(image?{image,imageAlt}:{}),...(card?{card,imageAlt}:{})},PUBLIC_SITE_URL);
     document.documentElement.lang=metadata.lang;
     document.title=metadata.title;
     for(const [attribute,key,value] of metadata.meta)setMetaContent(`meta[${attribute}="${key}"]`,{[attribute]:key},value);
     ensureCanonical(metadata.canonical);
     setHreflangAlternates(metadata.alternates);
-  }, [title, description, path, image, imageAlt, tables]);
+  }, [title, description, path, image, imageAlt, card, tables]);
 }
 
 // Without an address it waits. A file may bring the entries of the tables that its items need (`tables`).

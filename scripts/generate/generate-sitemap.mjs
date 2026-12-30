@@ -73,6 +73,9 @@ const eventoUrls = [EVENT_INDEX.es, EVENT_INDEX.en, ...["es", "en"].flatMap((loc
 // 8.5.0: «Europa por años», the year pages and their two indexes.
 const { YEARS, yearPath, YEAR_INDEX } = await import("../../src/content/anios/rutas.js");
 const anioUrls = [YEAR_INDEX.es, YEAR_INDEX.en, ...["es", "en"].flatMap((locale) => YEARS.map((year) => yearPath(year, locale)))];
+// V17: the question pages and their two indexes.
+const { QUESTION_ROUTES, questionPath, QUESTION_INDEX } = await import("../../src/content/preguntas/rutas.js");
+const preguntaUrls = [QUESTION_INDEX.es, QUESTION_INDEX.en, ...["es", "en"].flatMap((locale) => QUESTION_ROUTES.map((route) => questionPath(route, locale)))];
 const proyectoUrls = ["/es/proyecto", "/es/fuentes", "/es/licencias", "/es/agradecimientos"];
 const experienciaUrls = CHALLENGE_PUBLIC ? ["/es/desafio"] : [];
 
@@ -89,6 +92,7 @@ const paths = [
   ...diaUrls,
   ...eventoUrls,
   ...anioUrls,
+  ...preguntaUrls,
 ];
 
 const uniquePaths = [...new Set(paths)];
@@ -121,3 +125,4 @@ console.log(`  Páginas EN: ${englishUrls.length}`);
 console.log(`  Hoy en la Historia (ES y EN): ${diaUrls.length}`);
 console.log(`  Acontecimientos (ES y EN, con índices): ${eventoUrls.length}`);
 console.log(`  Europa por años (ES y EN, con índices): ${anioUrls.length}`);
+console.log(`  Preguntas (ES y EN, con índices): ${preguntaUrls.length}`);

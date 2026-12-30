@@ -1,4 +1,4 @@
-import {useMemo,useState} from 'react';
+import {useCallback,useMemo,useState} from 'react';
 import {X,ArrowLeft,ArrowRight,Link as LinkIcon} from 'lucide-react';
 import {PERSONAS} from '../../data/personas.js';
 import {BY_ID} from '../../domain/genealogy/relations.js';
@@ -11,6 +11,7 @@ import CrownyTip from '../../components/crowny/CrownyTip.jsx';
 import duda from '../../components/crowny/poses/duda.js';
 import genealogia from '../../components/crowny/poses/genealogia.js';
 import './connections.css';
+import ShareCard from '../kinship/ShareCard.jsx';
 import {englishLabel} from '../english/v6/englishRuntime.js';
 
 const RELATION_EN={padre:'father',madre:'mother','hijo/a':'child','cónyuge':'spouse'};
@@ -32,6 +33,8 @@ export default function ConnectionControls({vm,mobile=false}) {
  const change=next=>{onChange(next);setShareStatus('');};
  const link=()=>new URL(connectionUrl(ids,criterion,locale),window.location.origin).href;
  async function share(){try{await navigator.clipboard.writeText(link());setShareStatus(tr('Enlace copiado','Link copied'));}catch{setShareStatus(link());}}
+ // The picture tells how two people were related; with more there is no single answer.
+ const card=useCallback(()=>import('../kinship/atlasCard.js').then(({atlasCard})=>atlasCard(ids[0],ids[1],{route,locale})),[ids,route,locale]);
  const routeIndex=Math.max(0,routes.indexOf(route));
  const links=result.edges.length;
  const label=ids.length===0?tr('Primera persona','First person'):ids.length===1?tr('Segunda persona','Second person'):tr('Añadir a alguien más','Add someone else');
@@ -54,6 +57,6 @@ export default function ConnectionControls({vm,mobile=false}) {
    <label><input type="checkbox" checked={criterion!=='sangre'} onChange={e=>onCriterion(e.target.checked?'matrimonio':'sangre')}/> {tr('Contar también los matrimonios','Count marriages too')}</label>
    {connectionFitsTree&&<label><input type="checkbox" checked={connectionAlone} onChange={e=>setConnectionAlone(e.target.checked)}/> {tr('Ver solo el camino','Show only the path')}</label>}
   </div>
-  {ready&&<div className="connection-actions"><button type="button" className="connection-done" onClick={endConnection}>{tr('Listo','Done')}</button><button type="button" className="connection-copy" onClick={share}><LinkIcon size={14} aria-hidden="true"/>{tr('Copiar enlace','Copy link')}</button><span role="status">{shareStatus}</span></div>}
+  {ready&&<div className="connection-actions"><button type="button" className="connection-done" onClick={endConnection}>{tr('Listo','Done')}</button><button type="button" className="connection-copy" onClick={share}><LinkIcon size={14} aria-hidden="true"/>{tr('Copiar enlace','Copy link')}</button>{ids.length===2&&route&&<ShareCard card={card} url={connectionUrl(ids,criterion,locale)} locale={locale} className="connection-copy" label={tr('Crear imagen','Make an image')}/>}<span role="status">{shareStatus}</span></div>}
  </section>;
 }
