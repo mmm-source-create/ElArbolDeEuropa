@@ -76,7 +76,8 @@ const anioUrls = [YEAR_INDEX.es, YEAR_INDEX.en, ...["es", "en"].flatMap((locale)
 // V17: the question pages and their two indexes.
 const { QUESTION_ROUTES, questionPath, QUESTION_INDEX } = await import("../../src/content/preguntas/rutas.js");
 const preguntaUrls = [QUESTION_INDEX.es, QUESTION_INDEX.en, ...["es", "en"].flatMap((locale) => QUESTION_ROUTES.map((route) => questionPath(route, locale)))];
-const proyectoUrls = ["/es/proyecto", "/es/fuentes", "/es/licencias", "/es/agradecimientos"];
+const { DISPUTES_PATH } = await import("../../src/content/disputas/rutas.js");
+const proyectoUrls = [DISPUTES_PATH.es, DISPUTES_PATH.en, "/es/proyecto", "/es/fuentes", "/es/licencias", "/es/agradecimientos"];
 const experienciaUrls = CHALLENGE_PUBLIC ? ["/es/desafio"] : [];
 
 const paths = [

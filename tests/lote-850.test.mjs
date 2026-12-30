@@ -5,7 +5,7 @@ import {V607_PROFILES} from '../src/content/v607People.js';
 import {biografiaExtensaPersona} from '../src/content/biografias-extensas.js';
 // Biographies of sovereigns whose card had two sentences and named nobody, in src/lotes/850-biografias-soberanos/.
 const FICHAS = LOTES.find(lote => lote.nombre === '850-biografias-soberanos').fichas;
-const SOURCES = /^https:\/\/(www\.treccani\.it\/enciclopedia\/|www\.deutsche-biographie\.de\/pnd\d|historia-hispanica\.rah\.es\/biografias\/\d)/;
+const SOURCES = /^https:\/\/(fmg\.ac\/|www\.treccani\.it\/enciclopedia\/|www\.deutsche-biographie\.de\/pnd\d|historia-hispanica\.rah\.es\/biografias\/\d)/;
 
 test('twenty-two sovereigns have a bilingual biography with its source', () => {
   assert.equal(Object.keys(FICHAS).length, 22);

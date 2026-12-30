@@ -1,6 +1,7 @@
 import {dayFromPath, dayPath} from '../public/onThisDayDates.js';
 import {eventFromPath, eventPath, EVENT_INDEX} from '../../content/eventos/rutas.js';
 import {yearFromPath, yearPath, yearIndexLocale, YEAR_INDEX} from '../../content/anios/rutas.js';
+import {disputesLocale, DISPUTES_PATH} from '../../content/disputas/rutas.js';
 import {questionFromPath, questionPath, questionIndexLocale, QUESTION_INDEX} from '../../content/preguntas/rutas.js';
 import {readTable} from '../../utils/pageTables.js';
 export function englishRoute(pathname) {
@@ -28,6 +29,7 @@ export function translatedEquivalent(pathname,locale) {
  {const year=yearFromPath(path);if(year&&year.locale!==locale)return yearPath(year.year,locale);const index=yearIndexLocale(path);if(index&&index!==locale)return YEAR_INDEX[locale];}
  // V17: the question pages and their indexes.
  {const question=questionFromPath(path);if(question&&question.locale!==locale)return questionPath(question.route,locale);const index=questionIndexLocale(path);if(index&&index!==locale)return QUESTION_INDEX[locale];}
+ {const from=disputesLocale(path);if(from&&from!==locale)return DISPUTES_PATH[locale];}
  // 16.1.0: stories, houses, territories and people, from the entries of the page or the complete table.
  const record=path.match(locale==='en'?/^(\/es\/(?:dinastia|territorio|persona|historia)\/[^/]+)$|^(\/es\/historia\/[^/]+)\/capitulo\/([1-9][0-9]*)$/:/^(\/en\/(?:dynasty|territory|person|story)\/[^/]+)$|^(\/en\/story\/[^/]+)\/chapter\/([1-9][0-9]*)$/);
  if(!record)return null;

@@ -72,6 +72,7 @@ Data caveats: a missing person or relationship does not mean it did not exist; i
 ## About and sources
 
 - [About the project](${url('/en/about')}) · [Acerca del proyecto](${url('/es/proyecto')}): what the Atlas is, what it is for, scope and author.
+- [Disputed genealogies](${url('/en/disputed-genealogies')}) · [Genealogías discutidas](${url('/es/genealogias-discutidas')}): parentages that historians dispute, with each hypothesis and its sources.
 - [Sources and methodology](${url('/en/methodology')}) · [Fuentes y metodología](${url('/es/fuentes')}): bibliography and how dates, kinship and coverage are recorded.
 - [Licences](${url('/en/licences')}) · [Licencias](${url('/es/licencias')}): rights over texts, data, maps, portraits and coats of arms.
 - [Sitemap](${url('/sitemap.xml')}): every public page.
