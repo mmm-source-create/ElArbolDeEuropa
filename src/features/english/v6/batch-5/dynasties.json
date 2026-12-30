@@ -1714,7 +1714,7 @@
           "aliases": [],
           "total": 11,
           "editorial": true,
-          "resumen": "The ducal house of Lorraine maintained a border heritage between France and the Empire and was projected towards Guisa and the Habsburgés.",
+          "resumen": "The ducal house of Lorraine maintained a border heritage between France and the Empire and was projected towards Guisa and the Habsburgs.",
           "miembros": [
             {
               "id": "ISABLORENA",
@@ -2577,7 +2577,7 @@
           "titulo": "Stadtholder",
           "clase": "stadtholderate",
           "condicion": "Delegated government",
-          "ambito": "Provinces with dated commissions: Netherlands, Utrecht, Zealand",
+          "ambito": "Provinces with dated commissions: Holland, Utrecht, Zeeland",
           "nota": "Provincial office delegated by the States, with individually documented dates and jurisdictions. Its scope excludes hereditary sovereignty over the whole Republic and the Spanish provinces.",
           "persona": {
             "id": "WILLIAMSILENT",
@@ -2597,7 +2597,7 @@
           "titulo": "Stadtholder",
           "clase": "stadtholderate",
           "condicion": "Delegated government",
-          "ambito": "Provinces with dated commissions: Drente, Groninga, Güeldres, Netherlands, Overijssel, Utrecht, Zealand",
+          "ambito": "Provinces with dated commissions: Drenthe, Groningen, Guelders, Holland, Overijssel, Utrecht, Zeeland",
           "nota": "Provincial office delegated by the States, with individually documented dates and jurisdictions. Its scope excludes hereditary sovereignty over the whole Republic and the Spanish provinces.",
           "persona": {
             "id": "MAURICEORANGE",
@@ -2689,7 +2689,7 @@
           "titulo": "Stadtholder",
           "clase": "stadtholderate",
           "condicion": "Delegated government",
-          "ambito": "Provinces with dated commissions: Drente, Frisia, Groninga",
+          "ambito": "Provinces with dated commissions: Drenthe, Friesland, Groningen",
           "nota": "Provincial office delegated by the States, with individually documented dates and jurisdictions. Its scope excludes hereditary sovereignty over the whole Republic and the Spanish provinces.",
           "persona": {
             "id": "ERNSTCASIMIRNASSAU",
@@ -2709,7 +2709,7 @@
           "titulo": "Stadtholder",
           "clase": "stadtholderate",
           "condicion": "Delegated government",
-          "ambito": "Provinces with dated commissions: Drente, Groninga, Güeldres, Netherlands, Overijssel, Utrecht, Zealand",
+          "ambito": "Provinces with dated commissions: Drenthe, Groningen, Guelders, Holland, Overijssel, Utrecht, Zeeland",
           "nota": "Provincial office delegated by the States, with individually documented dates and jurisdictions. Its scope excludes hereditary sovereignty over the whole Republic and the Spanish provinces.",
           "persona": {
             "id": "FREDERICKHENRYORANGE",
@@ -2748,7 +2748,7 @@
           "titulo": "Stadtholder",
           "clase": "stadtholderate",
           "condicion": "Delegated government",
-          "ambito": "Provinces with dated commissions: Drente, Frisia, Groninga",
+          "ambito": "Provinces with dated commissions: Drenthe, Friesland, Groningen",
           "nota": "Provincial office delegated by the States, with individually documented dates and jurisdictions. Its scope excludes hereditary sovereignty over the whole Republic and the Spanish provinces.",
           "persona": {
             "id": "HENRYCASIMIR1",
@@ -2768,7 +2768,7 @@
           "titulo": "Stadtholder",
           "clase": "stadtholderate",
           "condicion": "Delegated government",
-          "ambito": "Provinces with dated commissions: Drente, Frisia, Groninga",
+          "ambito": "Provinces with dated commissions: Drenthe, Friesland, Groningen",
           "nota": "Provincial office delegated by the States, with individually documented dates and jurisdictions. Its scope excludes hereditary sovereignty over the whole Republic and the Spanish provinces.",
           "persona": {
             "id": "WILLIAMFREDNASSAU",
@@ -2807,7 +2807,7 @@
           "titulo": "Stadtholder",
           "clase": "stadtholderate",
           "condicion": "Delegated government",
-          "ambito": "Provinces with dated commissions: Drente, Groninga, Güeldres, Netherlands, Overijssel, Utrecht, Zealand",
+          "ambito": "Provinces with dated commissions: Drenthe, Groningen, Guelders, Holland, Overijssel, Utrecht, Zeeland",
           "nota": "Provincial office delegated by the States, with individually documented dates and jurisdictions. Its scope excludes hereditary sovereignty over the whole Republic and the Spanish provinces.",
           "persona": {
             "id": "WILLIAM2ORANGE",
@@ -2884,7 +2884,7 @@
           "titulo": "Stadtholder",
           "clase": "stadtholderate",
           "condicion": "Delegated government",
-          "ambito": "Provinces with dated commissions: Drente, Frisia, Groninga",
+          "ambito": "Provinces with dated commissions: Drenthe, Friesland, Groningen",
           "nota": "Provincial office delegated by the States, with individually documented dates and jurisdictions. Its scope excludes hereditary sovereignty over the whole Republic and the Spanish provinces.",
           "persona": {
             "id": "HENRYCASIMIR2",
@@ -2904,7 +2904,7 @@
           "titulo": "Stadtholder",
           "clase": "stadtholderate",
           "condicion": "Delegated government",
-          "ambito": "Provinces with dated commissions: Drente, Güeldres, Netherlands, Overijssel, Utrecht, Zealand",
+          "ambito": "Provinces with dated commissions: Drenthe, Guelders, Holland, Overijssel, Utrecht, Zeeland",
           "nota": "Provincial office delegated by the States, with individually documented dates and jurisdictions. Its scope excludes hereditary sovereignty over the whole Republic and the Spanish provinces.",
           "persona": {
             "id": "WILLIAM3ORANGE",
@@ -3064,7 +3064,7 @@
           "titulo": "Stadtholder",
           "clase": "stadtholderate",
           "condicion": "Delegated government",
-          "ambito": "Provinces with dated commissions: Drente, Frisia, Groninga, Güeldres, Netherlands, Overijssel, Utrecht, Zealand",
+          "ambito": "Provinces with dated commissions: Drenthe, Friesland, Groningen, Guelders, Holland, Overijssel, Utrecht, Zeeland",
           "nota": "Provincial office delegated by the States, with individually documented dates and jurisdictions. Its scope excludes hereditary sovereignty over the whole Republic and the Spanish provinces.",
           "persona": {
             "id": "WILLIAM4ORANGE",
@@ -3124,7 +3124,7 @@
           "clase": "stadtholderate",
           "condicion": "Delegated government",
           "nota": "Personal exercise of the provincial office from 1766 until the revolution of 1795, limited to the provinces of the Republic.",
-          "ambito": "Provinces with dated commissions: Drente, Frisia, Groninga, Güeldres, Netherlands, Overijssel, Utrecht, Zealand",
+          "ambito": "Provinces with dated commissions: Drenthe, Friesland, Groningen, Guelders, Holland, Overijssel, Utrecht, Zeeland",
           "persona": {
             "id": "WILLIAM5ORANGE",
             "nombre": "William V of Orange-Nassau",
@@ -3214,7 +3214,7 @@
               "slug": "leopoldo-i-de-anhalt-dessau"
             }
           ],
-          "texto": "Henrietta Catherine of Orange-Nassau married John George II of Anhalt-Dessau in 1659. Her sons included Leopold I, Prince of Dessau and a marshal in Prussian service.",
+          "texto": "Henrietta Catherine of Orange-Nassau married John George II of Anhalt-Dessau in 1659. Their sons included Leopold I, Prince of Dessau and a marshal in Prussian service.",
           "fuentes": [
             {
               "titulo": "Deutsche Biographie · Johann Georg II. von Anhalt-Dessau",
@@ -3231,7 +3231,7 @@
             ],
             "criterion": "matrimonio"
           },
-          "etiqueta": "Marriage Alliance",
+          "etiqueta": "Marriage alliance",
           "origenSlug": "nassau",
           "destinoSlug": "ascania"
         }
@@ -4400,7 +4400,7 @@
           "origen": "Oldenburg",
           "destino": "Oldenburg",
           "tipo": "accession to the crown",
-          "periodo": "1448-1457",
+          "periodo": "1448–1457",
           "fundador": {
             "id": "CRISTIAN1NORD",
             "nombre": "Christian I of Denmark",
@@ -4457,7 +4457,7 @@
               "slug": "federico-i-de-dinamarca"
             }
           ],
-          "texto": "Cristian successively entered Denmark, Norway and Sweden. The comital house maintained its identity and each kingdom preserved its own choice and chronology.",
+          "texto": "Christian came in turn to the thrones of Denmark, Norway and Sweden. The comital house kept its identity, and each kingdom kept its own election and chronology.",
           "fuentes": [
             {
               "titulo": "Foundation for Medieval Genealogy · MedLands",
@@ -4478,7 +4478,7 @@
             ],
             "criterion": "matrimonio"
           },
-          "etiqueta": "Access to a crown",
+          "etiqueta": "Accession to a crown",
           "origenSlug": "oldemburgo",
           "destinoSlug": "oldemburgo"
         }
@@ -6220,7 +6220,7 @@
             ],
             "criterion": "matrimonio"
           },
-          "etiqueta": "Marriage Alliance",
+          "etiqueta": "Marriage alliance",
           "origenSlug": "paleologo",
           "destinoSlug": "gran-comneno"
         },
@@ -6229,7 +6229,7 @@
           "origen": "Palaiologos",
           "destino": "Palaiologos-Montferrat",
           "tipo": "establishment",
-          "periodo": "1306-1310",
+          "periodo": "1306–1310",
           "fundador": {
             "id": "TEODORO1MON",
             "nombre": "Theodore I of Montferrat",
@@ -6293,7 +6293,7 @@
               "slug": "yolanda-de-monferrato"
             }
           ],
-          "texto": "Theodore, son of Andronikos II and Irene de Montferrat, established an Italian branch of Paleologists. He inherited the rights to the marquisate by his mother and defended his position against other suitors.",
+          "texto": "Theodore, son of Andronikos II and Irene of Montferrat, established an Italian branch of the Palaiologoi. He inherited the rights to the marquisate from his mother and defended his position against other claimants.",
           "fuentes": [
             {
               "titulo": "Treccani",
@@ -6891,7 +6891,7 @@
           "titulo": "King",
           "clase": "Kingship",
           "condicion": "Effective rule",
-          "nota": "He acceded as a minor under the regency of his mother, Margaret Sambiria.",
+          "nota": "He succeeded as a minor, under the regency of his mother, Margaret Sambiria.",
           "persona": {
             "id": "ERIK5DEN",
             "nombre": "Erik V of Denmark",
@@ -6954,7 +6954,7 @@
           "titulo": "King",
           "clase": "Kingship",
           "condicion": "Effective rule",
-          "nota": "A minor King established by his tutor, Gerardo III of Holstein. The delegated government differs from his actual title.",
+          "nota": "A minor made king by his guardian, Gerhard III of Holstein. Delegated government is distinguished from the royal title.",
           "persona": {
             "id": "VALDEMAR3DEN",
             "nombre": "Valdemar III of Denmark",
@@ -7114,7 +7114,7 @@
           "origen": "Estridsen",
           "destino": "Griffin",
           "tipo": "dynastic continuity",
-          "periodo": "1389-1397",
+          "periodo": "1389–1397",
           "fundador": {
             "id": "ERICOPOMERANIA",
             "nombre": "Eric of Pomerania",
@@ -7169,7 +7169,7 @@
               "slug": "margarita-i-de-dinamarca"
             }
           ],
-          "texto": "Erik de pomerania was a grandson of Ingeborg, sister of Margarita of Denmark. He was promoted as his successor and his choice in the Nordic realms prolonged his family inheritance.",
+          "texto": "Eric of Pomerania was a grandson of Ingeborg, sister of Margaret of Denmark. Margaret promoted him as her successor, and his election in the Nordic kingdoms prolonged the family inheritance of the Estridsens.",
           "fuentes": [
             {
               "titulo": "Foundation for Medieval Genealogy · MedLands",
@@ -8618,7 +8618,7 @@
     }
   },
   {
-    "key": "Barcelona-Sicilia",
+    "key": "Barcelona-Sicily",
     "es": "barcelona-sicilia",
     "en": "barcelona-sicily",
     "name": "Barcelona-Sicily",
@@ -8894,7 +8894,7 @@
           "titulo": "Duke",
           "clase": "Duchy",
           "condicion": "Effective rule",
-          "nota": "Duchy created in 1319 from Alfonso Fadrique’s conquests in Thessaly.",
+          "nota": "Duchy formed in 1319 from Alfonso Fadrique’s conquests in Thessaly.",
           "persona": {
             "id": "GUILLERMOATENAS",
             "nombre": "William II of Athens",
@@ -10800,7 +10800,7 @@
               "slug": "renato-i-de-anjou"
             }
           ],
-          "texto": "Louis I, son of John II of France, received Anjou as an apanage. The adoption by Joan I of Naples in 1380 linked this branch of the Valois to the Neapolitan succession.",
+          "texto": "Louis I, son of John II of France, received Anjou as an appanage. His adoption by Joanna I of Naples in 1380 tied this branch of the Valois to the Neapolitan succession.",
           "arbol": {
             "ids": [
               "LUIS1ANJOU",
@@ -13279,7 +13279,7 @@
           "aliases": [],
           "total": 11,
           "editorial": true,
-          "resumen": "The ducal house of Lorraine maintained a border heritage between France and the Empire and was projected towards Guisa and the Habsburgés.",
+          "resumen": "The ducal house of Lorraine maintained a border heritage between France and the Empire and was projected towards Guisa and the Habsburgs.",
           "miembros": [
             {
               "id": "ISABLORENA",

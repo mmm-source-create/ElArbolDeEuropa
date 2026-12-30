@@ -4923,7 +4923,7 @@
         "House of Aragon",
         "Anjou",
         "Capet",
-        "Barcelona- Sicily",
+        "Barcelona-Sicily",
         "Évreux",
         "Anjou-Tareto",
         "Stress",
@@ -6744,7 +6744,7 @@
           "nombre": "Beatrice of Sicily",
           "slug": "beatriz-de-sicilia-beatrizsiciliapal",
           "dinastia": "Barcelona-Sicily",
-          "resumen": "Consort of the House of Barcelona-Sicily. Associated with Palatinate, Trinacria."
+          "resumen": "Consort of the Barcelona-Sicily dynasty. Associated with the Palatinate and Trinacria."
         },
         {
           "id": "JUANDURAZZO",
@@ -7703,7 +7703,7 @@
             "CARLOS5",
             "FEL2ESP"
           ],
-          "descripcion": "Charles V gradually distributes his domains between the Spanish branch and the Austrian branch of the Habsburgés."
+          "descripcion": "Charles V gradually distributes his domains between the Spanish branch and the Austrian branch of the Habsburgs."
         },
         {
           "id": "LEPANTO",
@@ -8554,7 +8554,7 @@
       "LEONORANJOU": "His marriage to Federico of Sicily sealed the approach between the houses of Anjou and Barcelona after Caltabellotta. She was the mother of Peter II and the next generation of the island monarchy. The family bond did not prevent the two crowns from continuing to dispute rights and territories.",
       "PEDRO2SIC": "Associated with the throne by Frederick, he inherited a monarchy that the Anjou continued to claim. His brief independent government left the crown to a child, Luis, and opened a period of regency and competition between Sicilian barons.",
       "ISABELCARINTIA": "Consort of the House of Gorizia. Associated with Trinacria, Carinthia.",
-      "BEATRIZSICILIAPAL": "Consort of the House of Barcelona-Sicily. Associated with Palatinate, Trinacria.",
+      "BEATRIZSICILIAPAL": "Consort of the Barcelona-Sicily dynasty. Associated with the Palatinate and Trinacria.",
       "JUANDURAZZO": "Prince of Achaea, 1318–1332. Duke of the House of Anjou-Durazzo.",
       "INESPERIGORD": "Consort of the House of Talleyrand- Périgord. Associated with Naples, Durazzo.",
       "LUISDURAZZO": "Count of Gravine, 1336–1362. Count of the House of Anjou-Durazzo.",
@@ -9988,10 +9988,10 @@
         },
         {
           "id": "CLAUDIOGUISA",
-          "nombre": "Claudio de Lorena, Duke of Guisa",
+          "nombre": "Claudio de Lorena, Duke of Guise",
           "slug": "claudio-de-lorena-duque-de-guisa",
           "dinastia": "Lorraine-Guise",
-          "resumen": "The younger son of the Duke of Lorraine, he was appointed the first Duke of Guisa in 1528 and founded one of the great noble houses of France. His daughter Mary of Guisa was queen of Scotland and mother of Mary Estuardo."
+          "resumen": "The younger son of the Duke of Lorraine, he was appointed the first Duke of Guise in 1528 and founded one of the great noble houses of France. His daughter Mary of Guise was queen of Scotland and mother of Mary Estuardo."
         },
         {
           "id": "ANTONIETABORBON",
@@ -10906,7 +10906,7 @@
             "LUIS1CONDE",
             "FRAN1GUISA"
           ],
-          "descripcion": "Following the death of Francis II, Charles IX goes up to his throne as a minor. Catherine tries to hold up his true authority between the Catholic Party of Guisa and an increasingly organized Protestant nobility."
+          "descripcion": "Following the death of Francis II, Charles IX goes up to his throne as a minor. Catherine tries to hold up his true authority between the Catholic Party of Guise and an increasingly organized Protestant nobility."
         },
         {
           "id": "WASSY_1562",
@@ -10970,12 +10970,12 @@
             "ENRIQ3FRA",
             "HENRI1GUISE"
           ],
-          "descripcion": "The Day of Barricades forces Henry III to leave Paris and shows that the League and Henry of Guisa can directly challenge the king in his own capital."
+          "descripcion": "The Day of Barricades forces Henry III to leave Paris and shows that the League and Henry of Guise can directly challenge the king in his own capital."
         },
         {
           "id": "ASESINATO_GUISA_1588",
           "anio": 1588,
-          "titulo": "Henry III killed the Duke of Guisa",
+          "titulo": "Henry III killed the Duke of Guise",
           "categoria": "politica",
           "personas": [
             "ENRIQ3FRA",
@@ -11228,7 +11228,7 @@
       "ISABFRAING": "Consort of the House of Capet. Associated with France, England.",
       "MARGFRAFLA": "Countess of Artois, 1361–1382. Countess of the House of Capet.",
       "ELEANORAQUIT": "Duchess of Aquitaine and Queen consort of France and after England. His extraordinary family network made him one of the most influential dynastic figures in the 12th century Europe.",
-      "CLAUDIOGUISA": "The younger son of the Duke of Lorraine, he was appointed the first Duke of Guisa in 1528 and founded one of the great noble houses of France. His daughter Mary of Guisa was queen of Scotland and mother of Mary Estuardo.",
+      "CLAUDIOGUISA": "The younger son of the Duke of Lorraine, he was appointed the first Duke of Guise in 1528 and founded one of the great noble houses of France. His daughter Mary of Guise was queen of Scotland and mother of Mary Estuardo.",
       "ANTONIETABORBON": "Consort of the House of Bourbon. Associated with France, Guise.",
       "MARIAGUISA": "Consort of the House of Lorraine-Guise. Associated with Scotland, France.",
       "TRIVULZIO": "Condottiere of the House of Trivulzio. Associated with Milan, France.",
@@ -14718,7 +14718,7 @@
             "CARLOS5",
             "FEL2ESP"
           ],
-          "descripcion": "Charles V gradually distributes his domains between the Spanish branch and the Austrian branch of the Habsburgés."
+          "descripcion": "Charles V gradually distributes his domains between the Spanish branch and the Austrian branch of the Habsburgs."
         },
         {
           "id": "ARMADA_1588",
@@ -17867,12 +17867,12 @@
             "ENRIQ3FRA",
             "HENRI1GUISE"
           ],
-          "descripcion": "The Day of Barricades forces Henry III to leave Paris and shows that the League and Henry of Guisa can directly challenge the king in his own capital."
+          "descripcion": "The Day of Barricades forces Henry III to leave Paris and shows that the League and Henry of Guise can directly challenge the king in his own capital."
         },
         {
           "id": "ASESINATO_GUISA_1588",
           "anio": 1588,
-          "titulo": "Henry III killed the Duke of Guisa",
+          "titulo": "Henry III killed the Duke of Guise",
           "categoria": "politica",
           "personas": [
             "ENRIQ3FRA",
@@ -19175,12 +19175,12 @@
             "ENRIQ3FRA",
             "HENRI1GUISE"
           ],
-          "descripcion": "The Day of Barricades forces Henry III to leave Paris and shows that the League and Henry of Guisa can directly challenge the king in his own capital."
+          "descripcion": "The Day of Barricades forces Henry III to leave Paris and shows that the League and Henry of Guise can directly challenge the king in his own capital."
         },
         {
           "id": "ASESINATO_GUISA_1588",
           "anio": 1588,
-          "titulo": "Henry III killed the Duke of Guisa",
+          "titulo": "Henry III killed the Duke of Guise",
           "categoria": "politica",
           "personas": [
             "ENRIQ3FRA",
@@ -19825,7 +19825,7 @@
       ],
       "dinastias": [
         "Barcelona",
-        "Barcelona- Sicily",
+        "Barcelona-Sicily",
         "Stress",
         "Habsburg",
         "Bourbon"
@@ -19995,7 +19995,7 @@
           "nombre": "Beatrice of Sicily",
           "slug": "beatriz-de-sicilia-beatrizsiciliapal",
           "dinastia": "Barcelona-Sicily",
-          "resumen": "Consort of the House of Barcelona-Sicily. Associated with Palatinate, Trinacria."
+          "resumen": "Consort of the Barcelona-Sicily dynasty. Associated with the Palatinate and Trinacria."
         },
         {
           "id": "FEDERICO3SIC",
@@ -20153,7 +20153,7 @@
             "CARLOS5",
             "FEL2ESP"
           ],
-          "descripcion": "Charles V gradually distributes his domains between the Spanish branch and the Austrian branch of the Habsburgés."
+          "descripcion": "Charles V gradually distributes his domains between the Spanish branch and the Austrian branch of the Habsburgs."
         },
         {
           "id": "LEPANTO",
@@ -20544,7 +20544,7 @@
       "LEONORANJOU": "His marriage to Federico of Sicily sealed the approach between the houses of Anjou and Barcelona after Caltabellotta. She was the mother of Peter II and the next generation of the island monarchy. The family bond did not prevent the two crowns from continuing to dispute rights and territories.",
       "PEDRO2SIC": "Associated with the throne by Frederick, he inherited a monarchy that the Anjou continued to claim. His brief independent government left the crown to a child, Luis, and opened a period of regency and competition between Sicilian barons.",
       "ISABELCARINTIA": "Consort of the House of Gorizia. Associated with Trinacria, Carinthia.",
-      "BEATRIZSICILIAPAL": "Consort of the House of Barcelona-Sicily. Associated with Palatinate, Trinacria.",
+      "BEATRIZSICILIAPAL": "Consort of the Barcelona-Sicily dynasty. Associated with the Palatinate and Trinacria.",
       "FEDERICO3SIC": "He ruled a Sicily weakened by nobility conflicts and by Neapolitan pressure. The Avignon agreement of 1372 gave a new framework to the recognition of the island crown. His daughter Mary inherited the kingdom and was at the center of the struggles to control succession.",
       "CARLOS2ESP": "Last King Habsburg of Spain. His lack of offspring turned his succession into a European question and, after his death, he triggered the Spanish War of Succession.",
       "FEL5ESP": "First King of Spain. The War of Succession caused him to lose Milan, Naples and Sardinia; he recovered the latter briefly between 1717 and 1720. Its penisterial and Italian domains followed different paths.",
@@ -23791,7 +23791,7 @@
             "CARLOS5",
             "FEL2ESP"
           ],
-          "descripcion": "Charles V gradually distributes his domains between the Spanish branch and the Austrian branch of the Habsburgés."
+          "descripcion": "Charles V gradually distributes his domains between the Spanish branch and the Austrian branch of the Habsburgs."
         },
         {
           "id": "ARMADA_1588",
@@ -28872,7 +28872,7 @@
           "titulo": "Duke",
           "clase": "Duchy",
           "condicion": "Effective rule",
-          "nota": "Duchy of Styria formed in 1319 with the Conquests of Alfonso Fadrique in Thessaloniki.",
+          "nota": "Duchy formed in 1319 from Alfonso Fadrique’s conquests in Thessaly.",
           "persona": {
             "id": "GUILLERMOATENAS",
             "nombre": "William II of Athens",
@@ -29012,7 +29012,7 @@
       ],
       "dinastias": [
         "Fadrique of Aragon",
-        "Barcelona- Sicily",
+        "Barcelona-Sicily",
         "Barcelona"
       ],
       "relacionados": [],
@@ -29273,7 +29273,7 @@
             "CARLOS5",
             "FEL2ESP"
           ],
-          "descripcion": "Charles V gradually distributes his domains between the Spanish branch and the Austrian branch of the Habsburgés."
+          "descripcion": "Charles V gradually distributes his domains between the Spanish branch and the Austrian branch of the Habsburgs."
         },
         {
           "id": "ARMADA_1588",
@@ -29556,7 +29556,7 @@
             "CARLOS5",
             "FEL2ESP"
           ],
-          "descripcion": "Charles V gradually distributes his domains between the Spanish branch and the Austrian branch of the Habsburgés."
+          "descripcion": "Charles V gradually distributes his domains between the Spanish branch and the Austrian branch of the Habsburgs."
         },
         {
           "id": "ARMADA_1588",
@@ -30384,10 +30384,10 @@
           "condicion": "Effective rule",
           "persona": {
             "id": "CLAUDIOGUISA",
-            "nombre": "Claudio de Lorena, Duke of Guisa",
+            "nombre": "Claudio de Lorena, Duke of Guise",
             "slug": "claudio-de-lorena-duque-de-guisa",
             "dinastia": "Lorraine-Guise",
-            "resumen": "The younger son of the Duke of Lorraine, he was appointed the first Duke of Guisa in 1528 and founded one of the great noble houses of France. His daughter Mary of Guisa was queen of Scotland and mother of Mary Estuardo."
+            "resumen": "The younger son of the Duke of Lorraine, he was appointed the first Duke of Guise in 1528 and founded one of the great noble houses of France. His daughter Mary of Guise was queen of Scotland and mother of Mary Estuardo."
           }
         },
         {
@@ -30435,10 +30435,10 @@
         },
         {
           "id": "CLAUDIOGUISA",
-          "nombre": "Claudio de Lorena, Duke of Guisa",
+          "nombre": "Claudio de Lorena, Duke of Guise",
           "slug": "claudio-de-lorena-duque-de-guisa",
           "dinastia": "Lorraine-Guise",
-          "resumen": "The younger son of the Duke of Lorraine, he was appointed the first Duke of Guisa in 1528 and founded one of the great noble houses of France. His daughter Mary of Guisa was queen of Scotland and mother of Mary Estuardo."
+          "resumen": "The younger son of the Duke of Lorraine, he was appointed the first Duke of Guise in 1528 and founded one of the great noble houses of France. His daughter Mary of Guise was queen of Scotland and mother of Mary Estuardo."
         },
         {
           "id": "ANTONIETABORBON",
@@ -30487,7 +30487,7 @@
             "LUIS1CONDE",
             "FRAN1GUISA"
           ],
-          "descripcion": "Following the death of Francis II, Charles IX goes up to his throne as a minor. Catherine tries to hold up his true authority between the Catholic Party of Guisa and an increasingly organized Protestant nobility."
+          "descripcion": "Following the death of Francis II, Charles IX goes up to his throne as a minor. Catherine tries to hold up his true authority between the Catholic Party of Guise and an increasingly organized Protestant nobility."
         },
         {
           "id": "WASSY_1562",
@@ -30524,12 +30524,12 @@
             "ENRIQ3FRA",
             "HENRI1GUISE"
           ],
-          "descripcion": "The Day of Barricades forces Henry III to leave Paris and shows that the League and Henry of Guisa can directly challenge the king in his own capital."
+          "descripcion": "The Day of Barricades forces Henry III to leave Paris and shows that the League and Henry of Guise can directly challenge the king in his own capital."
         },
         {
           "id": "ASESINATO_GUISA_1588",
           "anio": 1588,
-          "titulo": "Henry III killed the Duke of Guisa",
+          "titulo": "Henry III killed the Duke of Guise",
           "categoria": "politica",
           "personas": [
             "ENRIQ3FRA",
@@ -30548,7 +30548,7 @@
     },
     "people": {
       "FRAN1GUISA": "The defence of Metz and recovery of Calais made him a great French military commander. He was assassinated during the Wars of Religion.",
-      "CLAUDIOGUISA": "The younger son of the Duke of Lorraine, he was appointed the first Duke of Guisa in 1528 and founded one of the great noble houses of France. His daughter Mary of Guisa was queen of Scotland and mother of Mary Estuardo.",
+      "CLAUDIOGUISA": "The younger son of the Duke of Lorraine, he was appointed the first Duke of Guise in 1528 and founded one of the great noble houses of France. His daughter Mary of Guise was queen of Scotland and mother of Mary Estuardo.",
       "ANTONIETABORBON": "Consort of the House of Bourbon. Associated with France, Guise.",
       "ANNAESTEGUISE": "Duchess of the House of Este. Associated with Ferrara, France, Guise.",
       "HENRI1GUISE": "Duke of Guise and leader of the Catholic League in the Wars of Religion. He took part in the St Bartholomew’s Day Massacre (1572) and dominated Paris after the Day of the Barricades (1588); Henry III had him murdered at Blois that same year."

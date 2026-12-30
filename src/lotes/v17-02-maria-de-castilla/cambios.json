@@ -1,0 +1,71 @@
+{
+ "MARIACAST": {
+  "reinos": [
+   "Aragón",
+   "Condado de Barcelona",
+   "Valencia"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Aragón",
+    "desde": 1420,
+    "hasta": 1423,
+    "titulo": "Gobernadora",
+    "clase": "gobierno",
+    "condicion": "gobierno delegado",
+    "soberano": "ALF5ARAG",
+    "nota": "Lugarteniente general de Alfonso V de Aragón durante su primer viaje a Italia; gobierno delegado, no soberanía propia."
+   },
+   {
+    "territorio": "Aragón",
+    "desde": 1432,
+    "hasta": 1436,
+    "titulo": "Gobernadora",
+    "clase": "gobierno",
+    "condicion": "gobierno delegado",
+    "soberano": "ALF5ARAG",
+    "nota": "Lugarteniente general de Alfonso V de Aragón desde su marcha definitiva a Italia. En 1436 el gobierno de los demás reinos peninsulares pasó a su cuñado Juan, y ella conservó el de Cataluña."
+   },
+   {
+    "territorio": "Condado de Barcelona",
+    "desde": 1420,
+    "hasta": 1423,
+    "titulo": "Gobernadora",
+    "clase": "gobierno",
+    "condicion": "gobierno delegado",
+    "soberano": "ALF5ARAG",
+    "nota": "Lugarteniente general de Alfonso V de Aragón durante su primer viaje a Italia; gobierno delegado, no soberanía propia."
+   },
+   {
+    "territorio": "Condado de Barcelona",
+    "desde": 1432,
+    "hasta": 1453,
+    "titulo": "Gobernadora",
+    "clase": "gobierno",
+    "condicion": "gobierno delegado",
+    "soberano": "ALF5ARAG",
+    "nota": "Lugarteniente de Alfonso V de Aragón desde su marcha definitiva a Italia; desde 1436 gobernó solo Cataluña, hasta 1453."
+   },
+   {
+    "territorio": "Valencia",
+    "desde": 1420,
+    "hasta": 1423,
+    "titulo": "Gobernadora",
+    "clase": "gobierno",
+    "condicion": "gobierno delegado",
+    "soberano": "ALF5ARAG",
+    "nota": "Lugarteniente general de Alfonso V de Aragón durante su primer viaje a Italia; gobierno delegado, no soberanía propia."
+   },
+   {
+    "territorio": "Valencia",
+    "desde": 1432,
+    "hasta": 1436,
+    "titulo": "Gobernadora",
+    "clase": "gobierno",
+    "condicion": "gobierno delegado",
+    "soberano": "ALF5ARAG",
+    "nota": "Lugarteniente general de Alfonso V de Aragón desde su marcha definitiva a Italia. En 1436 el gobierno de los demás reinos peninsulares pasó a su cuñado Juan, y ella conservó el de Cataluña."
+   }
+  ]
+ }
+}

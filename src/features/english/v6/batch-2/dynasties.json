@@ -4,10 +4,10 @@
     "es": "wittelsbach",
     "en": "wittelsbach",
     "name": "Wittelsbach",
-    "summary": "Dukes of Bavaria since 1180 and Counts of the Rhine, the house gave emperors, electors, kings of Sweden and a network of branches that reach until the eighteenth century.",
-    "origin": "Otto de Wittelsbach received the Duchy of Bavaria in 1180 after the fall of Henry the Lion. His grandson Otto II added the Palatinate of the Rhine by marriage. In 1329 the Treaty of Pavia separated the Bavarian line from the palatine, which would preserve the electoral dignity recognized by the Golden Bull of 1356.",
-    "history": "Louis IV of Bavaria was king of Romans and emperor, faced with the papacy of Avignon; Rupert of the Palatinate was king of Romans between 1400 and 1410. Bavarian partitions (Landshut, Munich, Ingolstadt, Straubing) met with Albert IV in 1505. In the Thirty Years' War, Frederick V of the Palatinate lost Bohemia and his electorate, which passed to Maximilian I of Bavaria.",
-    "legacy": "The branch of Zweibrücken gave the kings of Sweden Charles X Gustavo, Charles XI and Charles XII. Charles Albert of Bavaria was emperor as Charles VII (1742–1745) against Maria Theresa. In 1777 Charles Theodore, of the Palatinate, inherited Bavaria as well and reunited the two lines.",
+    "summary": "Dukes of Bavaria from 1180 and counts palatine of the Rhine, the house produced emperors, electors, kings of Sweden and a network of branches continuing into the eighteenth century.",
+    "origin": "Otto of Wittelsbach received the Duchy of Bavaria in 1180 after the fall of Henry the Lion. His grandson Otto II added the Palatinate of the Rhine by marriage. In 1329 the Treaty of Pavia separated the Bavarian line from the Palatine line, which was to keep the electoral dignity recognised by the Golden Bull of 1356.",
+    "history": "Louis IV of Bavaria was king of the Romans and emperor, in conflict with the Avignon papacy; Rupert, elector palatine, was king of the Romans from 1400 to 1410. The Bavarian partitions (Landshut, Munich, Ingolstadt and Straubing) were reunited under Albert IV in 1505. In the Thirty Years’ War, Frederick V of the Palatinate lost Bohemia and his electorate, which passed to Maximilian I of Bavaria.",
+    "legacy": "The Zweibrücken branch gave Sweden the kings Charles X Gustav, Charles XI and Charles XII. Charles Albert of Bavaria was emperor as Charles VII (1742–1745) in opposition to Maria Theresa. In 1777 Charles Theodore, of the Palatinate, inherited Bavaria as well and reunited the two lines.",
     "editorial": true,
     "translatedSource": {
       "sourceFile": "wittelsbach.json",
@@ -15,10 +15,10 @@
       "slug": "wittelsbach",
       "aliases": [],
       "editorial": true,
-      "resumen": "Dukes of Bavaria since 1180 and Counts of the Rhine, the house gave emperors, electors, kings of Sweden and a network of branches that reach until the eighteenth century.",
-      "origen": "Otto de Wittelsbach received the Duchy of Bavaria in 1180 after the fall of Henry the Lion. His grandson Otto II added the Palatinate of the Rhine by marriage. In 1329 the Treaty of Pavia separated the Bavarian line from the palatine, which would preserve the electoral dignity recognized by the Golden Bull of 1356.",
-      "trayectoria": "Louis IV of Bavaria was king of Romans and emperor, faced with the papacy of Avignon; Rupert of the Palatinate was king of Romans between 1400 and 1410. Bavarian partitions (Landshut, Munich, Ingolstadt, Straubing) met with Albert IV in 1505. In the Thirty Years' War, Frederick V of the Palatinate lost Bohemia and his electorate, which passed to Maximilian I of Bavaria.",
-      "legado": "The branch of Zweibrücken gave the kings of Sweden Charles X Gustavo, Charles XI and Charles XII. Charles Albert of Bavaria was emperor as Charles VII (1742–1745) against Maria Theresa. In 1777 Charles Theodore, of the Palatinate, inherited Bavaria as well and reunited the two lines.",
+      "resumen": "Dukes of Bavaria from 1180 and counts palatine of the Rhine, the house produced emperors, electors, kings of Sweden and a network of branches continuing into the eighteenth century.",
+      "origen": "Otto of Wittelsbach received the Duchy of Bavaria in 1180 after the fall of Henry the Lion. His grandson Otto II added the Palatinate of the Rhine by marriage. In 1329 the Treaty of Pavia separated the Bavarian line from the Palatine line, which was to keep the electoral dignity recognised by the Golden Bull of 1356.",
+      "trayectoria": "Louis IV of Bavaria was king of the Romans and emperor, in conflict with the Avignon papacy; Rupert, elector palatine, was king of the Romans from 1400 to 1410. The Bavarian partitions (Landshut, Munich, Ingolstadt and Straubing) were reunited under Albert IV in 1505. In the Thirty Years’ War, Frederick V of the Palatinate lost Bohemia and his electorate, which passed to Maximilian I of Bavaria.",
+      "legado": "The Zweibrücken branch gave Sweden the kings Charles X Gustav, Charles XI and Charles XII. Charles Albert of Bavaria was emperor as Charles VII (1742–1745) in opposition to Maria Theresa. In 1777 Charles Theodore, of the Palatinate, inherited Bavaria as well and reunited the two lines.",
       "territorios": [
         "Bavaria",
         "Palatinate",
@@ -2828,7 +2828,7 @@
           "titulo": "Duke",
           "clase": "Duchy",
           "condicion": "Cash",
-          "nota": "Otto Henry gave him the principality after gaining access to electoral dignity; he was his cousin and creditor.",
+          "nota": "Otto Henry ceded the principality to him after becoming elector; he was his cousin and creditor.",
           "persona": {
             "id": "WOLFGANGZWEIBNEUB",
             "nombre": "Wolfgang del Palatinate-Zweibrücken",
@@ -3651,7 +3651,7 @@
           "titulo": "Elective",
           "clase": "electorate",
           "condicion": "Cash",
-          "nota": "Hereda Bavaria at the death of Maximilian III Joseph (December 1777) and gathers the electorate of Pfalzbayern until his death in February 1799.",
+          "nota": "He inherited Bavaria on the death of Maximilian III Joseph (December 1777) and united the electorate of Palatinate-Bavaria until his death in February 1799.",
           "persona": {
             "id": "CARLOSTEODOROPAL",
             "nombre": "Carlos Teodoro del Palatinate-Neoburg",
@@ -3786,7 +3786,7 @@
               "slug": "carlos-x-gustavo-de-suecia"
             }
           ],
-          "texto": "Charles X Gustavo was the grandson of Charles IX by Catalina Vasa. He succeeded Cristina after her appointment as heir and her abdication; the paternal branch belonged to Wittelsbach.",
+          "texto": "Charles X Gustav was Charles IX’s grandson through Catherine Vasa. He succeeded Christina after his designation as heir and her abdication; his paternal line belonged to the House of Wittelsbach.",
           "fuentes": [
             {
               "titulo": "Foundation for Medieval Genealogy · MedLands",
@@ -3806,7 +3806,7 @@
             ],
             "criterion": "blood"
           },
-          "etiqueta": "Continuity by marriage and inheritance",
+          "etiqueta": "Continuity through marriage and inheritance",
           "origenSlug": "vasa",
           "destinoSlug": "wittelsbach"
         }
@@ -3907,9 +3907,9 @@
     "en": "jagellon",
     "name": "Jagelón",
     "summary": "Grand Dukes of Lithuania who by union with Poland in 1386 also reigned in Krakow and, at the end of the 15th century, in Bohemia and Hungary.",
-    "origin": "Jogaila, Grand Duke of Lithuania, was baptized and married in 1386 to Eduviges, Queen of Poland, taking the name Ladislaus II. The personal union allowed him to defeat the Teutonic Order in Grunwald (1410) with his cousin Vitautas.",
-    "history": "Ladislaus III was also king of Hungary and died in Varna (1444) against the Ottomans. Casimirus IV regained Western Prussia in 1466 and placed his sons on the thrones: Vladislaus in Bohemia (1471) and Hungary (1490), and John Albert, Alexander and Segismund I successively in Poland.",
-    "legacy": "Louis II, son of Vladislaus, died in Mohács (1526) and his crowns passed to Ferdinand of Habsburg, married to his sister Anna. Sigismundo II Augusto signed the Union of Lublin (1569), which created the Polish-Lithuanian Commonwealth, and died childless in 1572; since then the kings were elected.",
+    "origin": "Jogaila, grand duke of Lithuania, was baptised in 1386, took the name Władysław II and married Jadwiga, queen of Poland. The personal union enabled him to defeat the Teutonic Order at Grunwald in 1410 alongside his cousin Vytautas.",
+    "history": "Władysław III was also king of Hungary and died at Varna in 1444 fighting the Ottomans. Casimir IV recovered western Prussia in 1466 and placed his sons on several thrones: Vladislaus in Bohemia (1471) and Hungary (1490), and John Albert, Alexander and Sigismund I in turn in Poland.",
+    "legacy": "Louis II, son of Vladislaus, died at Mohács in 1526 and his crowns passed to Ferdinand of Habsburg, husband of his sister Anne. Sigismund II Augustus signed the Union of Lublin in 1569, which created the Polish–Lithuanian Commonwealth, and died childless in 1572; from then on the kings were elected.",
     "editorial": true,
     "translatedSource": {
       "sourceFile": "jagellon.json",
@@ -3918,9 +3918,9 @@
       "aliases": [],
       "editorial": true,
       "resumen": "Grand Dukes of Lithuania who by union with Poland in 1386 also reigned in Krakow and, at the end of the 15th century, in Bohemia and Hungary.",
-      "origen": "Jogaila, Grand Duke of Lithuania, was baptized and married in 1386 to Eduviges, Queen of Poland, taking the name Ladislaus II. The personal union allowed him to defeat the Teutonic Order in Grunwald (1410) with his cousin Vitautas.",
-      "trayectoria": "Ladislaus III was also king of Hungary and died in Varna (1444) against the Ottomans. Casimirus IV regained Western Prussia in 1466 and placed his sons on the thrones: Vladislaus in Bohemia (1471) and Hungary (1490), and John Albert, Alexander and Segismund I successively in Poland.",
-      "legado": "Louis II, son of Vladislaus, died in Mohács (1526) and his crowns passed to Ferdinand of Habsburg, married to his sister Anna. Sigismundo II Augusto signed the Union of Lublin (1569), which created the Polish-Lithuanian Commonwealth, and died childless in 1572; since then the kings were elected.",
+      "origen": "Jogaila, grand duke of Lithuania, was baptised in 1386, took the name Władysław II and married Jadwiga, queen of Poland. The personal union enabled him to defeat the Teutonic Order at Grunwald in 1410 alongside his cousin Vytautas.",
+      "trayectoria": "Władysław III was also king of Hungary and died at Varna in 1444 fighting the Ottomans. Casimir IV recovered western Prussia in 1466 and placed his sons on several thrones: Vladislaus in Bohemia (1471) and Hungary (1490), and John Albert, Alexander and Sigismund I in turn in Poland.",
+      "legado": "Louis II, son of Vladislaus, died at Mohács in 1526 and his crowns passed to Ferdinand of Habsburg, husband of his sister Anne. Sigismund II Augustus signed the Union of Lublin in 1569, which created the Polish–Lithuanian Commonwealth, and died childless in 1572; from then on the kings were elected.",
       "territorios": [
         "Poland",
         "Lithuania",
@@ -4890,7 +4890,7 @@
               "slug": "ladislao-ii-de-polonia"
             }
           ],
-          "texto": "Eduviges, daughter of Louis I and queen of Poland since 1384, married Jogaila in 1386. Her baptism and coronation as Ladislaus II opened the dynastic union of Poland and Lithuania.",
+          "texto": "Jadwiga, Louis I’s daughter and queen of Poland from 1384, married Jogaila in 1386. His baptism and coronation as Władysław II began the dynastic union of Poland and Lithuania.",
           "fuentes": [
             {
               "titulo": "Hrvatska enciklopedija · Polish eduviges",
@@ -4958,7 +4958,7 @@
               "slug": "segismundo-iii-vasa"
             }
           ],
-          "texto": "The Jagelón ancestry by Catherine supported the candidacy of Segismund in Poland; his access depended on an election. The Swedish crown came later by John III.",
+          "texto": "Jagiellon descent through Catherine supported Sigismund’s candidacy in Poland; his accession depended on an election. The Swedish crown subsequently came to him through John III.",
           "fuentes": [
             {
               "titulo": "Foundation for Medieval Genealogy · MedLands",
@@ -4979,7 +4979,7 @@
             ],
             "criterion": "blood"
           },
-          "etiqueta": "Access to a crown",
+          "etiqueta": "Accession to a crown",
           "origenSlug": "jagellon",
           "destinoSlug": "vasa"
         }
@@ -5178,9 +5178,9 @@
     "en": "dreux",
     "name": "Dreux",
     "summary": "A Capetian branch that became a Breton ducal house and from which emerged two rival paths towards the succession of Brittany.",
-    "origin": "Robert I, son of Louis VI of France, received Dreux. His grandson Peter married Alix of Thouars, heiress of Brittany. Breton access came from that marriage, while Peter's male ancestry linked with the French royal house.",
-    "history": "John I and John II consolidated the ducal continuity. Their marriages with Blanca of Champagne and Beatrice of England connected Brittany with Navarre and with the Plantagenets. Arthur II had children of two marriages. The offspring of his son Guy de Penthièvre and that of John of Montfort were confronted when John III died.",
-    "legacy": "The dispute of 1341 opened a long war. The Montfort, branch of the Dreux, retained the duchy after Auray's victory in 1364. Joan of Penthièvre transmitted her heritage to the offspring of her marriage to Charles de Blois.",
+    "origin": "Robert I, son of Louis VI of France, received Dreux. His grandson Peter married Alix of Thouars, heiress of Brittany. The family’s claim to Brittany came from that marriage, while Peter’s male-line ancestry led back to the French royal house.",
+    "history": "John I and John II consolidated the ducal line. Their marriages to Blanche of Champagne and Beatrice of England connected Brittany with Navarre and with the Plantagenets. Arthur II had children from two marriages. The descendants of his son Guy of Penthièvre and those of John of Montfort became rivals when John III died.",
+    "legacy": "The dispute of 1341 opened a long war. The Montforts, a branch of the House of Dreux, kept the duchy after the victory at Auray in 1364. Joan of Penthièvre passed on her estates to the children of her marriage to Charles of Blois.",
     "editorial": true,
     "translatedSource": {
       "sourceFile": "dreux.json",
@@ -5189,9 +5189,9 @@
       "aliases": [],
       "editorial": true,
       "resumen": "A Capetian branch that became a Breton ducal house and from which emerged two rival paths towards the succession of Brittany.",
-      "origen": "Robert I, son of Louis VI of France, received Dreux. His grandson Peter married Alix of Thouars, heiress of Brittany. Breton access came from that marriage, while Peter's male ancestry linked with the French royal house.",
-      "trayectoria": "John I and John II consolidated the ducal continuity. Their marriages with Blanca of Champagne and Beatrice of England connected Brittany with Navarre and with the Plantagenets. Arthur II had children of two marriages. The offspring of his son Guy de Penthièvre and that of John of Montfort were confronted when John III died.",
-      "legado": "The dispute of 1341 opened a long war. The Montfort, branch of the Dreux, retained the duchy after Auray's victory in 1364. Joan of Penthièvre transmitted her heritage to the offspring of her marriage to Charles de Blois.",
+      "origen": "Robert I, son of Louis VI of France, received Dreux. His grandson Peter married Alix of Thouars, heiress of Brittany. The family’s claim to Brittany came from that marriage, while Peter’s male-line ancestry led back to the French royal house.",
+      "trayectoria": "John I and John II consolidated the ducal line. Their marriages to Blanche of Champagne and Beatrice of England connected Brittany with Navarre and with the Plantagenets. Arthur II had children from two marriages. The descendants of his son Guy of Penthièvre and those of John of Montfort became rivals when John III died.",
+      "legado": "The dispute of 1341 opened a long war. The Montforts, a branch of the House of Dreux, kept the duchy after the victory at Auray in 1364. Joan of Penthièvre passed on her estates to the children of her marriage to Charles of Blois.",
       "territorios": [
         "Dreux",
         "United Kingdom",
@@ -5683,7 +5683,7 @@
             ],
             "criterion": "blood"
           },
-          "etiqueta": "Rama cadet",
+          "etiqueta": "Cadet branch",
           "origenSlug": "capeto",
           "destinoSlug": "dreux"
         },
@@ -5799,7 +5799,7 @@
           "origen": "Dreux",
           "destino": "Montfort-British",
           "tipo": "_cadet branch",
-          "periodo": "XIV century",
+          "periodo": "Fourteenth century",
           "fundador": {
             "id": "JOHNMONTPRET",
             "nombre": "Juan de Montfort",
@@ -5901,7 +5901,7 @@
             ],
             "criterion": "blood"
           },
-          "etiqueta": "Rama cadet",
+          "etiqueta": "Cadet branch",
           "origenSlug": "dreux",
           "destinoSlug": "montfort-bretana"
         },
@@ -5963,7 +5963,7 @@
               "slug": "maria-de-blois-chatillon"
             }
           ],
-          "texto": "Joan, Arthur II's granddaughter by Guy de Penthièvre, married Charles de Blois. Breton rights came from Joan; Charles belonged to Châtillon.",
+          "texto": "Joan, granddaughter of Arthur II through Guy of Penthièvre, married Charles of Blois. The rights to Brittany came from Joan; Charles belonged to the House of Châtillon.",
           "fuentes": [
             {
               "titulo": "Foundation for Medieval Genealogy · MedLands",
@@ -5978,7 +5978,7 @@
             ],
             "criterion": "marriage"
           },
-          "etiqueta": "Continuity by marriage and inheritance",
+          "etiqueta": "Continuity through marriage and inheritance",
           "origenSlug": "dreux",
           "destinoSlug": "chatillon"
         }
@@ -6850,7 +6850,7 @@
           "id": "anjou-durazzo-capeta",
           "origen": "Anjou",
           "destino": "Anjou-Durazzo",
-          "periodo": "XIV century",
+          "periodo": "Fourteenth century",
           "fundador": {
             "id": "JUANDURAZZO",
             "nombre": "Juan de Durazzo",
@@ -6906,7 +6906,7 @@
               "slug": "carlos-iii-de-napoles-y-ii-de-hungria"
             }
           ],
-          "texto": "The branch comes from John, son of Charles II of Naples. His descendants disputed Naples to Joan I and the Valois-Anjou.",
+          "texto": "The branch descended from John, son of Charles II of Naples. John’s descendants contested Naples with Joanna I and the Valois-Anjou.",
           "arbol": {
             "ids": [
               "JUANDURAZZO",
@@ -6917,7 +6917,7 @@
             ],
             "criterion": "blood"
           },
-          "etiqueta": "Rama cadet",
+          "etiqueta": "Cadet branch",
           "origenSlug": "anjou",
           "destinoSlug": "anjou-durazzo"
         }
@@ -7010,8 +7010,8 @@
     "en": "gonzaga",
     "name": "Gonzaga",
     "summary": "The Gonzaga built a prestigious court in Mantua and extended their dominions by marriage and imperial concession.",
-    "origin": "The Corradi da Gonzaga family accumulated property and charges in the Mantuan territory. Luis Gonzaga brought down the Bonacolsi in 1328 and obtained the city’s government. Their descendants turned the town’s captainship into a dynastic power, elevated to marquees in 1433.",
-    "history": "The Marquis combined military service with alliances between the Italian states. Isabel de Este made the court a top artistic center. Frederick II received the title of Duke of Mantua in 1530 and, by his marriage to Margarita Paleolologo, the family acceded to Montferrat.",
+    "origin": "The Corradi da Gonzaga family accumulated property and offices in the territory of Mantua. Luigi Gonzaga overthrew the Bonacolsi in 1328 and obtained the government of the city. His descendants turned the captaincy of the people into dynastic power, raised to a marquisate in 1433.",
+    "history": "The marquises combined military service with alliances among the Italian states. Isabella d’Este made the court an artistic centre of the first rank. Federico II received the title of duke of Mantua in 1530 and, through his marriage to Margaret Palaiologina, the family acquired Montferrat.",
     "legacy": "The death of Vincent II in 1627 opened a succession war that ended up favoring the branch of Nevers. Other lines ruled Guastalla and small neighboring principalities. The marriages of the Gonzaga princesses linked Mantua with Austria, Poland and Württemberg. The loss of the Mantuan government in 1707 closed the sovereign stage of its main branch.",
     "editorial": true,
     "translatedSource": {
@@ -7021,8 +7021,8 @@
       "aliases": [],
       "editorial": true,
       "resumen": "The Gonzaga built a prestigious court in Mantua and extended their dominions by marriage and imperial concession.",
-      "origen": "The Corradi da Gonzaga family accumulated property and charges in the Mantuan territory. Luis Gonzaga brought down the Bonacolsi in 1328 and obtained the city’s government. Their descendants turned the town’s captainship into a dynastic power, elevated to marquees in 1433.",
-      "trayectoria": "The Marquis combined military service with alliances between the Italian states. Isabel de Este made the court a top artistic center. Frederick II received the title of Duke of Mantua in 1530 and, by his marriage to Margarita Paleolologo, the family acceded to Montferrat.",
+      "origen": "The Corradi da Gonzaga family accumulated property and offices in the territory of Mantua. Luigi Gonzaga overthrew the Bonacolsi in 1328 and obtained the government of the city. His descendants turned the captaincy of the people into dynastic power, raised to a marquisate in 1433.",
+      "trayectoria": "The marquises combined military service with alliances among the Italian states. Isabella d’Este made the court an artistic centre of the first rank. Federico II received the title of duke of Mantua in 1530 and, through his marriage to Margaret Palaiologina, the family acquired Montferrat.",
       "legado": "The death of Vincent II in 1627 opened a succession war that ended up favoring the branch of Nevers. Other lines ruled Guastalla and small neighboring principalities. The marriages of the Gonzaga princesses linked Mantua with Austria, Poland and Württemberg. The loss of the Mantuan government in 1707 closed the sovereign stage of its main branch.",
       "territorios": [
         "Mantua",
@@ -7493,7 +7493,7 @@
           "id": "gonzaga-castiglione",
           "origen": "Gonzaga",
           "destino": "Castiglione-Mantua",
-          "periodo": "15th century",
+          "periodo": "Fifteenth century",
           "fundador": {
             "id": "LUIGIAGONZAGACASTIGLIONE",
             "nombre": "Luigia Gonzaga",
@@ -7549,7 +7549,7 @@
               "slug": "baldassare-castiglione"
             }
           ],
-          "texto": "Luigia Gonzaga and Cristoforo Castiglione were the parents of Baldassare. The maternal kinship linked the humanist to the family network of the Gonzaga of Mantua.",
+          "texto": "Luigia Gonzaga and Cristoforo Castiglione were the parents of Baldassare. His mother’s kinship linked the humanist with the family network of the Gonzaga of Mantua.",
           "fuentes": [
             {
               "titulo": "Treccani · Baldassarre Castiglione",
@@ -7638,7 +7638,7 @@
               "slug": "guillermo-gonzaga"
             }
           ],
-          "texto": "Margarita Paleolologo links Montferrat's heritage with Frederick II Gonzaga. The wedding of 1531 and the imperial resolution of 1536 are two different moments of that transmission.",
+          "texto": "Margaret Palaiologina brought the inheritance of Montferrat to Federico II Gonzaga. Their marriage in 1531 and the imperial ruling of 1536 were two distinct moments in that transmission.",
           "fuentes": [
             {
               "titulo": "Treccani",
@@ -7655,7 +7655,7 @@
             ],
             "criterion": "marriage"
           },
-          "etiqueta": "Continuity by marriage and inheritance",
+          "etiqueta": "Continuity through marriage and inheritance",
           "origenSlug": "paleologo-monferrato",
           "destinoSlug": "gonzaga"
         }
@@ -7801,7 +7801,7 @@
     "summary": "From the court of Smederevo to Hungarian exile and to the links with Moldova.",
     "origin": "Đurađ succeeded his uncle Stefan Lazarević and maintained the continuity of a house that combined landed inheritance, kinship and negotiation with neighbouring powers.",
     "history": "The Ottomans occupied the despotate between 1439 and 1444 and took Smederevo in 1459. After the conquest, Stefan and Angelina had Đorđe and Jovan, who retained the dignity of despot in Hungarian exile. Elena, Jovan’s daughter, married Petru Rareș of Moldavia.",
-    "legacy": "Krušedol preserved the religious memory of the family. Exiled despots maintained their dignity in Hungary, and the links of their descendants extended the family network to the Moldovan court.",
+    "legacy": "Krušedol preserved the religious memory of the family. The exiled despots kept their dignity in Hungary, and their descendants’ marriages extended the family network to the Moldavian court.",
     "editorial": true,
     "translatedSource": {
       "sourceFile": "brankovic.json",
@@ -7812,7 +7812,7 @@
       "resumen": "From the court of Smederevo to Hungarian exile and to the links with Moldova.",
       "origen": "",
       "trayectoria": "The Ottomans occupied the despot between 1439 and 1444 and took Smederevo in 1459. After the conquest, Stefan and Angelina had",
-      "legado": "Krušedol preserved the religious memory of the family. Exiled despots maintained their dignity in Hungary, and the links of their descendants extended the family network to the Moldovan court.",
+      "legado": "Krušedol preserved the religious memory of the family. The exiled despots kept their dignity in Hungary, and their descendants’ marriages extended the family network to the Moldavian court.",
       "territorios": [
         "Serbia",
         "Hungary",
@@ -8217,7 +8217,7 @@
               "slug": "esteban-tomasevic"
             }
           ],
-          "texto": "Jelena, daughter of the despot Lazar Branković, married Stephen Tomašević. The couple linked the last courts in Serbia and Bosnia. After the Ottoman conquest of Bosnia and the death of her husband in 1463, Jelena took refuge outside the kingdom.",
+          "texto": "Jelena, daughter of Despot Lazar Branković, married Stephen Tomašević. The couple linked the last courts of Serbia and Bosnia. After the Ottoman conquest of Bosnia and her husband’s death in 1463, Jelena took refuge outside the kingdom.",
           "fuentes": [
             {
               "titulo": "Hrvatska enciklopedija · Stephen Tomašević",
@@ -8240,7 +8240,7 @@
           "id": "brankovic-rares",
           "origen": "Branković",
           "destino": "Bogdan-Mușat",
-          "periodo": "XVI century",
+          "periodo": "Sixteenth century",
           "fundador": {
             "id": "ELENABRANKRARES",
             "nombre": "Elena Ecaterina Branković",
@@ -8301,7 +8301,7 @@
               "slug": "ruxandra-rares"
             }
           ],
-          "texto": "Elena Branković, daughter of the despot Jovan, married Petru Rareș. Her daughter Ruxandra was consort of Alexander Lăpușneanu and regent of Bogdan IV of Moldavia.",
+          "texto": "Elena Branković, daughter of the despot Jovan, married Petru Rareș. Their daughter Ruxandra was consort of Alexandru Lăpușneanu and regent for Bogdan IV of Moldavia.",
           "fuentes": [
             {
               "titulo": "Encyclopedia României · Elena Ecaterina Rareș",
@@ -8526,9 +8526,9 @@
     "en": "ascania",
     "name": "Ascania",
     "summary": "A family with branches in Brandenburg, the Saxon duchies and the principalities of Anhalt, divided between different lines and titles.",
-    "origin": "Ascania is the general name of the Askanier. Its lines from Brandenburg, Saxony-Lauenburg, Saxony-Wittenberg and Anhalt come from the same medieval family. Anhalt’s branch is part of Henry I, son of Bernard of Saxony and grandson of Alberto el Oso. Successive partitions gave rise to several principalities.",
-    "history": "Catherine and Dorothea were daughters of Magnus I of Saxony-Lauenburg; Barbara came from Saxony-Wittenberg. In Anhalt, John George II and Leopold I belonged to Dessau; John Louis I, Frederick Augustus and Christian Augustus, to Zerbst-Dornburg. John George II's marriage to Henry Catherine of Orange-Nassau connected the branch of Dessau with the Netherlands.",
-    "legacy": "Catherine II was born Princess of Anhalt-Zerbst and acceded to the Russian throne in 1762, after her marriage to Peter III and the coup that deposed him. In another branch, Leopold of Anhalt-Dessau reached the rank of Field Marshal in the service of Prussia and retained his principality. Both careers extended the influence of the family beyond their German domains.",
+    "origin": "Ascania is the general name of the Askanier. Its lines in Brandenburg, Saxe-Lauenburg, Saxe-Wittenberg and Anhalt came from the same medieval family. The Anhalt branch began with Henry I, son of Bernard of Saxony and grandson of Albert the Bear. Successive partitions gave rise to several principalities.",
+    "history": "Catherine and Dorothea were daughters of Magnus I of Saxe-Lauenburg; Barbara came from Saxe-Wittenberg. In Anhalt, John George II and Leopold I belonged to the Dessau line, and John Louis I, Frederick Augustus and Christian Augustus to that of Zerbst-Dornburg. John George II’s marriage to Henrietta Catherine of Orange-Nassau connected the Dessau branch with the Netherlands.",
+    "legacy": "Catherine II was born a princess of Anhalt-Zerbst and came to the Russian throne in 1762, after her marriage to Peter III and the coup that deposed him. In another branch, Leopold of Anhalt-Dessau rose to field marshal in Prussian service and kept his principality. Their careers carried the family’s influence beyond its German lands.",
     "editorial": true,
     "translatedSource": {
       "sourceFile": "ascania.json",
@@ -8537,9 +8537,9 @@
       "aliases": [],
       "editorial": true,
       "resumen": "A family with branches in Brandenburg, the Saxon duchies and the principalities of Anhalt, divided between different lines and titles.",
-      "origen": "Ascania is the general name of the Askanier. Its lines from Brandenburg, Saxony-Lauenburg, Saxony-Wittenberg and Anhalt come from the same medieval family. Anhalt’s branch is part of Henry I, son of Bernard of Saxony and grandson of Alberto el Oso. Successive partitions gave rise to several principalities.",
-      "trayectoria": "Catherine and Dorothea were daughters of Magnus I of Saxony-Lauenburg; Barbara came from Saxony-Wittenberg. In Anhalt, John George II and Leopold I belonged to Dessau; John Louis I, Frederick Augustus and Christian Augustus, to Zerbst-Dornburg. John George II's marriage to Henry Catherine of Orange-Nassau connected the branch of Dessau with the Netherlands.",
-      "legado": "Catherine II was born Princess of Anhalt-Zerbst and acceded to the Russian throne in 1762, after her marriage to Peter III and the coup that deposed him. In another branch, Leopold of Anhalt-Dessau reached the rank of Field Marshal in the service of Prussia and retained his principality. Both careers extended the influence of the family beyond their German domains.",
+      "origen": "Ascania is the general name of the Askanier. Its lines in Brandenburg, Saxe-Lauenburg, Saxe-Wittenberg and Anhalt came from the same medieval family. The Anhalt branch began with Henry I, son of Bernard of Saxony and grandson of Albert the Bear. Successive partitions gave rise to several principalities.",
+      "trayectoria": "Catherine and Dorothea were daughters of Magnus I of Saxe-Lauenburg; Barbara came from Saxe-Wittenberg. In Anhalt, John George II and Leopold I belonged to the Dessau line, and John Louis I, Frederick Augustus and Christian Augustus to that of Zerbst-Dornburg. John George II’s marriage to Henrietta Catherine of Orange-Nassau connected the Dessau branch with the Netherlands.",
+      "legado": "Catherine II was born a princess of Anhalt-Zerbst and came to the Russian throne in 1762, after her marriage to Peter III and the coup that deposed him. In another branch, Leopold of Anhalt-Dessau rose to field marshal in Prussian service and kept his principality. Their careers carried the family’s influence beyond its German lands.",
       "territorios": [
         "Anhalt",
         "Anhalt-Dessau",
@@ -8947,7 +8947,7 @@
               "slug": "leopoldo-i-de-anhalt-dessau"
             }
           ],
-          "texto": "Henry Catherine of Orange-Nassau married John George II of Anhalt-Dessau in 1659. Among his sons was Leopold I, Prince of Dessau and Marshal in the service of Prussia.",
+          "texto": "Henrietta Catherine of Orange-Nassau married John George II of Anhalt-Dessau in 1659. Their sons included Leopold I, Prince of Dessau and a marshal in Prussian service.",
           "fuentes": [
             {
               "titulo": "Deutsche Biographie · Johann Georg II. von Anhalt-Dessau",
@@ -9087,9 +9087,9 @@
     "en": "rurikid",
     "name": "Rurikida",
     "summary": "The descendants of Rurik ruled the Rus principalities for seven centuries; their Moscow branch gathered the Russian lands and became extinct with Feodor I in 1598.",
-    "origin": "The tradition places Rúrik in Novgorod in the ninth century. His descendants ruled Kiev and, after the fragmentation of the Rus and the Mongol invasion, a network of principalities subjected to the Golden Horde. Alexander Nevsky, prince of Novgorod and Vladimir, defeated Swedes and Teutonics and negotiated with the Mongols.",
-    "history": "Daniel, son of Nevski, received Moscow. Ivan I obtained from the Horde the right to collect taxes and Dmitry Donskoy defeated the Tatars in Kulikovo (1380). Ivan III incorporated Novgorod, stopped paying tribute to the Horde (1480) and married Sophia Palaiologina.",
-    "legacy": "Ivan IV crowned Tsar in 1547, conquered Kazan and Astrakhan and ruled with extreme violence. With the death of his son Fiodor I in 1598 he ended the dynasty in Moscow; they followed the Time of Troubles and, in 1613, the Romanovs.",
+    "origin": "Tradition places Rurik in Novgorod in the ninth century. His descendants ruled Kyiv and, after the fragmentation of Rus and the Mongol invasion, a network of principalities subject to the Golden Horde. Alexander Nevsky, prince of Novgorod and Vladimir, defeated the Swedes and the Teutonic Knights and negotiated with the Mongols.",
+    "history": "Daniel, Nevsky’s son, received Moscow. Ivan I obtained from the Horde the right to collect tribute, and Dmitry Donskoy defeated the Tatars at Kulikovo in 1380. Ivan III annexed Novgorod, stopped paying tribute to the Horde in 1480 and married Sophia Palaiologina.",
+    "legacy": "Ivan IV was crowned tsar in 1547, conquered Kazan and Astrakhan and ruled with extreme violence. The dynasty ended in Moscow with the death of his son Feodor I in 1598; the Time of Troubles followed and, in 1613, the Romanovs.",
     "editorial": true,
     "translatedSource": {
       "sourceFile": "rurikida.json",
@@ -9098,9 +9098,9 @@
       "aliases": [],
       "editorial": true,
       "resumen": "The descendants of Rurik ruled the Rus principalities for seven centuries; their Moscow branch gathered the Russian lands and became extinct with Feodor I in 1598.",
-      "origen": "The tradition places Rúrik in Novgorod in the ninth century. His descendants ruled Kiev and, after the fragmentation of the Rus and the Mongol invasion, a network of principalities subjected to the Golden Horde. Alexander Nevsky, prince of Novgorod and Vladimir, defeated Swedes and Teutonics and negotiated with the Mongols.",
-      "trayectoria": "Daniel, son of Nevski, received Moscow. Ivan I obtained from the Horde the right to collect taxes and Dmitry Donskoy defeated the Tatars in Kulikovo (1380). Ivan III incorporated Novgorod, stopped paying tribute to the Horde (1480) and married Sophia Palaiologina.",
-      "legado": "Ivan IV crowned Tsar in 1547, conquered Kazan and Astrakhan and ruled with extreme violence. With the death of his son Fiodor I in 1598 he ended the dynasty in Moscow; they followed the Time of Troubles and, in 1613, the Romanovs.",
+      "origen": "Tradition places Rurik in Novgorod in the ninth century. His descendants ruled Kyiv and, after the fragmentation of Rus and the Mongol invasion, a network of principalities subject to the Golden Horde. Alexander Nevsky, prince of Novgorod and Vladimir, defeated the Swedes and the Teutonic Knights and negotiated with the Mongols.",
+      "trayectoria": "Daniel, Nevsky’s son, received Moscow. Ivan I obtained from the Horde the right to collect tribute, and Dmitry Donskoy defeated the Tatars at Kulikovo in 1380. Ivan III annexed Novgorod, stopped paying tribute to the Horde in 1480 and married Sophia Palaiologina.",
+      "legado": "Ivan IV was crowned tsar in 1547, conquered Kazan and Astrakhan and ruled with extreme violence. The dynasty ended in Moscow with the death of his son Feodor I in 1598; the Time of Troubles followed and, in 1613, the Romanovs.",
       "territorios": [
         "Russia",
         "Lithuania"
@@ -10122,7 +10122,7 @@
               "slug": "luis-xii-de-francia"
             }
           ],
-          "texto": "Valentina Visconti married Louis of Orleans. His grandson Louis XII invoked Valentina’s inheritance to reclaim the Duchy of Milan and to begin its conquest in 1499.",
+          "texto": "Valentina Visconti married Louis of Orléans. Their grandson Louis XII invoked Valentina’s inheritance to claim the Duchy of Milan and begin its conquest in 1499.",
           "fuentes": [
             {
               "titulo": "Treccani · Italian Encyclopedia · Visconti",
@@ -10391,9 +10391,9 @@
     "en": "dampierre",
     "name": "Dampierre",
     "summary": "The Dampierres linked several French lordships with Flanders, where they had to negotiate between the king of France and the Flemish cities.",
-    "origin": "The lineage took its name from Dampierre, in Champagne. A marriage to Matilda of Bourbon gave it the possession of that lordship. William of Dampierre’s union with Margaret of Constantinople opened his children’s rights over Flanders.",
-    "history": "The rivalry between the sons of Margarita, born of their marriages with Avesnes and Dampierre, faced the successions of Hainaut and Flanders. Guy de Dampierre ruled Flanders and maintained a policy of alliances with England that provoked the intervention of Philip IV of France and his own captivity.",
-    "legacy": "The Flemish cities and Guy's successors had a conflictive relationship with the French monarchy. Family heritage reached Margaret III of Flanders, wife of Philip the Bold. His inheritance of 1384 was essential for the expansion of the Valois-Burgundy in the Netherlands.",
+    "origin": "The lineage took its name from Dampierre, in Champagne. A marriage to Matilda of Bourbon brought it the lordship of Bourbon. William of Dampierre’s marriage to Margaret of Constantinople gave their children rights over Flanders.",
+    "history": "Rivalry between Margaret’s sons, born of her marriages to an Avesnes and a Dampierre, set the successions of Hainaut and Flanders against each other. Guy of Dampierre ruled Flanders and pursued alliances with England that provoked the intervention of Philip IV of France and his own captivity.",
+    "legacy": "The Flemish cities and Guy’s successors had a troubled relationship with the French monarchy. The family inheritance passed to Margaret III of Flanders, wife of Philip the Bold. What she inherited in 1384 was essential to the expansion of the Valois dukes of Burgundy in the Low Countries.",
     "editorial": true,
     "translatedSource": {
       "sourceFile": "dampierre.json",
@@ -10402,9 +10402,9 @@
       "aliases": [],
       "editorial": true,
       "resumen": "The Dampierres linked several French lordships with Flanders, where they had to negotiate between the king of France and the Flemish cities.",
-      "origen": "The lineage took its name from Dampierre, in Champagne. A marriage to Matilde of Bourbon gave it the possession of that lordship. William of Dampierre’s union with Margaret of Constantinople opened his children’s rights over Flanders.",
-      "trayectoria": "The rivalry between the sons of Margarita, born of their marriages with Avesnes and Dampierre, faced the successions of Hainaut and Flanders. Guy de Dampierre ruled Flanders and maintained a policy of alliances with England that provoked the intervention of Philip IV of France and his own captivity.",
-      "legado": "The Flemish cities and Guy's successors had a conflictive relationship with the French monarchy. Family heritage reached Margaret III of Flanders, wife of Philip the Bold. His inheritance of 1384 was essential for the expansion of the Valois-Burgundy in the Netherlands.",
+      "origen": "The lineage took its name from Dampierre, in Champagne. A marriage to Matilda of Bourbon brought it the lordship of Bourbon. William of Dampierre’s marriage to Margaret of Constantinople gave their children rights over Flanders.",
+      "trayectoria": "Rivalry between Margaret’s sons, born of her marriages to an Avesnes and a Dampierre, set the successions of Hainaut and Flanders against each other. Guy of Dampierre ruled Flanders and pursued alliances with England that provoked the intervention of Philip IV of France and his own captivity.",
+      "legado": "The Flemish cities and Guy’s successors had a troubled relationship with the French monarchy. The family inheritance passed to Margaret III of Flanders, wife of Philip the Bold. What she inherited in 1384 was essential to the expansion of the Valois dukes of Burgundy in the Low Countries.",
       "territorios": [
         "Flanders",
         "Bourbon",
@@ -11267,7 +11267,7 @@
           "id": "bathory-rakoczi",
           "origen": "Bathory",
           "destino": "Rákóczi",
-          "periodo": "XVII century",
+          "periodo": "Seventeenth century",
           "fundador": {
             "id": "SOFIABATHRAK",
             "nombre": "Sofia Bathory",
@@ -11328,7 +11328,7 @@
               "slug": "francisco-ii-rakoczi"
             }
           ],
-          "texto": "Sofia Bathory and George II Rákóczi were parents of Francis I. During the crisis following the Zrinski conspiracy, Sofia interceded to obtain forgiveness from her son.",
+          "texto": "Sophia Báthory and George II Rákóczi were the parents of Francis I. During the crisis that followed the Zrinski conspiracy, Sophia interceded to obtain her son’s pardon.",
           "fuentes": [
             {
               "titulo": "Hrvatska enciklopedija · Francis I Rákóczi",
@@ -11939,9 +11939,9 @@
     "en": "chatillon",
     "name": "Châtillon",
     "summary": "A house with several branches whose Breton connection is explained by the marriage of Charles of Blois to Joan of Penthièvre.",
-    "origin": "The Châtillon were a French noble house with several branches, one of which inherited Blois County and was linked to the ducal succession of Brittany through Charles of Blois.",
-    "history": "Charles de Blois defended the rights of his wife Joanna to the Duchy of Brittany. Her daughter Maria married Louis I of Anjou, creating a path between the Breton dispute and the Angevin expansion. Later, Françoise de Châtillon married Alain de Albret and was the mother of John III of Navarre and Charlotte of Albret.",
-    "legacy": "The Châtillon-Penthièvre links transmitted inheritances and succession rights to the Valois-Anjou and the Albret. Françoise's offspring became king in Navarre and retained interests on both sides of the Pyrenees.",
+    "origin": "The Châtillons were a French noble house with several branches. One of them inherited the County of Blois and became involved in the ducal succession of Brittany through Charles of Blois.",
+    "history": "Charles of Blois defended the rights of his wife Joan to the Duchy of Brittany. Their daughter Marie married Louis I of Anjou, linking the Breton dispute with Angevin expansion. Later, Françoise de Châtillon married Alain of Albret and was the mother of John III of Navarre and Charlotte of Albret.",
+    "legacy": "The marriages of the Châtillon-Penthièvre line carried estates and rights of succession to the Valois-Anjou and the Albrets. Françoise’s descendants came to reign in Navarre and kept interests on both sides of the Pyrenees.",
     "editorial": true,
     "translatedSource": {
       "sourceFile": "chatillon.json",
@@ -11950,9 +11950,9 @@
       "aliases": [],
       "editorial": true,
       "resumen": "A house with several branches whose Breton connection is explained by the marriage of Charles of Blois to Joan of Penthièvre.",
-      "origen": "The Châtillon were a French noble house with several branches, one of which inherited Blois County and was linked to the ducal succession of Brittany through Charles of Blois.",
-      "trayectoria": "Charles de Blois defended the rights of his wife Joanna to the Duchy of Brittany. Her daughter Maria married Louis I of Anjou, creating a path between the Breton dispute and the Angevin expansion. Later, Françoise de Châtillon married Alain de Albret and was the mother of John III of Navarre and Charlotte of Albret.",
-      "legado": "The Châtillon-Penthièvre links transmitted inheritances and succession rights to the Valois-Anjou and the Albret. Françoise's offspring became king in Navarre and retained interests on both sides of the Pyrenees.",
+      "origen": "The Châtillons were a French noble house with several branches. One of them inherited the County of Blois and became involved in the ducal succession of Brittany through Charles of Blois.",
+      "trayectoria": "Charles of Blois defended the rights of his wife Joan to the Duchy of Brittany. Their daughter Marie married Louis I of Anjou, linking the Breton dispute with Angevin expansion. Later, Françoise de Châtillon married Alain of Albret and was the mother of John III of Navarre and Charlotte of Albret.",
+      "legado": "The marriages of the Châtillon-Penthièvre line carried estates and rights of succession to the Valois-Anjou and the Albrets. Françoise’s descendants came to reign in Navarre and kept interests on both sides of the Pyrenees.",
       "territorios": [
         "United Kingdom",
         "Penthièvre",
@@ -12218,7 +12218,7 @@
               "slug": "maria-de-blois-chatillon"
             }
           ],
-          "texto": "Joan, Arthur II's granddaughter by Guy de Penthièvre, married Charles de Blois. Breton rights came from Joan; Charles belonged to Châtillon.",
+          "texto": "Joan, granddaughter of Arthur II through Guy of Penthièvre, married Charles of Blois. The rights to Brittany came from Joan; Charles belonged to the House of Châtillon.",
           "fuentes": [
             {
               "titulo": "Foundation for Medieval Genealogy · MedLands",
@@ -12233,7 +12233,7 @@
             ],
             "criterion": "marriage"
           },
-          "etiqueta": "Continuity by marriage and inheritance",
+          "etiqueta": "Continuity through marriage and inheritance",
           "origenSlug": "dreux",
           "destinoSlug": "chatillon"
         }
@@ -12747,9 +12747,9 @@
     "en": "artois",
     "name": "Artois",
     "summary": "A Capetian branch born of Robert I’s appanage that connected Navarra, Burgundy and several French nobility lines.",
-    "origin": "Louis IX granted Artois County in 1237 to his brother Robert I, son of Louis VIII. The county house was linked by this ancestry to the Capetians.",
-    "history": "Robert II died in Courtrai in 1302. His daughter Matilde, wife of Otto IV of Burgundy, inherited the county against the pretensions of his nephew Robert III. Blanche of Artois, sister of Robert II, was queen and regent of Navarre and, for his second marriage, Countess of Lancaster.",
-    "legacy": "The county passed through Mahaut’s heiresses to other houses and ended up integrated into the Burgundian lands. The descendants of the male branch followed their own trajectories as the county heritage was transmitted by female line.",
+    "origin": "In 1237 Louis IX granted the County of Artois to his brother Robert I, son of Louis VIII. Through that descent the comital house belonged to the Capetian family.",
+    "history": "Robert II died at Courtrai in 1302. His daughter Mahaut, wife of Otto IV of Burgundy, inherited the county against the claims of her nephew Robert III. Blanche of Artois, sister of Robert II, was queen and regent of Navarre and, through her second marriage, countess of Lancaster.",
+    "legacy": "The county passed through Mahaut’s heiresses to other houses and was finally absorbed into the Burgundian lands. The descendants of the male branch followed paths of their own while the county itself was transmitted through women.",
     "editorial": true,
     "translatedSource": {
       "sourceFile": "artois.json",
@@ -12758,9 +12758,9 @@
       "aliases": [],
       "editorial": true,
       "resumen": "A Capetian branch born of Robert I’s appanage that connected Navarra, Burgundy and several French nobility lines.",
-      "origen": "Louis IX granted Artois County in 1237 to his brother Robert I, son of Louis VIII. The county house was linked by this ancestry to the Capetians.",
-      "trayectoria": "Robert II died in Courtrai in 1302. His daughter Matilde, wife of Otto IV of Burgundy, inherited the county against the pretensions of his nephew Robert III. Blanche of Artois, sister of Robert II, was queen and regent of Navarre and, for his second marriage, Countess of Lancaster.",
-      "legado": "The county passed through Mahaut’s heiresses to other houses and ended up integrated into the Burgundian lands. The descendants of the male branch followed their own trajectories as the county heritage was transmitted by female line.",
+      "origen": "In 1237 Louis IX granted the County of Artois to his brother Robert I, son of Louis VIII. Through that descent the comital house belonged to the Capetian family.",
+      "trayectoria": "Robert II died at Courtrai in 1302. His daughter Mahaut, wife of Otto IV of Burgundy, inherited the county against the claims of her nephew Robert III. Blanche of Artois, sister of Robert II, was queen and regent of Navarre and, through her second marriage, countess of Lancaster.",
+      "legado": "The county passed through Mahaut’s heiresses to other houses and was finally absorbed into the Burgundian lands. The descendants of the male branch followed paths of their own while the county itself was transmitted through women.",
       "territorios": [
         "Artois",
         "Navarra",
@@ -12993,7 +12993,7 @@
             ],
             "criterion": "blood"
           },
-          "etiqueta": "Rama cadet",
+          "etiqueta": "Cadet branch",
           "origenSlug": "capeto",
           "destinoSlug": "artois"
         }
@@ -13256,7 +13256,7 @@
               "slug": "david-de-trebisonda"
             }
           ],
-          "texto": "Theodora Cantacuzena married Alexios IV of Trebizond. Among her sons were John IV and David, the last emperors of the Great Communes.",
+          "texto": "Theodora Kantakouzene married Alexios IV of Trebizond. Their sons included John IV and David, the last emperors of the Grand Komnenoi.",
           "fuentes": [
             {
               "titulo": "Kelsey Jackson Williams · A Genealogy of the Grand Komnenoi of Trebizond (2007)",
@@ -13540,7 +13540,7 @@
               "slug": "basilio-de-trebisonda"
             }
           ],
-          "texto": "Alexios II married Djiadjak, daughter of Beka Jakeli, lord of Samtsje. The union strengthened Trebisonda’s ties with the Georgian powers. Basil was born of this marriage.",
+          "texto": "Alexios II married Djiadjak, daughter of Beka Jakeli, lord of Samtskhe. The union strengthened Trebizond’s ties with the Georgian powers. Basil was born of this marriage.",
           "fuentes": [
             {
               "titulo": "Kelsey Jackson Williams · A Genealogy of the Grand Komnenoi of Trebizond (2007)",
@@ -15702,10 +15702,10 @@
     "es": "courtenay-edesa",
     "en": "courtenay-edesa",
     "name": "Courtenay-Edessa",
-    "summary": "The first house of Courtenay participated in the Crusader States and gave Counts to Edessa. It is earlier and different from the Capetian house of the same name.",
-    "origin": "The ancient lords of Courtenay extended their connections to the East. Counts Joscelin of Edessa belonged to this first house, prior to the establishment of the Capetian branch in the French state.",
+    "summary": "The first House of Courtenay took part in the Crusader States and gave counts to Edessa. It is older than, and distinct from, the Capetian house of the same name.",
+    "origin": "The early lords of Courtenay extended their connections to the East. The counts of Edessa named Joscelin belonged to this first house, which came before the establishment of the Capetian branch in the French lordship.",
     "history": "Agnes of Courtenay, daughter of Joscelin II of Edessa, married Amalric of Jerusalem. She was the mother of Baldwin IV and Sibylla, whose reigns coincided with Saladin's advance.",
-    "legacy": "The conquest of Edessa and the defeats of the Crusader States scattered the family heritages. Their offspring maintained ties with the ruling houses of Jerusalem.",
+    "legacy": "The conquest of Edessa and the defeats of the Crusader States scattered the family’s estates. Its descendants kept their ties with the ruling houses of Jerusalem.",
     "editorial": true,
     "translatedSource": {
       "sourceFile": "courtenay-edesa.json",
@@ -15713,10 +15713,10 @@
       "slug": "courtenay-edesa",
       "aliases": [],
       "editorial": true,
-      "resumen": "The first house of Courtenay participated in the Crusader States and gave Counts to Edessa. It is earlier and different from the Capetian house of the same name.",
-      "origen": "The ancient lords of Courtenay extended their connections to the East. Counts Joscelin of Edessa belonged to this first house, prior to the establishment of the Capetian branch in the French state.",
+      "resumen": "The first House of Courtenay took part in the Crusader States and gave counts to Edessa. It is older than, and distinct from, the Capetian house of the same name.",
+      "origen": "The early lords of Courtenay extended their connections to the East. The counts of Edessa named Joscelin belonged to this first house, which came before the establishment of the Capetian branch in the French lordship.",
       "trayectoria": "Agnes of Courtenay, daughter of Joscelin II of Edessa, married Amalric of Jerusalem. She was the mother of Baldwin IV and Sibylla, whose reigns coincided with Saladin's advance.",
-      "legado": "The conquest of Edessa and the defeats of the Crusader States scattered the family heritages. Their offspring maintained ties with the ruling houses of Jerusalem.",
+      "legado": "The conquest of Edessa and the defeats of the Crusader States scattered the family’s estates. Its descendants kept their ties with the ruling houses of Jerusalem.",
       "territorios": [
         "Jerusalem"
       ],
@@ -16867,7 +16867,7 @@
           "titulo": "Governor",
           "clase": "Government",
           "condicion": "delegated Government",
-          "nota": "Count of Temes and commander in the service of Fernando. The government is limited to the core of Temesvár documented by the orders of 1530 and ends with its relief on September 13; it does not attribute the entire Banato to Fernando.",
+          "nota": "Count of Temes and commander in Ferdinand’s service. His government is limited to the core of Temesvár documented by the orders of 1530 and ends with his replacement on 13 September; it does not assign the whole Banat to Ferdinand.",
           "soberano": "FERN1EMP",
           "persona": {
             "id": "BALINTTOROK",

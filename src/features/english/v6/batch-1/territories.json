@@ -1526,7 +1526,7 @@
             "id": "FEDERICO2SIC",
             "nombre": "Frederick II of Sicily",
             "slug": "federico-ii-de-sicilia",
-            "dinastia": "Barcelona-Sicilia",
+            "dinastia": "Barcelona-Sicily",
             "resumen": "The Sicilians chose him in the face of the resignation of his brother James II. The peace of Caltabellatta recognized his lifelong government as king of Trinacria, but did not definitively resolve the succession: the permanence of his lineage reopened the conflict with the Anjou."
           }
         },
@@ -1677,7 +1677,7 @@
             "id": "PEDRO2SIC",
             "nombre": "Peter II of Sicily",
             "slug": "pedro-ii-de-sicilia",
-            "dinastia": "Barcelona-Sicilia",
+            "dinastia": "Barcelona-Sicily",
             "resumen": "Associated to the throne by Frederick, he inherited a monarchy that the Anjou continued to claim. His brief independent government left the crown to a boy, Louis, and opened a period of regency and competition among Sicilian barons."
           }
         },
@@ -1783,7 +1783,7 @@
             "id": "LOUIS1SIC",
             "nombre": "Louis I of Sicily",
             "slug": "luis-i-de-sicilia",
-            "dinastia": "Barcelona-Sicilia",
+            "dinastia": "Barcelona-Sicily",
             "resumen": "He succeeded Peter II during his childhood. Rivalries between Baronial families and Neapolitan pressure weakened the kingdom; his death during an epidemic left the crown to his brother Frederick."
           }
         },
@@ -1890,7 +1890,7 @@
             "id": "FEDERICO3SIC",
             "nombre": "Frederick III of Sicily",
             "slug": "federico-iii-de-sicilia",
-            "dinastia": "Barcelona-Sicilia",
+            "dinastia": "Barcelona-Sicily",
             "resumen": "He ruled a Sicily weakened by noble conflicts and Neapolitan pressure. Avignon’s agreement of 1372 gave a new framework to the recognition of the island crown. His daughter Mary inherited the kingdom and remained at the center of the struggles to control the succession."
           }
         },
@@ -1950,7 +1950,7 @@
             "id": "MARIA1SIC",
             "nombre": "Mary of Sicily",
             "slug": "maria-de-sicilia",
-            "dinastia": "Barcelona-Sicilia",
+            "dinastia": "Barcelona-Sicily",
             "resumen": "He inherited the kingdom as a minor and was subjected to the struggles of the great lords. His marriage to Martin the Younger and the expedition of 1392 restored the royal power with Aragonese support, without erasing the identity of the island crown."
           }
         },
@@ -6647,7 +6647,7 @@
           "id": "FEDERICO2SIC",
           "nombre": "Frederick II of Sicily",
           "slug": "federico-ii-de-sicilia",
-          "dinastia": "Barcelona-Sicilia",
+          "dinastia": "Barcelona-Sicily",
           "resumen": "The Sicilians chose him in the face of the resignation of his brother James II. The peace of Caltabellatta recognized his lifelong government as king of Trinacria, but did not definitively resolve the succession: the permanence of his lineage reopened the conflict with the Anjou."
         },
         {
@@ -6661,7 +6661,7 @@
           "id": "PEDRO2SIC",
           "nombre": "Peter II of Sicily",
           "slug": "pedro-ii-de-sicilia",
-          "dinastia": "Barcelona-Sicilia",
+          "dinastia": "Barcelona-Sicily",
           "resumen": "Associated to the throne by Frederick, he inherited a monarchy that the Anjou continued to claim. His brief independent government left the crown to a boy, Louis, and opened a period of regency and competition among Sicilian barons."
         },
         {
@@ -6675,8 +6675,8 @@
           "id": "BEATRIZSICILIAPAL",
           "nombre": "Beatrice of Sicily",
           "slug": "beatriz-de-sicilia-beatrizsiciliapal",
-          "dinastia": "Barcelona-Sicilia",
-          "resumen": "Consort of the Barcelona-Sicily dynasty. Associated with Palatinate, Trinacria."
+          "dinastia": "Barcelona-Sicily",
+          "resumen": "Consort of the Barcelona-Sicily dynasty. Associated with the Palatinate and Trinacria."
         },
         {
           "id": "JUANDURAZZO",
@@ -6766,7 +6766,7 @@
           "id": "FEDERICO3SIC",
           "nombre": "Frederick III of Sicily",
           "slug": "federico-iii-de-sicilia",
-          "dinastia": "Barcelona-Sicilia",
+          "dinastia": "Barcelona-Sicily",
           "resumen": "He ruled a Sicily weakened by noble conflicts and Neapolitan pressure. Avignon’s agreement of 1372 gave a new framework to the recognition of the island crown. His daughter Mary inherited the kingdom and remained at the center of the struggles to control the succession."
         },
         {
@@ -8880,14 +8880,14 @@
           "id": "LOUIS1SIC",
           "nombre": "Louis I of Sicily",
           "slug": "luis-i-de-sicilia",
-          "dinastia": "Barcelona-Sicilia",
+          "dinastia": "Barcelona-Sicily",
           "resumen": "He succeeded Peter II during his childhood. Rivalries between Baronial families and Neapolitan pressure weakened the kingdom; his death during an epidemic left the crown to his brother Frederick."
         },
         {
           "id": "MARIA1SIC",
           "nombre": "Mary of Sicily",
           "slug": "maria-de-sicilia",
-          "dinastia": "Barcelona-Sicilia",
+          "dinastia": "Barcelona-Sicily",
           "resumen": "He inherited the kingdom as a minor and was subjected to the struggles of the great lords. His marriage to Martin the Younger and the expedition of 1392 restored the royal power with Aragonese support, without erasing the identity of the island crown."
         },
         {
@@ -10061,7 +10061,7 @@
             "LUIS1CONDE",
             "CATAMEDICI"
           ],
-          "descripcion": "The massacre of Protestants in Wassy by men of the Duke of Guisa accelerates the uprising led by Louis de Condé and opens the first of the French Wars of Religion."
+          "descripcion": "The massacre of Protestants in Wassy by men of the Duke of Guise accelerates the uprising led by Louis de Condé and opens the first of the French Wars of Religion."
         },
         {
           "id": "SAN_BARTOLOME_1572",
@@ -11405,7 +11405,7 @@
         "id": "FEDERICO2SIC",
         "nombre": "Frederick II of Sicily",
         "slug": "federico-ii-de-sicilia",
-        "dinastia": "Barcelona-Sicilia",
+        "dinastia": "Barcelona-Sicily",
         "resumen": "The Sicilians chose him in the face of the resignation of his brother James II. The peace of Caltabellatta recognized his lifelong government as king of Trinacria, but did not definitively resolve the succession: the permanence of his lineage reopened the conflict with the Anjou."
       },
       {
@@ -11419,7 +11419,7 @@
         "id": "PEDRO2SIC",
         "nombre": "Peter II of Sicily",
         "slug": "pedro-ii-de-sicilia",
-        "dinastia": "Barcelona-Sicilia",
+        "dinastia": "Barcelona-Sicily",
         "resumen": "Associated to the throne by Frederick, he inherited a monarchy that the Anjou continued to claim. His brief independent government left the crown to a boy, Louis, and opened a period of regency and competition among Sicilian barons."
       },
       {
@@ -11433,8 +11433,8 @@
         "id": "BEATRIZSICILIAPAL",
         "nombre": "Beatrice of Sicily",
         "slug": "beatriz-de-sicilia-beatrizsiciliapal",
-        "dinastia": "Barcelona-Sicilia",
-        "resumen": "Consort of the Barcelona-Sicily dynasty. Associated with Palatinate, Trinacria."
+        "dinastia": "Barcelona-Sicily",
+        "resumen": "Consort of the Barcelona-Sicily dynasty. Associated with the Palatinate and Trinacria."
       },
       {
         "id": "JUANDURAZZO",
@@ -11524,7 +11524,7 @@
         "id": "FEDERICO3SIC",
         "nombre": "Frederick III of Sicily",
         "slug": "federico-iii-de-sicilia",
-        "dinastia": "Barcelona-Sicilia",
+        "dinastia": "Barcelona-Sicily",
         "resumen": "He ruled a Sicily weakened by noble conflicts and Neapolitan pressure. Avignon’s agreement of 1372 gave a new framework to the recognition of the island crown. His daughter Mary inherited the kingdom and remained at the center of the struggles to control the succession."
       },
       {
@@ -13638,14 +13638,14 @@
         "id": "LOUIS1SIC",
         "nombre": "Louis I of Sicily",
         "slug": "luis-i-de-sicilia",
-        "dinastia": "Barcelona-Sicilia",
+        "dinastia": "Barcelona-Sicily",
         "resumen": "He succeeded Peter II during his childhood. Rivalries between Baronial families and Neapolitan pressure weakened the kingdom; his death during an epidemic left the crown to his brother Frederick."
       },
       {
         "id": "MARIA1SIC",
         "nombre": "Mary of Sicily",
         "slug": "maria-de-sicilia",
-        "dinastia": "Barcelona-Sicilia",
+        "dinastia": "Barcelona-Sicily",
         "resumen": "He inherited the kingdom as a minor and was subjected to the struggles of the great lords. His marriage to Martin the Younger and the expedition of 1392 restored the royal power with Aragonese support, without erasing the identity of the island crown."
       },
       {
@@ -22426,7 +22426,7 @@
           "titulo": "Elector",
           "clase": "electorate",
           "condicion": "Cash",
-          "nota": "Hereda Bavaria at the death of Maximilian III Joseph (December 1777) and gathers the electorate of Pfalzbayern until his death in February 1799.",
+          "nota": "He inherited Bavaria on the death of Maximilian III Joseph (December 1777) and united the electorate of Palatinate-Bavaria until his death in February 1799.",
           "persona": {
             "id": "CARLOSTEODOROPAL",
             "nombre": "Charles Theodore of the Palatinate-Neuburg",
@@ -22594,7 +22594,7 @@
           "id": "ISABELSICILIA",
           "nombre": "Elizabeth of Sicily",
           "slug": "isabel-de-sicilia",
-          "dinastia": "Barcelona-Sicilia",
+          "dinastia": "Barcelona-Sicily",
           "resumen": "Consort of the Barcelona-Sicily dynasty. Associated with Bavaria."
         },
         {
@@ -23388,7 +23388,7 @@
         "id": "ISABELSICILIA",
         "nombre": "Elizabeth of Sicily",
         "slug": "isabel-de-sicilia",
-        "dinastia": "Barcelona-Sicilia",
+        "dinastia": "Barcelona-Sicily",
         "resumen": "Consort of the Barcelona-Sicily dynasty. Associated with Bavaria."
       },
       {
@@ -26865,7 +26865,7 @@
           "titulo": "Duke",
           "clase": "Duchy",
           "condicion": "Cash",
-          "nota": "Duke of Styria, Carinthia and Carniola, base of the Habsburg Styrian line.",
+          "nota": "Duke of Styria, Carinthia and Carniola, the basis of the Styrian line of the Habsburgs.",
           "persona": {
             "id": "ERNEST1",
             "nombre": "Ernest I of Austria",
@@ -31100,7 +31100,7 @@
           "titulo": "Viscountess",
           "clase": "Viscounty",
           "condicion": "Cash",
-          "nota": "He declared himself a vassal of Alfonso II of Aragon, under whose tutelage the Moncada dynasty was established in Bearne.",
+          "nota": "She declared herself a vassal of Alfonso II of Aragon, under whose guardianship the Moncada dynasty was established in Béarn.",
           "persona": {
             "id": "MARIABEARNE",
             "nombre": "Mary of Bearne",
@@ -33951,7 +33951,7 @@
           "titulo": "Duke",
           "clase": "Duchy",
           "condicion": "Cash",
-          "nota": "Otto Henry gave him the principality after gaining access to electoral dignity; he was his cousin and creditor.",
+          "nota": "Otto Henry ceded the principality to him after becoming elector; he was his cousin and creditor.",
           "persona": {
             "id": "WOLFGANGZWEIBNEUB",
             "nombre": "Wolfgang del Palatinate-Zweibrücken",
@@ -34394,7 +34394,7 @@
             "id": "MANFREDOATENAS",
             "nombre": "Manfred of Athens",
             "slug": "manfredo-de-atenas",
-            "dinastia": "Barcelona-Sicilia",
+            "dinastia": "Barcelona-Sicily",
             "resumen": "The son of Frederick II of Sicily and Eleanor of Anjou. In 1312 the Catalan Company, owner of Athens since the Battle of Cephisus, asked the king for a son as Duke, and Frederick named Manfredo, still a child. He never left Sicily: the duchy was ruled by vicars general. He died in Trapani in 1317 when he fell from the horse."
           }
         },
@@ -34427,7 +34427,7 @@
             "id": "GUILLERMOATENAS",
             "nombre": "William II of Athens",
             "slug": "guillermo-ii-de-atenas",
-            "dinastia": "Barcelona-Sicilia",
+            "dinastia": "Barcelona-Sicily",
             "resumen": "The son of Frederick II of Sicily, he inherited the Duchy of Athens in 1317 at the death of his brother Manfredo. Like him, he ruled from Sicily through vicars: his half-brother Alfonso Fadrique conquered the Southern Thessalia and formed in 1319 the Duchy of Neopatria, joined to that of Athens. He died in 1338."
           }
         },
@@ -34443,7 +34443,7 @@
             "id": "JUANRANDAZZO",
             "nombre": "John of Randazzo",
             "slug": "juan-de-randazzo",
-            "dinastia": "Barcelona-Sicilia",
+            "dinastia": "Barcelona-Sicily",
             "resumen": "The son of Frederick II of Sicily and Marquis of Randazzo, he inherited in 1338 the ducats of Athens and Neopatria from his brother William. He ruled them, like his brothers, from Sicily through vicars, until his death in 1348."
           }
         },
@@ -34459,7 +34459,7 @@
             "id": "FEDERICORANDAZZO",
             "nombre": "Frederick I of Athens",
             "slug": "federico-i-de-atenas",
-            "dinastia": "Barcelona-Sicilia",
+            "dinastia": "Barcelona-Sicily",
             "resumen": "Son of John of Randazzo, he inherited in 1348 the ducats of Athens and Neopatria. He died in 1355, and the ducats passed to their cousin King Frederick III of Sicily."
           }
         },
@@ -34475,7 +34475,7 @@
             "id": "FEDERICO3SIC",
             "nombre": "Frederick III of Sicily",
             "slug": "federico-iii-de-sicilia",
-            "dinastia": "Barcelona-Sicilia",
+            "dinastia": "Barcelona-Sicily",
             "resumen": "He ruled a Sicily weakened by noble conflicts and Neapolitan pressure. Avignon’s agreement of 1372 gave a new framework to the recognition of the island crown. His daughter Mary inherited the kingdom and remained at the center of the struggles to control the succession."
           }
         },
@@ -34587,35 +34587,35 @@
           "id": "FEDERICO3SIC",
           "nombre": "Frederick III of Sicily",
           "slug": "federico-iii-de-sicilia",
-          "dinastia": "Barcelona-Sicilia",
+          "dinastia": "Barcelona-Sicily",
           "resumen": "He ruled a Sicily weakened by noble conflicts and Neapolitan pressure. Avignon’s agreement of 1372 gave a new framework to the recognition of the island crown. His daughter Mary inherited the kingdom and remained at the center of the struggles to control the succession."
         },
         {
           "id": "MANFREDOATENAS",
           "nombre": "Manfred of Athens",
           "slug": "manfredo-de-atenas",
-          "dinastia": "Barcelona-Sicilia",
+          "dinastia": "Barcelona-Sicily",
           "resumen": "The son of Frederick II of Sicily and Eleanor of Anjou. In 1312 the Catalan Company, owner of Athens since the Battle of Cephisus, asked the king for a son as Duke, and Frederick named Manfredo, still a child. He never left Sicily: the duchy was ruled by vicars general. He died in Trapani in 1317 when he fell from the horse."
         },
         {
           "id": "GUILLERMOATENAS",
           "nombre": "William II of Athens",
           "slug": "guillermo-ii-de-atenas",
-          "dinastia": "Barcelona-Sicilia",
+          "dinastia": "Barcelona-Sicily",
           "resumen": "The son of Frederick II of Sicily, he inherited the Duchy of Athens in 1317 at the death of his brother Manfredo. Like him, he ruled from Sicily through vicars: his half-brother Alfonso Fadrique conquered the Southern Thessalia and formed in 1319 the Duchy of Neopatria, joined to that of Athens. He died in 1338."
         },
         {
           "id": "JUANRANDAZZO",
           "nombre": "John of Randazzo",
           "slug": "juan-de-randazzo",
-          "dinastia": "Barcelona-Sicilia",
+          "dinastia": "Barcelona-Sicily",
           "resumen": "The son of Frederick II of Sicily and Marquis of Randazzo, he inherited in 1338 the ducats of Athens and Neopatria from his brother William. He ruled them, like his brothers, from Sicily through vicars, until his death in 1348."
         },
         {
           "id": "FEDERICORANDAZZO",
           "nombre": "Frederick I of Athens",
           "slug": "federico-i-de-atenas",
-          "dinastia": "Barcelona-Sicilia",
+          "dinastia": "Barcelona-Sicily",
           "resumen": "Son of John of Randazzo, he inherited in 1348 the ducats of Athens and Neopatria. He died in 1355, and the ducats passed to their cousin King Frederick III of Sicily."
         },
         {
@@ -34673,35 +34673,35 @@
         "id": "FEDERICO3SIC",
         "nombre": "Frederick III of Sicily",
         "slug": "federico-iii-de-sicilia",
-        "dinastia": "Barcelona-Sicilia",
+        "dinastia": "Barcelona-Sicily",
         "resumen": "He ruled a Sicily weakened by noble conflicts and Neapolitan pressure. Avignon’s agreement of 1372 gave a new framework to the recognition of the island crown. His daughter Mary inherited the kingdom and remained at the center of the struggles to control the succession."
       },
       {
         "id": "MANFREDOATENAS",
         "nombre": "Manfred of Athens",
         "slug": "manfredo-de-atenas",
-        "dinastia": "Barcelona-Sicilia",
+        "dinastia": "Barcelona-Sicily",
         "resumen": "The son of Frederick II of Sicily and Eleanor of Anjou. In 1312 the Catalan Company, owner of Athens since the Battle of Cephisus, asked the king for a son as Duke, and Frederick named Manfredo, still a child. He never left Sicily: the duchy was ruled by vicars general. He died in Trapani in 1317 when he fell from the horse."
       },
       {
         "id": "GUILLERMOATENAS",
         "nombre": "William II of Athens",
         "slug": "guillermo-ii-de-atenas",
-        "dinastia": "Barcelona-Sicilia",
+        "dinastia": "Barcelona-Sicily",
         "resumen": "The son of Frederick II of Sicily, he inherited the Duchy of Athens in 1317 at the death of his brother Manfredo. Like him, he ruled from Sicily through vicars: his half-brother Alfonso Fadrique conquered the Southern Thessalia and formed in 1319 the Duchy of Neopatria, joined to that of Athens. He died in 1338."
       },
       {
         "id": "JUANRANDAZZO",
         "nombre": "John of Randazzo",
         "slug": "juan-de-randazzo",
-        "dinastia": "Barcelona-Sicilia",
+        "dinastia": "Barcelona-Sicily",
         "resumen": "The son of Frederick II of Sicily and Marquis of Randazzo, he inherited in 1338 the ducats of Athens and Neopatria from his brother William. He ruled them, like his brothers, from Sicily through vicars, until his death in 1348."
       },
       {
         "id": "FEDERICORANDAZZO",
         "nombre": "Frederick I of Athens",
         "slug": "federico-i-de-atenas",
-        "dinastia": "Barcelona-Sicilia",
+        "dinastia": "Barcelona-Sicily",
         "resumen": "Son of John of Randazzo, he inherited in 1348 the ducats of Athens and Neopatria. He died in 1355, and the ducats passed to their cousin King Frederick III of Sicily."
       },
       {

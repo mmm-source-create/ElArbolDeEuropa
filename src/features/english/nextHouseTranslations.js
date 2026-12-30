@@ -58,7 +58,7 @@ const houses={
 const connections={
 'avis-braganza':{etiqueta:'Cadet branch',periodo:'1442',texto:'Afonso, a natural son of John I of Aviz, received the Duchy of Braganza in 1442. His descendants formed a powerful noble house and reached the Portuguese throne with John IV in 1640.'},
 'borgona-portugal-avis':{etiqueta:'Cadet branch',periodo:'1385',texto:'John I of Aviz was a natural son of Peter I of Portugal. His election in 1385 inaugurated another ruling house among the descendants of the first Portuguese dynasty.'},
-'evreux-capeta':{etiqueta:'Cadet branch',periodo:'Late thirteenth century',texto:'Louis, Philip III’s son, founded the Évreux branch. His son Philip’s marriage to Joanna II established the Navarrese royal connection.'},
+'evreux-capeta':{etiqueta:'Cadet branch',periodo:'Late thirteenth century',texto:'Louis, son of Philip III, founded the Évreux branch. His son Philip’s marriage to Joan II established the connection with the crown of Navarre.'},
 'foix-castellbo':{etiqueta:'Cadet branch',periodo:'Fourteenth century',texto:'Roger Bernard I of Castellbó, Gaston I’s son, represents the collateral line from which Matthew and Isabella descended. This branch inherited after Fébus’s death.'},
 'foix-grailly':{etiqueta:'Continuity through marriage and inheritance',periodo:'1398',texto:'Isabella of Foix-Castellbó inherited the patrimony and transmitted it to the children of her marriage to Archambaud de Grailly. Their son John I continued the line known as Foix-Grailly.'},
 'foix-navarra':{etiqueta:'Accession to a crown',periodo:'1479',texto:'Gaston IV’s marriage to Eleanor of Navarre connected the two inheritances. Francis Phoebus succeeded his grandmother Eleanor; his father had died before her.'},

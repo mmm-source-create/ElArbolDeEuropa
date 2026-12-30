@@ -1964,7 +1964,7 @@
           "titulo": "Duke",
           "clase": "Duchy",
           "condicion": "Cash",
-          "nota": "Duke of Styria, Carinthia and Carniola, base of the Habsburg Styrian line.",
+          "nota": "Duke of Styria, Carinthia and Carniola, the basis of the Styrian line of the Habsburgs.",
           "persona": {
             "id": "ERNEST1",
             "nombre": "Ernest I of Austria",
@@ -9071,7 +9071,7 @@
               "slug": "felipe-i-de-castilla"
             }
           ],
-          "texto": "Mary of Burgundy married Maximilian of Habsburg in 1477. Her son Philip inherited the Burgundian Netherlands, while the dispute with France divided the heritage of Charles the Bold.",
+          "texto": "Mary of Burgundy married Maximilian of Habsburg in 1477. Their son Philip inherited the Burgundian Netherlands, while the dispute with France divided Charles the Bold’s patrimony.",
           "fuentes": [
             {
               "titulo": "Metropolitan Museum · Formation of the Netherlands",
@@ -9088,7 +9088,7 @@
             ],
             "criterion": "matrimonio"
           },
-          "etiqueta": "Continuity by marriage and inheritance",
+          "etiqueta": "Continuity through marriage and inheritance",
           "origenSlug": "valois-borgona",
           "destinoSlug": "habsburgo"
         }
@@ -9767,7 +9767,7 @@
               "slug": "magnus-iv-de-suecia"
             }
           ],
-          "texto": "Magnus inherited Norway through Ingeborg, daughter of Haakon V. The father's house, Bjälbo, received an inheritance from the mother.",
+          "texto": "Magnus inherited Norway through Ingeborg, daughter of Haakon V. The father’s house, Bjälbo, thus received an inheritance from the mother.",
           "fuentes": [
             {
               "titulo": "Foundation for Medieval Genealogy · MedLands",
@@ -9788,7 +9788,7 @@
             ],
             "criterion": "sangre"
           },
-          "etiqueta": "Continuity by marriage and inheritance",
+          "etiqueta": "Continuity through marriage and inheritance",
           "origenSlug": "sverre",
           "destinoSlug": "bjalbo"
         }
@@ -10993,7 +10993,7 @@
           "id": "gonzaga-castiglione",
           "origen": "Gonzaga",
           "destino": "Castiglione-Mantua",
-          "periodo": "15th century",
+          "periodo": "Fifteenth century",
           "fundador": {
             "id": "LUIGIAGONZAGACASTIGLIONE",
             "nombre": "Luigia Gonzaga",
@@ -11049,7 +11049,7 @@
               "slug": "baldassare-castiglione"
             }
           ],
-          "texto": "Luigia Gonzaga and Cristoforo Castiglione were the parents of Baldassare. The maternal kinship linked the humanist with the family network of the Gonzaga of Mantua.",
+          "texto": "Luigia Gonzaga and Cristoforo Castiglione were the parents of Baldassare. His mother’s kinship linked the humanist with the family network of the Gonzaga of Mantua.",
           "fuentes": [
             {
               "titulo": "Treccani · Baldassarre Castiglione",
@@ -11116,7 +11116,7 @@
               "slug": "baldassare-castiglione"
             }
           ],
-          "texto": "Ippolita Torelli married Baldassare Castiglione in 1516. The couple shared the last Italian years of the humanist before the death of Ippolita in 1520.",
+          "texto": "Ippolita Torelli married Baldassare Castiglione in 1516. The couple shared the humanist’s last years in Italy before Ippolita’s death in 1520.",
           "fuentes": [
             {
               "titulo": "Treccani · Baldassarre Castiglione",
@@ -12102,7 +12102,7 @@
               "slug": "jelena-zrinski"
             }
           ],
-          "texto": "Katarina Frankopan married Nikola IV Zrinski in 1543. In 1641 Anne Katarina Frankopan married Petar Zrinski. Succession agreements and weddings reinforced the heritage and political collaboration of both houses.",
+          "texto": "Katarina Frankopan married Nikola IV Zrinski in 1543. In 1641 Ana Katarina Frankopan married Petar Zrinski. Succession agreements and marriages strengthened the estates and the political collaboration of both houses.",
           "fuentes": [
             {
               "titulo": "Hrvatska enciklopedija · Zrinski",
@@ -12682,7 +12682,7 @@
               "slug": "margarita-luisa-de-orleans"
             }
           ],
-          "texto": "Gaston, son of Henry IV, received Orleans. His male line ended in 1660.",
+          "texto": "Gaston, son of Henry IV, received Orléans. His male line ended in 1660.",
           "arbol": {
             "ids": [
               "GASTONORLEANS",
@@ -12692,7 +12692,7 @@
             ],
             "criterion": "sangre"
           },
-          "etiqueta": "Rama cadet",
+          "etiqueta": "Cadet branch",
           "origenSlug": "borbon",
           "destinoSlug": "borbon-orleans-gaston"
         }
@@ -13202,7 +13202,7 @@
           "titulo": "Viscount",
           "clase": "Viscounty",
           "condicion": "Cash",
-          "nota": "In 1157 he recognized the sovereignty of Ramón Berenguer IV of Barcelona.",
+          "nota": "In 1157 he recognized the sovereignty of Ramon Berenguer IV of Barcelona.",
           "persona": {
             "id": "TRENCAVEL1",
             "nombre": "Raimundo Trencavel I",
@@ -14519,7 +14519,7 @@
           "titulo": "Countess",
           "clase": "county",
           "condicion": "Cash",
-          "nota": "He succeeded her mother, Countess Beatriz III.",
+          "nota": "She succeeded her mother, Countess Beatrice III.",
           "persona": {
             "id": "PETRONILABIGORRA",
             "nombre": "Petronila de Bigorra",

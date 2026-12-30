@@ -5,9 +5,9 @@
     "en": "bagrationi",
     "name": "Bagrationi",
     "summary": "The Georgian royal family joined different crowns from the Caucasus and continued to rule its successor kingdoms after the fragmentation of the 15th century.",
-    "origin": "The Bagraationi consolidated their power in Tao- Klarjetti during the Middle Ages. Bagrat III gathered the kronor of Abkhazia and the Georgians in 1008. The courtesan tradition linked the family to the biblical king David, a genealogy that was part of his religious legitimization.",
-    "history": "David IV and Tamar witnessed a stage of military expansion and cultural flowering. His successors faced the Mongolian invasions and Timur campaigns. Family disputes and the autonomy of the great lords favored the emergence of separate kingdoms in Kartli, Kakheti and Imereti.",
-    "legacy": "The branches retained the name Bagrationi and negotiated between the Ottoman, Persian and Russian powers. Kartli and Kakheti reunited under Heraclius II in 1762. The Russian annexation of 1801 ended with this monarchy; the one of Imereti survived until 1810. His lineage continued in exile and in the nobility of the Russian Empire.",
+    "origin": "The Bagrationi consolidated their power in Tao-Klarjeti during the early Middle Ages. In 1008 Bagrat III united the crowns of Abkhazia and of the Georgians. Court tradition linked the family to the biblical King David, a genealogy that formed part of its religious legitimacy.",
+    "history": "David IV and Tamar presided over an age of military expansion and cultural flowering. Their successors faced the Mongol invasions and the campaigns of Timur. Family disputes and the autonomy of the great lords favoured the emergence of separate kingdoms in Kartli, Kakheti and Imereti.",
+    "legacy": "The branches kept the name Bagrationi and negotiated between the Ottoman, Persian and Russian powers. Kartli and Kakheti were reunited under Heraclius II in 1762. The Russian annexation of 1801 ended that monarchy; the one in Imereti survived until 1810. Their lines continued in exile and in the nobility of the Russian Empire.",
     "editorial": true,
     "translatedSource": {
       "sourceFile": "bagrationi.json",
@@ -16,9 +16,9 @@
       "aliases": [],
       "editorial": true,
       "resumen": "The Georgian royal family joined different crowns from the Caucasus and continued to rule its successor kingdoms after the fragmentation of the 15th century.",
-      "origen": "The Bagraationi consolidated their power in Tao- Klarjetti during the Middle Ages. Bagrat III gathered the kronor of Abkhazia and the Georgians in 1008. The courtesan tradition linked the family to the biblical king David, a genealogy that was part of his religious legitimization.",
-      "trayectoria": "David IV and Tamar witnessed a stage of military expansion and cultural flowering. His successors faced the Mongolian invasions and Timur campaigns. Family disputes and the autonomy of the great lords favored the emergence of separate kingdoms in Kartli, Kakheti and Imereti.",
-      "legado": "The branches retained the name Bagrationi and negotiated between the Ottoman, Persian and Russian powers. Kartli and Kakheti reunited under Heraclius II in 1762. The Russian annexation of 1801 ended with this monarchy; the one of Imereti survived until 1810. His lineage continued in exile and in the nobility of the Russian Empire.",
+      "origen": "The Bagrationi consolidated their power in Tao-Klarjeti during the early Middle Ages. In 1008 Bagrat III united the crowns of Abkhazia and of the Georgians. Court tradition linked the family to the biblical King David, a genealogy that formed part of its religious legitimacy.",
+      "trayectoria": "David IV and Tamar presided over an age of military expansion and cultural flowering. Their successors faced the Mongol invasions and the campaigns of Timur. Family disputes and the autonomy of the great lords favoured the emergence of separate kingdoms in Kartli, Kakheti and Imereti.",
+      "legado": "The branches kept the name Bagrationi and negotiated between the Ottoman, Persian and Russian powers. Kartli and Kakheti were reunited under Heraclius II in 1762. The Russian annexation of 1801 ended that monarchy; the one in Imereti survived until 1810. Their lines continued in exile and in the nobility of the Russian Empire.",
       "territorios": [
         "Georgia",
         "Kartli",
@@ -3445,7 +3445,7 @@
               "slug": "alejo-iv-de-trebisonda"
             }
           ],
-          "texto": "Gulkhan Eudoxia, daughter of David IX of Georgia, married Manuel III of Trebizond in 1377. His son Alexios IV brought together the Georgian and combine ascendencies.",
+          "texto": "Gulkhan Eudokia, daughter of David IX of Georgia, married Manuel III of Trebizond in 1377. Their son Alexios IV united Georgian and Komnenian ancestry.",
           "fuentes": [
             {
               "titulo": "Kelsey Jackson Williams · A Genealogy of the Grand Komnenoi of Trebizond (2007)",
@@ -3462,7 +3462,7 @@
             ],
             "criterion": "matrimonio"
           },
-          "etiqueta": "Marriage Alliance",
+          "etiqueta": "Marriage alliance",
           "origenSlug": "bagrationi",
           "destinoSlug": "gran-comneno"
         }
@@ -3580,10 +3580,10 @@
     "es": "hohenzollern",
     "en": "hohenzollern",
     "name": "Hohenzollern",
-    "summary": "Burgraves of Nuremberg, who received Brandenburg in 1415, added the duchy of Prussia in 1618 and made their domains the kingdom of Prussia, a great power of the 18th century.",
-    "origin": "Frederick VI of Nuremberg, of the Franconian branch, received from the Emperor Segismundo the margraviate of Brandenburg and his electoral dignity (1415-1417). Another branch ruled the Teutonic Prussia: Albert secularized it in 1525 and made it duchyd under Polish sovereignty.",
-    "history": "In 1618, the elector John Segismundo inherited Prussia. After the devastation of the Thirty Years' War, Frederick William, the Grand Elector, built a permanent army and gained full sovereignty over Prussia in 1657. His son Frederick was crowned king in Prussia in 1701.",
-    "legacy": "Frederick William I organized the administration and the army, and Frederick II conquered Silesia and participated in the Polish partitions. In the 19th century the house led German unification: William I was proclaimed emperor in 1871.",
+    "summary": "Burgraves of Nuremberg who received Brandenburg in 1415, added the Duchy of Prussia in 1618 and turned their lands into the Kingdom of Prussia, a great power of the eighteenth century.",
+    "origin": "Frederick VI of Nuremberg, of the Franconian branch, received the Margraviate of Brandenburg and its electoral dignity from Sigismund, the future emperor, between 1415 and 1417. Another branch ruled the Prussia of the Teutonic Order: Albert secularised it in 1525 and made it a duchy under Polish suzerainty.",
+    "history": "In 1618 the elector John Sigismund inherited Prussia. After the devastation of the Thirty Years’ War, Frederick William, the Great Elector, built a standing army and in 1657 gained full sovereignty over Prussia. His son Frederick crowned himself king in Prussia in 1701.",
+    "legacy": "Frederick William I organised the administration and the army, and Frederick II conquered Silesia and took part in the partitions of Poland. In the nineteenth century the house led German unification: William I was proclaimed emperor in 1871.",
     "editorial": true,
     "translatedSource": {
       "sourceFile": "hohenzollern.json",
@@ -3591,10 +3591,10 @@
       "slug": "hohenzollern",
       "aliases": [],
       "editorial": true,
-      "resumen": "Burgraves of Nuremberg, who received Brandenburg in 1415, added the duchy of Prussia in 1618 and made their domains the kingdom of Prussia, a great power of the 18th century.",
-      "origen": "Frederick VI of Nuremberg, of the Franconian branch, received from the Emperor Segismundo the margraviate of Brandenburg and his electoral dignity (1415-1417). Another branch ruled the Teutonic Prussia: Albert secularized it in 1525 and made it duchyd under Polish sovereignty.",
-      "trayectoria": "In 1618, the elector John Segismundo inherited Prussia. After the devastation of the Thirty Years' War, Frederick William, the Grand Elector, built a permanent army and gained full sovereignty over Prussia in 1657. His son Frederick was crowned king in Prussia in 1701.",
-      "legado": "Frederick William I organized the administration and the army, and Frederick II conquered Silesia and participated in the Polish partitions. In the 19th century the house led German unification: William I was proclaimed emperor in 1871.",
+      "resumen": "Burgraves of Nuremberg who received Brandenburg in 1415, added the Duchy of Prussia in 1618 and turned their lands into the Kingdom of Prussia, a great power of the eighteenth century.",
+      "origen": "Frederick VI of Nuremberg, of the Franconian branch, received the Margraviate of Brandenburg and its electoral dignity from Sigismund, the future emperor, between 1415 and 1417. Another branch ruled the Prussia of the Teutonic Order: Albert secularised it in 1525 and made it a duchy under Polish suzerainty.",
+      "trayectoria": "In 1618 the elector John Sigismund inherited Prussia. After the devastation of the Thirty Years’ War, Frederick William, the Great Elector, built a standing army and in 1657 gained full sovereignty over Prussia. His son Frederick crowned himself king in Prussia in 1701.",
+      "legado": "Frederick William I organised the administration and the army, and Frederick II conquered Silesia and took part in the partitions of Poland. In the nineteenth century the house led German unification: William I was proclaimed emperor in 1871.",
       "territorios": [
         "Brandenburg",
         "Prussia",
@@ -5163,9 +5163,9 @@
     "en": "valois",
     "name": "Valois",
     "summary": "A Capetian branch that ruled France and whose alliances connect French royalty with Brittany, Foix and Navarre.",
-    "origin": "Charles of Valois, son of Philip III, named the branch. His son Philip VI acceded to the French crown in 1328. The lines of Orleans, Angoulême, Burgundy and other derivations kept their own names that help to follow their evolution.",
-    "history": "The house went through the Hundred Years’ War and the struggles between its branches. Joan of France married the Duke of Brittany; Magdalena of France was the mother of Francisco Febo and Catherine of Navarre. The branches of Orleans and Angoulême then gathered rights that connected France, Brittany and Italy.",
-    "legacy": "The Valois line ended with Henry III in 1589. Henry of Bourbon, king of Navarre and descendant of Louis IX by the branch of Robert, Count of Clermont, then entered the French crown.",
+    "origin": "Charles of Valois, son of Philip III, gave the branch its name. His son Philip VI came to the French crown in 1328. The lines of Orléans, Angoulême, Burgundy and others kept names of their own that make their development easier to follow.",
+    "history": "The house went through the Hundred Years’ War and struggles between its own branches. Joan of France married the duke of Brittany; Magdalena of France was the mother of Francis Phoebus and Catherine of Navarre. The branches of Orléans and Angoulême later brought together rights that connected France, Brittany and Italy.",
+    "legacy": "The reigning Valois line ended with Henry III in 1589. Henry of Bourbon, king of Navarre and a descendant of Louis IX through the branch of Robert of Clermont, then came to the French crown.",
     "editorial": true,
     "translatedSource": {
       "sourceFile": "valois.json",
@@ -5174,9 +5174,9 @@
       "aliases": [],
       "editorial": true,
       "resumen": "A Capetian branch that ruled France and whose alliances connect French royalty with Brittany, Foix and Navarre.",
-      "origen": "Charles of Valois, son of Philip III, named the branch. His son Philip VI acceded to the French crown in 1328. The lines of Orleans, Angoulême, Burgundy and other derivations kept their own names that help to follow their evolution.",
-      "trayectoria": "The house went through the Hundred Years’ War and the struggles between its branches. Joan of France married the Duke of Brittany; Magdalena of France was the mother of Francisco Febo and Catherine of Navarre. The branches of Orleans and Angoulême then gathered rights that connected France, Brittany and Italy.",
-      "legado": "The Valois line ended with Henry III in 1589. Henry of Bourbon, king of Navarre and descendant of Louis IX by the branch of Robert, Count of Clermont, then entered the French crown.",
+      "origen": "Charles of Valois, son of Philip III, gave the branch its name. His son Philip VI came to the French crown in 1328. The lines of Orléans, Angoulême, Burgundy and others kept names of their own that make their development easier to follow.",
+      "trayectoria": "The house went through the Hundred Years’ War and struggles between its own branches. Joan of France married the duke of Brittany; Magdalena of France was the mother of Francis Phoebus and Catherine of Navarre. The branches of Orléans and Angoulême later brought together rights that connected France, Brittany and Italy.",
+      "legado": "The reigning Valois line ended with Henry III in 1589. Henry of Bourbon, king of Navarre and a descendant of Louis IX through the branch of Robert of Clermont, then came to the French crown.",
       "territorios": [
         "France",
         "Valois",
@@ -5847,7 +5847,7 @@
               "slug": "renato-i-de-anjou"
             }
           ],
-          "texto": "Louis I, son of John II of France, received Anjou as an apanage. The adoption by Joan I of Naples in 1380 linked this branch of the Valois to the Neapolitan succession.",
+          "texto": "Louis I, son of John II of France, received Anjou as an appanage. His adoption by Joanna I of Naples in 1380 tied this branch of the Valois to the Neapolitan succession.",
           "arbol": {
             "ids": [
               "LUIS1ANJOU",
@@ -5866,7 +5866,7 @@
           "origen": "Capet",
           "destino": "Valois",
           "tipo": "branch _ cadet",
-          "periodo": "XIII-XIV centuries",
+          "periodo": "Thirteenth–fourteenth centuries",
           "fundador": {
             "id": "CARLOSVAL",
             "nombre": "Charles of Valois",
@@ -6310,10 +6310,10 @@
     "es": "ivrea-borgona",
     "en": "ivrea-borgona",
     "name": "Ivrea-Burgundy",
-    "summary": "The branch of the comital house of Burgundy, of Anscarid origin (house of Ivrea), which reigned in Castile and León from Alfonso VII (1126) to Peter I (1369). Another branch of the same house ruled Burgundy County.",
-    "origin": "Raymond de Burgundy, son of Count William I of Burgundy, married Urraca, daughter of Alfonso VI in 1090. His son Alfonso VII succeeded his mother in 1126 and began the so-called Burgundian dynasty of Castile.",
-    "history": "Alfonso VII redistributed Castile and León among his children. Alfonso VIII won in the Navas de Tolosa (1212). Ferdinand III, son of Berenguela and Alfonso IX, finally gathered the two crowns in 1230 and conquered Córdoba and Sevilla. The Sage was succeeded by Alfonso X, Sancho IV, Ferdinand IV and Alfonso XI.",
-    "legacy": "Peter I died in Montiel in 1369 at the hands of his stepbrother Henry, the son of Alfonso XI and founder of the house of Trastámara. In the county of Burgundy, the canton IV and his daughters Joan II and Blanca, of the branch of the Chalon Counts, brought the comital inheritance to the kings of France. The historiography calls the Spanish branch house of Burgundy or Ivrea.",
+    "summary": "The branch of the comital House of Burgundy, of Anscarid origin (the House of Ivrea), that reigned in Castile and León from Alfonso VII in 1126 to Peter I in 1369. Another branch ruled the County of Burgundy.",
+    "origin": "Raymond of Burgundy, son of Count William I of Burgundy, married Urraca, daughter of Alfonso VI, in 1090. Their son Alfonso VII succeeded his mother in 1126 and began the so-called Burgundian dynasty of Castile.",
+    "history": "Alfonso VII divided Castile and León once more between his sons. Alfonso VIII won the battle of Las Navas de Tolosa in 1212. Ferdinand III, son of Berengaria and Alfonso IX, united the two crowns for good in 1230 and conquered Córdoba and Seville. He was succeeded by Alfonso X the Wise, Sancho IV, Ferdinand IV and Alfonso XI.",
+    "legacy": "Peter I died at Montiel in 1369 at the hands of his half-brother Henry, son of Alfonso XI and founder of the House of Trastámara. The comital branch of Burgundy has its own history as the House of Ivrea-Chalon, and the line of Alfonso of Molina as the House of Molina. Historians call the Castilian branch the House of Burgundy or of Ivrea.",
     "editorial": true,
     "translatedSource": {
       "sourceFile": "ivrea-borgona.json",
@@ -6321,10 +6321,10 @@
       "slug": "ivrea-borgona",
       "aliases": [],
       "editorial": true,
-      "resumen": "The branch of the comital house of Burgundy, of Ancárida origin (house of Ivrea), which reigned in Castilla and León from Alfonso VII (1126) to Peter I (1369). Another branch of the same house ruled Burgundy County.",
-      "origen": "Raymond de Burgundy, son of Count William I of Burgundy, married Urraca, daughter of Alfonso VI in 1090. His son Alfonso VII succeeded his mother in 1126 and began the so-called Burgundian dynasty of Castile.",
-      "trayectoria": "Alfonso VII again divided Castile and León among his sons. Alfonso VIII won at Las Navas de Tolosa in 1212. Ferdinand III, son of Berengaria and Alfonso IX, permanently united the two crowns in 1230 and conquered Córdoba and Seville. He was succeeded by Alfonso X the Wise, Sancho IV, Ferdinand IV and Alfonso XI.",
-      "legado": "Peter I died in Montiel in 1369 at the hands of his stepbrother Henry, the son of Alfonso XI and founder of the house of Trastámara. In the county of Burgundy, the canton IV and his daughters Joan II and Blanca, of the branch of the Chalon Counts, brought the comital inheritance to the kings of France. The historiography calls the Spanish branch house of Burgundy or Ivrea.",
+      "resumen": "The branch of the comital House of Burgundy, of Anscarid origin (the House of Ivrea), that reigned in Castile and León from Alfonso VII in 1126 to Peter I in 1369. Another branch ruled the County of Burgundy.",
+      "origen": "Raymond of Burgundy, son of Count William I of Burgundy, married Urraca, daughter of Alfonso VI, in 1090. Their son Alfonso VII succeeded his mother in 1126 and began the so-called Burgundian dynasty of Castile.",
+      "trayectoria": "Alfonso VII divided Castile and León once more between his sons. Alfonso VIII won the battle of Las Navas de Tolosa in 1212. Ferdinand III, son of Berengaria and Alfonso IX, united the two crowns for good in 1230 and conquered Córdoba and Seville. He was succeeded by Alfonso X the Wise, Sancho IV, Ferdinand IV and Alfonso XI.",
+      "legado": "Peter I died at Montiel in 1369 at the hands of his half-brother Henry, son of Alfonso XI and founder of the House of Trastámara. The comital branch of Burgundy has its own history as the House of Ivrea-Chalon, and the line of Alfonso of Molina as the House of Molina. Historians call the Castilian branch the House of Burgundy or of Ivrea.",
       "territorios": [
         "Castile",
         "Lion",
@@ -7294,10 +7294,10 @@
     "es": "albret",
     "en": "albret",
     "name": "Albret",
-    "summary": "From a French south-west lordship to Navarre: the Albrets grew up through political service, marriages and inheritance.",
-    "origin": "The name Albret comes from the house's inheritance in the south-west of France. Arnaud-Amanieu and his son Charles I expanded the family position by serving the French monarchy. The connection with the crown of the Navarre came several generations later.",
-    "history": "Charles I died in Agincourt. His daughter Joan married John I of Foix, while the lordship continuity passed through Charles II and the descendants of John of Tartas to Alain. John III, son of Alain, married Catherine of Navarre. The conquest of 1512 profoundly altered the position of that couple, whose descendants retained the monarchy to the north of the Pyrenees.",
-    "legacy": "Henry II and Joan III linked the house to the political and religious transformations of the 16th century. The marriage of Joan with Anthony de Bourbon was the origin of the Navarre position of his son Henry, future Henry IV of France. Charlotte of Albret offers another connection, with the Borja.",
+    "summary": "From a lordship in south-western France to Navarre: the Albrets rose through political service, marriages and inheritances.",
+    "origin": "The name Albret comes from the family’s lordship in south-western France. Arnaud-Amanieu and his son Charles I raised the family’s standing by serving the French monarchy. The connection with the crown of Navarre came several generations later.",
+    "history": "Charles I died at Agincourt. His daughter Joan married John I of Foix, while the lordship passed through Charles II and the descendants of John of Tartas to Alain. John III, Alain’s son, married Catherine of Navarre. The conquest of 1512 profoundly altered the couple’s position, although their descendants kept the monarchy north of the Pyrenees.",
+    "legacy": "Henry II and Joan III tied the house to the political and religious upheavals of the sixteenth century. Joan’s marriage to Antoine of Bourbon gave their son Henry, the future Henry IV of France, his claim to Navarre. Charlotte of Albret provides a further connection, with the Borgias.",
     "editorial": true,
     "translatedSource": {
       "sourceFile": "albret.json",
@@ -7305,10 +7305,10 @@
       "slug": "albret",
       "aliases": [],
       "editorial": true,
-      "resumen": "From a French south-west lordship to Navarre: the Albrets grew up through political service, marriages and inheritance.",
-      "origen": "The name Albret comes from the house's inheritance in the south-west of France. Arnaud-Amanieu and his son Charles I expanded the family position by serving the French monarchy. The connection with the crown of the Navarre came several generations later.",
-      "trayectoria": "Charles I died in Agincourt. His daughter Joan married John I of Foix, while the lordship continuity passed through Charles II and the descendants of John of Tartas to Alain. John III, son of Alain, married Catherine of Navarre. The conquest of 1512 profoundly altered the position of that couple, whose descendants retained the monarchy to the north of the Pyrenees.",
-      "legado": "Henry II and Joan III linked the house to the political and religious transformations of the 16th century. The marriage of Joan with Anthony de Bourbon was the origin of the Navarre position of his son Henry, future Henry IV of France. Charlotte of Albret offers another connection, with the Borja.",
+      "resumen": "From a lordship in south-western France to Navarre: the Albrets rose through political service, marriages and inheritances.",
+      "origen": "The name Albret comes from the family’s lordship in south-western France. Arnaud-Amanieu and his son Charles I raised the family’s standing by serving the French monarchy. The connection with the crown of Navarre came several generations later.",
+      "trayectoria": "Charles I died at Agincourt. His daughter Joan married John I of Foix, while the lordship passed through Charles II and the descendants of John of Tartas to Alain. John III, Alain’s son, married Catherine of Navarre. The conquest of 1512 profoundly altered the couple’s position, although their descendants kept the monarchy north of the Pyrenees.",
+      "legado": "Henry II and Joan III tied the house to the political and religious upheavals of the sixteenth century. Joan’s marriage to Antoine of Bourbon gave their son Henry, the future Henry IV of France, his claim to Navarre. Charlotte of Albret provides a further connection, with the Borgias.",
       "territorios": [
         "Albret",
         "Navarre",
@@ -7839,7 +7839,7 @@
               "slug": "juana-iii-de-navarra"
             }
           ],
-          "texto": "Catherine, a heiress of Navarre, married John of Albret. His descendants gathered the crown and the inheritance of both families.",
+          "texto": "Catherine, heiress of Navarre, married John of Albret. Their descendants brought together the Navarrese crown and the patrimonies of both families.",
           "fuentes": [
             {
               "titulo": "Foundation for Medieval Genealogy · MedLands",
@@ -7856,7 +7856,7 @@
             ],
             "criterion": "matrimonio"
           },
-          "etiqueta": "Continuity by marriage and inheritance",
+          "etiqueta": "Continuity through marriage and inheritance",
           "origenSlug": "foix",
           "destinoSlug": "albret"
         },
@@ -7911,7 +7911,7 @@
               "slug": "enrique-iv-de-francia-y-iii-de-navarra"
             }
           ],
-          "texto": "The marriage of Joan de Albret with Anthony de Bourbon explains the Navarre inheritance of Henry IV. His French rights came from his capeta descent on another way.",
+          "texto": "The marriage of Joan of Albret to Antoine of Bourbon explains Henry IV’s inheritance of Navarre. His rights to France came from his Capetian ancestry, by another route.",
           "fuentes": [
             {
               "titulo": "Foundation for Medieval Genealogy · MedLands",
@@ -7928,7 +7928,7 @@
             ],
             "criterion": "matrimonio"
           },
-          "etiqueta": "Continuity by marriage and inheritance",
+          "etiqueta": "Continuity through marriage and inheritance",
           "origenSlug": "albret",
           "destinoSlug": "borbon"
         }
@@ -8108,9 +8108,9 @@
     "en": "paleologo-monferrato",
     "name": "Paleólogo-Montferrat",
     "summary": "An inheritance transmitted from a Byzantine empress created an Italian branch of Palaiologoi.",
-    "origin": "Theodore I was the son of Andronikos II and Irene de Montferrat. His mother's rights led him to the marquisate after the male extinction of the Aleramici.",
-    "history": "The generations of John II and Teodoro II linked with Majorca; those of John James, William VIII and Boniface III intertwined with Savoy and Saluzzo. The family lived together with clashes over territories and feudal rights.",
-    "legacy": "The death of John George in 1533 opened the inheritance. In 1536 the imperial resolution recognized the rights of Margaret Paleologue, wife of Frederick II Gonzaga, and the marquisate passed to his descendants.",
+    "origin": "Theodore I was the son of Andronikos II and Irene of Montferrat. His mother’s rights brought him the marquisate when the male line of the Aleramici died out.",
+    "history": "The generations of John II and Theodore II were linked with Majorca; those of John James, William VIII and Boniface III intermarried with Savoy and Saluzzo. These family ties coexisted with clashes over territories and feudal rights.",
+    "legacy": "The death of John George in 1533 opened the succession. In 1536 the imperial ruling recognised the rights of Margaret Palaiologina, wife of Federico II Gonzaga, and the marquisate passed to their descendants.",
     "editorial": true,
     "translatedSource": {
       "sourceFile": "paleologo-monferrato.json",
@@ -8119,9 +8119,9 @@
       "aliases": [],
       "editorial": true,
       "resumen": "An inheritance transmitted from a Byzantine empress created an Italian branch of Palaiologoi.",
-      "origen": "Theodore I was the son of Andronikos II and Irene de Montferrat. His mother's rights led him to the marquisate after the male extinction of the Aleramici.",
-      "trayectoria": "The generations of John II and Teodoro II linked with Majorca; those of John James, William VIII and Boniface III intertwined with Savoy and Saluzzo. The family lived together with clashes over territories and feudal rights.",
-      "legado": "The death of John George in 1533 opened the inheritance. In 1536 the imperial resolution recognized the rights of Margaret Paleologue, wife of Frederick II Gonzaga, and the marquisate passed to his descendants.",
+      "origen": "Theodore I was the son of Andronikos II and Irene of Montferrat. His mother’s rights brought him the marquisate when the male line of the Aleramici died out.",
+      "trayectoria": "The generations of John II and Theodore II were linked with Majorca; those of John James, William VIII and Boniface III intermarried with Savoy and Saluzzo. These family ties coexisted with clashes over territories and feudal rights.",
+      "legado": "The death of John George in 1533 opened the succession. In 1536 the imperial ruling recognised the rights of Margaret Palaiologina, wife of Federico II Gonzaga, and the marquisate passed to their descendants.",
       "territorios": [
         "Montferrat",
         "Saluzzo",
@@ -8529,7 +8529,7 @@
           "origen": "Paleologist",
           "destino": "Paleólogo-Montferrat",
           "tipo": "establishment",
-          "periodo": "1306-1310",
+          "periodo": "1306–1310",
           "fundador": {
             "id": "TEODORO1MON",
             "nombre": "Theodore I of Montferrat",
@@ -8593,7 +8593,7 @@
               "slug": "yolanda-de-monferrato"
             }
           ],
-          "texto": "Theodore, son of Andronikos II and Irene de Montferrat, established an Italian branch of Palaiologoi. He inherited the rights to the marquisate by his mother and defended his position against other suitors.",
+          "texto": "Theodore, son of Andronikos II and Irene of Montferrat, established an Italian branch of the Palaiologoi. He inherited the rights to the marquisate from his mother and defended his position against other claimants.",
           "fuentes": [
             {
               "titulo": "Treccani",
@@ -8619,7 +8619,7 @@
           "origen": "Paleologo-Montferrat",
           "destino": "Gonzaga",
           "tipo": "continuity _ property",
-          "periodo": "1531-1536",
+          "periodo": "1531–1536",
           "fundador": {
             "id": "MARGPALEO",
             "nombre": "Margaret Palaiologina",
@@ -8684,7 +8684,7 @@
               "slug": "guillermo-gonzaga"
             }
           ],
-          "texto": "Margaret Paleologue links Montferrat's inheritance with Frederick II Gonzaga. The wedding of 1531 and the imperial resolution of 1536 are two different moments of that transmission.",
+          "texto": "Margaret Palaiologina brought the inheritance of Montferrat to Federico II Gonzaga. Their marriage in 1531 and the imperial ruling of 1536 were two distinct moments in that transmission.",
           "fuentes": [
             {
               "titulo": "Treccani",
@@ -8701,7 +8701,7 @@
             ],
             "criterion": "matrimonio"
           },
-          "etiqueta": "Continuity by marriage and inheritance",
+          "etiqueta": "Continuity through marriage and inheritance",
           "origenSlug": "paleologo-monferrato",
           "destinoSlug": "gonzaga"
         }
@@ -8871,9 +8871,9 @@
     "en": "arpad",
     "name": "Árpád",
     "summary": "The Hungarian national dynasty. He descended from Árpád, the leader of the Magiar conquest, and reigned in Hungary from the coronation of Stephen I to the death of Andrew III in 1301.",
-    "origin": "Arpád directed the Magiars in the occupation of the Carpathian basin at the end of the 9th century. His descendant Stephen I received the royal crown with the approval of Pope Silvestre II and organized the kingdom according to the frank model.",
-    "history": "The Arpád joined Croatia to the Hungarian crown in the early 12th century. Andrew II granted the nobility the Golden Bullet (1222), and his son Béla IV reconstructed the kingdom after the Mongol invasion of 1241-1242. The house was related to the great European dynasties: Violant, daughter of Andrew II, was queen of Aragon as wife of James I.",
-    "legacy": "Andrew III, the last male of the dynasty, died in 1301. The papacy then backed Charles Robert of Anjou, a descendant of the Árpád by female line, who reigned from 1308. The crown of St Stephen remained the symbol of the legitimacy of the kingdom.",
+    "origin": "Árpád led the Magyars when they occupied the Carpathian Basin at the end of the ninth century. His descendant Stephen I received the royal crown with the approval of Pope Sylvester II and organised the kingdom on the Frankish model.",
+    "history": "The Árpáds joined Croatia to the Hungarian crown at the beginning of the twelfth century. Andrew II granted the nobility the Golden Bull of 1222, and his son Béla IV rebuilt the kingdom after the Mongol invasion of 1241–1242. The house married into the great European dynasties: Yolanda, daughter of Andrew II, was queen of Aragon as the wife of James I.",
+    "legacy": "Andrew III, the last male of the dynasty, died in 1301. The papacy then backed Charles Robert of Anjou, a descendant of the Árpáds in the female line, who reigned from 1308. The Crown of Saint Stephen remained the symbol of the kingdom’s legitimacy.",
     "editorial": true,
     "translatedSource": {
       "sourceFile": "arpad.json",
@@ -8882,9 +8882,9 @@
       "aliases": [],
       "editorial": true,
       "resumen": "The Hungarian national dynasty. He descended from Árpád, the leader of the Magiar conquest, and reigned in Hungary from the coronation of Stephen I to the death of Andrew III in 1301.",
-      "origen": "Arpád directed the Magiars in the occupation of the Carpathian basin at the end of the 9th century. His descendant Stephen I received the royal crown with the approval of Pope Silvestre II and organized the kingdom according to the frank model.",
-      "trayectoria": "The Arpád joined Croatia to the Hungarian crown in the early 12th century. Andrew II granted the nobility the Golden Bullet (1222), and his son Béla IV reconstructed the kingdom after the Mongol invasion of 1241-1242. The house was related to the great European dynasties: Violant, daughter of Andrew II, was queen of Aragon as wife of James I.",
-      "legado": "Andrew III, the last male of the dynasty, died in 1301. The papacy then backed Charles Robert of Anjou, a descendant of the Árpád by female line, who reigned from 1308. The crown of St Stephen remained the symbol of the legitimacy of the kingdom.",
+      "origen": "Árpád led the Magyars when they occupied the Carpathian Basin at the end of the ninth century. His descendant Stephen I received the royal crown with the approval of Pope Sylvester II and organised the kingdom on the Frankish model.",
+      "trayectoria": "The Árpáds joined Croatia to the Hungarian crown at the beginning of the twelfth century. Andrew II granted the nobility the Golden Bull of 1222, and his son Béla IV rebuilt the kingdom after the Mongol invasion of 1241–1242. The house married into the great European dynasties: Yolanda, daughter of Andrew II, was queen of Aragon as the wife of James I.",
+      "legado": "Andrew III, the last male of the dynasty, died in 1301. The papacy then backed Charles Robert of Anjou, a descendant of the Árpáds in the female line, who reigned from 1308. The Crown of Saint Stephen remained the symbol of the kingdom’s legitimacy.",
       "territorios": [
         "Hungary",
         "Croatia"
@@ -9591,7 +9591,7 @@
             ],
             "criterion": "matrimonio"
           },
-          "etiqueta": "Marriage Alliance",
+          "etiqueta": "Marriage alliance",
           "origenSlug": "arpad",
           "destinoSlug": "anjou"
         }
@@ -9693,9 +9693,9 @@
     "en": "zrinski",
     "name": "Zrinski",
     "summary": "From Croatian patrimony to the Ottoman border and to the trilvane links.",
-    "origin": "The Zrinski came from the Šubić of Bribir and took their name from the Zrin domain in the 14th century.",
-    "history": "The descendants of Nikola IV passes through Juraj IV and Juraj V to the brothers Nikola VII and Petar IV. His governments as bans lived with the authority of the king of Croatia. Marriages with the Frankopan reinforced a network of domains and relationships that reached the coast.",
-    "legacy": "Petar's execution in 1671 broke his political position. His daughter Jelena, wife of Francis I Rákóczi, extended the family's ties with Hungary and Transylvania. His son Francis II led the rebellion against the Habsburgs of the early 18th century.",
+    "origin": "The Zrinskis came from the Šubić family of Bribir and took their name from the lordship of Zrin in the fourteenth century.",
+    "history": "The descent of Nikola IV runs through Juraj IV and Juraj V to the brothers Nikola VII and Petar IV. Their governments as bans existed alongside the authority of the king of Croatia. Marriages with the Frankopans strengthened a network of estates and relationships that reached the coast.",
+    "legacy": "Petar’s execution in 1671 broke the family’s political position. His daughter Jelena, wife of Francis I Rákóczi, continued its ties with Hungary and Transylvania. Her son Francis II led the rebellion against the Habsburgs at the beginning of the eighteenth century.",
     "editorial": true,
     "translatedSource": {
       "sourceFile": "zrinski.json",
@@ -9704,9 +9704,9 @@
       "aliases": [],
       "editorial": true,
       "resumen": "From Croatian patrimony to the Ottoman border and to the trilvane links.",
-      "origen": "The Zrinski came from the Šubić of Bribir and took their name from the Zrin domain in the 14th century.",
-      "trayectoria": "The descendants of Nikola IV passes through Juraj IV and Juraj V to the brothers Nikola VII and Petar IV. His governments as bans lived with the authority of the king of Croatia. Marriages with the Frankopan reinforced a network of domains and relationships that reached the coast.",
-      "legado": "Petar's execution in 1671 broke his political position. His daughter Jelena, wife of Francis I Rákóczi, extended the family's ties with Hungary and Transylvania. His son Francis II led the rebellion against the Habsburgs of the early 18th century.",
+      "origen": "The Zrinskis came from the Šubić family of Bribir and took their name from the lordship of Zrin in the fourteenth century.",
+      "trayectoria": "The descent of Nikola IV runs through Juraj IV and Juraj V to the brothers Nikola VII and Petar IV. Their governments as bans existed alongside the authority of the king of Croatia. Marriages with the Frankopans strengthened a network of estates and relationships that reached the coast.",
+      "legado": "Petar’s execution in 1671 broke the family’s political position. His daughter Jelena, wife of Francis I Rákóczi, continued its ties with Hungary and Transylvania. Her son Francis II led the rebellion against the Habsburgs at the beginning of the eighteenth century.",
       "territorios": [
         "Croatia",
         "Hungary",
@@ -9936,7 +9936,7 @@
           "id": "frankopan-zrinski",
           "origen": "Frankopan",
           "destino": "Zrinski",
-          "periodo": "1543-1641",
+          "periodo": "1543–1641",
           "fundador": {
             "id": "ANAKATARINAFRANK",
             "nombre": "Anne Katarina Frankopan",
@@ -10007,7 +10007,7 @@
               "slug": "jelena-zrinski"
             }
           ],
-          "texto": "Katarina Frankopan married Nikola IV Zrinski in 1543. In 1641 Anne Katarina Frankopan married Petar Zrinski. The succession covenants and weddings strengthened the inheritance and political collaboration of both houses.",
+          "texto": "Katarina Frankopan married Nikola IV Zrinski in 1543. In 1641 Ana Katarina Frankopan married Petar Zrinski. Succession agreements and marriages strengthened the estates and the political collaboration of both houses.",
           "fuentes": [
             {
               "titulo": "Hrvatska enciklopedija · Zrinski",
@@ -10027,7 +10027,7 @@
             ],
             "criterion": "matrimonio"
           },
-          "etiqueta": "Marriage Alliance",
+          "etiqueta": "Marriage alliance",
           "origenSlug": "frankopan",
           "destinoSlug": "zrinski"
         },
@@ -10109,7 +10109,7 @@
               "slug": "francisco-ii-rakoczi"
             }
           ],
-          "texto": "Jelena, daughter of Petar Zrinski and Anne Katarina Frankopan, married Francis I Rákóczi in 1666. His son Francis II inherited a network of parentheses and support between Croatia, Hungary and Transylvania.",
+          "texto": "Jelena, daughter of Petar Zrinski and Ana Katarina Frankopan, married Francis I Rákóczi in 1666. Their son Francis II inherited a network of kinship and support across Croatia, Hungary and Transylvania.",
           "fuentes": [
             {
               "titulo": "Hrvatska enciklopedija · Jelena Zrinski",
@@ -10131,7 +10131,7 @@
             ],
             "criterion": "matrimonio"
           },
-          "etiqueta": "Marriage Alliance",
+          "etiqueta": "Marriage alliance",
           "origenSlug": "zrinski",
           "destinoSlug": "rakoczi"
         }
@@ -10341,9 +10341,9 @@
     "en": "hetumida",
     "name": "Hetúmida",
     "summary": "The Hetumidas ruled the Cilician Armenia and linked the Mediterranean to the Crusades with the powers of the Asian interior.",
-    "origin": "The family of the Hetumidas acquired the crown by the marriage of Hetum I with Elizabeth, the heir of Leon the Magnificent, in 1226. The Armenian kingdom of Cilicia had its capital in Sis and controlled steps, fortresses and ports of the Eastern Mediterranean.",
-    "history": "The kings sought alliances with the crossed states and the Mongols to hold their position in front of the neighbouring powers. The marriages with other ruling families expanded their connections: Rita of Armenia married the Byzantine co-emperor Michael IX Paleologist.",
-    "legacy": "Mamluk campaigns weakened the resources of the kingdom and Mongolian military cooperation proved irregular. At the same time, the courts and monasteries promoted enlightened manuscripts and a culture that combined Armenian, Byzantine and Latino traditions. The passage from the crown to the Lusignan in the 14th century extended that network of relationships before the fall of Sis in 1375.",
+    "origin": "The lordly family of the Hethumids acquired the crown in 1226 through the marriage of Hethum I to Isabella, heiress of Leo the Magnificent. The Armenian kingdom of Cilicia had its capital at Sis and controlled passes, fortresses and ports in the eastern Mediterranean.",
+    "history": "The kings sought alliances with the Crusader States and the Mongols to hold their position against neighbouring powers. Marriages with other ruling families widened their connections: Rita of Armenia married the Byzantine co-emperor Michael IX Palaiologos.",
+    "legacy": "Mamluk campaigns weakened the kingdom’s resources, and Mongol military cooperation proved irregular. Meanwhile, the courts and monasteries fostered illuminated manuscripts and a culture that combined Armenian, Byzantine and Latin traditions. The passing of the crown to the Lusignans in the fourteenth century extended that network before the fall of Sis in 1375.",
     "editorial": true,
     "translatedSource": {
       "sourceFile": "hetumida.json",
@@ -10352,9 +10352,9 @@
       "aliases": [],
       "editorial": true,
       "resumen": "The Hetumidas ruled the Cilician Armenia and linked the Mediterranean to the Crusades with the powers of the Asian interior.",
-      "origen": "The family of the Hetumidas acquired the crown by the marriage of Hetum I with Elizabeth, the heir of Leon the Magnificent, in 1226. The Armenian kingdom of Cilicia had its capital in Sis and controlled steps, fortresses and ports of the Eastern Mediterranean.",
-      "trayectoria": "The kings sought alliances with the crossed states and the Mongols to hold their position in front of the neighbouring powers. The marriages with other ruling families expanded their connections: Rita of Armenia married the Byzantine co-emperor Michael IX Paleologist.",
-      "legado": "Mamluk campaigns weakened the resources of the kingdom and Mongolian military cooperation proved irregular. At the same time, the courts and monasteries promoted enlightened manuscripts and a culture that combined Armenian, Byzantine and Latino traditions. The passage from the crown to the Lusignan in the 14th century extended that network of relationships before the fall of Sis in 1375.",
+      "origen": "The lordly family of the Hethumids acquired the crown in 1226 through the marriage of Hethum I to Isabella, heiress of Leo the Magnificent. The Armenian kingdom of Cilicia had its capital at Sis and controlled passes, fortresses and ports in the eastern Mediterranean.",
+      "trayectoria": "The kings sought alliances with the Crusader States and the Mongols to hold their position against neighbouring powers. Marriages with other ruling families widened their connections: Rita of Armenia married the Byzantine co-emperor Michael IX Palaiologos.",
+      "legado": "Mamluk campaigns weakened the kingdom’s resources, and Mongol military cooperation proved irregular. Meanwhile, the courts and monasteries fostered illuminated manuscripts and a culture that combined Armenian, Byzantine and Latin traditions. The passing of the crown to the Lusignans in the fourteenth century extended that network before the fall of Sis in 1375.",
       "territorios": [
         "Armenia",
         "Armenia cilicia"
@@ -10966,10 +10966,10 @@
     "es": "welf",
     "en": "welf",
     "name": "Welf",
-    "summary": "The Welf moved from the great duchies of Saxony and Bavaria to a network of principalities of Brunswick- Lüneburg.",
-    "origin": "The youngest house of the Welf was born from the marriage of Azzo II of East with Cunegunda of Altdorf. Their descendants gathered the duchies of Bavaria and Saxony. Henry the Lion extended his power in the German north and favored the development of Brunswick and Lübeck.",
-    "history": "Henry's conflict with Frederick Barbarossa culminated in the loss of his duchies in 1180. His son, Otto IV, became emperor, while another grandson, Otto the Child, received in 1235 the new Brunswick- Lüneburg duchy, built on family inheritance.",
-    "legacy": "The successive partitions originated principalities such as Wolfenbüttel, Grubenhagen, Göttingen and Calenberg. Each line retained dynastic rights and was able to inherit the estates of another upon its extinction. The branch of Calenberg, later known as Hanover, obtained electoral dignity and reached the British crown in 1714.",
+    "summary": "The Welfs went from the great duchies of Saxony and Bavaria to a network of principalities in Brunswick-Lüneburg.",
+    "origin": "The younger House of Welf was born of the marriage of Azzo II of Este and Kunigunde of Altdorf. Their descendants held the duchies of Bavaria and Saxony together. Henry the Lion extended his power in northern Germany and encouraged the growth of Brunswick and Lübeck.",
+    "history": "Henry’s conflict with Frederick Barbarossa ended in the loss of his duchies in 1180. His son Otto IV became emperor, while his grandson Otto the Child received the new Duchy of Brunswick-Lüneburg, built on the family’s own lands, in 1235.",
+    "legacy": "Successive partitions gave rise to principalities such as Wolfenbüttel, Grubenhagen, Göttingen and Calenberg. Each line kept its dynastic rights and could inherit the lands of another when it died out. The Calenberg branch, later known as Hanover, obtained the electoral dignity and reached the British crown in 1714.",
     "editorial": true,
     "translatedSource": {
       "sourceFile": "welf.json",
@@ -10977,10 +10977,10 @@
       "slug": "welf",
       "aliases": [],
       "editorial": true,
-      "resumen": "The Welf moved from the great duchies of Saxony and Bavaria to a network of principalities of Brunswick- Lüneburg.",
-      "origen": "The youngest house of the Welf was born from the marriage of Azzo II of East with Cunegunda of Altdorf. Their descendants gathered the duchies of Bavaria and Saxony. Henry the Lion extended his power in the German north and favored the development of Brunswick and Lübeck.",
-      "trayectoria": "Henry's conflict with Frederick Barbarossa culminated in the loss of his duchies in 1180. His son, Otto IV, became emperor, while another grandson, Otto the Child, received in 1235 the new Brunswick- Lüneburg duchy, built on family inheritance.",
-      "legado": "The successive partitions originated principalities such as Wolfenbüttel, Grubenhagen, Göttingen and Calenberg. Each line retained dynastic rights and was able to inherit the estates of another upon its extinction. The branch of Calenberg, later known as Hanover, obtained electoral dignity and reached the British crown in 1714.",
+      "resumen": "The Welfs went from the great duchies of Saxony and Bavaria to a network of principalities in Brunswick-Lüneburg.",
+      "origen": "The younger House of Welf was born of the marriage of Azzo II of Este and Kunigunde of Altdorf. Their descendants held the duchies of Bavaria and Saxony together. Henry the Lion extended his power in northern Germany and encouraged the growth of Brunswick and Lübeck.",
+      "trayectoria": "Henry’s conflict with Frederick Barbarossa ended in the loss of his duchies in 1180. His son Otto IV became emperor, while his grandson Otto the Child received the new Duchy of Brunswick-Lüneburg, built on the family’s own lands, in 1235.",
+      "legado": "Successive partitions gave rise to principalities such as Wolfenbüttel, Grubenhagen, Göttingen and Calenberg. Each line kept its dynastic rights and could inherit the lands of another when it died out. The Calenberg branch, later known as Hanover, obtained the electoral dignity and reached the British crown in 1714.",
       "territorios": [
         "Saxony",
         "Bavaria",
@@ -11934,10 +11934,10 @@
     "es": "lorena",
     "en": "lorena",
     "name": "Lorraine",
-    "summary": "The ducal house of Lorraine maintained a border inheritance between France and the Empire and extended into Guise and the Habsburgs.",
-    "origin": "Gerardo de Alsace received the Alta Lorraine in 1048. His descendants ruled the duchy for centuries. The death of Charles II in 1431 transmitted the rights of his branch to his daughter Elizabeth and her husband, René de Anjou.",
-    "history": "The inheritance later passed to the Vaudémont line. René II defeated Charles the Bold before Nancy in 1477 and assured the duchy. The descendants of their son Claudio formed the House of Guise in France, while the main line was facing the growing pressure of the French monarchy.",
-    "legacy": "The wars of the 17th century caused ducal occupations and exiles. Francisco Stephen resigned Lorraine in the negotiations that accompanied his marriage to Maria Teresa de Habsburg. He received Tuscany and his descendants founded the Habsburgo-Lorraine house. The duchy was left in the hands of Estanislao Leszczyński and joined France after his death in 1766.",
+    "summary": "The ducal house of Lorraine held a border inheritance between France and the Empire and reached out to the Guise and Habsburg lines.",
+    "origin": "Gerard of Alsace received Upper Lorraine in 1048. His descendants ruled the duchy for centuries. When Charles II died in 1431, the rights of his branch passed to his daughter Isabella and her husband, René of Anjou.",
+    "history": "The inheritance later passed to the Vaudémont line. René II defeated Charles the Bold before Nancy in 1477 and secured the duchy. The descendants of his son Claude formed the House of Guise in France, while the main line faced growing pressure from the French monarchy.",
+    "legacy": "The wars of the seventeenth century brought occupations and exile for the dukes. Francis Stephen gave up Lorraine in the negotiations that accompanied his marriage to Maria Theresa of Habsburg. He received Tuscany, and his descendants founded the House of Habsburg-Lorraine. The duchy went to Stanisław Leszczyński and was joined to France after his death in 1766.",
     "editorial": true,
     "translatedSource": {
       "sourceFile": "lorena.json",
@@ -11945,10 +11945,10 @@
       "slug": "lorena",
       "aliases": [],
       "editorial": true,
-      "resumen": "The ducal house of Lorraine maintained a border inheritance between France and the Empire and extended into Guise and the Habsburgs.",
-      "origen": "Gerardo de Alsace received the Alta Lorraine in 1048. His descendants ruled the duchy for centuries. The death of Charles II in 1431 transmitted the rights of his branch to his daughter Elizabeth and her husband, René de Anjou.",
-      "trayectoria": "The inheritance later passed to the Vaudémont line. René II defeated Charles the Bold before Nancy in 1477 and assured the duchy. The descendants of their son Claudio formed the House of Guise in France, while the main line was facing the growing pressure of the French monarchy.",
-      "legado": "The wars of the 17th century caused ducal occupations and exiles. Francisco Stephen resigned Lorraine in the negotiations that accompanied his marriage to Maria Teresa de Habsburg. He received Tuscany and his descendants founded the Habsburgo-Lorraine house. The duchy was left in the hands of Estanislao Leszczyński and joined France after his death in 1766.",
+      "resumen": "The ducal house of Lorraine held a border inheritance between France and the Empire and reached out to the Guise and Habsburg lines.",
+      "origen": "Gerard of Alsace received Upper Lorraine in 1048. His descendants ruled the duchy for centuries. When Charles II died in 1431, the rights of his branch passed to his daughter Isabella and her husband, René of Anjou.",
+      "trayectoria": "The inheritance later passed to the Vaudémont line. René II defeated Charles the Bold before Nancy in 1477 and secured the duchy. The descendants of his son Claude formed the House of Guise in France, while the main line faced growing pressure from the French monarchy.",
+      "legado": "The wars of the seventeenth century brought occupations and exile for the dukes. Francis Stephen gave up Lorraine in the negotiations that accompanied his marriage to Maria Theresa of Habsburg. He received Tuscany, and his descendants founded the House of Habsburg-Lorraine. The duchy went to Stanisław Leszczyński and was joined to France after his death in 1766.",
       "territorios": [
         "Lorraine",
         "Bar"
@@ -12348,9 +12348,9 @@
     "en": "grailly",
     "name": "Grailly",
     "summary": "A family of Savoyard origin whose alliance with the Faix- Castellbó gave rise to the continuity Faix- Grailly.",
-    "origin": "The Grailly belonged to the nobility networks that connected the Savoyard sphere to the French southwest. Archambaud's marriage to Isabella of Foix- Castellbó linked the family to the counties and the Pyrenian viscounties.",
-    "history": "Elizabeth succeeded her brother Mateo in 1398. Archambaud participated in the government through his marriage, while the hereditary right came from her. His son John I continued the line known as Foix-Grailly and connected him to the Albret by marriage to Joan de Albret.",
-    "legacy": "Isabel passed on the property of Foix to her children with Archambaud. The new line, known as Foix-Grailly, retained the name and rights of the mother's house and extended its links to the crown of Navarre.",
+    "origin": "The Graillys belonged to the noble networks that connected the lands of Savoy with south-western France. Archambaud’s marriage to Isabella of Foix-Castellbó linked the family to the Pyrenean counties and viscounties.",
+    "history": "Isabella succeeded her brother Matthew in 1398. Archambaud took part in government through his marriage, while the hereditary right came from her. Their son John I continued the line known as Foix-Grailly and connected it with the Albrets by marrying Joan of Albret.",
+    "legacy": "Isabella passed on the inheritance of Foix to her children with Archambaud. The new line, known as Foix-Grailly, kept the name and rights of the mother’s house and extended its connections to the crown of Navarre.",
     "editorial": true,
     "translatedSource": {
       "sourceFile": "grailly.json",
@@ -12359,9 +12359,9 @@
       "aliases": [],
       "editorial": true,
       "resumen": "A family of Savoyard origin whose alliance with the Faix- Castellbó gave rise to the continuity Faix- Grailly.",
-      "origen": "The Grailly belonged to the nobility networks that connected the Savoyard sphere to the French southwest. Archambaud's marriage to Isabel de Foix- Castellbó linked the family to the counties and the Pyrenian viscounties.",
-      "trayectoria": "Elizabeth succeeded her brother Mateo in 1398. Archambaud participated in the government through his marriage, while the hereditary right came from her. His son John I continued the line known as Foix-Grailly and connected him to the Albret by marriage to Joan de Albret.",
-      "legado": "Isabel passed on the property of Foix to her children with Archambaud. The new line, known as Foix-Grailly, retained the name and rights of the mother's house and extended its links to the crown of Navarre.",
+      "origen": "The Graillys belonged to the noble networks that connected the lands of Savoy with south-western France. Archambaud’s marriage to Isabella of Foix-Castellbó linked the family to the Pyrenean counties and viscounties.",
+      "trayectoria": "Isabella succeeded her brother Matthew in 1398. Archambaud took part in government through his marriage, while the hereditary right came from her. Their son John I continued the line known as Foix-Grailly and connected it with the Albrets by marrying Joan of Albret.",
+      "legado": "Isabella passed on the inheritance of Foix to her children with Archambaud. The new line, known as Foix-Grailly, kept the name and rights of the mother’s house and extended its connections to the crown of Navarre.",
       "territorios": [
         "Foix",
         "Béarn",
@@ -12634,7 +12634,7 @@
               "slug": "gaston-iv-de-foix"
             }
           ],
-          "texto": "Isabel de Foix- Castellbó inherited the inheritance and transmitted it to the children of his marriage to Archambaud of Grailly. His son John I continued the line known as Foix-Grailly.",
+          "texto": "Isabella of Foix-Castellbó inherited the patrimony and transmitted it to the children of her marriage to Archambaud de Grailly. Their son John I continued the line known as Foix-Grailly.",
           "fuentes": [
             {
               "titulo": "Foundation for Medieval Genealogy · MedLands",
@@ -12649,7 +12649,7 @@
             ],
             "criterion": "matrimonio"
           },
-          "etiqueta": "Continuity by marriage and inheritance",
+          "etiqueta": "Continuity through marriage and inheritance",
           "origenSlug": "grailly",
           "destinoSlug": "foix"
         }
@@ -13186,9 +13186,9 @@
     "en": "farnesio",
     "name": "Farnesio",
     "summary": "The Farnese passed from the nobility of Lazio to the papacy and a duchy who linked their interests to the Hispanic monarchy.",
-    "origin": "The family accumulated military lordships and services in the territory of Viterbo. Alexander Farnese developed his ecclesiastical career until he was elected Pope as Paul III in 1534. In 1545 he created the duchy of Parma and Piacenza for his son Peter Louis.",
-    "history": "The murder of Peter Louis in 1547 opened a crisis that his son Ottavio resolved by agreement with the papacy and the Habsburgs. Ottavio married Margaret of Austria. His son Alexander served Philip II and led the armies of the monarchy in the Netherlands.",
-    "legacy": "The dukes sponsored buildings, artists and collections that gave Parma and Rome prestige. Ranuccio I consolidated ducal administration. Anthony's death in 1731 ended with the male ruling line. Elisabeth Farnese, queen of Spain, defended his son Charles's rights to the Italian inheritance and transmitted the great family collections to his descendants.",
+    "origin": "The family accumulated lordships and military offices in the territory of Viterbo. Alessandro Farnese rose through the Church until he was elected pope as Paul III in 1534. In 1545 he created the Duchy of Parma and Piacenza for his son Pier Luigi.",
+    "history": "The murder of Pier Luigi in 1547 opened a crisis that his son Ottavio resolved through agreements with the papacy and the Habsburgs. Ottavio married Margaret of Austria. Their son Alexander served Philip II and commanded the Spanish monarchy’s armies in the Low Countries.",
+    "legacy": "The dukes sponsored buildings, artists and collections that brought prestige to Parma and Rome. Ranuccio I consolidated the ducal administration. Antonio’s death in 1731 ended the ruling male line. Elisabeth Farnese, queen of Spain, defended the rights of her son Charles to the Italian inheritance and passed on the great family collections to her descendants.",
     "editorial": true,
     "translatedSource": {
       "sourceFile": "farnesio.json",
@@ -13197,9 +13197,9 @@
       "aliases": [],
       "editorial": true,
       "resumen": "The Farnese passed from the nobility of Lazio to the papacy and a duchy who linked their interests to the Hispanic monarchy.",
-      "origen": "The family accumulated military lordships and services in the territory of Viterbo. Alexander Farnese developed his ecclesiastical career until he was elected Pope as Paul III in 1534. In 1545 he created the duchy of Parma and Piacenza for his son Peter Louis.",
-      "trayectoria": "The murder of Peter Louis in 1547 opened a crisis that his son Ottavio resolved by agreement with the papacy and the Habsburgs. Ottavio married Margaret of Austria. His son Alexander served Philip II and led the armies of the monarchy in the Low Countries.",
-      "legado": "The dukes sponsored buildings, artists and collections that gave Parma and Rome prestige. Ranuccio I consolidated ducal administration. Anthony's death in 1731 ended with the male ruling line. Elisabeth Farnese, queen of Spain, defended his son Charles's rights to the Italian inheritance and transmitted the great family collections to his descendants.",
+      "origen": "The family accumulated lordships and military offices in the territory of Viterbo. Alessandro Farnese rose through the Church until he was elected pope as Paul III in 1534. In 1545 he created the Duchy of Parma and Piacenza for his son Pier Luigi.",
+      "trayectoria": "The murder of Pier Luigi in 1547 opened a crisis that his son Ottavio resolved through agreements with the papacy and the Habsburgs. Ottavio married Margaret of Austria. Their son Alexander served Philip II and commanded the Spanish monarchy’s armies in the Low Countries.",
+      "legado": "The dukes sponsored buildings, artists and collections that brought prestige to Parma and Rome. Ranuccio I consolidated the ducal administration. Antonio’s death in 1731 ended the ruling male line. Elisabeth Farnese, queen of Spain, defended the rights of her son Charles to the Italian inheritance and passed on the great family collections to her descendants.",
       "territorios": [
         "Parma",
         "Pontifical States",
@@ -13535,10 +13535,10 @@
     "es": "borbon-orleans",
     "en": "borbon-orleans",
     "name": "Borbón-Orleans",
-    "summary": "The house of Orleans founded by Philip I, brother of Louis XIV, continued through the regent Philip II and his descendants.",
-    "origin": "Philip I, son of Louis XIII and Anne of Austria and brother of Louis XIV, received Orleans in 1661, after his uncle Gaston died. His descendants formed a new ducal branch of the house of Bourbon.",
-    "history": "His marriages with Henryta of England and Isabella Charlotte of the Palatinate connected the house with the Estuardo and the Wittelsbach. Philip II, son of the second marriage, was regent during the minority of Louis XV.",
-    "legacy": "The descendants of Philip I extended the house to the monarchy of Louis Philip in the 19th century. The silver label over the weapons of France identified this branch of the Bourbons.",
+    "summary": "The house of Orléans founded by Philip I, brother of Louis XIV, continued through the regent Philip II and his descendants.",
+    "origin": "Philip I, son of Louis XIII and Anne of Austria and brother of Louis XIV, received Orléans in 1661, after the death of his uncle Gaston. His descendants formed a new ducal branch of the House of Bourbon.",
+    "history": "His marriages to Henrietta of England and Elizabeth Charlotte of the Palatinate connected the house with the Stuarts and the Wittelsbachs. Philip II, a son of the second marriage, was regent during the minority of Louis XV.",
+    "legacy": "The descendants of Philip I carried the house on to the monarchy of Louis Philippe in the nineteenth century. The silver label over the arms of France identified this branch of the Bourbons.",
     "editorial": true,
     "translatedSource": {
       "sourceFile": "borbon-orleans.json",
@@ -13546,10 +13546,10 @@
       "slug": "borbon-orleans",
       "aliases": [],
       "editorial": true,
-      "resumen": "The house of Orleans founded by Philip I, brother of Louis XIV, continued through the regent Philip II and his descendants.",
-      "origen": "Philip I, son of Louis XIII and Anne of Austria and brother of Louis XIV, received Orleans in 1661, after his uncle Gaston died. His descendants formed a new ducal branch of the house of Bourbon.",
-      "trayectoria": "His marriages with Henryta of England and Isabel Carlota of the Palatinate connected the house with the Estuardo and the Wittelsbach. Philip II, son of the second marriage, was regent during the minority of Louis XV.",
-      "legado": "The descendants of Philip I extended the house to the monarchy of Louis Philip in the 19th century. The silver label over the weapons of France identified this branch of the Bourbons.",
+      "resumen": "The house of Orléans founded by Philip I, brother of Louis XIV, continued through the regent Philip II and his descendants.",
+      "origen": "Philip I, son of Louis XIII and Anne of Austria and brother of Louis XIV, received Orléans in 1661, after the death of his uncle Gaston. His descendants formed a new ducal branch of the House of Bourbon.",
+      "trayectoria": "His marriages to Henrietta of England and Elizabeth Charlotte of the Palatinate connected the house with the Stuarts and the Wittelsbachs. Philip II, a son of the second marriage, was regent during the minority of Louis XV.",
+      "legado": "The descendants of Philip I carried the house on to the monarchy of Louis Philippe in the nineteenth century. The silver label over the arms of France identified this branch of the Bourbons.",
       "territorios": [
         "France",
         "Orleans"
@@ -13723,7 +13723,7 @@
               "slug": "felipe-ii-de-orleans"
             }
           ],
-          "texto": "Philip I, son of Louis XIII and brother of Louis XIV, received Orleans in 1661. His son Philip II was regent during the minority of Louis XV.",
+          "texto": "Philip I, son of Louis XIII and brother of Louis XIV, received Orléans in 1661. His son Philip II was regent during the minority of Louis XV.",
           "arbol": {
             "ids": [
               "FELIPE1ORLEANS",
@@ -14422,10 +14422,10 @@
     "es": "torelli",
     "en": "torelli",
     "name": "Torelli",
-    "summary": "An Italian nobility family linked to the Castiglione of Mantua by the marriage of Ippolita and Baldassare.",
-    "origin": "Ippolita Torelli married Baldassare Castiglione in 1516. The link incorporated the Torelli into the mantuan humanist's family network.",
-    "history": "Ippolita died in 1520. Baldassare then began his ecclesiastical and diplomatic stage in Spain, while the memory of his marriage was linked to his years of courtesan life in Italy.",
-    "legacy": "The marriage of Ippolita and Baldassare connected two families from the nobility of Mantua and the Italian courts of the Renaissance.",
+    "summary": "An Italian noble family linked to the Castiglione of Mantua by the marriage of Ippolita and Baldassare.",
+    "origin": "Ippolita Torelli married Baldassare Castiglione in 1516. The marriage brought the Torelli into the family network of the Mantuan humanist.",
+    "history": "Ippolita died in 1520. Baldassare later began his ecclesiastical and diplomatic career in Spain, while the memory of his marriage remained tied to his years of court life in Italy.",
+    "legacy": "The marriage of Ippolita and Baldassare connected two families from the noble world of Mantua and the Italian courts of the Renaissance.",
     "editorial": true,
     "translatedSource": {
       "sourceFile": "torelli.json",
@@ -14433,10 +14433,10 @@
       "slug": "torelli",
       "aliases": [],
       "editorial": true,
-      "resumen": "An Italian nobility family linked to the Castiglione of Mantua by the marriage of Ippolita and Baldassare.",
-      "origen": "Ippolita Torelli married Baldassare Castiglione in 1516. The link incorporated the Torelli into the mantuan humanist's family network.",
-      "trayectoria": "Ippolita died in 1520. Baldassare then began his ecclesiastical and diplomatic stage in Spain, while the memory of his marriage was linked to his years of courtesan life in Italy.",
-      "legado": "The marriage of Ippolita and Baldassare connected two families from the nobility of Mantua and the Italian courts of the Renaissance.",
+      "resumen": "An Italian noble family linked to the Castiglione of Mantua by the marriage of Ippolita and Baldassare.",
+      "origen": "Ippolita Torelli married Baldassare Castiglione in 1516. The marriage brought the Torelli into the family network of the Mantuan humanist.",
+      "trayectoria": "Ippolita died in 1520. Baldassare later began his ecclesiastical and diplomatic career in Spain, while the memory of his marriage remained tied to his years of court life in Italy.",
+      "legado": "The marriage of Ippolita and Baldassare connected two families from the noble world of Mantua and the Italian courts of the Renaissance.",
       "territorios": [
         "Mantua"
       ],
@@ -14535,7 +14535,7 @@
               "slug": "baldassare-castiglione"
             }
           ],
-          "texto": "Ippolita Torelli married Baldassare Castiglione in 1516. The couple shared the last Italian years of the humanist before the death of Ippolita in 1520.",
+          "texto": "Ippolita Torelli married Baldassare Castiglione in 1516. The couple shared the humanist’s last years in Italy before Ippolita’s death in 1520.",
           "fuentes": [
             {
               "titulo": "Treccani · Baldassarre Castiglione",
@@ -14549,7 +14549,7 @@
             ],
             "criterion": "matrimonio"
           },
-          "etiqueta": "Marriage Alliance",
+          "etiqueta": "Marriage alliance",
           "origenSlug": "torelli",
           "destinoSlug": "castiglione-mantua"
         }
@@ -15042,9 +15042,9 @@
     "en": "piccolomini",
     "name": "Piccolomini",
     "summary": "The goods, bankers and Sienese owners were distributed in several branches and reached the papacy with Pius II and Pius III.",
-    "origin": "Documented in Siena during the Middle Ages, the family developed commercial and financial activities before consolidating a wide territorial inheritance. Its different branches retained links and a shared identity.",
-    "history": "Aneas Silvio Piccolomini was chosen Pius II in 1458 and favored the position of his relatives. His sister Laudomia married Nanni Todeschini: the children of this union adopted the mother's name when their uncle was raised to the pontificate. One of them, Francesco, became Pope Pius III in 1503.",
-    "legacy": "The adoption of the surname by the children of Laudomia extended the name Piccolomini through the mother's descendants. Other branches maintained their own alliances. The family history links the humanism of Pius II, the curial power and the inheritance strategies of the Sienese nobility.",
+    "origin": "Documented in Siena during the Middle Ages, the family was active in trade and finance before building up a large landed patrimony. Its different branches kept their ties and a shared identity.",
+    "history": "Enea Silvio Piccolomini was elected pope as Pius II in 1458 and favoured his relatives. His sister Laudomia had married Nanni Todeschini: their children adopted their mother’s surname when their uncle became pope. One of them, Francesco, became Pope Pius III in 1503.",
+    "legacy": "By taking the surname, Laudomia’s children carried the name Piccolomini on through their mother’s line. Other branches made alliances of their own. The family’s history links the humanism of Pius II, the power of the Curia and the inheritance strategies of the Sienese nobility.",
     "editorial": true,
     "translatedSource": {
       "sourceFile": "piccolomini.json",
@@ -15053,9 +15053,9 @@
       "aliases": [],
       "editorial": true,
       "resumen": "The goods, bankers and Sienese owners were distributed in several branches and reached the papacy with Pius II and Pius III.",
-      "origen": "Documented in Siena during the Middle Ages, the family developed commercial and financial activities before consolidating a wide territorial inheritance. Its different branches retained links and a shared identity.",
-      "trayectoria": "Aneas Silvio Piccolomini was chosen Pius II in 1458 and favored the position of his relatives. His sister Laudomia married Nanni Todeschini: the children of this union adopted the mother's name when their uncle was raised to the pontificate. One of them, Francesco, became Pope Pius III in 1503.",
-      "legado": "The adoption of the surname by the children of Laudomia extended the name Piccolomini through the mother's descendants. Other branches maintained their own alliances. The family history links the humanism of Pius II, the curial power and the inheritance strategies of the Sienese nobility.",
+      "origen": "Documented in Siena during the Middle Ages, the family was active in trade and finance before building up a large landed patrimony. Its different branches kept their ties and a shared identity.",
+      "trayectoria": "Enea Silvio Piccolomini was elected pope as Pius II in 1458 and favoured his relatives. His sister Laudomia had married Nanni Todeschini: their children adopted their mother’s surname when their uncle became pope. One of them, Francesco, became Pope Pius III in 1503.",
+      "legado": "By taking the surname, Laudomia’s children carried the name Piccolomini on through their mother’s line. Other branches made alliances of their own. The family’s history links the humanism of Pius II, the power of the Curia and the inheritance strategies of the Sienese nobility.",
       "territorios": [
         "Siena",
         "Rome",
@@ -17296,7 +17296,7 @@
           "titulo": "Vizcountess",
           "clase": "Vizconierto",
           "condicion": "cash",
-          "nota": "It was declared the wall of Alfonso II of Aragon, under whose tutelage the dynasty of the Moncada was established in Béarn.",
+          "nota": "She declared herself a vassal of Alfonso II of Aragon, under whose guardianship the Moncada dynasty was established in Béarn.",
           "persona": {
             "id": "MARIABEARNE",
             "nombre": "Maria de Béarn",

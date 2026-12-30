@@ -2380,7 +2380,7 @@
               "slug": "margarita-luisa-de-orleans"
             }
           ],
-          "texto": "Gaston, son of Henry IV, received Orleans. His male line was completed in 1660.",
+          "texto": "Gaston, son of Henry IV, received Orléans. His male line ended in 1660.",
           "arbol": {
             "ids": [
               "GASTONORLEANS",
@@ -2448,7 +2448,7 @@
               "slug": "felipe-ii-de-orleans"
             }
           ],
-          "texto": "Philip I, son of Louis XIII and brother of Louis XIV, received Orleans in 1661. His son Philip II was regent during the minority of Louis XV.",
+          "texto": "Philip I, son of Louis XIII and brother of Louis XIV, received Orléans in 1661. His son Philip II was regent during the minority of Louis XV.",
           "arbol": {
             "ids": [
               "FELIPE1ORLEANS",
@@ -2468,7 +2468,7 @@
           "origen": "Capet",
           "destino": "Bourbon",
           "tipo": "branch _ cadet",
-          "periodo": "XIII-XIV centuries",
+          "periodo": "Thirteenth–fourteenth centuries",
           "fundador": {
             "id": "ROB1CLER",
             "nombre": "Robert, Count of Clermont",
@@ -2582,7 +2582,7 @@
               "slug": "enrique-iv-de-francia-y-iii-de-navarra"
             }
           ],
-          "texto": "The marriage of Joan of Albret with Antonio de Bourbon explains the Navarre heritage of Henry IV. His French rights came from his capeta descent on another way.",
+          "texto": "The marriage of Joan of Albret to Antoine of Bourbon explains Henry IV’s inheritance of Navarre. His rights to France came from his Capetian ancestry, by another route.",
           "fuentes": [
             {
               "titulo": "Foundation for Medieval Genealogy · MedLands",
@@ -2599,7 +2599,7 @@
             ],
             "criterion": "Marriage"
           },
-          "etiqueta": "Continuity by marriage and inheritance",
+          "etiqueta": "Continuity through marriage and inheritance",
           "origenSlug": "albret",
           "destinoSlug": "borbon"
         }
@@ -3722,7 +3722,7 @@
           "id": "nemanjic-kotromanic",
           "origen": "Nemanjić",
           "destino": "Kotromanić",
-          "periodo": "XIII-XIV centuries",
+          "periodo": "Thirteenth–fourteenth centuries",
           "fundador": {
             "id": "JELISAVANEMBOS",
             "nombre": "Jelisava Nemanjić",
@@ -3801,7 +3801,7 @@
               "slug": "tvrtko-i-de-bosnia"
             }
           ],
-          "texto": "Jelisava Nemanjić and Stephen I Kotroman were parents of Stephen II and Vladimir. His grandson Tvrtko called for his relative with the Nemanjić while claiming Serbian regia dignity.",
+          "texto": "Jelisava Nemanjić and Stephen I Kotroman were the parents of Stephen II and Vladislav. Their grandson Tvrtko invoked his kinship with the Nemanjić when he claimed the Serbian royal dignity.",
           "fuentes": [
             {
               "titulo": "Hrvatska enciklopedija · Tvrtko I Kotromanić",
@@ -3821,7 +3821,7 @@
             ],
             "criterion": "Marriage"
           },
-          "etiqueta": "Marriage Alliance",
+          "etiqueta": "Marriage alliance",
           "origenSlug": "nemanjic",
           "destinoSlug": "kotromanic"
         },
@@ -3830,7 +3830,7 @@
           "id": "subic-kotromanic",
           "origen": "Šubić",
           "destino": "Kotromanić",
-          "periodo": "XIV Century",
+          "periodo": "Fourteenth century",
           "fundador": {
             "id": "JELENASUBICBOS",
             "nombre": "Jelena Šubić",
@@ -3889,7 +3889,7 @@
               "slug": "tvrtko-i-de-bosnia"
             }
           ],
-          "texto": "Jelena Šubić married Vladislav of Bosnia and was mother of Tvrtko I. Following the death of Vladimir, she acted as an agent of his child's minority.",
+          "texto": "Jelena Šubić married Vladislav Kotromanić and was the mother of Tvrtko I. After Vladislav’s death she took part in the government during her son’s minority.",
           "fuentes": [
             {
               "titulo": "Hrvatska enciklopedija · Tvrtko I Kotromanić",
@@ -3905,7 +3905,7 @@
             ],
             "criterion": "Marriage"
           },
-          "etiqueta": "Marriage Alliance",
+          "etiqueta": "Marriage alliance",
           "origenSlug": "Sub",
           "destinoSlug": "kotromanic"
         },
@@ -4001,7 +4001,7 @@
               "slug": "santa-eduviges-i"
             }
           ],
-          "texto": "Elizabeth of Bosnia, daughter of Stephen II, married Louis I in 1353. His daughters Mary and Eduvigs inherited respectively the Hungarian and Polish crowns.",
+          "texto": "Elizabeth of Bosnia, daughter of Stephen II, married Louis I in 1353. Their daughters Mary and Jadwiga inherited the Hungarian and Polish crowns respectively.",
           "fuentes": [
             {
               "titulo": "Hrvatska enciklopedija · Tvrtko I Kotromanić",
@@ -4026,7 +4026,7 @@
             ],
             "criterion": "Marriage"
           },
-          "etiqueta": "Marriage Alliance",
+          "etiqueta": "Marriage alliance",
           "origenSlug": "kotromanic",
           "destinoSlug": "anjou-hungria"
         },
@@ -4035,7 +4035,7 @@
           "id": "brankovic-kotromanic",
           "origen": "Branković",
           "destino": "Kotromanić",
-          "periodo": "1459-1463",
+          "periodo": "1459–1463",
           "fundador": {
             "id": "JELENABRANKBOS",
             "nombre": "Jelena Branković",
@@ -4103,7 +4103,7 @@
             ],
             "criterion": "Marriage"
           },
-          "etiqueta": "Marriage Alliance",
+          "etiqueta": "Marriage alliance",
           "origenSlug": "brockovic",
           "destinoSlug": "kotromanic"
         },
@@ -4161,7 +4161,7 @@
               "slug": "esteban-tomas-de-bosnia"
             }
           ],
-          "texto": "Catherine Kosača, daughter of Esteban Vukčić, married Esteban Tomas in 1446. The link brought the ducal house of Herzegovina closer to the Bosniac monarchy.",
+          "texto": "Catherine Kosača, daughter of Stjepan Vukčić, married Stephen Thomas in 1446. The marriage brought the ducal house of Herzegovina closer to the Bosnian monarchy.",
           "fuentes": [
             {
               "titulo": "Hrvatska encicklotija · Stjepan Vukčić Kosača",
@@ -4181,7 +4181,7 @@
             ],
             "criterion": "Marriage"
           },
-          "etiqueta": "Marriage Alliance",
+          "etiqueta": "Marriage alliance",
           "origenSlug": "kosaca",
           "destinoSlug": "kotromanic"
         }
@@ -5475,7 +5475,7 @@
               "slug": "alejo-ii-de-trebisonda"
             }
           ],
-          "texto": "Eudoxia, daughter of Michael VIII Paleologia, married John II of Trebizond. His son Alexios II brought together the ascendences of the two imperial courts.",
+          "texto": "Eudokia, daughter of Michael VIII Palaiologos, married John II of Trebizond. Their son Alexios II united the ancestry of the two imperial courts.",
           "fuentes": [
             {
               "titulo": "Kelsey Jackson Williams · A Genealogy of the Grand Komnenoi of Trebizond (2007)",
@@ -5491,7 +5491,7 @@
             ],
             "criterion": "Marriage"
           },
-          "etiqueta": "Marriage Alliance",
+          "etiqueta": "Marriage alliance",
           "origenSlug": "palleolog",
           "destinoSlug": "gran- comnene"
         },
@@ -5500,7 +5500,7 @@
           "id": "jakeli-gran-comneno",
           "origen": "Jakeli",
           "destino": "Grand Comnene",
-          "periodo": "Around 1300",
+          "periodo": "About 1300",
           "fundador": {
             "id": "DJIADJAKJAKELI",
             "nombre": "Djiadjak Jakeli",
@@ -5551,7 +5551,7 @@
               "slug": "basilio-de-trebisonda"
             }
           ],
-          "texto": "Rejo II married Djiadjak, daughter of Beka Jakeli, Mr. of Samtsje. The union established his ties with the Georgian authorities. Basil was born of this marriage.",
+          "texto": "Alexios II married Djiadjak, daughter of Beka Jakeli, lord of Samtskhe. The union strengthened Trebizond’s ties with the Georgian powers. Basil was born of this marriage.",
           "fuentes": [
             {
               "titulo": "Kelsey Jackson Williams · A Genealogy of the Grand Komnenoi of Trebizond (2007)",
@@ -5567,7 +5567,7 @@
             ],
             "criterion": "Marriage"
           },
-          "etiqueta": "Marriage Alliance",
+          "etiqueta": "Marriage alliance",
           "origenSlug": "Jakeli",
           "destinoSlug": "gran- comnene"
         },
@@ -5649,7 +5649,7 @@
               "slug": "david-de-trebisonda"
             }
           ],
-          "texto": "Theodora Kantakouzene married Alexios IV of Trebizond. His sons included John IV and David, the last emperors of the Great Communes.",
+          "texto": "Theodora Kantakouzene married Alexios IV of Trebizond. Their sons included John IV and David, the last emperors of the Grand Komnenoi.",
           "fuentes": [
             {
               "titulo": "Kelsey Jackson Williams · A Genealogy of the Grand Komnenoi of Trebizond (2007)",
@@ -5665,7 +5665,7 @@
             ],
             "criterion": "Marriage"
           },
-          "etiqueta": "Marriage Alliance",
+          "etiqueta": "Marriage alliance",
           "origenSlug": "ampuricene",
           "destinoSlug": "gran- comnene"
         },
@@ -5769,7 +5769,7 @@
               "slug": "alejo-iv-de-trebisonda"
             }
           ],
-          "texto": "Gulkhan Eudoxia, daughter of David IX of Georgia, married Manuel III of Trebizond in 1377. His son Alexios IV brought together the Georgian and combine ascendencies.",
+          "texto": "Gulkhan Eudokia, daughter of David IX of Georgia, married Manuel III of Trebizond in 1377. Their son Alexios IV united Georgian and Komnenian ancestry.",
           "fuentes": [
             {
               "titulo": "Kelsey Jackson Williams · A Genealogy of the Grand Komnenoi of Trebizond (2007)",
@@ -5786,7 +5786,7 @@
             ],
             "criterion": "Marriage"
           },
-          "etiqueta": "Marriage Alliance",
+          "etiqueta": "Marriage alliance",
           "origenSlug": "bagrationi",
           "destinoSlug": "gran- comnene"
         }
@@ -6916,7 +6916,7 @@
           "id": "brankovic-rares",
           "origen": "Branković",
           "destino": "Bogdan-Mușat",
-          "periodo": "16th century",
+          "periodo": "Sixteenth century",
           "fundador": {
             "id": "ELENABRANKRARES",
             "nombre": "Elena Ecaterina Branković",
@@ -6977,7 +6977,7 @@
               "slug": "ruxandra-rares"
             }
           ],
-          "texto": "Elena Branković, daughter of the Jovan dashboard, married Petru Rareș. His daughter Ruxandra was a consort of Alexander Lăpușneanu and regent of Bogdan IV of Moldavia.",
+          "texto": "Elena Branković, daughter of the despot Jovan, married Petru Rareș. Their daughter Ruxandra was consort of Alexandru Lăpușneanu and regent for Bogdan IV of Moldavia.",
           "fuentes": [
             {
               "titulo": "Enciclopedia României · Elena Ecaterina Rareș",
@@ -6998,7 +6998,7 @@
             ],
             "criterion": "Marriage"
           },
-          "etiqueta": "Marriage Alliance",
+          "etiqueta": "Marriage alliance",
           "origenSlug": "brockovic",
           "destinoSlug": "bogdan-musat"
         },
@@ -7006,7 +7006,7 @@
           "id": "rares-basarab",
           "origen": "Bogdan-Mușat",
           "destino": "Basarab",
-          "periodo": "16th century",
+          "periodo": "Sixteenth century",
           "fundador": {
             "id": "CHIAJNARARES",
             "nombre": "Chiajna Rareș",
@@ -7097,7 +7097,7 @@
               "slug": "petru-el-joven"
             }
           ],
-          "texto": "Chiajna connects Petru Rareș's family with Mircea Ciobanul and Petru the Younger. Moldova and Valac have held separate governments.",
+          "texto": "Chiajna connects the family of Petru Rareș with Mircea Ciobanul and Petru the Younger. Moldavia and Wallachia kept separate governments.",
           "fuentes": [
             {
               "titulo": "Enciclopedia României · Chiajna Rareș",
@@ -7118,7 +7118,7 @@
             ],
             "criterion": "Marriage"
           },
-          "etiqueta": "Marriage Alliance",
+          "etiqueta": "Marriage alliance",
           "origenSlug": "bogdan-musat",
           "destinoSlug": "basarab"
         }
@@ -8139,7 +8139,7 @@
           "id": "nemanjic-kotromanic",
           "origen": "Nemanjić",
           "destino": "Kotromanić",
-          "periodo": "XIII-XIV centuries",
+          "periodo": "Thirteenth–fourteenth centuries",
           "fundador": {
             "id": "JELISAVANEMBOS",
             "nombre": "Jelisava Nemanjić",
@@ -8218,7 +8218,7 @@
               "slug": "tvrtko-i-de-bosnia"
             }
           ],
-          "texto": "Jelisava Nemanjić and Stephen I Kotroman were parents of Stephen II and Vladimir. His grandson Tvrtko called for his relative with the Nemanjić while claiming Serbian regia dignity.",
+          "texto": "Jelisava Nemanjić and Stephen I Kotroman were the parents of Stephen II and Vladislav. Their grandson Tvrtko invoked his kinship with the Nemanjić when he claimed the Serbian royal dignity.",
           "fuentes": [
             {
               "titulo": "Hrvatska enciklopedija · Tvrtko I Kotromanić",
@@ -8238,7 +8238,7 @@
             ],
             "criterion": "Marriage"
           },
-          "etiqueta": "Marriage Alliance",
+          "etiqueta": "Marriage alliance",
           "origenSlug": "nemanjic",
           "destinoSlug": "kotromanic"
         }
@@ -9691,7 +9691,7 @@
           "origen": "Estridsen",
           "destino": "Faucet",
           "tipo": "continuity _ property",
-          "periodo": "1389-1397",
+          "periodo": "1389–1397",
           "fundador": {
             "id": "ERICOPOMERANIA",
             "nombre": "Eric of Pomerania",
@@ -9746,7 +9746,7 @@
               "slug": "margarita-i-de-dinamarca"
             }
           ],
-          "texto": "Erik de pomerania was a grandson of Ingeborg, sister of Margarita of Denmark. He was promoted as his successor and his choice in the Nordic realms prolonged his family inheritance.",
+          "texto": "Eric of Pomerania was a grandson of Ingeborg, sister of Margaret of Denmark. Margaret promoted him as her successor, and his election in the Nordic kingdoms prolonged the family inheritance of the Estridsens.",
           "fuentes": [
             {
               "titulo": "Foundation for Medieval Genealogy · MedLands",
@@ -9765,7 +9765,7 @@
             ],
             "criterion": "blood"
           },
-          "etiqueta": "Continuity by marriage and inheritance",
+          "etiqueta": "Continuity through marriage and inheritance",
           "origenSlug": "tidsen",
           "destinoSlug": "Fan"
         }
@@ -10216,7 +10216,7 @@
           "id": "bathory-rakoczi",
           "origen": "Báthory",
           "destino": "Rákóczi",
-          "periodo": "17th century",
+          "periodo": "Seventeenth century",
           "fundador": {
             "id": "SOFIABATHRAK",
             "nombre": "Sophia Báthory",
@@ -10277,7 +10277,7 @@
               "slug": "francisco-ii-rakoczi"
             }
           ],
-          "texto": "Sofia Báthory and George II Rákóczi were parents of Francis I. During the crisis after the Zrinsky's conspiracy, Sofia interceded to get his son's pardon.",
+          "texto": "Sophia Báthory and George II Rákóczi were the parents of Francis I. During the crisis that followed the Zrinski conspiracy, Sophia interceded to obtain her son’s pardon.",
           "fuentes": [
             {
               "titulo": "Hrvatska encicklotija · Francis I Rákóczi",
@@ -10296,7 +10296,7 @@
             ],
             "criterion": "Marriage"
           },
-          "etiqueta": "Marriage Alliance",
+          "etiqueta": "Marriage alliance",
           "origenSlug": "bashor",
           "destinoSlug": "rakoczi"
         },
@@ -10378,7 +10378,7 @@
               "slug": "francisco-ii-rakoczi"
             }
           ],
-          "texto": "Jelena, daughter of Petar Zrinski and Anne Katarina Frankopan, married Francis I Rákóczi in 1666. His son Francis II inherited a network of parentheses and support between Croatia, Hungary and Transylvania.",
+          "texto": "Jelena, daughter of Petar Zrinski and Ana Katarina Frankopan, married Francis I Rákóczi in 1666. Their son Francis II inherited a network of kinship and support across Croatia, Hungary and Transylvania.",
           "fuentes": [
             {
               "titulo": "Hrvatska encicklotija · Jelena Zrinsky",
@@ -10400,7 +10400,7 @@
             ],
             "criterion": "Marriage"
           },
-          "etiqueta": "Marriage Alliance",
+          "etiqueta": "Marriage alliance",
           "origenSlug": "zrinski",
           "destinoSlug": "rakoczi"
         }
@@ -11721,7 +11721,7 @@
           "id": "subic-kotromanic",
           "origen": "Šubić",
           "destino": "Kotromanić",
-          "periodo": "XIV Century",
+          "periodo": "Fourteenth century",
           "fundador": {
             "id": "JELENASUBICBOS",
             "nombre": "Jelena Šubić",
@@ -11780,7 +11780,7 @@
               "slug": "tvrtko-i-de-bosnia"
             }
           ],
-          "texto": "Jelena Šubić married Vladislav of Bosnia and was mother of Tvrtko I. Following the death of Vladimir, she acted as an agent of his child's minority.",
+          "texto": "Jelena Šubić married Vladislav Kotromanić and was the mother of Tvrtko I. After Vladislav’s death she took part in the government during her son’s minority.",
           "fuentes": [
             {
               "titulo": "Hrvatska enciklopedija · Tvrtko I Kotromanić",
@@ -11796,7 +11796,7 @@
             ],
             "criterion": "Marriage"
           },
-          "etiqueta": "Marriage Alliance",
+          "etiqueta": "Marriage alliance",
           "origenSlug": "Sub",
           "destinoSlug": "kotromanic"
         }
@@ -12344,7 +12344,7 @@
           "origen": "Savoy",
           "destino": "I know.",
           "tipo": "branch _ cadet",
-          "periodo": "17th century",
+          "periodo": "Seventeenth century",
           "fundador": {
             "id": "TOMASFRANCISCOSAB",
             "nombre": "Thomas Francis of Savoy-Carignano",
@@ -12397,7 +12397,7 @@
               "slug": "manuel-filiberto-amadeo-de-saboya-carignano"
             }
           ],
-          "texto": "Tomas Francisco, his youngest son, Charles Manuel I, begins his branch of Carignano. His son Manuel Filiberto Amadeo continues a different line from his ducal, though both have the same descent.",
+          "texto": "Thomas Francis, a younger son of Charles Emmanuel I, began the Carignano branch. His son Emmanuel Philibert Amadeus continued a line distinct from the ducal one, although both shared the same ancestry.",
           "fuentes": [
             {
               "titulo": "Treccani",
@@ -13565,7 +13565,7 @@
           "titulo": "Count",
           "clase": "County",
           "condicion": "Disputed",
-          "nota": "Rights defended against Margarita and the Dampierre; it does not replace a peaceful and exclusive government.",
+          "nota": "Rights defended against Margaret and the Dampierres; this was not peaceful and exclusive rule.",
           "persona": {
             "id": "JOHN1AVES",
             "nombre": "John I of Avesnes",
@@ -14103,7 +14103,7 @@
           "id": "anjou-tarento-capeta",
           "origen": "Anjou",
           "destino": "Anjou-Tareto",
-          "periodo": "End of 13th century",
+          "periodo": "Late thirteenth century",
           "fundador": {
             "id": "FELIPETARENTO",
             "nombre": "Philip I of Taranto",
@@ -14495,7 +14495,7 @@
               "slug": "magnus-iv-de-suecia"
             }
           ],
-          "texto": "Magnus inherited Norway through Ingeborg, daughter of Haakon V. The father's house, Bjälbo, received an inheritance from his mother.",
+          "texto": "Magnus inherited Norway through Ingeborg, daughter of Haakon V. The father’s house, Bjälbo, thus received an inheritance from the mother.",
           "fuentes": [
             {
               "titulo": "Foundation for Medieval Genealogy · MedLands",
@@ -14516,7 +14516,7 @@
             ],
             "criterion": "blood"
           },
-          "etiqueta": "Continuity by marriage and inheritance",
+          "etiqueta": "Continuity through marriage and inheritance",
           "origenSlug": "sverre",
           "destinoSlug": "bjelbo"
         }
