@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { lazy, Suspense, useEffect, useState } from "react";
 
 import {translatedEquivalent} from '../features/english/routes.js';
 import {useTables} from '../utils/useTables.js';
@@ -6,6 +6,10 @@ import {CHALLENGE_PUBLIC} from '../features/desafio/visibility.js';
 import {SITE_NAME, SITE_NAME_EN} from "../app/siteConfig.js";
 import SiteLogo from './SiteLogo.jsx';
 import SettingsPanel from '../features/settings/SettingsPanel.jsx';
+import SiteSearch from '../features/search/SiteSearch.jsx';
+
+// The cards of the names inside a text arrive once the page is ready; the home page and the Atlas have no such names.
+const NamePreviews = lazy(() => import('../features/previews/NamePreviews.jsx'));
 
 export default function SiteHeader({
   variant = "public",
@@ -18,7 +22,8 @@ export default function SiteHeader({
   const isAtlas = variant === "atlas";
   const path = pathname || (typeof window === "undefined" ? "/es/" : window.location.pathname);
   const active = locale === "en" ? (/\/story(?:\/|$)|\/stories/.test(path) ? "historias" : /\/person(?:\/|$)|\/people/.test(path) ? "personas" : /\/dynast(?:y|ies)/.test(path)?"dinastias":/\/territor(?:y|ies)/.test(path)?"territorios":/\/events?(?:\/|$)/.test(path)?"acontecimientos":/\/challenge/.test(path)?"desafio":null) : isAtlas ? "atlas" : /\/persona(?:s|\/|$)/.test(path) ? "personas" : /\/dinastia(?:s|\/|$)/.test(path) ? "dinastias" : /\/territorio(?:s|\/|$)/.test(path) ? "territorios" : /\/historia(?:s|\/|$)/.test(path) ? "historias" : /\/eventos?(?:\/|$)/.test(path) ? "acontecimientos" : /\/desafio/.test(path) ? "desafio" : null;
-  const [fragment,setFragment] = useState('');
+  const [fragment,setFragment] = useState(''), [names,setNames] = useState(false);
+  useEffect(() => setNames(!isAtlas && !/^\/(es|en)?\/?$/.test(path)), [isAtlas,path]);
   useEffect(()=>{
     // Browsers may already have opened a parent details before hydration on a fragment visit.
     function reveal(){
@@ -57,6 +62,7 @@ export default function SiteHeader({
       </nav>
 
       <div className="site-tools">
+        <SiteSearch locale={locale}/>
         <SettingsPanel locale={locale} prerendered={prerendered}>
           <span className="site-language">
             {onLanguageChange
@@ -65,6 +71,7 @@ export default function SiteHeader({
           </span>
         </SettingsPanel>
       </div>
+      {names && <Suspense fallback={null}><NamePreviews locale={locale}/></Suspense>}
       <span id="contenido" className="skip-target" tabIndex={-1}/>
     </header>
   );

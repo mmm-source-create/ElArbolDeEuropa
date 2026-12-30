@@ -145,7 +145,7 @@ export function splitLinkedText(text, links, done = new Set()) {
     if ((link.n || 0) !== seen) continue;
     done.add(form);
     if (match.index > last) parts.push(text.slice(last, match.index));
-    parts.push({t: form, p: link.p});
+    parts.push(link.k ? {t: form, p: link.p, k: link.k} : {t: form, p: link.p});
     last = match.index + form.length;
   }
   if (last < text.length) parts.push(text.slice(last));

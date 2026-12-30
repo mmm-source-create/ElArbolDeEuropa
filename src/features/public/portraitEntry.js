@@ -22,3 +22,11 @@ export function portraitOf(id, sizes = '320px') {
     : {src: file.startsWith('/') ? file : FOLDER + file};
   return {picture, position: position || CENTRE, alt: alt || ''};
 }
+
+// A single copy of a portrait, for a list or a small card: the first one at least as wide as asked.
+export function smallPortrait(id, width) {
+  const entry = readTable('portraits', id);
+  if (!entry) return null;
+  const [file, , , widths, position] = entry, size = widths.find(item => item >= width) || widths.at(-1);
+  return {src: size ? variant(file, size) : file.startsWith('/') ? file : FOLDER + file, position: position || ''};
+}
