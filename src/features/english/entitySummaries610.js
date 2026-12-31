@@ -7,7 +7,7 @@
 
 // The map's composite cells carried about eighty variants of one sentence.
 export const CARTOGRAPHIC_GROUPING = 'A map grouping of several jurisdictions, communities or transitional phases; it does not represent a single government.';
-const GROUPING = /^(?:A |This )?(?:cartographic grouping|mapping) of jurisdictions, communities or transition(?:al)? phases;? (?:it )?does not (?:imply|establish|accredit) a single government\.?/i;
+const GROUPING = /^(?:A |This )?(?:(?:cartographic|map) grouping|mapping) of jurisdictions, communities or transition(?:al)? phases;? (?:it )?does not (?:imply|establish|accredit) a single government\.?/i;
 export const normalizeGrouping = text => typeof text === 'string' ? text.replace(GROUPING, CARTOGRAPHIC_GROUPING) : text;
 
 export const ENTITY_SUMMARIES_610 = {

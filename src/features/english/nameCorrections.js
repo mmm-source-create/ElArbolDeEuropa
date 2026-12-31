@@ -1,6 +1,12 @@
 import {englishCredit} from './imageCredits.js';
 // Display repairs only. Historical identifiers, native search names and published URLs stay intact.
 export const ENGLISH_NAME_CORRECTIONS={
+  "Kalmuco Kanato": "Kalmyk Khanate",
+  "Corsa Republic": "Corsican Republic",
+  "New Zembla": "Novaya Zemlya",
+  "Order of Livonia": "Livonian Order",
+  "Bavaria and lordships of the High Palatinate": "Bavaria and lordships of the Upper Palatinate",
+  "Venetian Morea (cores)": "Venetian Morea · centres",
   "Charles Eugenio of Württemberg": "Charles Eugene of Württemberg",
   "Gregorio IX": "Gregory IX",
   "Isabel de Foix-Castellbó": "Isabella of Foix-Castellbó",

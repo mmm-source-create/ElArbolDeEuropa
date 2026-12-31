@@ -12,7 +12,7 @@ import {translatedEquivalent} from '../../src/features/english/routes.js';
 import fs from 'node:fs/promises';
 import {ENGLISH_DYNASTIES,ENGLISH_TERRITORIES} from '../../src/features/english/entityTranslations.js';
 import {ARMS_EN_612} from '../../src/features/english/armsTranslations612.js';
-import {entitySummary,entityDisplayName,ENTITY_SUMMARIES_610} from '../../src/features/english/entitySummaries610.js';
+import {normalizeGrouping,entitySummary,entityDisplayName,ENTITY_SUMMARIES_610} from '../../src/features/english/entitySummaries610.js';
 import {ENGLISH_NAMES,PROFILE_LABELS,translatedProfileText} from '../../src/features/english/profileVocabulary.js';
 import {COMPLETE_ENGLISH_PROFILES} from '../../src/features/english/fullProfiles.js';
 import {FICHAS_DINASTIAS} from '../../src/content/dinastias/fichas.js';
@@ -50,6 +50,7 @@ const entityName=t=>['Perche','Las dos Borgoñas','Borgoña y Países Bajos'].in
 const names={...ENGLISH_NAMES,...Object.fromEntries(Object.entries(COMPLETE_ENGLISH_PROFILES).map(([id,p])=>[id,p.name]))};
 const term=t=>{if(!PROFILE_LABELS[t])throw Error(`Missing entity term: ${t}`);return PROFILE_LABELS[t];};
 const card=(p,people)=>{if(!names[p.id])throw Error(`Missing entity person: ${p.id}`);const translated=people.find(t=>t.id===p.id);return {...p,nombre:names[p.id],role:translated?.role||(p.titulo?term(p.titulo):'Historical profile'),path:translated?.path||`/es/persona/${p.slug}`,sobrenombre:translated?.sobrenombre||'',aliases:translated?.aliases||[]};};
+const territoryNote=nota=>normalizeGrouping(ENGLISH_TERRITORY_NOTES[nota]||ENGLISH_TERRITORY_NOTES_622[nota]||ENGLISH_TERRITORY_NOTES_680[nota]||ENGLISH_TERRITORY_NOTES_690[nota]||ENGLISH_TERRITORY_NOTES_701[nota]||null);
 const government=(g,people,notes={})=>({...g,persona:card(g.persona,people),englishDynasty:PROFILE_LABELS[g.persona.dinastia]||null,englishTitle:term(g.titulo),englishTerritory:term(g.territorio),englishCondition:term(g.condicion),englishNote:g.nota?(notes[g.nota]||people.find(p=>p.id===g.persona.id)?.englishNotes?.[g.nota]||translatedProfileText(g.nota,names)):null});
 const governingBodies=key=>{
  const link=t=>{const esPath=`/es/territorio/${slugPublico(t.territorio)}`;return {key:t.territorio,nombre:term(t.territorio),path:translatedEquivalent(esPath,'en')||esPath,desde:t.desde,hasta:t.hasta,nota:t.note};};
@@ -90,14 +91,19 @@ export async function englishEntityPages(people){
   const translatedSource={...t.translatedSource,...(ficha?{evolucion:ficha.evolucion}:{})};
   for(const field of ['evolucion','uniones','eventos'])if(source[field]?.length&&!translatedSource[field]?.length&&!(field==='eventos'&&source.eventos.every(e=>SUCC[e.titulo||e.nombre])))throw Error(`Translate new territory section: ${t.key}/${field}`);
   if((source.sucesiones?.relevos?.length||source.sucesiones?.crisis?.length)&&!translatedSource.sucesiones)throw Error(`Translate new succession: ${t.key}`);
-  pages.push({...source,...translatedSource,type:'territory',path:`/en/territory/${t.en}`,esPath:`/es/territorio/${t.es}`,key:source.nombre,clase:source.clase,fuentes:sources(source.fuentes),nombre:entityDisplayName('territory',t.en,entityName(t)),description:ficha?.summary||entitySummary('territory',t.en,t.summary),resumen:ficha?.summary||entitySummary('territory',t.en,t.summary),historia:ficha?.history||undefined,
+  // When the Spanish page uses one text as both summary and note, the English one
+  // does too: the reviewed note, or the summary written by hand if there is one.
+  const reviewedNote=territoryNote(source.nota),ownSummary=ENTITY_SUMMARIES_610[`territory:${t.en}`]?.summary;
+  const shared=!ficha&&reviewedNote&&source.nota===source.resumen;
+  const resumen=ficha?.summary||(shared&&!ownSummary?reviewedNote:entitySummary('territory',t.en,t.summary));
+  pages.push({...source,...translatedSource,type:'territory',path:`/en/territory/${t.en}`,esPath:`/es/territorio/${t.es}`,key:source.nombre,clase:source.clase,fuentes:sources(source.fuentes),nombre:entityDisplayName('territory',t.en,entityName(t)),description:resumen,resumen,historia:ficha?.history||undefined,
    // V13: who governed without a personal ruler, and the larger state around it.
    ...governingBodies(source.nombre),
    gobiernos:source.gobiernos.map(g=>government(g,people,t.notes)),personas:source.personas.map(p=>{const translated=people.find(t=>t.id===p.id),summary=translated?.summary||t.people[p.id];if(p.resumen&&!summary)throw Error(`Missing territory biography: ${p.id}`);return {...card(p,people),resumen:summary};}),
    historias:(source.historias||[]).map(englishEntityStory),
    dinastias:source.dinastias.map(key=>({key,name:term(key)})),relacionados:source.relacionados.map(r=>({...r,nombre:term(r.nombre)})),
    // 6.0.16: reviewed notes, parent entities and components, as on the Spanish page.
-   nota:ENGLISH_TERRITORY_NOTES[source.nota]||ENGLISH_TERRITORY_NOTES_622[source.nota]||ENGLISH_TERRITORY_NOTES_680[source.nota]||ENGLISH_TERRITORY_NOTES_690[source.nota]||ENGLISH_TERRITORY_NOTES_701[source.nota]||null,naturaleza:source.naturaleza,
+   nota:shared?resumen:reviewedNote,naturaleza:source.naturaleza,
    // 6.0.17: hand-translated political evolution (all lines must be translated, or none is shown).
    // 6.0.18: hand-translated historical unions, shown only when every text has its English version.
    uniones:(source.uniones||[]).filter(u=>[u.titulo,u.resumen,u.instituciones,...u.etapas.flatMap(e=>[e.titulo,e.texto])].filter(Boolean).every(text=>ENGLISH_UNION_TEXTS[text])).map(u=>({id:u.id,desde:u.desde,hasta:u.hasta,
