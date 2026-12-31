@@ -145,6 +145,7 @@ const TERRITORIOS_BASE = Object.freeze({
   },
   "Portugal": {
     "clase": "reino",
+    "etapas": [{"desde": 1096, "hasta": 1138, "clase": "condado"}, {"desde": 1139, "clase": "reino"}],
     "naturaleza": "entidad",
     "componentes": [],
     "nota": "Portugal conservó corona e instituciones propias durante la unión dinástica de 1580–1640. Madeira se representa desde su poblamiento de 1425 y el conjunto de las Azores desde 1452, fecha en que constan descubiertas también las islas occidentales."
@@ -604,6 +605,7 @@ const TERRITORIOS_BASE = Object.freeze({
   },
   "Namur": {
     "clase": "condado",
+    "etapas": [{"desde": 1213, "hasta": 1229, "clase": "marquesado"}],
     "naturaleza": "entidad",
     "componentes": []
   },
@@ -1738,7 +1740,7 @@ const TITLES_V13={...Object.fromEntries(['Principado de Vladímir-Súzdal','Prin
 const TITLED_V13=Object.fromEntries(Object.entries(TITLES_V13).map(([name,titulosDeGobierno])=>[name,Object.freeze({...TERRITORIOS_BASE[name],titulosDeGobierno})]));
 export const TERRITORIOS = Object.freeze({...TERRITORIOS_BASE,...RANKED_680,...RANKED_690,...RANKED_790,...TITLED_V13});
 
-export const TITULOS_POR_CLASE = {"califato": ["Califa"], "judicado": ["Juez", "Jueza"], "reinado": ["Rey", "Rey de Romanos", "Alto rey", "Reina"], "imperio": ["Emperatriz", "Emperador"], "ducado": ["Duquesa", "Duque"], "archiducado": ["Archiduque", "Archiduquesa"], "condado": ["Conde", "Conde palatino", "Condesa"], "electorado": ["Elector"], "principado": ["Princesa", "Gran župan", "Príncipe", "Soberano"], "gran_ducado": ["Gran duque", "Gran duquesa", "Gran duque supremo"], "gran_principado": ["Gran príncipe"], "zarato": ["Zarina", "Zar"], "margraviato": ["Margrave"], "marquesado": ["Marqués"], "landgraviato": ["Landgrave"], "señorío": ["Señor", "Señora"], "regencia": ["Regente"], "estatuderato": ["Estatúder"], "emirato": ["Emir"], "sultanato": ["Sultán"], "despotado": ["Déspota"], "banato": ["Ban"], "voivodato": ["Voivoda"], "pontificado": ["Papa", "Antipapa"], "gobierno": ["Gobernante", "Soberano", "Soberana", "Gobernador", "Gobernadora", "Vicario general", "Procurador", "Virrey", "Dogo", "Capitán del pueblo", "Señor y vicario imperial", "Almojarife", "Gran maestre", "Lord Protector", "Primer cónsul", "Presidente", "Jefe supremo"], "vizcondado": ["Vizconde", "Vizcondesa"]};
+export const TITULOS_POR_CLASE = {"califato": ["Califa"], "judicado": ["Juez", "Jueza"], "reinado": ["Rey", "Rey de Romanos", "Alto rey", "Reina"], "imperio": ["Emperatriz", "Emperador"], "ducado": ["Duquesa", "Duque"], "archiducado": ["Archiduque", "Archiduquesa"], "condado": ["Conde", "Conde palatino", "Condesa"], "electorado": ["Elector"], "principado": ["Princesa", "Gran župan", "Príncipe", "Soberano"], "gran_ducado": ["Gran duque", "Gran duquesa", "Gran duque supremo"], "gran_principado": ["Gran príncipe"], "zarato": ["Zarina", "Zar"], "margraviato": ["Margrave"], "marquesado": ["Marqués", "Marquesa"], "landgraviato": ["Landgrave"], "señorío": ["Señor", "Señora"], "regencia": ["Regente"], "estatuderato": ["Estatúder"], "emirato": ["Emir"], "sultanato": ["Sultán"], "despotado": ["Déspota"], "banato": ["Ban"], "voivodato": ["Voivoda"], "pontificado": ["Papa", "Antipapa"], "gobierno": ["Gobernante", "Soberano", "Soberana", "Gobernador", "Gobernadora", "Vicario general", "Procurador", "Virrey", "Dogo", "Capitán del pueblo", "Señor y vicario imperial", "Almojarife", "Gran maestre", "Lord Protector", "Primer cónsul", "Presidente", "Jefe supremo"], "vizcondado": ["Vizconde", "Vizcondesa"]};
 export const CONDICIONES = ["efectivo","jure uxoris","corregente","regencia","gobierno delegado","ocupación","pretensión","titular","rival","disputado","rama"];
 export function componentesDe(nombre, vistos = new Set()) {
  if(vistos.has(nombre)) return []; vistos.add(nombre);

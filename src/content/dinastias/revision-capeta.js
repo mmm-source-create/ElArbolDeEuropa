@@ -29,7 +29,7 @@ export const CASAS_REVISION_CAPETA={
   origen:'El matrimonio de Pedro, hijo de Luis VI, con Isabel de Courtenay transmitió el nombre y el patrimonio del señorío a una nueva descendencia capeta. Isabel pertenecía a la primera casa de Courtenay, que había establecido una rama en Edesa.',
   trayectoria:'Pedro II y sus descendientes accedieron al Imperio latino de Constantinopla. El título imperial subsistió después de la pérdida de la ciudad en 1261. Catalina de Courtenay lo transmitió a su hija Catalina de Valois, nacida de su matrimonio con Carlos de Valois.',
   legado:'Catalina de Courtenay transmitió sus derechos imperiales a la descendencia de su matrimonio con Carlos de Valois. Los tres roeles de las armas familiares conservaron la memoria del patrimonio de Courtenay a través de sus sucesivas herederas.',
-  territorios:['Francia','Bizancio y Oriente latino'],protagonistas:['ROB1COUR','BALD2COUR','FELCOUR','CATHCOUR'],fuentes:[COURTENAY],
+  territorios:['Francia','Bizancio y Oriente latino'],protagonistas:['PEDRO1COURT','PEDRO2COURT','ROB1COUR','BALD2COUR','FELCOUR','CATHCOUR'],fuentes:[COURTENAY],
  },
  'Courtenay-Edesa':{
   resumen:'La primera casa de Courtenay participó en los Estados cruzados y dio condes a Edesa. Es anterior y distinta de la casa capeta del mismo nombre.',
