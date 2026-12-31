@@ -12,6 +12,6 @@ export const PORTUGAL_HOUSE_HISTORY = {
   trayectoria:'Sancho I sucedió a Alfonso Henriques. Después reinaron Alfonso II, Sancho II y Alfonso III. De este último descienden Dionisio I, Alfonso IV y Pedro I. Los matrimonios con las casas de Castilla y Aragón ampliaron sus enlaces peninsulares. Las quinas y la bordura de castillos se consolidaron en las armas portuguesas durante el siglo XIII.',
   legado:'Fernando I murió en 1383. La disputa por la sucesión desembocó en la elección de Juan I de Avís en 1385. Juan era hijo natural de Pedro I: la nueva casa reinante prolongó la descendencia de la primera dinastía portuguesa.',
   territorios:['Portugal'],
-  protagonistas:['SANCHO1PORT','ALFONSO2PORT','SANCHO2PORT','ALF3POR','DION1','ALF4POR','PED1PORT','FERN1PORT'],
+  protagonistas:['ENRIQUEBORGPORT','ALFONSO1PORT','SANCHO1PORT','ALFONSO2PORT','SANCHO2PORT','ALF3POR','DION1','ALF4POR','PED1PORT','FERN1PORT'],
   fuentes:PORTUGAL_HOUSE_SOURCES,
 };

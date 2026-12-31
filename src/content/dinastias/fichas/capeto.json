@@ -4,9 +4,9 @@
   "Capeto"
  ],
  "fundador": {
-  "id": "LUIS6FRA",
-  "texto": "La casa llegó al trono en 987 con Hugo Capeto. Luis VI es el primero de sus reyes que recoge el Atlas.",
-  "text": "The house reached the throne in 987 with Hugh Capet. Louis VI is the first of its kings recorded in the Atlas."
+  "id": "HUGOCAPETO",
+  "texto": "La casa llegó al trono en 987, cuando los grandes del reino eligieron a Hugo Capeto. El apodo del rey acabó dando nombre a toda la familia.",
+  "text": "The house reached the throne in 987, when the great men of the kingdom elected Hugh Capet. The king’s nickname ended up naming the whole family."
  },
  "capitulos": [
   {
@@ -60,6 +60,31 @@
  ],
  "ramas": [
   {
+   "id": "primeros",
+   "nombre": "De Hugo Capeto a Felipe I",
+   "name": "From Hugh Capet to Philip I",
+   "desde": 987,
+   "hasta": 1108,
+   "raices": [
+    "HUGOCAPETO"
+   ],
+   "texto": "Cuatro reyes que coronaron en vida a sus herederos. De un hijo de Roberto II salieron los duques de Borgoña y los reyes de Portugal.",
+   "text": "Four kings who had their heirs crowned in their own lifetime. From a son of Robert II came the dukes of Burgundy and the kings of Portugal."
+  },
+  {
+   "id": "vermandois",
+   "nombre": "Condes de Vermandois",
+   "name": "Counts of Vermandois",
+   "desde": 1057,
+   "hasta": 1213,
+   "raices": [
+    "HUGO1VERM"
+   ],
+   "de": "primeros",
+   "texto": "Descendientes de Hugo, hermano de Felipe I. La última condesa, Leonor, dejó sus tierras al rey en 1213.",
+   "text": "Descendants of Hugh, brother of Philip I. The last countess, Eleanor, left her lands to the king in 1213."
+  },
+  {
    "id": "reyes",
    "nombre": "De Luis VI a Felipe III",
    "name": "From Louis VI to Philip III",
@@ -69,7 +94,8 @@
     "LUIS6FRA"
    ],
    "texto": "Seis reyes de padre a hijo, sin una sola crisis de sucesión.",
-   "text": "Six kings from father to son, without a single succession crisis."
+   "text": "Six kings from father to son, without a single succession crisis.",
+   "de": "primeros"
   },
   {
    "id": "poitiers",

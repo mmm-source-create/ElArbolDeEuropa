@@ -19,7 +19,7 @@ import {englishEntityStory} from '../scripts/generate/english-entities.mjs';
 const people = new Map(PERSONAS.map(p => [p.id,p]));
 test('todos los reyes portugueses registrados tienen retrato y crédito inglés', () => {
   const kings = PERSONAS.filter(p => p.gobiernos?.some(g => g.territorio === 'Portugal' && /^Re(y|ina)/.test(g.titulo)));
-  assert.equal(kings.length,28);
+  assert.equal(kings.length,29);
   for (const p of kings) {
     const image = IMAGENES_PERSONAS[p.id];assert.ok(image,p.id);
     const files = IMAGE_VARIANTS[image.archivo]?.variants.map(v=>v.src) || [image.archivo];

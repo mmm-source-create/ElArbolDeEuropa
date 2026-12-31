@@ -1,0 +1,104 @@
+{
+ "LUIS6FRA": {
+  "padre": "FELIPE1FRA",
+  "madre": "BERTAHOLANDA"
+ },
+ "EUDES3BORG": {
+  "padre": "HUGO3BORG",
+  "madre": "ALIXLORENABORG",
+  "nac": 1166,
+  "conyuges": [
+   "ALIXVERGY",
+   "TERESAPORTFLANDES"
+  ]
+ },
+ "MARGARITABORGSAB": {
+  "padre": "HUGO3BORG",
+  "madre": "BEATRIZALBON"
+ },
+ "GUIGUES7VIENNOIS": {
+  "padre": "ANDRESVIENNOIS"
+ },
+ "HUG4BORG": {
+  "madre": "ALIXVERGY",
+  "padre": "EUDES3BORG"
+ },
+ "JUANAAUVERNIA": {
+  "conyuges": [
+   "JUAN2FRA",
+   "FELIPEBORGMONSIEUR"
+  ]
+ },
+ "MARGFLAN": {
+  "conyuges": [
+   "FEL2BORG",
+   "FELIPEROUVRES"
+  ]
+ },
+ "MATILDESABPORT": {
+  "conyuges": [
+   "ALFONSO1PORT"
+  ]
+ },
+ "SANCHO1PORT": {
+  "padre": "ALFONSO1PORT"
+ },
+ "ALF9LEON": {
+  "madre": "URRACAPORTLEON"
+ },
+ "MATILDECOURTENAY": {
+  "padre": "PEDRO2COURT",
+  "madre": "INESNEVERS"
+ },
+ "YOLCOURHUN": {
+  "padre": "PEDRO2COURT",
+  "madre": "YOLANDAFLANDES"
+ },
+ "ROB1COUR": {
+  "padre": "PEDRO2COURT",
+  "madre": "YOLANDAFLANDES"
+ },
+ "BALD2COUR": {
+  "padre": "PEDRO2COURT",
+  "madre": "YOLANDAFLANDES"
+ },
+ "THEODORE1LASKARIS": {
+  "conyuges": [
+   "MARIACOURT"
+  ]
+ },
+ "ENRIQ8ING": {
+  "conyuges": [
+   "CATARAG",
+   "ANABOLENA",
+   "JUANASEYMOUR",
+   "ANNECLEVES",
+   "CATALINAHOWARD",
+   "CATALINAPARR"
+  ]
+ },
+ "VIOLDREUX": {
+  "padre": "ROBERTO3DREUX"
+ },
+ "MARGABORG1290": {
+  "padre": "ROB2BORG",
+  "madre": "INESFRA"
+ },
+ "ALF3POR": {
+  "padre": "ALFONSO2PORT"
+ },
+ "INESFRA": {
+  "titulo": "Consorte / Regente",
+  "gobiernos": [
+   {
+    "territorio": "Borgoña",
+    "desde": 1306,
+    "hasta": 1311,
+    "titulo": "Regente",
+    "clase": "regencia",
+    "condicion": "regencia",
+    "nota": "Regente de su hijo Hugo V hasta el 9 de noviembre de 1311."
+   }
+  ]
+ }
+}

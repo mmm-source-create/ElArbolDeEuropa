@@ -1,0 +1,87 @@
+// Retratos de los primeros Capetos (scripts/assets/sources/portraits-capetians.json).
+export const PORTRAITS_CAPETIANS={
+  "HUGOCAPETO": {
+    "archivo": "/personas-img/HUGOCAPETO_CAPET.webp",
+    "encuadre": "50% 15%",
+    "tipo": "Miniatura de manuscrito",
+    "obra": "Coronación de Hugo Capeto, Grandes Crónicas de Francia (BnF, Français 2815, f. 58v)",
+    "autor": "Iluminador desconocido",
+    "fecha": "Siglos XIII–XIV",
+    "alt": "Hugo Capeto sentado en el trono, con corona, manto azul y la mano de justicia",
+    "nota": "Imagen idealizada, posterior en más de dos siglos a su muerte.",
+    "fuente": "Wikimedia Commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Coronation_of_Hugues_Capet_2.jpg",
+    "derechos": "Dominio público",
+    "derechosUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "ROBERTO2FRA": {
+    "archivo": "/personas-img/ROBERTO2FRA_CAPET.webp",
+    "encuadre": "50% 15%",
+    "tipo": "Miniatura de manuscrito",
+    "obra": "Coronación de Roberto II, Grandes Crónicas de Francia (BnF, Français 2615, f. 149r)",
+    "autor": "Iluminador desconocido",
+    "fecha": "Siglo XIV",
+    "alt": "Roberto II sentado en el trono, coronado entre clérigos y nobles",
+    "nota": "Imagen idealizada, posterior en unos tres siglos al reinado.",
+    "fuente": "Wikimedia Commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Sacre_Robert_II_le_Pieux_-_Grandes_Chroniques_de_France_-_BNF,_FR_2615,_fol.149r.jpg",
+    "derechos": "Dominio público",
+    "derechosUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "BERTRADAMONTFORT": {
+    "archivo": "/personas-img/BERTRADAMONTFORT_CAPET.webp",
+    "encuadre": "50% 15%",
+    "tipo": "Miniatura de manuscrito",
+    "obra": "Felipe I y Bertrada de Montfort (Chantilly, Museo Condé)",
+    "autor": "Maître François",
+    "fecha": "Siglo XV",
+    "alt": "Bertrada, a la izquierda, con corona y vestido de armiño, da la mano a Felipe I",
+    "nota": "Imagen idealizada, muy posterior a su vida.",
+    "fuente": "Wikimedia Commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Filip1_bertradaMontfort.jpg",
+    "derechos": "Dominio público",
+    "derechosUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "ALFONSO1PORT": {
+    "archivo": "/personas-img/ALFONSO1PORT_CAPET.webp",
+    "encuadre": "50% 15%",
+    "tipo": "Miniatura posterior",
+    "obra": "Alfonso Enríquez, Genealogía de los reyes de Portugal (Londres, British Library)",
+    "autor": "Taller de Lisboa",
+    "fecha": "1530–1534",
+    "alt": "Alfonso I sentado, con barba, armadura, corona y un escudo con las quinas",
+    "nota": "Imagen idealizada, pintada más de tres siglos después de su muerte.",
+    "fuente": "Wikimedia Commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:D._Afonso_Henriques_-_The_Portuguese_Genealogy_(Genealogia_dos_Reis_de_Portugal).png",
+    "derechos": "Dominio público",
+    "derechosUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "CATALINAHOWARD": {
+    "archivo": "/personas-img/CATALINAHOWARD_CAPET.webp",
+    "encuadre": "50% 15%",
+    "tipo": "Retrato de identificación discutida",
+    "obra": "Retrato de una dama, quizá Catalina Howard (Royal Collection)",
+    "autor": "Hans Holbein el Joven",
+    "fecha": "Hacia 1540",
+    "alt": "Miniatura circular de una dama con tocado francés, collar de joyas y mangas de brocado sobre fondo azul",
+    "nota": "No consta con certeza que la dama retratada sea la reina.",
+    "fuente": "Wikimedia Commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Hans_Holbein_the_Younger_-_Portrait_of_a_Lady,_perhaps_Katherine_Howard_(Royal_Collection).JPG",
+    "derechos": "Dominio público",
+    "derechosUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "CATALINAPARR": {
+    "archivo": "/personas-img/CATALINAPARR_CAPET.webp",
+    "encuadre": "50% 15%",
+    "tipo": "Retrato posterior",
+    "obra": "Catalina Parr (Galería Nacional de Retratos, Londres)",
+    "autor": "Pintor desconocido",
+    "fecha": "Finales del siglo XVI",
+    "alt": "Catalina Parr con vestido rojo bordado, cuello blanco y tocado de perlas con pluma",
+    "nota": "Pintado décadas después de su muerte.",
+    "fuente": "Wikimedia Commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Catherine_Parr_from_NPG.jpg",
+    "derechos": "Dominio público",
+    "derechosUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  }
+};

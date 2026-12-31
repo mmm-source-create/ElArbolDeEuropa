@@ -1,11 +1,12 @@
 # Capetos: guía documental y límites de la base
 
-La [ficha de la casa Capeto](https://www.treeofeurope.eu/es/dinastia/capeto) reúne a la línea real directa y enlaza con las ramas de Dreux, Évreux, Valois y Borbón. «Capeto» describe una ascendencia; no significa que todas esas ramas gobernaran Francia ni que heredaran idénticos derechos. La base se concentra en los siglos XII–XVIII: menciona a Hugo Capeto (elegido en 987) como antecedente, pero no intenta reconstruir aquí toda la genealogía anterior.
+La [ficha de la casa Capeto](https://www.treeofeurope.eu/es/dinastia/capeto) reúne a la línea real directa y enlaza con las ramas de Dreux, Évreux, Valois y Borbón. «Capeto» describe una ascendencia; no significa que todas esas ramas gobernaran Francia ni que heredaran idénticos derechos. La línea real empieza en Hugo Capeto, elegido en 987. Los Robertinos anteriores se mencionan en la historia de la casa, pero no tienen ficha.
 
 ## Hitos que se pueden seguir en el Atlas
 
 | Periodo | Personas y vínculo | Qué se documenta | Precaución |
 | --- | --- | --- | --- |
+| 987–1108 | Hugo Capeto → Roberto II → Enrique I → Felipe I; ramas de Borgoña, Portugal y Vermandois | Asociación del heredero al trono en vida del padre; Roberto, hermano de Enrique I, recibió Borgoña en 1032. | La familia de Adelaida, esposa de Hugo, no es segura, y varias fechas son estimaciones de MedLands. |
 | Siglos XII–XIII | Luis VI → Luis VII → Felipe II → Luis VIII → Luis IX | Continuidad de la línea real y ampliación del dominio regio; Felipe II conquistó Normandía en 1202–1204. | «Reino de Francia» y dominio directo del rey no cubrían siempre el mismo espacio. |
 | 1270–1314 | Felipe III → Felipe IV; Juana I de Navarra | El matrimonio de Felipe IV y Juana I vinculó Francia, Navarra y Champaña en sus descendientes. | El enlace personal no fusionó instituciones ni eliminó los derechos sucesorios propios de Navarra. |
 | 1314–1328 | Luis X, Juan I, Felipe V, Carlos IV; Juana II | Muertes, minoría y ausencia de un sucesor varón directo abrieron decisiones sucesorias distintas. | La exclusión de Juana II de la corona francesa no prueba que careciera de todo derecho hereditario; recibió Navarra en 1328. |
