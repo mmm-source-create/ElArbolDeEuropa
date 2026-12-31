@@ -74,7 +74,7 @@ export const PORTRAITS_CAPETIANS={
     "archivo": "/personas-img/CATALINAPARR_CAPET.webp",
     "encuadre": "50% 15%",
     "tipo": "Retrato posterior",
-    "obra": "Catalina Parr (Londres, National Portrait Gallery)",
+    "obra": "Catalina Parr (Galería Nacional de Retratos, Londres)",
     "autor": "Pintor desconocido",
     "fecha": "Finales del siglo XVI",
     "alt": "Catalina Parr con vestido rojo bordado, cuello blanco y tocado de perlas con pluma",
