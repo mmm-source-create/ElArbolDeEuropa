@@ -12,7 +12,7 @@ import {translatedEquivalent} from '../../src/features/english/routes.js';
 import fs from 'node:fs/promises';
 import {ENGLISH_DYNASTIES,ENGLISH_TERRITORIES} from '../../src/features/english/entityTranslations.js';
 import {ARMS_EN_612} from '../../src/features/english/armsTranslations612.js';
-import {entitySummary,entityDisplayName,ENTITY_SUMMARIES_610} from '../../src/features/english/entitySummaries610.js';
+import {normalizeGrouping,entitySummary,entityDisplayName,ENTITY_SUMMARIES_610} from '../../src/features/english/entitySummaries610.js';
 import {ENGLISH_NAMES,PROFILE_LABELS,translatedProfileText} from '../../src/features/english/profileVocabulary.js';
 import {COMPLETE_ENGLISH_PROFILES} from '../../src/features/english/fullProfiles.js';
 import {FICHAS_DINASTIAS} from '../../src/content/dinastias/fichas.js';
@@ -50,7 +50,7 @@ const entityName=t=>['Perche','Las dos Borgoñas','Borgoña y Países Bajos'].in
 const names={...ENGLISH_NAMES,...Object.fromEntries(Object.entries(COMPLETE_ENGLISH_PROFILES).map(([id,p])=>[id,p.name]))};
 const term=t=>{if(!PROFILE_LABELS[t])throw Error(`Missing entity term: ${t}`);return PROFILE_LABELS[t];};
 const card=(p,people)=>{if(!names[p.id])throw Error(`Missing entity person: ${p.id}`);const translated=people.find(t=>t.id===p.id);return {...p,nombre:names[p.id],role:translated?.role||(p.titulo?term(p.titulo):'Historical profile'),path:translated?.path||`/es/persona/${p.slug}`,sobrenombre:translated?.sobrenombre||'',aliases:translated?.aliases||[]};};
-const territoryNote=nota=>ENGLISH_TERRITORY_NOTES[nota]||ENGLISH_TERRITORY_NOTES_622[nota]||ENGLISH_TERRITORY_NOTES_680[nota]||ENGLISH_TERRITORY_NOTES_690[nota]||ENGLISH_TERRITORY_NOTES_701[nota]||null;
+const territoryNote=nota=>normalizeGrouping(ENGLISH_TERRITORY_NOTES[nota]||ENGLISH_TERRITORY_NOTES_622[nota]||ENGLISH_TERRITORY_NOTES_680[nota]||ENGLISH_TERRITORY_NOTES_690[nota]||ENGLISH_TERRITORY_NOTES_701[nota]||null);
 const government=(g,people,notes={})=>({...g,persona:card(g.persona,people),englishDynasty:PROFILE_LABELS[g.persona.dinastia]||null,englishTitle:term(g.titulo),englishTerritory:term(g.territorio),englishCondition:term(g.condicion),englishNote:g.nota?(notes[g.nota]||people.find(p=>p.id===g.persona.id)?.englishNotes?.[g.nota]||translatedProfileText(g.nota,names)):null});
 const governingBodies=key=>{
  const link=t=>{const esPath=`/es/territorio/${slugPublico(t.territorio)}`;return {key:t.territorio,nombre:term(t.territorio),path:translatedEquivalent(esPath,'en')||esPath,desde:t.desde,hasta:t.hasta,nota:t.note};};
