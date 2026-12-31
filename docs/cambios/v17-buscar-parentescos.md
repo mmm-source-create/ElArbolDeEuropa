@@ -10,6 +10,7 @@ titulo: El buscador responde a parentescos, como «abuelo de Carlos V»
 - Cuando el nombre sirve para varias personas («padre de Enrique IV»), salen las tres más conocidas, cada una con los suyos.
 - Funciona en español y en inglés, también con la forma «Henry VIII’s wives».
 - Las páginas no descargan nada más al abrirse. Los lazos de familia van en un archivo aparte de 17 kB comprimido (`/catalogos/familia.json`), que se pide solo cuando se escribe un parentesco.
+- `ws`, que solo usan las herramientas de publicación, sube a la 8.23.4 por un aviso de seguridad.
 
 ## English
 
@@ -18,3 +19,4 @@ titulo: El buscador responde a parentescos, como «abuelo de Carlos V»
 - When a name fits several people (“father of Henry IV”), the three best known appear, each with their own relatives.
 - It works in Spanish and in English.
 - Pages download nothing more when they open. The family ties are in a separate file of 17 kB compressed (`/catalogos/familia.json`), requested only when a relative is asked for.
+- `ws`, used only by the publishing tools, moves to 8.23.4 because of a security advisory.
