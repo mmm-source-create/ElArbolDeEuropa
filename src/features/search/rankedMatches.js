@@ -13,12 +13,15 @@ function prepare(items) {
   return prepared.get(items);
 }
 
+// «Carlos 5» is «Carlos V».
+export const romanNumeral = text => text.replace(/ (\d{1,2})$/, (all, n) => ROMAN[n] ? ` ${ROMAN[n]}` : all);
+
 // Every match, the best first: the exact name, the names that start as written, the words of a name and the rest.
 // «Carlos 5» also finds «Carlos V». An exact house stays ahead of its many members.
 export function rankedMatches(items, query) {
   const written = normalizarBusquedaPublica(query).trim().replace(/\s+/g, ' ');
   if (written.length < 2) return [];
-  const text = written.replace(/ (\d{1,2})$/, (all, n) => ROMAN[n] ? ` ${ROMAN[n]}` : all), words = text.split(' ');
+  const text = romanNumeral(written), words = text.split(' ');
   return prepare(items).flatMap(({item, order, name, aliases, terms}) => {
     if (!words.every(word => terms.includes(word))) return [];
     const exact = name === text || aliases.includes(text);
