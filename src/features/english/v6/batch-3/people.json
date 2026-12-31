@@ -35,9 +35,9 @@
   "LUIS2FLA": {
     "name": "Louis II of Flanders",
     "role": "Count",
-    "nickname": "Male",
+    "nickname": "of Male",
     "aliases": [],
-    "summary": "Louis of Male, Count of Flanders since 1346. In the face of the Flemish cities, his daughter Margaret took Flanders to the dukes of Burgundy.",
+    "summary": "Louis of Male, Count of Flanders from 1346. He was in conflict with the Flemish cities; through his daughter Margaret, Flanders passed to the dukes of Burgundy.",
     "sections": []
   },
   "LEONAUST": {
@@ -53,11 +53,11 @@
     "role": "Sovereign / Governor",
     "nickname": "",
     "aliases": [],
-    "summary": "She exercised the sovereignty over the Low Countries with Albert and then continued as governor. Her political role was much broader than that of a dynastic consort.",
+    "summary": "She was joint sovereign of the Netherlands with Albert and then continued as governor. Her political role was much broader than that of a dynastic consort.",
     "sections": [],
     "governmentNotes": {
       "Autoridad compartida; no se interpreta como sucesión exclusiva.": "Shared authority; not interpreted as exclusive succession.",
-      "Gobernadora de Felipe IV después de la muerte de Alberto y la reversión de la soberanía en 1621; el cargo no le transmite los títulos provinciales del rey.": "Governor of Philip IV after the death of Albert and the reversal of sovereignty in 1621; the office does not transmit the king's provincial titles to him.",
+      "Gobernadora de Felipe IV después de la muerte de Alberto y la reversión de la soberanía en 1621; el cargo no le transmite los títulos provinciales del rey.": "Governor for Philip IV after Albert’s death and the reversion of sovereignty in 1621; the office did not give her the king’s provincial titles.",
       "Soberanía compartida por Alberto e Isabel Clara Eugenia tras la cesión de Felipe II; sujeta al desenlace de la guerra en cada territorio.": "Sovereignty shared by Albert and Isabella Clara Eugenia after the cession of Philip II; subject to the outcome of the war in each territory."
     }
   },
@@ -81,7 +81,7 @@
     "role": "Noble",
     "nickname": "",
     "aliases": [],
-    "summary": "Noble of the Anjou-Hungary dynasty. Associated with Hungary and Silesia.",
+    "summary": "Member of the House of Anjou-Hungary. Her life was linked to Hungary and Silesia.",
     "sections": []
   },
   "MARIAANAPORT": {
@@ -97,7 +97,7 @@
     "role": "Count",
     "nickname": "",
     "aliases": [],
-    "summary": "Count of Hainaut since 1280, inherited Holland and Zeeland in 1299 for his relationship with the Dutch house. The three counties retained their own identities. Their descendants connected them to England, the Wittelsbach and the Bourbons through marriages and successions.",
+    "summary": "Count of Hainaut from 1280, he inherited Holland and Zeeland in 1299 through his kinship with the house of Holland. The three counties kept their own identities. His descendants connected them with England, the Wittelsbachs and the Bourbons through marriages and successions.",
     "sections": []
   },
   "ENRIQUEJOVEN": {
@@ -105,7 +105,7 @@
     "role": "Junior king of England",
     "nickname": "",
     "aliases": [],
-    "summary": "The surviving eldest son of Henry II, was crowned king in his father's life in 1170, but never received effective power. He led the great rebellion of 1173-1174 with his brothers and the support of France, and died in 1183, before his father.",
+    "summary": "The eldest surviving son of Henry II, he was crowned king during his father’s lifetime in 1170, but was never given effective power. He led the great revolt of 1173–1174 with his brothers and the support of France, and died in 1183, before his father.",
     "sections": []
   },
   "ALB7AUST": {
@@ -127,15 +127,15 @@
     "aliases": [
       "Ioannes IV Megas Komnenos"
     ],
-    "summary": "He came to the throne during the rebellion against his father. His government faced the growing Ottoman pressure on the Black Sea routes. Genovese documentation allows his death to be placed in 1460, before David's access.",
+    "summary": "He came to the throne during the rebellion against his father. His government faced growing Ottoman pressure on the Black Sea routes. Genoese documents allow his death to be placed in 1460, before David’s accession.",
     "sections": []
   },
   "WILLIAMRICHNASSAU": {
     "name": "William I of Nassau-Dillenburg",
     "role": "Count",
-    "nickname": "the Rico",
+    "nickname": "the Rich",
     "aliases": [],
-    "summary": "Count of Nassau, 1516–1559. Count of the Nassau dynasty.",
+    "summary": "Count of Nassau, 1516–1559. Member of the House of Nassau.",
     "sections": []
   },
   "HUGH1CYPRUS": {
@@ -148,7 +148,7 @@
       "Hugues I",
       "Hugh I"
     ],
-    "summary": "King of Cyprus since 1205, son of Aimery of Lusignan. He participated in the fifth crusade and died in Tripoli in 1218.",
+    "summary": "King of Cyprus from 1205, son of Aimery of Lusignan. He took part in the Fifth Crusade and died at Tripoli in 1218.",
     "sections": []
   },
   "GIANGIACOMOMON": {
@@ -158,9 +158,9 @@
     "aliases": [
       "Giangiacomo Paleologo"
     ],
-    "summary": "A son of Theodore II, he inherited Montferrat and married Joanna of Savoy, sister of Amadeus VIII. Their kinship did not prevent the Savoyard duke from exerting pressure on his lands.",
+    "summary": "A son of Theodore II, he inherited Montferrat and married Joan of Savoy, sister of Amadeus VIII. Their kinship did not prevent the Savoyard duke from exerting pressure on his lands.",
     "sections": [],
-    "biography": "A son of Theodore II, he inherited Montferrat and married Joanna of Savoy, sister of Amadeus VIII. Their kinship did not prevent the Savoyard duke from exerting pressure on his lands. His sons and his daughter Elizabeth connect the later Montferrat succession with the Marquisate of Saluzzo and reveal the links among the three Alpine powers."
+    "biography": "A son of Theodore II, he inherited Montferrat and married Joan of Savoy, sister of Amadeus VIII. Their kinship did not prevent the Savoyard duke from exerting pressure on his lands. His sons and his daughter Isabella connect the later Montferrat succession with the Marquisate of Saluzzo and reveal the links among the three Alpine powers."
   },
   "JUANRANDAZZO": {
     "name": "John of Randazzo",
@@ -173,7 +173,7 @@
     "summary": "A son of Frederick II of Sicily and Marquis of Randazzo, he inherited the duchies of Athens and Neopatras from his brother William in 1338. Like his brothers, he ruled them from Sicily through vicars until his death in 1348.",
     "sections": [],
     "governmentNotes": {
-      "Sucedió a su hermano Guillermo.": "Succeeded his brother William."
+      "Sucedió a su hermano Guillermo.": "He succeeded his brother William."
     }
   },
   "GASTON1FOIX": {
@@ -190,7 +190,7 @@
     "role": "Duke",
     "nickname": "",
     "aliases": [],
-    "summary": "Duke of Prussia since 1568. His mental illness left the government to his relatives in Brandenburg; his daughter Anna married Juan Segismundo, who inherited Prussia in 1618.",
+    "summary": "Duke of Prussia from 1568. His mental illness left the government to his Brandenburg relatives; his daughter Anna married John Sigismund, who inherited Prussia in 1618.",
     "sections": []
   },
   "GUIDOFLA": {
@@ -198,7 +198,7 @@
     "role": "Count",
     "nickname": "",
     "aliases": [],
-    "summary": "Count of Flanders, 1278–1305. Count of the Dampierre dynasty.",
+    "summary": "Count of Flanders, 1278–1305. Member of the House of Dampierre.",
     "sections": []
   },
   "HENRIETTECATHORANGE": {
@@ -209,7 +209,7 @@
     "summary": "A daughter of Frederick Henry of Orange and Amalia of Solms, she married John George II of Anhalt-Dessau and served as regent for their son Leopold I from 1693 to 1698.",
     "sections": [],
     "governmentNotes": {
-      "Tutela y gobierno del principado durante la minoría de Leopoldo I; no soberanía propia sobre toda Anhalt.": "Guardianship and government of the principality during the minority of Leopold I; not self-sovereignty over all Anhalt."
+      "Tutela y gobierno del principado durante la minoría de Leopoldo I; no soberanía propia sobre toda Anhalt.": "Guardianship and government of the principality during the minority of Leopold I; not sovereignty of his own over all Anhalt."
     }
   },
   "KHORASHANKAKH": {
@@ -254,7 +254,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Árpád dynasty. Associated with Aragon.",
+    "summary": "Consort from the Árpád dynasty. Her life was linked to Aragon.",
     "sections": []
   },
   "MARIAAMALIASAJ": {
@@ -270,7 +270,7 @@
     "role": "Heiress / Duchess",
     "nickname": "",
     "aliases": [],
-    "summary": "Heiress of the Jülich dynasty. Associated with Jülich, Berg and Cleves.",
+    "summary": "Heiress of the House of Jülich. Her life was linked to Jülich, Berg and Cleves.",
     "sections": []
   },
   "CONST1GEO": {
@@ -290,7 +290,7 @@
     "aliases": [
       "Bogislaw X"
     ],
-    "summary": "Duke of Pomerania who gathered under his authority a large part of the territories of the house of the Faucs. His reign strengthened the cohesion of the duchy between Brandenburg, Poland and the Baltic.",
+    "summary": "Duke of Pomerania who brought much of the territory of the House of Griffin under his authority. His reign strengthened the cohesion of the duchy between Brandenburg, Poland and the Baltic.",
     "sections": []
   },
   "JUANARAGURREA": {
@@ -298,7 +298,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Trastámara dynasty. Associated with Aragon.",
+    "summary": "Consort from the House of Trastámara. Her life was linked to Aragon.",
     "sections": []
   },
   "ALEX1KAKH": {
@@ -316,7 +316,7 @@
     "role": "King",
     "nickname": "",
     "aliases": [],
-    "summary": "He strengthened the Scottish court and navy and maintained the alliance with France. He died in Flodden, a defeat that left another regal minority in Scotland.",
+    "summary": "He strengthened the Scottish court and navy and maintained the alliance with France. He died at Flodden, a defeat that left Scotland with another royal minority.",
     "sections": []
   },
   "ISABESLAV": {
@@ -324,7 +324,7 @@
     "role": "Titular consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Titular consort of the Anjou-Hungary dynasty. Associated with Hungary, Latin Empire and Taranto.",
+    "summary": "Titular consort from the House of Anjou-Hungary. Her life was linked to Hungary, the Latin Empire and Taranto.",
     "sections": []
   },
   "ALBERTPRUSSIA": {
@@ -332,7 +332,7 @@
     "role": "Duke",
     "nickname": "",
     "aliases": [],
-    "summary": "Last great master of the Teutonic Order in Prussia. In 1525 he secularized his lands as a duchy of Prussia, a vassal of Poland, and adopted Lutheranism; in 1544 he founded the University of Königsberg.",
+    "summary": "Last grand master of the Teutonic Order in Prussia. In 1525 he secularised its lands as the Duchy of Prussia, a vassal of Poland, and adopted Lutheranism; in 1544 he founded the University of Königsberg.",
     "sections": []
   },
   "JUAN1BRET": {
@@ -340,7 +340,7 @@
     "role": "Duke",
     "nickname": "the Red",
     "aliases": [],
-    "summary": "The son of Alix of Thouars and Peter of Dreux, he inherited the duchy as a child. His father exercised the government during his minority. John's marriage to Blanche of Champagne linked Brittany to the family in Navarre; his son John II continued the ducal line.",
+    "summary": "The son of Alix of Thouars and Peter of Dreux, he inherited the duchy as a child. His father governed during his minority. John’s marriage to Blanche of Champagne linked Brittany with the reigning family of Navarre; his son John II continued the ducal line.",
     "sections": []
   },
   "JOHANNGEORG2ANHALT": {
@@ -348,7 +348,7 @@
     "role": "Prince",
     "nickname": "",
     "aliases": [],
-    "summary": "Prince of Anhalt-Dessau from 1660 to 1693, of the family of Ascania. Married to Henrietta Catherine of Orange-Nassau, he was the father of Henryta Amalia and Leopold I.",
+    "summary": "Prince of Anhalt-Dessau from 1660 to 1693, of the House of Ascania. Married to Henrietta Catherine of Orange-Nassau, he was the father of Henriette Amalie and Leopold I.",
     "sections": []
   },
   "ALEX4IMER": {
@@ -358,7 +358,7 @@
     "aliases": [
       "Aleksandre IV of Imereti"
     ],
-    "summary": "Son of Bagrat V, returned to the throne with Ottoman support and faced the factions that favoured Archil. His two reigns ended in new expulsions; his death did not end the rivalry between the two lines.",
+    "summary": "A son of Bagrat V, he returned to the throne with Ottoman support and faced the factions that favoured Archil. Both his reigns ended in expulsion, and his death did not end the rivalry between the two lines.",
     "sections": []
   },
   "COSIMO2TOSC": {
@@ -366,7 +366,7 @@
     "role": "Grand Duke",
     "nickname": "",
     "aliases": [],
-    "summary": "Grand Duke of Tuscany between 1609 and 1621. He protected Galileo Galilei, who in 1610 baptized in his honor the moons of Jupiter as \"Medicean stars.\"",
+    "summary": "Grand Duke of Tuscany from 1609 to 1621. He was the patron of Galileo Galilei, who in 1610 named the moons of Jupiter the “Medicean Stars” in his honour.",
     "sections": []
   },
   "ANDRO3PALA": {
@@ -374,7 +374,7 @@
     "role": "Emperor",
     "nickname": "",
     "aliases": [],
-    "summary": "Byzantine Emperor since 1328 after a civil war against his grandfather Andronikos II. He lost almost all of Asia Minor to the Ottomans, but he recovered Tesalia and the Epirus.",
+    "summary": "Byzantine emperor from 1328, after a civil war against his grandfather Andronikos II. He lost almost all of Asia Minor to the Ottomans, but recovered Thessaly and Epirus.",
     "sections": []
   },
   "JEANNEPENTHIEVRE": {
@@ -393,7 +393,7 @@
     "aliases": [
       "Aleksandre III of Imereti"
     ],
-    "summary": "He sought to strengthen the crown in front of the Dadiani and took advantage of Mingrelia's succession changes to expand its influence. His marriage to Darejan, daughter of Teimuraz I, linked Imereti to the Kakheti branch.",
+    "summary": "He sought to strengthen the crown against the Dadiani and took advantage of changes in the Mingrelian succession to extend his influence. His marriage to Darejan, a daughter of Teimuraz I, linked Imereti with the Kakhetian branch.",
     "sections": []
   },
   "MANFREDOATENAS": {
@@ -403,10 +403,10 @@
     "aliases": [
       "Manfred I d’Atenes"
     ],
-    "summary": "Son of Frederick II of Sicily and Eleanor of Anjou. In 1312 the Catalan Company, owner of Athens since the battle of Cefiso, asked the king for a son as Duke, and Frederick appointed Manfredo, still a child. He never left Sicily: the duchy was ruled by vicars-general. He died in Trapani in 1317 when he fell from the horse.",
+    "summary": "Son of Frederick II of Sicily and Eleanor of Anjou. In 1312 the Catalan Company, masters of Athens since the Battle of the Cephissus, asked the king for one of his sons as duke, and Frederick appointed Manfred, who was still a child. He never left Sicily: the duchy was governed by vicars general. He died at Trapani in 1317 after falling from his horse.",
     "sections": [],
     "governmentNotes": {
-      "Primer duque catalán, nombrado niño a petición de la Compañía. No salió de Sicilia: gobernaron vicarios generales.": "First Catalan Duke, appointed child at the request of the Company. He did not leave Sicily: vicars-general were ruled."
+      "Primer duque catalán, nombrado niño a petición de la Compañía. No salió de Sicilia: gobernaron vicarios generales.": "First Catalan duke, appointed as a child at the Company’s request. He never left Sicily: vicars-general governed."
     }
   },
   "FELIPAHENAO": {
@@ -414,7 +414,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Avesnes dynasty. Associated with England and Hainaut.",
+    "summary": "Consort from the House of Avesnes. Her life was linked to England and Hainaut.",
     "sections": []
   },
   "MAGNUS1SAJLAU": {
@@ -422,7 +422,7 @@
     "role": "Duke",
     "nickname": "",
     "aliases": [],
-    "summary": "Duke of Saxony-Lauenburg from 1507 to 1543, of the family of Ascania. His daughters Dorotea and Catalina married Christian III of Denmark and Gustav I of Sweden.",
+    "summary": "Duke of Saxe-Lauenburg from 1507 to 1543, of the House of Ascania. His daughters Dorothea and Catherine married Christian III of Denmark and Gustav I of Sweden.",
     "sections": []
   },
   "JUANBORJAENR": {
@@ -430,7 +430,7 @@
     "role": "Duke",
     "nickname": "",
     "aliases": [],
-    "summary": "Duke of Gandía, 1497–1543. Duke of the Borgia dynasty.",
+    "summary": "Duke of Gandia, 1497–1543. Member of the House of Borgia.",
     "sections": []
   },
   "HENRY1CYPRUS": {
@@ -441,7 +441,7 @@
       "Henri I",
       "Henry I of Cyprus"
     ],
-    "summary": "He acceded to the throne as a child and his minority triggered the struggle between the Ibelin and Frederick II. The resistance to imperial intervention consolidated a Cypriot monarchy with a nobility capable of conditioning the government.",
+    "summary": "He came to the throne as a child, and his minority set off the struggle between the Ibelins and Frederick II. Resistance to imperial intervention consolidated a Cypriot monarchy whose nobility could constrain the government.",
     "sections": []
   },
   "ELEONORMAGNEU": {
@@ -449,7 +449,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Wittelsbach dynasty. Associated with Holy Roman Empire and Palatinate.",
+    "summary": "Consort from the House of Wittelsbach. Her life was linked to the Holy Roman Empire and the Palatinate.",
     "sections": []
   },
   "CRISTINASAJDIN": {
@@ -457,7 +457,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Wife of King John and daughter of the house of Wettin. She defended Stockholm during the Swedish rebellion of 1501 and was held prisoner after capitulation. She was the mother of Christian II: her experience illustrates the fragility of the common government before the last attempt to preserve the union.",
+    "summary": "Wife of King John and a daughter of the House of Wettin. She defended Stockholm during the Swedish rebellion of 1501 and was held prisoner after its surrender. She was the mother of Christian II: her experience illustrates how fragile common rule had become before the last attempt to preserve the union.",
     "sections": []
   },
   "EMANUELFILIBERTOCAR": {
@@ -476,7 +476,7 @@
     "aliases": [
       "John of Lusignan, Prince of Antioch"
     ],
-    "summary": "Brother of Peter I, he ruled during the minority of Peter II. The charges and revenge that followed the king's murder faced the members of the court. His title as Prince of Antioch was nominal, for the principality had disappeared.",
+    "summary": "Brother of Peter I, he governed during the minority of Peter II. The accusations and reprisals that followed the king’s murder divided the court. His title of Prince of Antioch was nominal, for the principality had disappeared.",
     "sections": []
   },
   "CRISTINASAXHESSE": {
@@ -484,7 +484,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Wettin dynasty. Associated with Saxony and Hesse.",
+    "summary": "Consort from the House of Wettin. Her life was linked to Saxony and Hesse.",
     "sections": []
   },
   "ISAB1B": {
@@ -492,18 +492,18 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Přemyslid dynasty. Associated with Bohemia.",
+    "summary": "Consort from the Přemyslid dynasty. Her life was linked to Bohemia.",
     "sections": []
   },
   "FERN3TOSC": {
     "name": "Ferdinand III of Tuscany",
-    "role": "Grand duke",
+    "role": "Grand Duke",
     "nickname": "",
     "aliases": [],
     "summary": "Grand Duke of Tuscany, 1790–1799. Grand duke of the Habsburg-Lorraine dynasty.",
     "sections": [],
     "governmentNotes": {
-      "Gobierno efectivo hasta la salida de marzo de 1799. Las versiones 1799/1800 no mantienen esa geometría como dominio efectivo uniforme.": "Effective government until March 1799. The 1799 / 1800 versions do not maintain that geometry as a uniform effective domain."
+      "Gobierno efectivo hasta la salida de marzo de 1799. Las versiones 1799/1800 no mantienen esa geometría como dominio efectivo uniforme.": "Effective government until the departure of March 1799. The versions for 1799 and 1800 do not keep that area as a uniform effective domain."
     }
   },
   "ISABELINGHOH": {
@@ -525,7 +525,7 @@
   "AMEDEO6SAB": {
     "name": "Amadeus VI of Savoy",
     "role": "Count",
-    "nickname": "the Count of the Green",
+    "nickname": "the Green Count",
     "aliases": [],
     "summary": "Known as the Green Count, he belonged to the generation that strengthened Savoy’s political and military reach. He was the son of Aymon and Yolanda of Montferrat, bringing together Savoyard and Palaiologan ancestry.",
     "sections": [],
@@ -544,7 +544,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Artois dynasty. Associated with France.",
+    "summary": "Consort from the House of Artois. Her life was linked to France.",
     "sections": []
   },
   "LUISAULRICAPRUSIA": {
@@ -552,7 +552,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Hohenzollern dynasty. Associated with Prussia and Sweden.",
+    "summary": "Consort from the House of Hohenzollern. Her life was linked to Prussia and Sweden.",
     "sections": []
   },
   "ELEONOREMARIAAUT": {
@@ -560,7 +560,7 @@
     "role": "Archduchess / Duchess",
     "nickname": "",
     "aliases": [],
-    "summary": "Archduchess of the Habsburg dynasty. Associated with Austria and Lorraine.",
+    "summary": "Archduchess of the House of Habsburg. Her life was linked to Austria and Lorraine.",
     "sections": []
   },
   "IVAN3MOSC": {
@@ -568,7 +568,7 @@
     "role": "Grand prince",
     "nickname": "the Great",
     "aliases": [],
-    "summary": "Grand Prince of Russia, 1462–1505. Grand prince of the Rurikid dynasty.",
+    "summary": "Grand Prince of Russia, 1462–1505. Member of the Rurikid dynasty.",
     "sections": []
   },
   "HELENAEREKLE": {
@@ -586,7 +586,7 @@
     "role": "Duke",
     "nickname": "",
     "aliases": [],
-    "summary": "Duke of the Álvarez de Toledo dynasty. Associated with Castile.",
+    "summary": "Duke of the House of Álvarez de Toledo. His life was linked to Castile.",
     "sections": []
   },
   "SILKENTHOMAS": {
@@ -597,15 +597,15 @@
       "Silken Thomas",
       "Thomas el Sedoso"
     ],
-    "summary": "He led the rebellion in 1534 after receiving news about his father's fate. The defeat and its execution in London ended with the immediate hegemony of the Kildare. The subsequent restoration of his half-brother preserved the continuity of the lineage.",
+    "summary": "He led the rebellion of 1534 after receiving news of his father’s fate. His defeat and execution in London ended the ascendancy of the Kildares for the time being. The later restoration of his half-brother preserved the continuity of the lineage.",
     "sections": []
   },
   "GEORGESAX": {
     "name": "George of Saxony",
     "role": "Duke",
-    "nickname": "the Barbudo",
+    "nickname": "the Bearded",
     "aliases": [],
-    "summary": "George the Bearded, Duke of the Saxony albertine since 1500 and defender of Catholicism in front of Luther. He organized the Leipzig dispute of 1519 between Luther and Johann Eck.",
+    "summary": "George the Bearded, duke of Albertine Saxony from 1500 and defender of Catholicism against Luther. He organised the Leipzig Disputation of 1519 between Luther and Johann Eck.",
     "sections": []
   },
   "MARGMONFERRATO": {
@@ -613,7 +613,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Palaiologos-Montferrat dynasty. Associated with Montferrat and Urgell.",
+    "summary": "Consort from the House of Palaiologos-Montferrat. Her life was linked to Montferrat and Urgell.",
     "sections": []
   },
   "ALF2PROVENZA": {
@@ -623,11 +623,11 @@
     "aliases": [
       "Alfons II de Provença"
     ],
-    "summary": "The son of Alfonso II of Aragon, he ruled Provence in the name of his father since 1185 and remained count until his death in 1196. In 1193 he married Garsenda of Sabran, a heiress of Forcalquier, a county that thus joined Provence. He died in 1209; his son Ramón Berenguer succeeded him.",
+    "summary": "A son of Alfonso II of Aragon, he governed Provence in his father’s name from 1185 and became count on his father’s death in 1196. In 1193 he married Garsenda of Sabran, heiress of Forcalquier, a county thereby united with Provence. He died in 1209 and was succeeded by his son Ramon Berenguer.",
     "sections": [],
     "governmentNotes": {
       "Gobernó el condado en nombre de su padre.": "He ruled the county on behalf of his father.",
-      "Por su matrimonio con Garsenda de Sabran (1193) se unió Forcalquier a Provenza.": "For his marriage to Garsenda of Sabran (1193) he joined Forcalquier to Provence."
+      "Por su matrimonio con Garsenda de Sabran (1193) se unió Forcalquier a Provenza.": "Through his marriage to Garsenda of Sabran (1193), Forcalquier was joined to Provence."
     }
   },
   "LUDOVICO1SAL": {
@@ -648,7 +648,7 @@
     "aliases": [
       "John Branković"
     ],
-    "summary": "The son of Stefan and Angelina, he initially shared the dignity of despot with his brother Đorđe. The title was held in the Hungarian political sphere and did not entail the recovery of Serbia. His daughter Elena married Petru Rareș, so the descendants of the Branković linked with the Moldovan court.",
+    "summary": "The son of Stefan and Angelina, he at first shared the title of despot with his brother Đorđe. It was held within the Hungarian sphere and did not mean that Serbia had been recovered. His daughter Elena married Petru Rareș, linking the descendants of the Brankovići with the Moldavian court.",
     "sections": [],
     "governmentNotes": {
       "Título nominal, compartido inicialmente con su hermano Đorđe; Serbia estaba bajo dominio otomano.": "Nominal title, initially shared with his brother Đorđe; Serbia was under Ottoman rule."
@@ -659,7 +659,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Wittelsbach dynasty. Associated with France and Bavaria.",
+    "summary": "Consort from the House of Wittelsbach. Her life was linked to France and Bavaria.",
     "sections": []
   },
   "FEDERICORANDAZZO": {
@@ -679,9 +679,9 @@
   "ALEXIS1RUS": {
     "name": "Alexis of Russia",
     "role": "Tsar",
-    "nickname": "the Very Pacific",
+    "nickname": "the Most Quiet",
     "aliases": [],
-    "summary": "Tsar of Russia, 1645–1676. Tsar of the Romanov dynasty.",
+    "summary": "Tsar of Russia, 1645–1676. Member of the House of Romanov.",
     "sections": []
   },
   "JEANTARTAS": {
@@ -697,7 +697,7 @@
     "role": "King",
     "nickname": "",
     "aliases": [],
-    "summary": "A son of Magnus VI and Ingeborg of Denmark, his marriage to Margaret of Scotland made him the father of the Norwegian Maid, the Scottish heiress who died before reaching her kingdom. When Erik died without a surviving son, his brother Haakon V succeeded him.",
+    "summary": "A son of Magnus VI and Ingeborg of Denmark, his marriage to Margaret of Scotland made him the father of the Maid of Norway, the Scottish heiress who died before reaching her kingdom. When Erik died without a surviving son, his brother Haakon V succeeded him.",
     "sections": []
   },
   "TEODORO2MON": {
@@ -743,7 +743,7 @@
     "role": "Prince of Orange / Stadtholder",
     "nickname": "",
     "aliases": [],
-    "summary": "Stadtholder of Low Countries, 1647–1650 (Delegated government). Prince of Orange of the Nassau dynasty.",
+    "summary": "Stadtholder of the Low Countries, 1647–1650 (delegated government). Prince of Orange, from the House of Nassau.",
     "sections": [],
     "governmentNotes": {
       "Cargo provincial delegado por los Estados, con ámbitos y fechas personales documentados; no soberanía hereditaria sobre toda la República ni las provincias españolas.": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces."
@@ -770,7 +770,7 @@
     "role": "Elector",
     "nickname": "",
     "aliases": [],
-    "summary": "Brandenburg Elector between 1598 and 1608. In 1605 he assumed the administration of the duchy of Prussia for the disease of his Duke, a step before the union of both territories.",
+    "summary": "Elector of Brandenburg from 1598 to 1608. In 1605 he took over the administration of the Duchy of Prussia because of its duke’s illness, a step towards the union of the two territories.",
     "sections": []
   },
   "ANNASAXALBERT": {
@@ -778,7 +778,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Wettin dynasty. Associated with Saxony and Brandenburg.",
+    "summary": "Consort from the House of Wettin. Her life was linked to Saxony and Brandenburg.",
     "sections": []
   },
   "ELISADENBRAND": {
@@ -791,16 +791,16 @@
   },
   "KESTUTISLIT": {
     "name": "Kęstutis",
-    "role": "Grand duke",
+    "role": "Grand Duke",
     "nickname": "",
     "aliases": [
       "Kejstut"
     ],
-    "summary": "Prince of Trakai and chief of the Western defence under Algirdas. He briefly removed Jogaila and was a great duke in 1381-1382. He died captive in Kreva; he was the father of Vitauts the Great.",
+    "summary": "Prince of Trakai, chiefly responsible for the western defences under Algirdas. He briefly removed Jogaila and was grand duke in 1381–1382. He died a captive at Kreva; he was the father of Vytautas the Great.",
     "sections": [],
     "governmentNotes": {
-      "Gobierno patrimonial occidental y superioridad sobre Samogitia, distinto del título de gran duque.": "Western inheritance government and superiority over Samogitia, other than the title of great duke.",
-      "Desde finales de 1381 hasta mediados de 1382; el mapa anual conserva el conflicto con Jogaila.": "From the end of 1381 to the mid-1382; the annual map conserves the conflict with Jogaila."
+      "Gobierno patrimonial occidental y superioridad sobre Samogitia, distinto del título de gran duque.": "Patrimonial rule in the west and overlordship of Samogitia, distinct from the title of grand duke.",
+      "Desde finales de 1381 hasta mediados de 1382; el mapa anual conserva el conflicto con Jogaila.": "From the end of 1381 to the middle of 1382; the annual map retains the conflict with Jogaila."
     }
   },
   "BLANCANAMUR": {
@@ -815,11 +815,11 @@
   "WEN1": {
     "name": "Wenceslaus I of Bohemia",
     "role": "King",
-    "nickname": "the Garden",
+    "nickname": "the One-Eyed",
     "aliases": [
       "Wenceslaus I"
     ],
-    "summary": "It consolidated the Přemysl monarchy in Bohemia and favored the growth of cities and internal colonization. His reign coincided with the Mongolian invasion of Central Europe.",
+    "summary": "He consolidated the Přemyslid monarchy in Bohemia and encouraged the growth of towns and internal settlement. His reign coincided with the Mongol invasion of central Europe.",
     "sections": []
   },
   "LEONORARAGCAST": {
@@ -833,9 +833,9 @@
   "FRED1SAX": {
     "name": "Frederick I of Saxony",
     "role": "Elector / Margrave",
-    "nickname": "the Belicose",
+    "nickname": "the Warlike",
     "aliases": [],
-    "summary": "Margrave of Meissen who in 1423 received from the Emperor Segismundo the Duchy and Elected of Saxony, starting the Wettin government in the electorate.",
+    "summary": "Margrave of Meissen who received the duchy and electorate of Saxony from Sigismund in 1423, beginning Wettin rule in the electorate.",
     "sections": []
   },
   "GASTONNEMOURS": {
@@ -843,17 +843,17 @@
     "role": "Duke / Commander",
     "nickname": "",
     "aliases": [],
-    "summary": "The son of John of Foix and Mary of Orleans, he was nephew of Louis XII and brother of Germaine of Foix. He led French forces during the wars in Italy and died in the battle of Ravenna in 1512. His career brings together the Pirenaic connections of the Foix and military service to the French monarchy.",
+    "summary": "The son of John of Foix and Marie of Orléans, he was a nephew of Louis XII and brother of Germaine of Foix. He led French forces in the Italian Wars and died at the Battle of Ravenna in 1512. His career combines the Pyrenean connections of the Foix with military service to the French monarchy.",
     "sections": []
   },
   "GEDIMINASLIT": {
     "name": "Gedimas",
-    "role": "Grand duke",
+    "role": "Grand Duke",
     "nickname": "",
     "aliases": [
       "Gediminas"
     ],
-    "summary": "Great duke and central figure of the gedimida dynasty. His letters invited Western merchants and craftsmen; Vilna was consolidated as capital and family alliances expanded Lithuanian influence on the ruthenian lands.",
+    "summary": "Grand Duke and central figure of the Gediminid dynasty. His letters invited western merchants and craftsmen; Vilnius became established as the capital, and family alliances extended Lithuanian influence over the Ruthenian lands.",
     "sections": []
   },
   "ARNAUROGER2PALLARS": {
@@ -863,7 +863,7 @@
     "aliases": [
       "Arnau Roger II de Pallars"
     ],
-    "summary": "The son of Hugh de Matapala and Countess Sibila, shared the county with her mother until 1330 and ruled until 1343. He died without children, and Peter IV granted Pallars to his brother Ramón Roger.",
+    "summary": "A son of Hugh of Mataplana and Countess Sibilla, he shared the county with his mother until 1330 and ruled until 1343. He died childless, and Peter IV granted Pallars to his brother Ramon Roger.",
     "sections": [],
     "governmentNotes": {
       "Compartió el gobierno con su madre hasta 1330.": "He shared the government with his mother until 1330."
@@ -874,7 +874,7 @@
     "role": "Princess of Orange",
     "nickname": "",
     "aliases": [],
-    "summary": "Princess of Orange of the Hohenzollern dynasty. Associated with Prussia and Low Countries.",
+    "summary": "Princess of Orange, from the House of Hohenzollern. Her life was linked to Prussia and the Low Countries.",
     "sections": []
   },
   "HEDVIGSCHLESWIG": {
@@ -882,7 +882,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Estridsen dynasty. Associated with Denmark and Schleswig.",
+    "summary": "Consort from the House of Estridsen. Her life was linked to Denmark and Schleswig.",
     "sections": []
   },
   "RADU3FRUMOS": {
@@ -893,7 +893,7 @@
       "Radu el Hermoso",
       "Radu cel Frumos"
     ],
-    "summary": "Brother of Vlad III and rival for the throne of Wallachia. With Ottoman support he replaced Vlad during the 1462 crisis and embodies the complex policy of accommodation and resistance to Constantinople.",
+    "summary": "Brother of Vlad III and his rival for the throne of Wallachia. With Ottoman support he replaced Vlad during the crisis of 1462, and he embodies the complex politics of accommodation with, and resistance to, Constantinople.",
     "sections": []
   },
   "EDUPORT": {
@@ -901,7 +901,7 @@
     "role": "Duke",
     "nickname": "",
     "aliases": [],
-    "summary": "Duke of the Aviz dynasty. Associated with Portugal.",
+    "summary": "Duke of the House of Aviz. His life was linked to Portugal.",
     "sections": []
   },
   "CARLOSANG": {
@@ -909,7 +909,7 @@
     "role": "Count",
     "nickname": "",
     "aliases": [],
-    "summary": "Count of Angulem, 1467–1496. Count of the Valois-Angoulême dynasty.",
+    "summary": "Count of Angoulême, 1467–1496. Member of the House of Valois-Angoulême.",
     "sections": []
   },
   "CHRISTOPH1BADEN": {
@@ -917,7 +917,7 @@
     "role": "Margrave",
     "nickname": "",
     "aliases": [],
-    "summary": "Margrave of Baden who temporarily gathered several possessions of his house. After its generation, the division between Baden- Baden and Baden- Durlach structured the political genealogy of the margraviate for centuries.",
+    "summary": "Margrave of Baden who temporarily united several of his house’s possessions. After his generation, the division between Baden-Baden and Baden-Durlach shaped the political genealogy of the margraviate for centuries.",
     "sections": []
   },
   "ISABELCASTYORK": {
@@ -925,7 +925,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Ivrea-Burgundy dynasty. Associated with England and Castile.",
+    "summary": "Consort from the House of Ivrea-Burgundy. Her life was linked to England and Castile.",
     "sections": []
   },
   "LUISFADRIQUE": {
@@ -935,12 +935,12 @@
     "aliases": [
       "Lluís Frederic d’Aragó"
     ],
-    "summary": "Son of James Fadrique and Count of Salona since 1365. His cousin Frederick III of Sicily named him in 1375 Vicar General of the Duchy; at the death of the King he avoided anarchy, and in 1380, by the chapters of Athens, Peter IV of Aragon confirmed him by joining the Duchy to the Crown. He died in 1382.",
+    "summary": "Son of James Fadrique and count of Salona from 1365. His cousin Frederick III of Sicily appointed him vicar general of the duchies in 1375; when the king died he prevented anarchy, and in 1380, in the Capitulations of Athens, Peter IV of Aragon confirmed him in office as he united the duchies with the Crown. He died in 1382.",
     "sections": [],
     "governmentNotes": {
       "Nombrado por su primo Federico III de Sicilia.": "Appointed by his cousin Frederick III of Sicily.",
-      "Confirmado por Pedro IV en los capítulos de Atenas, al unir los ducados a la Corona.": "Confirmed by Peter IV in the chapters of Athens, by joining the duchies to the Crown.",
-      "Confirmado por Pedro IV en los capítulos de Atenas.": "Confirmed by Peter IV in the chapters of Athens."
+      "Confirmado por Pedro IV en los capítulos de Atenas, al unir los ducados a la Corona.": "Confirmed by Peter IV in the Capitulations of Athens, when the duchies were united to the Crown.",
+      "Confirmado por Pedro IV en los capítulos de Atenas.": "Confirmed by Peter IV in the Capitulations of Athens."
     }
   },
   "ALBERTO2MECK": {
@@ -948,7 +948,7 @@
     "role": "Duke",
     "nickname": "",
     "aliases": [],
-    "summary": "Duke of Mecklenburg, 1348–1379. Duke of the Mecklenburg dynasty.",
+    "summary": "Duke of Mecklenburg, 1348–1379. Member of the House of Mecklenburg.",
     "sections": []
   },
   "ERIK14SUE": {
@@ -956,7 +956,7 @@
     "role": "King",
     "nickname": "",
     "aliases": [],
-    "summary": "Son of Gustav Vasa, king of Sweden since 1560. The Swedish expansion in Estonia (Reval, 1561) and the Nordic Seven-Year War against Denmark began. After the Sture murders (1567) and his marriage to Karin Måndotter, his brothers deposed him in 1568; he died in prison in 1577.",
+    "summary": "Son of Gustav Vasa and king of Sweden from 1560. He began Swedish expansion in Estonia (Reval, 1561) and the Northern Seven Years’ War against Denmark. After the Sture murders (1567) and his marriage to Karin Månsdotter, his brothers deposed him in 1568; he died in prison in 1577.",
     "sections": []
   },
   "ERNSTBADEN": {
@@ -964,7 +964,7 @@
     "role": "Margrave",
     "nickname": "",
     "aliases": [],
-    "summary": "Margrave of Baden, 1515–1553 (Branch rule). Margrave of the Zähringen-Baden dynasty.",
+    "summary": "Margrave of Baden, 1515–1553 (branch line). Member of the House of Zähringen-Baden.",
     "sections": [],
     "governmentNotes": {
       "Gobierno territorial de una rama; no dominio exclusivo de todo el conjunto.": "Territorial government of one branch; not exclusive control of the whole."
@@ -973,9 +973,9 @@
   "OTTO2BAV": {
     "name": "Otto II of Bavaria",
     "role": "Duke",
-    "nickname": "the Illustre",
+    "nickname": "the Illustrious",
     "aliases": [],
-    "summary": "The Ilustre, Duke of Bavaria, added the Palatinate of the Rhine to his house through his marriage to Agnes of the Palatinate. He supported the Staufen in front of the papacy.",
+    "summary": "Otto the Illustrious, Duke of Bavaria, added the Palatinate of the Rhine to his house through his marriage to Agnes of the Palatinate. He supported the Staufen against the papacy.",
     "sections": []
   },
   "NICHOLAS1RUS": {
@@ -983,7 +983,7 @@
     "role": "Emperor",
     "nickname": "",
     "aliases": [],
-    "summary": "Emperor of Russia since 1825. He repressed the decembristic revolt and ruled autocratic; he died during the Crimean War.",
+    "summary": "Emperor of Russia from 1825. He suppressed the Decembrist revolt and ruled autocratically; he died during the Crimean War.",
     "sections": []
   },
   "LUDWIG1WURTT": {
@@ -991,7 +991,7 @@
     "role": "Count",
     "nickname": "",
     "aliases": [],
-    "summary": "Count of Württemberg, 1419–1450 (Branch rule). Count of the Württemberg dynasty.",
+    "summary": "Count of Württemberg, 1419–1450 (branch line). Member of the House of Württemberg.",
     "sections": [],
     "governmentNotes": {
       "Gobierno territorial de una rama; no dominio exclusivo de todo el conjunto.": "Territorial government of one branch; not exclusive control of the whole."
@@ -1002,7 +1002,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Valois-Anjou dynasty. Associated with France.",
+    "summary": "Consort from the House of Valois-Anjou. Her life was linked to France.",
     "sections": []
   },
   "CONST2KAKH": {
@@ -1013,7 +1013,7 @@
       "Mahmad Quli Khan",
       "Konstantine II of Kakheti"
     ],
-    "summary": "He received the Kakhetian crown in the context of the Safavid collapse and briefly occupied Tiflis in front of Vakhtang VI. The Ottoman intervention altered his alliances and ended his death. His brother Teimuraz then reorganized the eastern power.",
+    "summary": "He received the crown of Kakheti amid the Safavid collapse and briefly occupied Tbilisi, against Vakhtang VI. Ottoman intervention upset his alliances, and he was eventually killed. His brother Teimuraz then reorganised power in the east.",
     "sections": []
   },
   "BLANVAL": {
@@ -1021,7 +1021,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Valois dynasty. Associated with Bohemia and Germany.",
+    "summary": "Consort from the House of Valois. Her life was linked to Bohemia and Germany.",
     "sections": []
   },
   "CHARLESFREDHG": {
@@ -1029,7 +1029,7 @@
     "role": "Duke",
     "nickname": "",
     "aliases": [],
-    "summary": "Duke of Holstein, 1702–1739 (Branch rule). Duke of the Holstein-Gottorp dynasty.",
+    "summary": "Duke of Holstein, 1702–1739 (branch line). Member of the House of Holstein-Gottorp.",
     "sections": []
   },
   "FRANCISCAALENCON": {
@@ -1037,7 +1037,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Valois-Alençon dynasty. Associated with Vendôme and Alençon.",
+    "summary": "Consort from the House of Valois-Alençon. Her life was linked to Vendôme and Alençon.",
     "sections": []
   },
   "AUGUSTSAX": {
@@ -1045,7 +1045,7 @@
     "role": "Elector",
     "nickname": "",
     "aliases": [],
-    "summary": "Brother of Mauritius, election of Saxony since 1553. He defended Orthodox Lutheranism, reorganized the administration of the electorate and gathered in Dresden a chamber of art and wonders.",
+    "summary": "Brother of Maurice and Elector of Saxony from 1553. He defended orthodox Lutheranism, reorganised the administration of the electorate and assembled a cabinet of art and curiosities in Dresden.",
     "sections": []
   },
   "JOHNADOLFGOTT": {
@@ -1069,7 +1069,7 @@
     "role": "Duke",
     "nickname": "",
     "aliases": [],
-    "summary": "Duke of Württemberg, 1733–1737. Duke of the Württemberg dynasty.",
+    "summary": "Duke of Württemberg, 1733–1737. Member of the House of Württemberg.",
     "sections": [],
     "governmentNotes": {
       "Hereda el ducado en 1733, al extinguirse con Eberhard Luis la línea principal de Stuttgart; muere en marzo de 1737.": "He inherited the duchy in 1733, when the main line of Stuttgart was extinguished with Eberhard Louis; he died in March 1737."
@@ -1088,7 +1088,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Wettin dynasty. Associated with Saxony and Brandenburg.",
+    "summary": "Consort from the House of Wettin. Her life was linked to Saxony and Brandenburg.",
     "sections": []
   },
   "VASILY3MOSC": {
@@ -1096,7 +1096,7 @@
     "role": "Grand prince",
     "nickname": "",
     "aliases": [],
-    "summary": "Grand Prince of Russia, 1505–1533. Grand prince of the Rurikid dynasty.",
+    "summary": "Grand Prince of Russia, 1505–1533. Member of the Rurikid dynasty.",
     "sections": []
   },
   "JOHANNASOPHIABAV": {
@@ -1112,7 +1112,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Brabant dynasty. Associated with Artois.",
+    "summary": "Consort from the House of Brabant. Her life was linked to Artois.",
     "sections": []
   },
   "GEORGE1POM": {
@@ -1120,7 +1120,7 @@
     "role": "Duke",
     "nickname": "",
     "aliases": [],
-    "summary": "Duke of Pomerania, 1523–1531. Duke of the Griffin dynasty.",
+    "summary": "Duke of Pomerania, 1523–1531. Member of the House of Griffin.",
     "sections": []
   },
   "FRED7BADEN": {
@@ -1128,7 +1128,7 @@
     "role": "Margrave",
     "nickname": "",
     "aliases": [],
-    "summary": "Margrave of Baden, 1677–1709. Margrave of the Zähringen-Baden dynasty.",
+    "summary": "Margrave of Baden, 1677–1709. Member of the House of Zähringen-Baden.",
     "sections": []
   },
   "RANU1FARNESIO": {
@@ -1136,7 +1136,7 @@
     "role": "Duke",
     "nickname": "",
     "aliases": [],
-    "summary": "He consolidated the ducal authority of the Farnese in Parma. His government was marked by control of the nobility and severe repression of an alleged aristocratic conspiracy.",
+    "summary": "He consolidated the ducal authority of the Farnese in Parma. His government was marked by control of the nobility and by the severe repression of an alleged aristocratic conspiracy.",
     "sections": []
   },
   "ROBERT1DREUX": {
@@ -1153,7 +1153,7 @@
     "role": "Count",
     "nickname": "",
     "aliases": [],
-    "summary": "Count of Vendôme, 1393–1446. Count of the Bourbon dynasty.",
+    "summary": "Count of Vendôme, 1393–1446. Member of the House of Bourbon.",
     "sections": []
   },
   "MARIAJOSEFASAJ": {
@@ -1161,7 +1161,7 @@
     "role": "Consort / Dauphine",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Wettin dynasty. Associated with France and Saxony.",
+    "summary": "Consort from the House of Wettin. Her life was linked to France and Saxony.",
     "sections": []
   },
   "BLANCABORG1296": {
@@ -1169,7 +1169,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Ivrea-Burgundy dynasty. Associated with France and Navarre.",
+    "summary": "Consort from the House of Ivrea-Chalon. Her life was linked to France and Navarre.",
     "sections": []
   },
   "ERIK12SUE": {
@@ -1177,7 +1177,7 @@
     "role": "King",
     "nickname": "",
     "aliases": [],
-    "summary": "King of Sweden, 1356–1359 (Co-ruler). King of the Bjälbo dynasty.",
+    "summary": "King of Sweden, 1356–1359 (co-ruler). Member of the Bjälbo dynasty.",
     "sections": []
   },
   "FULK5JER": {
@@ -1185,11 +1185,11 @@
     "role": "Count / King",
     "nickname": "",
     "aliases": [],
-    "summary": "Count of Anjou, who married Melisenda, the heiress of Jerusalem, in 1129, and reigned with her since 1131. His son Godofredo Plantagenet was the father of Henry II of England.",
+    "summary": "Count of Anjou who in 1129 married Melisende, heiress of Jerusalem, and reigned with her from 1131. His son Geoffrey Plantagenet was the father of Henry II of England.",
     "sections": [],
     "governmentNotes": {
-      "Dejó Anjou y Maine a su hijo Godofredo al partir hacia Jerusalén en 1129.": "He left Anjou and Maine his son Godfredo as he left for Jerusalem in 1129.",
-      "Por su matrimonio con Eremburga, heredera de Maine.": "For her marriage to Eremburga, Maine's heir."
+      "Dejó Anjou y Maine a su hijo Godofredo al partir hacia Jerusalén en 1129.": "He left Anjou and Maine to his son Geoffrey when he set out for Jerusalem in 1129.",
+      "Por su matrimonio con Eremburga, heredera de Maine.": "Through his marriage to Eremburga, heiress of Maine."
     }
   },
   "THOMAS10ORMOND": {
@@ -1199,7 +1199,7 @@
     "aliases": [
       "Black Tom Butler"
     ],
-    "summary": "Close to Elizabeth I, he upupupheld the Butler position and fought the rebellions of Desmond. The combination of service to the Crown and family power made him a central figure in Munster. His inheritance caused new disputes between his descendants and relatives.",
+    "summary": "Close to Elizabeth I, he upheld the position of the Butlers and fought the Desmond Rebellions. The combination of service to the Crown and family power made him a central figure in Munster. His inheritance gave rise to new disputes among his descendants and relatives.",
     "sections": []
   },
   "OTAK1": {
@@ -1207,10 +1207,10 @@
     "role": "King",
     "nickname": "",
     "aliases": [],
-    "summary": "Premysl Otakar I, Duke and from 1198 hereditary king of Bohemia. The Golden Bull of Sicily of 1212, granted by Frederick II, confirmed the real dignity of its dynasty.",
+    "summary": "Přemysl Otakar I, duke and, from 1198, hereditary king of Bohemia. The Golden Bull of Sicily of 1212, granted by Frederick II, confirmed his dynasty’s royal dignity.",
     "sections": [],
     "governmentNotes": {
-      "Título princeps Moraviae documentado en 1223 durante la administración regia posterior a Vladislav Enrique.": "Princeps Moraviae title documented in 1223 during the post-Vladislav Henry royal administration."
+      "Título princeps Moraviae documentado en 1223 durante la administración regia posterior a Vladislav Enrique.": "The title princeps Moraviae is documented in 1223, during the royal administration that followed Vladislaus Henry."
     }
   },
   "MARGARETENGLANDSCOT": {
@@ -1226,7 +1226,7 @@
     "role": "Landgrave",
     "nickname": "",
     "aliases": [],
-    "summary": "Landgrave of Hesse-Kassel, 1760–1785. Landgrave of the Hesse dynasty.",
+    "summary": "Landgrave of Hesse-Kassel, 1760–1785. Member of the House of Hesse.",
     "sections": []
   },
   "WEN3": {
@@ -1236,7 +1236,7 @@
     "aliases": [
       "Wenceslaus III"
     ],
-    "summary": "The violent death of Wenceslaus III extinguished the male line of the Přemysl that ruled Bohemia. His claims about Poland and Hungary show the scope and fragility of that dynastic expansion.",
+    "summary": "The violent death of Wenceslaus III extinguished the male line of the Přemyslids that ruled Bohemia. His claims to Poland and Hungary show the reach and the fragility of that dynastic expansion.",
     "sections": []
   },
   "WILLIAM5HESSEKASS": {
@@ -1244,7 +1244,7 @@
     "role": "Landgrave",
     "nickname": "",
     "aliases": [],
-    "summary": "Landgrave of Hesse-Kassel, 1627–1637. Landgrave of the Hesse dynasty.",
+    "summary": "Landgrave of Hesse-Kassel, 1627–1637. Member of the House of Hesse.",
     "sections": []
   },
   "LEONORTRAST": {
@@ -1252,7 +1252,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Trastámara dynasty. Associated with Navarre.",
+    "summary": "Consort from the House of Trastámara. Her life was linked to Navarre.",
     "sections": []
   },
   "CONST4ARM": {
@@ -1263,7 +1263,7 @@
       "Constantine VI de Armenia",
       "Kostandin IV"
     ],
-    "summary": "He ruled during the final contraction of the kingdom and tried to find support against the Mamluk pressure. The internal divisions persisted and ended his murder. The crown later passed to Leon de Lusignan.",
+    "summary": "He ruled during the kingdom’s final contraction and tried to find support against Mamluk pressure. Internal divisions persisted and ended in his murder. The crown then passed to Leo of Lusignan.",
     "sections": []
   },
   "ROBERT2SCOT": {
@@ -1279,7 +1279,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Jagiellon dynasty. Associated with Poland and Brandenburg.",
+    "summary": "Consort from the Jagiellon dynasty. Her life was linked to Poland and Brandenburg.",
     "sections": []
   },
   "ADELBORG": {
@@ -1287,7 +1287,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Burgundy dynasty. Associated with Brabant.",
+    "summary": "Consort from the House of Burgundy. Her life was linked to Brabant.",
     "sections": []
   },
   "GIOVANNIDELLAROVERE": {
@@ -1295,7 +1295,7 @@
     "role": "Lord / Prefect",
     "nickname": "",
     "aliases": [],
-    "summary": "Lord of the Della Rovere dynasty. Associated with Papal States.",
+    "summary": "Lord of the House of Della Rovere. His life was linked to the Papal States.",
     "sections": []
   },
   "SANCHAARAG": {
@@ -1319,7 +1319,7 @@
     "role": "Landgrave",
     "nickname": "",
     "aliases": [],
-    "summary": "Landgrave of Hesse-Darmstadt, 1678–1739. Landgrave of the House of Hesse.",
+    "summary": "Landgrave of Hesse-Darmstadt, 1678–1739. Member of the House of Hesse.",
     "sections": [],
     "governmentNotes": {
       "Sucede a su hermanastro Luis VII en 1678; su madre, Isabel Dorotea de Sajonia-Gotha, ejerce la regencia hasta el 6 de febrero de 1688.": "He succeeded his half-brother Louis VII in 1678; his mother, Elisabeth Dorothea of Saxe-Gotha, was regent until 6 February 1688."
@@ -1330,7 +1330,7 @@
     "role": "Noble",
     "nickname": "",
     "aliases": [],
-    "summary": "Noble of the Trastámara dynasty. Associated with Castile and Portugal.",
+    "summary": "Member of the House of Trastámara. Her life was linked to Castile and Portugal.",
     "sections": []
   },
   "PEDROPORTCOIM": {
@@ -1341,7 +1341,7 @@
       "Peter of Portugal, Duke of Coímbra",
       "Peter of Portugal (Duque de Coímbra)"
     ],
-    "summary": "Duke of the Aviz dynasty. Associated with Portugal.",
+    "summary": "Duke of the House of Aviz. His life was linked to Portugal.",
     "sections": []
   },
   "ERIC2POM": {
@@ -1349,7 +1349,7 @@
     "role": "Duke",
     "nickname": "",
     "aliases": [],
-    "summary": "Duke of Pomerania, 1457–1474. Duke of the Griffin dynasty.",
+    "summary": "Duke of Pomerania, 1457–1474. Member of the House of Griffin.",
     "sections": []
   },
   "MARIASUAB": {
@@ -1357,7 +1357,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Hohenstaufen dynasty. Associated with Brabant.",
+    "summary": "Consort from the House of Hohenstaufen. Her life was linked to Brabant.",
     "sections": []
   },
   "FELIPE1SAB": {
@@ -1374,7 +1374,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Mecklenburg dynasty. Associated with Denmark and Norway.",
+    "summary": "Consort from the House of Mecklenburg. Her life was linked to Denmark and Norway.",
     "sections": []
   },
   "EDUARDGUELD": {
@@ -1382,7 +1382,7 @@
     "role": "Duke",
     "nickname": "",
     "aliases": [],
-    "summary": "He disputed his brother Reginald III and displaced him from the government in 1361. His death in 1371 allowed a brief restoration of Reginald. The disappearance of both without descendants opened a new dispute between the lines of their sisters.",
+    "summary": "He contested Guelders with his brother Reinald III and removed him from power in 1361. His death in 1371 allowed Reinald’s brief restoration. As both died without descendants, a new dispute opened between the lines of their sisters.",
     "sections": []
   },
   "HENRY5MECK": {
@@ -1390,7 +1390,7 @@
     "role": "Duke",
     "nickname": "",
     "aliases": [],
-    "summary": "Duke of Mecklenburg, 1503–1552 (Branch rule). Duke of the Mecklenburg dynasty.",
+    "summary": "Duke of Mecklenburg, 1503–1552 (branch line). Member of the House of Mecklenburg.",
     "sections": [],
     "governmentNotes": {
       "Gobierno territorial de una rama; no dominio exclusivo de todo el conjunto.": "Territorial government of one branch; not exclusive control of the whole."
@@ -1409,7 +1409,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Habsburg dynasty. Associated with Bavaria.",
+    "summary": "Consort from the House of Habsburg. Her life was linked to Bavaria.",
     "sections": []
   },
   "RIQS": {
@@ -1417,7 +1417,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Bjälbo dynasty. Associated with Poland.",
+    "summary": "Consort from the Bjälbo dynasty. Her life was linked to Poland.",
     "sections": []
   },
   "JUANPORT": {
@@ -1425,7 +1425,7 @@
     "role": "Duke",
     "nickname": "",
     "aliases": [],
-    "summary": "Duke of the Portuguese House of Burgundy dynasty. Associated with Portugal and Castile.",
+    "summary": "Duke of the Portuguese House of Burgundy. His life was linked to Portugal and Castile.",
     "sections": []
   },
   "AGNESSHESSE": {
@@ -1433,7 +1433,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Hesse dynasty. Associated with Hesse and Saxony.",
+    "summary": "Consort from the House of Hesse. Her life was linked to Hesse and Saxony.",
     "sections": []
   },
   "MATICHAT": {
@@ -1441,7 +1441,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Châtillon dynasty. Associated with France.",
+    "summary": "Consort from the House of Châtillon. Her life was linked to France.",
     "sections": []
   },
   "ROB2ART": {
@@ -1449,7 +1449,7 @@
     "role": "Count",
     "nickname": "",
     "aliases": [],
-    "summary": "He sent French forces in the battle of the Golden Spurs, where he died in front of the Flemish militias. The succession of Artois later faced his daughter Matilda with his grandson Roberto.",
+    "summary": "He commanded the French forces at the Battle of the Golden Spurs, where he died fighting the Flemish militias. The succession to Artois later set his daughter Mahaut against his grandson Robert.",
     "sections": []
   },
   "ISABBORB": {
@@ -1457,7 +1457,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Daughter of Duke Charles I of Bourbon, married Charles, Count of Charolais, and future Duke of Burgundy in 1454. She died in 1465, before her husband inherited the duchy; her only daughter was Mary of Burgundy.",
+    "summary": "Daughter of Duke Charles I of Bourbon, she married Charles, Count of Charolais and future Duke of Burgundy, in 1454. She died in 1465, before her husband inherited the duchy; her only daughter was Mary of Burgundy.",
     "sections": []
   },
   "DIETRICHOLD": {
@@ -1465,7 +1465,7 @@
     "role": "Count",
     "nickname": "",
     "aliases": [],
-    "summary": "Count of Oldenburg, 1423–1440. Count of the Oldenburg dynasty.",
+    "summary": "Count of Oldenburg, 1423–1440. Member of the House of Oldenburg.",
     "sections": []
   },
   "MARGBORG": {
@@ -1473,7 +1473,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Burgundy dynasty. Associated with Naples and Trinacria.",
+    "summary": "Countess of Tonnerre, 1273–1308. Consort from the House of Burgundy.",
     "sections": []
   },
   "JUAN3NAMUR": {
@@ -1481,7 +1481,7 @@
     "role": "Count",
     "nickname": "",
     "aliases": [],
-    "summary": "Count of Namur, 1418–1429. Count of the Dampierre dynasty.",
+    "summary": "Count of Namur, 1418–1429. Member of the House of Dampierre.",
     "sections": [],
     "governmentNotes": {
       "Vendió a Felipe el Bueno el derecho a sucederle en 1421, conservando el usufructo hasta su muerte.": "He sold to Philip the Good the right to succeed him in 1421, retaining the usufruct until his death."
@@ -1492,7 +1492,7 @@
     "role": "Margrave",
     "nickname": "the Oppressed",
     "aliases": [],
-    "summary": "Margrave of Meißen, 1198–1221. Margrave of the Wettin dynasty.",
+    "summary": "Margrave of Meissen, 1198–1221. Member of the House of Wettin.",
     "sections": []
   },
   "ERIK6DEN": {
@@ -1502,10 +1502,10 @@
     "aliases": [
       "Erik 6. Menved"
     ],
-    "summary": "Erik Menved, king of Denmark since 1286. He sought to dominate northern Germany and the Baltic, but his wars left the crown in debt and pawnted.",
+    "summary": "Erik Menved, king of Denmark from 1286. He sought to dominate northern Germany and the Baltic, but his wars left the crown indebted and its lands pledged.",
     "sections": [],
     "governmentNotes": {
-      "Rey desde 1286; ejercicio personal del gobierno desde 1293.": "King since 1286; personal exercise of government since 1293."
+      "Rey desde 1286; ejercicio personal del gobierno desde 1293.": "King from 1286; he governed in person from 1293."
     }
   },
   "ANAFRA": {
@@ -1521,10 +1521,10 @@
     "role": "Count",
     "nickname": "",
     "aliases": [],
-    "summary": "Count of Nevers, 1257–1262 (Jure uxoris). Count of the Burgundy dynasty.",
+    "summary": "Count of Nevers, 1257–1262 (jure uxoris). Member of the House of Burgundy.",
     "sections": [],
     "governmentNotes": {
-      "Por su matrimonio con Matilde de Borbón, condesa de Nevers.": "By his marriage to Matilda of Bourbon, countess of Nevers."
+      "Por su matrimonio con Matilde de Borbón, condesa de Nevers.": "Through his marriage to Matilda of Bourbon, Countess of Nevers."
     }
   },
   "ROB1CLER": {
@@ -1532,7 +1532,7 @@
     "role": "Count",
     "nickname": "",
     "aliases": [],
-    "summary": "Count of Clermont, 1269–1317. Count of the Bourbon dynasty.",
+    "summary": "Count of Clermont, 1269–1317. Member of the House of Bourbon.",
     "sections": []
   },
   "ELISAHESSEMARBURG": {
@@ -1540,7 +1540,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Hesse dynasty. Associated with Hesse and Nassau.",
+    "summary": "Consort from the House of Hesse. Her life was linked to Hesse and Nassau.",
     "sections": []
   },
   "VIOLANTEMONBYZ": {
@@ -1560,7 +1560,7 @@
     "role": "Duke",
     "nickname": "",
     "aliases": [],
-    "summary": "Duke of Württemberg, 1568–1593. Duke of the Württemberg dynasty.",
+    "summary": "Duke of Württemberg, 1568–1593. Member of the House of Württemberg.",
     "sections": []
   },
   "CATVAL": {
@@ -1568,7 +1568,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Valois dynasty. Associated with Burgundy and France.",
+    "summary": "Consort from the House of Valois. Her life was linked to Burgundy and France.",
     "sections": []
   },
   "IVANASEN1BUL": {
@@ -1586,7 +1586,7 @@
     "role": "Duke",
     "nickname": "",
     "aliases": [],
-    "summary": "Duke of the Braganza dynasty. Associated with Portugal.",
+    "summary": "Duke of the House of Braganza. His life was linked to Portugal.",
     "sections": []
   },
   "RICHEZADIN": {
@@ -1594,7 +1594,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Estridsen dynasty. Associated with Denmark and Sweden.",
+    "summary": "Consort from the House of Estridsen. Her life was linked to Denmark and Sweden.",
     "sections": []
   },
   "SOPHIAPOMSTOLP": {
@@ -1602,7 +1602,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Griffin dynasty. Associated with Pomerania.",
+    "summary": "Consort from the House of Griffin. Her life was linked to Pomerania.",
     "sections": []
   },
   "DANIELMOSC": {
@@ -1610,20 +1610,20 @@
     "role": "Prince of Moscow",
     "nickname": "",
     "aliases": [],
-    "summary": "Grand Prince of Russia, 1283–1303 (Branch rule). Prince of Moscow of the Rurikid dynasty.",
+    "summary": "Grand Prince of Russia, 1283–1303 (branch line). Prince of Moscow, of the Rurikid dynasty.",
     "sections": []
   },
   "ZYGIMANTASLIT": {
     "name": "Sigismund Kęstutaitis",
-    "role": "Grand duke",
+    "role": "Grand Duke",
     "nickname": "",
     "aliases": [
       "Žygimantas Kęstutaitis"
     ],
-    "summary": "Son of Kęstutis and brother of Vitauts, he joined the government in 1432. He beat Švitrigaila in the civil war and was killed in Trakai in 1440.",
+    "summary": "Son of Kęstutis and brother of Vytautas, he came to power in 1432. He defeated Švitrigaila in the civil war and was murdered at Trakai in 1440.",
     "sections": [],
     "governmentNotes": {
-      "Gobierno inicialmente occidental, ampliado tras la derrota de Švitrigaila.": "Government initially Western, expanded after the defeat of Švitrigaila."
+      "Gobierno inicialmente occidental, ampliado tras la derrota de Švitrigaila.": "Rule initially limited to the west, extended after the defeat of Švitrigaila."
     }
   },
   "ENRIQ14BAV": {
@@ -1631,7 +1631,7 @@
     "role": "Duke",
     "nickname": "",
     "aliases": [],
-    "summary": "Duke of Bavaria, 1312–1339 (Branch rule). Duke of the Wittelsbach dynasty.",
+    "summary": "Duke of Bavaria, 1312–1339 (branch line). Member of the House of Wittelsbach.",
     "sections": []
   },
   "HELENABULSER": {
@@ -1647,7 +1647,7 @@
     "role": "Pope",
     "nickname": "",
     "aliases": [],
-    "summary": "Alessandro de 'Medici, of the Florentine family, was elected in April 1605 and died 27 days later.",
+    "summary": "Alessandro de’ Medici, of the Florentine family, was elected in April 1605 and died twenty-seven days later.",
     "sections": []
   },
   "ROD2HAB": {
@@ -1655,10 +1655,10 @@
     "role": "Duke",
     "nickname": "",
     "aliases": [],
-    "summary": "Duke of Austria, 1282–1283 (Co-ruler). Duke of the Habsburg dynasty.",
+    "summary": "Duke of Austria, 1282–1283 (co-ruler). Member of the House of Habsburg.",
     "sections": [],
     "governmentNotes": {
-      "Investido junto a su hermano Alberto I en 1282; renunció por el tratado de Rheinfelden (1283).": "He was investigated with his brother Albert I in 1282; he resigned from the Rheinfelden treaty (1283)."
+      "Investido junto a su hermano Alberto I en 1282; renunció por el tratado de Rheinfelden (1283).": "Invested together with his brother Albert I in 1282; he gave up his rights under the Treaty of Rheinfelden (1283)."
     }
   },
   "RUPERTO2PAL": {
@@ -1666,7 +1666,7 @@
     "role": "Elector",
     "nickname": "",
     "aliases": [],
-    "summary": "Elector Palatine, 1390–1398. Elector of the Wittelsbach dynasty.",
+    "summary": "Elector Palatine, 1390–1398. Elector of the House of Wittelsbach.",
     "sections": []
   },
   "VIOLP": {
@@ -1682,7 +1682,7 @@
     "role": "Noble / Military leader",
     "nickname": "",
     "aliases": [],
-    "summary": "Noble of the Colonna dynasty. Associated with Rome.",
+    "summary": "Member of the House of Colonna. His life was linked to Rome.",
     "sections": []
   },
   "OTTO2SIEGEN": {
@@ -1690,7 +1690,7 @@
     "role": "Count",
     "nickname": "",
     "aliases": [],
-    "summary": "Count of Nassau, 1343–1351. Count of the Nassau dynasty.",
+    "summary": "Count of Nassau, 1343–1351. Member of the House of Nassau.",
     "sections": []
   },
   "CHARLESBLOIS": {
@@ -1707,10 +1707,10 @@
     "role": "Duke",
     "nickname": "",
     "aliases": [],
-    "summary": "Duke of Mecklenburg, 1785–1815. Duke of the Mecklenburg dynasty.",
+    "summary": "Duke of Mecklenburg, 1785–1815. Member of the House of Mecklenburg.",
     "sections": [],
     "governmentNotes": {
-      "Sucede a su tío Federico el 24 de abril de 1785; gran duque desde el 17 de junio de 1815.": "It succeeds his uncle Frederick on April 24, 1785; grand duke since June 17, 1815."
+      "Sucede a su tío Federico el 24 de abril de 1785; gran duque desde el 17 de junio de 1815.": "He succeeded his uncle Frederick on 24 April 1785; grand duke from 17 June 1815."
     }
   },
   "FELART": {
@@ -1718,7 +1718,7 @@
     "role": "Noble",
     "nickname": "",
     "aliases": [],
-    "summary": "Noble of the Artois dynasty. Associated with Artois.",
+    "summary": "Member of the House of Artois. His life was linked to Artois.",
     "sections": []
   },
   "MARGARETHUNTINGDON": {
@@ -1726,7 +1726,7 @@
     "role": "Noble",
     "nickname": "",
     "aliases": [],
-    "summary": "Noble of the Dunkeld dynasty. Associated with Scotland.",
+    "summary": "Member of the House of Dunkeld. Her life was linked to Scotland.",
     "sections": []
   },
   "JUANBORG": {
@@ -1734,10 +1734,10 @@
     "role": "Lord",
     "nickname": "",
     "aliases": [],
-    "summary": "Lord of Bourbon, 1262–1268 (Jure uxoris). Lord of the Burgundy dynasty.",
+    "summary": "Lord of Bourbon, 1262–1268 (jure uxoris). Member of the House of Burgundy.",
     "sections": [],
     "governmentNotes": {
-      "Señor de Borbón por su matrimonio con Inés de Dampierre.": "Lord of Bourbon through his marriage to Agnes de Dampierre."
+      "Señor de Borbón por su matrimonio con Inés de Dampierre.": "Lord of Bourbon through his marriage to Agnes of Dampierre."
     }
   },
   "ANTONIABAUX": {
@@ -1745,7 +1745,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Baux dynasty. Associated with Sicily.",
+    "summary": "Consort from the House of Baux. Her life was linked to Sicily.",
     "sections": []
   },
   "ANNAIVANOVNA": {
@@ -1761,7 +1761,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Hesse dynasty. Associated with Hesse and Savoy.",
+    "summary": "Consort from the House of Hesse. Her life was linked to Hesse and Savoy.",
     "sections": []
   },
   "FREDERICAHESSEDARM": {
@@ -1769,7 +1769,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Hesse dynasty. Associated with Hesse and Prussia.",
+    "summary": "Consort from the House of Hesse. Her life was linked to Hesse and Prussia.",
     "sections": []
   },
   "ISABELCARLOTAORL": {
@@ -1777,7 +1777,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Bourbon dynasty. Associated with Orléans and Lorraine.",
+    "summary": "Consort from the House of Bourbon-Orléans. Her life was linked to Orléans and Lorraine.",
     "sections": []
   },
   "CUNS": {
@@ -1785,7 +1785,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Hohenstaufen dynasty. Associated with Bohemia.",
+    "summary": "Consort from the House of Hohenstaufen. Her life was linked to Bohemia.",
     "sections": []
   },
   "LADISLAO3HUN": {
@@ -1793,7 +1793,7 @@
     "role": "King",
     "nickname": "",
     "aliases": [],
-    "summary": "Son of Emerico, crowned king of Hungary as a child in 1204. His uncle Andrés took over the government; the little king died in Austrian exile in 1205.",
+    "summary": "Son of Emeric, crowned king of Hungary as a child in 1204. His uncle Andrew took over the government; the young king died in exile in Austria in 1205.",
     "sections": []
   },
   "OTTO1NASSAU": {
@@ -1801,7 +1801,7 @@
     "role": "Count",
     "nickname": "",
     "aliases": [],
-    "summary": "Count of Nassau, 1251–1290 (Branch rule). Count of the Nassau dynasty.",
+    "summary": "Count of Nassau, 1251–1290 (branch line). Member of the House of Nassau.",
     "sections": [],
     "governmentNotes": {
       "Gobierno territorial de una rama; no dominio exclusivo de todo el conjunto.": "Territorial government of one branch; not exclusive control of the whole."
@@ -1821,7 +1821,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Shishman dynasty. Associated with Bulgaria and Bosnia.",
+    "summary": "Consort from the Shishman dynasty. Her life was linked to Bulgaria and Bosnia.",
     "sections": []
   },
   "ROGER2TRENCAVEL": {
@@ -1831,10 +1831,10 @@
     "aliases": [
       "Roger de Besiers"
     ],
-    "summary": "Son of Raymond Trencavel I, Viscount of Carcassonne, Béziers, Albi and Razès since 1167. That year he recognized the sovereignty of Alfonso II of Aragon. He married Adelaide of Toulouse and protected the Cathars in their lands.",
+    "summary": "Son of Raymond Trencavel I, he was Viscount of Carcassonne, Béziers, Albi and Razès from 1167. That year he recognised the overlordship of Alfonso II of Aragon. He married Adelaide of Toulouse and protected the Cathars in his lands.",
     "sections": [],
     "governmentNotes": {
-      "En 1167 reconoció la soberanía de Alfonso II de Aragón.": "In 1167 he recognized the sovereignty of Alfonso II of Aragon."
+      "En 1167 reconoció la soberanía de Alfonso II de Aragón.": "In 1167 he recognised the overlordship of Alfonso II of Aragon."
     }
   },
   "ANTHONYULRICHBRUN": {
@@ -1842,7 +1842,7 @@
     "role": "Duke",
     "nickname": "",
     "aliases": [],
-    "summary": "Duke of the Welf dynasty. Associated with Brunswick and Russia.",
+    "summary": "Duke of the House of Welf. His life was linked to Brunswick and Russia.",
     "sections": []
   },
   "MATEOESTUARDO": {
@@ -1850,7 +1850,7 @@
     "role": "Count",
     "nickname": "",
     "aliases": [],
-    "summary": "Count of the Stuart dynasty. Associated with Scotland.",
+    "summary": "Earl of the House of Stuart. His life was linked to Scotland.",
     "sections": []
   },
   "ABUSAIDFARAJNASR": {
@@ -1858,7 +1858,7 @@
     "role": "Prince",
     "nickname": "",
     "aliases": [],
-    "summary": "Prince of the Nasrid dynasty. Associated with Granada.",
+    "summary": "Prince of the Nasrid dynasty. His life was linked to Granada.",
     "sections": []
   },
   "GIOVANNIDIBICCI": {
@@ -1866,18 +1866,18 @@
     "role": "Banker / Politician",
     "nickname": "",
     "aliases": [],
-    "summary": "Banquero of the Medici dynasty. Associated with Florence.",
+    "summary": "Banker of the House of Medici. His life was linked to Florence.",
     "sections": []
   },
   "PETRONILABIGORRA": {
     "name": "Petronil of Bigorra",
-    "role": "Countess of Bigorra",
+    "role": "Countess of Bigorre",
     "nickname": "",
     "aliases": [
       "Peronella I de Bigorra",
       "Pétronille de Bigorre"
     ],
-    "summary": "A daughter of Count Bernard IV of Comminges and Countess Beatrice of Bigorre, she inherited the county in 1190. She married five times: Gaston VI of Béarn in 1196; Nuño Sánchez of Roussillon in 1215, in a marriage later annulled by the pope; Guy de Montfort in 1216; Aimar de Racon; and Boson de Matha. She died at L’Escaladieu Abbey in 1251.",
+    "summary": "A daughter of Count Bernard IV of Comminges and Countess Beatrice of Bigorre, she inherited the county in 1190. She married five times: Gaston VI of Béarn in 1196; Nuño Sánchez of Roussillon in 1215, in a marriage later annulled by the pope; Guy de Montfort, son of Simon, in 1216; Aimar de Rancon; and Boson de Matha. She died at L’Escaladieu Abbey in 1251.",
     "sections": [],
     "governmentNotes": {
       "Sucedió a su madre, la condesa Beatriz III.": "She succeeded her mother, Countess Beatrice III."
@@ -1888,7 +1888,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Welf dynasty. Associated with Brunswick and Nassau.",
+    "summary": "Consort from the House of Welf. Her life was linked to Brunswick and Nassau.",
     "sections": []
   },
   "JUTTATHUR": {
@@ -1896,7 +1896,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Ludovingian dynasty. Associated with Thuringia and Meißen.",
+    "summary": "Consort from the Ludovingian dynasty. Her life was linked to Thuringia and Meissen.",
     "sections": []
   },
   "ANGELACATERINAESTE": {
@@ -1904,7 +1904,7 @@
     "role": "Princess of Carignano",
     "nickname": "",
     "aliases": [],
-    "summary": "Princess of Carignano of the Este dynasty. Associated with Modena and Savoy.",
+    "summary": "Princess of Carignano, from the House of Este. Her life was linked to Modena and Savoy.",
     "sections": []
   },
   "VITTORIADELLAROVERE": {
@@ -1912,7 +1912,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Della Rovere dynasty. Associated with Urbino and Tuscany.",
+    "summary": "Consort from the House of Della Rovere. Her life was linked to Urbino and Tuscany.",
     "sections": []
   },
   "ENRIQ2SWI": {
@@ -1920,7 +1920,7 @@
     "role": "Duke",
     "nickname": "",
     "aliases": [],
-    "summary": "Duke of the Piast dynasty. Associated with Silesia.",
+    "summary": "Duke of Świdnica, 1326–1345 (co-ruler). Member of the Piast dynasty.",
     "sections": []
   },
   "ANNAEGMONT": {
@@ -1928,7 +1928,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Egmond dynasty. Associated with Low Countries.",
+    "summary": "Consort from the House of Egmond. Her life was linked to the Low Countries.",
     "sections": []
   },
   "ISABELLA2JER": {
@@ -1938,7 +1938,7 @@
     "aliases": [
       "Yolanda de Brienne"
     ],
-    "summary": "Queen Isabella II of Jerusalem was born in 1212 to John of Brienne and Maria of Montferrat. She married Emperor Frederick II in 1225 and died after giving birth to Conrad in 1228.",
+    "summary": "Queen of Jerusalem from her birth in 1212, daughter of John of Brienne and Maria of Montferrat. Married to Emperor Frederick II in 1225, she died after giving birth to Conrad in 1228.",
     "sections": []
   },
   "WALTERSTEWART6": {
@@ -1946,7 +1946,7 @@
     "role": "High Steward",
     "nickname": "",
     "aliases": [],
-    "summary": "High Steward of the Stuart dynasty. Associated with Scotland.",
+    "summary": "Grand Seneschal of the House of Stuart. His life was linked to Scotland.",
     "sections": []
   },
   "BALDWIN3JER": {
@@ -1954,7 +1954,7 @@
     "role": "King",
     "nickname": "",
     "aliases": [],
-    "summary": "King of Jerusalem from 1143, son of Fulco and Melisenda. He took power from his mother in 1152 and conquered Ascalon in 1153.",
+    "summary": "King of Jerusalem from 1143, son of Fulk and Melisende. He took power from his mother in 1152 and conquered Ascalon in 1153.",
     "sections": []
   },
   "ESCHIVAIBELIN": {
@@ -1962,7 +1962,7 @@
     "role": "Noble",
     "nickname": "",
     "aliases": [],
-    "summary": "Noble of the Ibelin dynasty. Associated with Cyprus and Jerusalem.",
+    "summary": "Member of the House of Ibelin. Her life was linked to Cyprus and Jerusalem.",
     "sections": []
   },
   "DAVID2SCOT": {
@@ -1975,7 +1975,7 @@
   },
   "RORYODONNELL": {
     "name": "Rory O'Donnell",
-    "role": "Lord / Count",
+    "role": "Lord / Earl",
     "nickname": "",
     "aliases": [
       "Rudhraighe Ó Domhnaill",
@@ -1989,21 +1989,21 @@
     "role": "Count / Duke",
     "nickname": "",
     "aliases": [],
-    "summary": "Count of Tyrol, 1258–1295. Count of the Gorizia dynasty.",
+    "summary": "Count of Tyrol, 1258–1295. Member of the House of Gorizia.",
     "sections": [],
     "governmentNotes": {
-      "Investido por Rodolfo I de Habsburgo en 1286.": "Research by Rudolf I of Habsburg in 1286."
+      "Investido por Rodolfo I de Habsburgo en 1286.": "Invested by Rudolf I of Habsburg in 1286."
     }
   },
   "TRENCAVEL2": {
     "name": "Raymond II Trencavel",
-    "role": "Vizcount of Carcasona",
+    "role": "Viscount of Carcassonne",
     "nickname": "",
     "aliases": [
       "Ramon Trencavell III",
       "Raymond II Trencavel"
     ],
-    "summary": "Son of Raymond Roger, took refuge with the Count of Foix and then in the court of James I. He briefly recovered Carcassonne between 1224 and 1227 and tried again in 1240; in 1247 he gave his dominions to the king of France in exchange for a pension.",
+    "summary": "Son of Raymond Roger, he took refuge with the Count of Foix and then at the court of James I. He briefly recovered Carcassonne between 1224 and 1227 and tried again in 1240; in 1247 he ceded his lands to the king of France in exchange for a pension.",
     "sections": [],
     "governmentNotes": {
       "Recuperó brevemente los dominios de su padre.": "He briefly recovered his father's domains."
@@ -2014,7 +2014,7 @@
     "role": "Duke",
     "nickname": "",
     "aliases": [],
-    "summary": "Duke of Pomerania, 1618–1620. Duke of the Griffin dynasty.",
+    "summary": "Duke of Pomerania, 1618–1620. Member of the House of Griffin.",
     "sections": []
   },
   "WILLIAMMONTJER": {
@@ -2022,7 +2022,7 @@
     "role": "Count of Jaffa and Ascalon",
     "nickname": "Long Sword",
     "aliases": [],
-    "summary": "Count of Jaffa and Ascalon of the Aleramici dynasty. Associated with Montferrat and Jerusalem.",
+    "summary": "Count of Jaffa and Ascalon, from the House of Aleramici. His life was linked to Montferrat and Jerusalem.",
     "sections": []
   },
   "PHILIPWILHELMPAL": {
@@ -2030,7 +2030,7 @@
     "role": "Elector / Duke",
     "nickname": "",
     "aliases": [],
-    "summary": "He inherited Jülich and Berg of Wolfgang William in 1653 and succeeded to the Electoral Palatinate in 1685. The coincidence in one person did not automatically merge the Rhenish duchies with the Kurpfalz.",
+    "summary": "He inherited Jülich and Berg from Wolfgang William in 1653 and succeeded to the Electoral Palatinate in 1685. Holding them together did not automatically merge the Rhenish duchies with the Electoral Palatinate.",
     "sections": []
   },
   "ISABTAR": {
@@ -2041,7 +2041,7 @@
       "Elizabeth de Tarento",
       "Elizabeth de Clermont (Isabel de Tarento)"
     ],
-    "summary": "Princess of Taranto, 1463–1465. Princess of the Clermont dynasty.",
+    "summary": "Princess of Taranto, 1463–1465. Member of the House of Clermont.",
     "sections": []
   },
   "ANABAV": {
@@ -2049,7 +2049,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Wittelsbach dynasty. Associated with Bohemia and Germany.",
+    "summary": "Consort from the House of Wittelsbach. Her life was linked to Bohemia and Germany.",
     "sections": []
   },
   "DAVIDSOSLAN": {
@@ -2057,7 +2057,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Second husband of Tamar and prominent military leader of his kingdom. His position as a consort and his victories supported the authority of the queen, without making it the origin of the Bagrationi's inheritance rights.",
+    "summary": "Second husband of Tamar and a leading military commander of her kingdom. As consort and through his victories he supported the queen’s authority, but he was not the source of the Bagrationi’s succession rights.",
     "sections": []
   },
   "CONSTANZAAUSMEISSEN": {
@@ -2073,7 +2073,7 @@
     "role": "Emperor",
     "nickname": "",
     "aliases": [],
-    "summary": "He was the last Latin emperor to rule Constantinople. After the recovery of the city by the Byzantines, he sought in the West support to restore an empire that he had already only retained as a title.",
+    "summary": "He was the last Latin emperor to rule in Constantinople. After the Byzantines recovered the city, he sought support in the West to restore an empire that he now held in title only.",
     "sections": []
   },
   "ARTOGKAVANAGH": {
@@ -2085,7 +2085,7 @@
       "Art Mac Morrough",
       "Art Og Kavanagh"
     ],
-    "summary": "He strengthened the power of his house in Leinster and resisted the expeditions of Richard II. His authority rested on local alliances and on the control of routes and tributes. His career allows to follow an active Gaelic monarchy in the middle of the Middle Ages.",
+    "summary": "He strengthened his house’s power in Leinster and resisted the expeditions of Richard II. His authority rested on local alliances and on the control of routes and tribute. His career shows a Gaelic kingship still active in the late Middle Ages.",
     "sections": []
   },
   "CARD_FRANCESCO_PIGN": {
@@ -2093,7 +2093,7 @@
     "role": "Cardinal",
     "nickname": "",
     "aliases": [],
-    "summary": "Cardinal Teatino and Archbishop of Naples. He was a relative of Innocent XII by a branch other than the Pignatelli, not a direct nephew of the Pope.",
+    "summary": "Theatine cardinal and archbishop of Naples. He was related to Innocent XII through a different branch of the Pignatelli, and was not a direct nephew of the pope.",
     "sections": []
   },
   "PIETROALDOBRANDINI_CARD": {
@@ -2101,7 +2101,7 @@
     "role": "Cardinal / Papal nephew",
     "nickname": "",
     "aliases": [],
-    "summary": "Cardinal of the Aldobrandini dynasty. Associated with Papal States.",
+    "summary": "Cardinal of the House of Aldobrandini. His life was linked to the Papal States.",
     "sections": []
   },
   "BARNIM11POM": {
@@ -2109,7 +2109,7 @@
     "role": "Duke",
     "nickname": "",
     "aliases": [],
-    "summary": "Duke of Pomerania, 1531–1569 (Branch rule). Duke of the Griffin dynasty.",
+    "summary": "Duke of Pomerania, 1531–1569 (branch line). Member of the House of Griffin.",
     "sections": [],
     "governmentNotes": {
       "Gobierno territorial de una rama; no dominio exclusivo de todo el conjunto.": "Territorial government of one branch; not exclusive control of the whole."
@@ -2120,7 +2120,7 @@
     "role": "Duke",
     "nickname": "",
     "aliases": [],
-    "summary": "Duke of the Velasco dynasty. Associated with Castile.",
+    "summary": "Duke of the House of Velasco. His life was linked to Castile.",
     "sections": []
   },
   "RAMONROGER2PALLARS": {
@@ -2130,7 +2130,7 @@
     "aliases": [
       "Ramon Roger II de Pallars"
     ],
-    "summary": "Brother of Arnau Roger II, received the county of Peter IV in 1343 and served the king in the campaigns of the Rosellon (1343) and Majorca (1349).",
+    "summary": "Brother of Arnau Roger II, he received the county from Peter IV in 1343 and served the king in the campaigns of Roussillon (1343) and Majorca (1349).",
     "sections": []
   },
   "RAYMONDPOITIERS": {
@@ -2138,7 +2138,7 @@
     "role": "Prince consort",
     "nickname": "",
     "aliases": [],
-    "summary": "He came to Antioch to marry his heiress Constance. His government was marked by Byzantine and Muslim pressure and ended his death in Inab; his son Bohemond III continued the branch of Poitiers.",
+    "summary": "He came to Antioch to marry its heiress, Constance. His rule was marked by Byzantine and Muslim pressure and ended with his death at Inab; his son Bohemond III continued the Poitiers branch.",
     "sections": []
   },
   "YOLCOURHUN": {
@@ -2146,7 +2146,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Courtenay dynasty. Associated with Hungary.",
+    "summary": "Consort from the House of Courtenay. Her life was linked to Hungary.",
     "sections": []
   },
   "PEDRO2URGEL": {
@@ -2154,7 +2154,7 @@
     "role": "Count",
     "nickname": "",
     "aliases": [],
-    "summary": "Count of Urgell, 1347–1408. Count of the Barcelona-Urgell dynasty.",
+    "summary": "Count of Urgell, 1347–1408. Member of the House of Barcelona-Urgell.",
     "sections": []
   },
   "OLIMPIAMANCINI": {
@@ -2173,12 +2173,12 @@
       "Pablo I Šubić",
       "Pavao I Bribirski"
     ],
-    "summary": "Ban of Croatia, 1276–1312. Ban of Croatia / Lord of Bosnia of the Šubić dynasty.",
+    "summary": "Ban of Croatia, 1276–1312. Ban of the Croats and lord of Bosnia, from the House of Šubić.",
     "sections": [],
     "governmentNotes": {
-      "Selección desde la restitución de 1276, no el primer nombramiento de 1274.": "Selection since the return of 1276, not the first appointment of 1274.",
-      "Señor superior; desde 1305 se titula señor de toda Bosnia, con resistencia territorial de Esteban I.": "Superior Lord; since 1305 he is called Lord of all Bosnia, with territorial resistance of Stephen I.",
-      "Predominio regional bajo losŠubić; desde 1305 aparece la titulatura del señorío de Hum.": "The regional predominance under the Šubić; since 1305 the title of the Lordship of Hum has been in the show."
+      "Selección desde la restitución de 1276, no el primer nombramiento de 1274.": "Selection from the restoration of 1276, not from the first appointment of 1274.",
+      "Señor superior; desde 1305 se titula señor de toda Bosnia, con resistencia territorial de Esteban I.": "Overlord; from 1305 he was styled lord of all Bosnia, with territorial resistance from Stephen I.",
+      "Predominio regional bajo losŠubić; desde 1305 aparece la titulatura del señorío de Hum.": "Regional predominance under the Šubić; the title of lord of Hum appears from 1305."
     }
   },
   "BALIANIBELIN": {
@@ -2186,7 +2186,7 @@
     "role": "Baron / Lord of Ibelin",
     "nickname": "",
     "aliases": [],
-    "summary": "The Lord of the Kingdom of Jerusalem. After Hattin organized the defense of Jerusalem and negotiated the surrender of the city to Saladin in 1187.",
+    "summary": "A Frankish noble of the Kingdom of Jerusalem. After Hattin he organised the defence of Jerusalem and negotiated the city’s surrender to Saladin in 1187.",
     "sections": []
   },
   "KATARINAKOSACABOS": {
@@ -2203,7 +2203,7 @@
     "role": "Duke",
     "nickname": "",
     "aliases": [],
-    "summary": "Duke of the Medina Sidonia dynasty. Associated with Spain.",
+    "summary": "Duke of the House of Medina Sidonia. His life was linked to Spain.",
     "sections": []
   },
   "BONARMAGNAC": {
@@ -2230,7 +2230,7 @@
     "role": "Lord",
     "nickname": "",
     "aliases": [],
-    "summary": "Lord of Rimini, 1429–1432. Lord of the Malatesta dynasty.",
+    "summary": "Lord of Rimini, 1429–1432. Member of the House of Malatesta.",
     "sections": []
   },
   "MARGRETESKULE": {
@@ -2240,7 +2240,7 @@
     "aliases": [
       "Margrete Skulesdatter"
     ],
-    "summary": "Margaret, daughter of Duke Skule Bårdsson, married Haakon IV. The alliance did not prevent the subsequent confrontation between her father and her husband. She was the mother of Magnus VI: her descendants links the Norwegian medieval consolidation with the Scandinavian unions of the 14th century.",
+    "summary": "Margaret, daughter of Duke Skule Bårdsson, married Haakon IV. The alliance did not prevent the later conflict between her father and her husband. She was the mother of Magnus VI: her descendants link the consolidation of medieval Norway with the Scandinavian unions of the fourteenth century.",
     "sections": []
   },
   "INIONDUBH": {
@@ -2259,7 +2259,7 @@
     "role": "Count / Condottiere",
     "nickname": "",
     "aliases": [],
-    "summary": "Count of Urbino, 1404–1443. Count of the Montefeltro dynasty.",
+    "summary": "Count of Urbino, 1404–1443. Member of the House of Montefeltro.",
     "sections": []
   },
   "ORSINOORSINI": {
@@ -2267,7 +2267,7 @@
     "role": "Noble",
     "nickname": "",
     "aliases": [],
-    "summary": "Noble of the Orsini dynasty. Associated with Rome.",
+    "summary": "Member of the House of Orsini. His life was linked to Rome.",
     "sections": []
   },
   "ROGERBERNARDO1PALLARS": {
@@ -2277,7 +2277,7 @@
     "aliases": [
       "Roger Bernat I de Pallars"
     ],
-    "summary": "Son of Hugh Roger II, opposed the Crown's requests in the 1416 and 1421-1423 courts. Since 1423 he served Alfonso the Magnanimoususususususususususususus in Naples.",
+    "summary": "Son of Hugh Roger II, he opposed the Crown’s demands in the Corts of 1416 and of 1421–1423. From 1423 he served Alfonso the Magnanimous in Naples.",
     "sections": []
   },
   "GIORGI9IMER": {
@@ -2287,7 +2287,7 @@
     "aliases": [
       "Giorgi IX of Imereti"
     ],
-    "summary": "Alexander V's brother was promoted during one of his expulsions. His brief government illustrates how factions could replace the king without leaving the same Bagrationi family. His son David II would fight the crown again.",
+    "summary": "A brother of Alexander V, he was raised to the throne during one of Alexander’s expulsions. His brief reign illustrates how factions could replace the king without leaving the Bagrationi family. His son David II would contest the crown again.",
     "sections": []
   },
   "ISABVISEO": {
@@ -2295,7 +2295,7 @@
     "role": "Noble",
     "nickname": "",
     "aliases": [],
-    "summary": "Noble of the Aviz-Beja dynasty. Associated with Portugal.",
+    "summary": "Member of the House of Aviz-Beja. Her life was linked to Portugal.",
     "sections": []
   },
   "MARGBRIEGBAV": {
@@ -2303,19 +2303,19 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Piast dynasty. Associated with Bavaria.",
+    "summary": "Consort from the Piast dynasty. Her life was linked to Bavaria.",
     "sections": []
   },
   "GRACEOMALLEY": {
     "name": "Grace O'Malley",
-    "role": "Maritime leader",
+    "role": "Seafaring leader",
     "nickname": "",
     "aliases": [
       "Gráinne Ní Mháille",
       "Granuaile",
       "Grainne O Malley"
     ],
-    "summary": "She led a maritime and territorial network on the western coast of Ireland. She negotiated and fought with Tudor authorities and local rivals; her meeting with Elizabeth I was part of that defense of her interests. Her authority was not equivalent to a crown over Ireland.",
+    "summary": "She led a maritime and territorial network on the western coast of Ireland. She negotiated with and fought both Tudor authorities and local rivals; her meeting with Elizabeth I was part of that defence of her interests. Her authority did not amount to a crown over Ireland.",
     "sections": []
   },
   "FERRODCAST": {
@@ -2323,7 +2323,7 @@
     "role": "Lord",
     "nickname": "",
     "aliases": [],
-    "summary": "Lord of the Castro dynasty. Associated with Castile.",
+    "summary": "Lord of the House of Castro. His life was linked to Castile.",
     "sections": []
   },
   "PHILIPPAL": {
@@ -2331,7 +2331,7 @@
     "role": "Elector",
     "nickname": "",
     "aliases": [],
-    "summary": "The Nephew of Frederick I, succeeded to the electoral title in 1476. His descendants continued the ruling line of the Kurpfalz during the first half of the 16th century.",
+    "summary": "A nephew of Frederick I, he succeeded to the electoral dignity in 1476. His descendants continued the ruling line of the Electoral Palatinate during the first half of the sixteenth century.",
     "sections": []
   },
   "MARIALUNA": {
@@ -2339,7 +2339,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Moon dynasty. Associated with Aragon.",
+    "summary": "Consort from the House of Luna. Her life was linked to Aragon.",
     "sections": []
   },
   "OLIMPIAALDOBRANDINI": {
@@ -2347,7 +2347,7 @@
     "role": "Princess / Heiress",
     "nickname": "",
     "aliases": [],
-    "summary": "Princess of the Aldobrandini dynasty. Associated with Rome.",
+    "summary": "Princess of the House of Aldobrandini. Her life was linked to Rome.",
     "sections": []
   },
   "GUILLERMO8MONTP": {
@@ -2357,7 +2357,7 @@
     "aliases": [
       "Guillem VIII de Montpeller"
     ],
-    "summary": "Lord of Montpellier since 1172, he extended the heirs of William VII. Married to Eudoxia Combina, she was repudiated to marry Agnes of Castile. The Pope declared the children of this second marriage illegitimate, and in 1204 the inheritance passed to his daughter Mary, wife of Peter II of Aragon.",
+    "summary": "Lord of Montpellier from 1172, he expanded the lordship inherited from William VII. Married to Eudokia Komnene, he repudiated her in order to marry Agnes of Castile. The pope declared the children of this second marriage illegitimate, and in 1204 the inheritance passed to his daughter Maria, wife of Peter II of Aragon.",
     "sections": []
   },
   "PIETROALDOBRANDINI_SR": {
@@ -2365,7 +2365,7 @@
     "role": "Noble",
     "nickname": "",
     "aliases": [],
-    "summary": "Noble of the Aldobrandini dynasty. Associated with Rome.",
+    "summary": "Member of the House of Aldobrandini. His life was linked to Rome.",
     "sections": []
   },
   "ELISABMEISSEN": {
@@ -2373,15 +2373,15 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Wettin dynasty. Associated with Meißen and Nuremberg.",
+    "summary": "Consort from the House of Wettin. Her life was linked to Meissen and Nuremberg.",
     "sections": []
   },
   "JUANAGREY": {
     "name": "Lady Jane Grey",
     "role": "Disputed queen",
-    "nickname": "the Queen of the Nine Days",
+    "nickname": "the Nine Days’ Queen",
     "aliases": [],
-    "summary": "She was proclaimed queen in an attempt to prevent the succession of Mary Tudor. Her lack of sufficient support ended her brief rule and led to her execution.",
+    "summary": "She was proclaimed queen in an attempt to prevent the succession of Mary Tudor. Lack of support ended her brief reign and led to her execution.",
     "sections": []
   },
   "AGOBAREDOGE": {
@@ -2389,10 +2389,10 @@
     "role": "Doge",
     "nickname": "",
     "aliases": [],
-    "summary": "Dogo Elected from the Republic of Venice, 1486-1501. The judiciary was not hereditary; the territories on the map belonged to the Republic.",
+    "summary": "Elected Doge of the Republic of Venice, 1486–1501. The office was not hereditary; the territories on the map belonged to the Republic.",
     "sections": [],
     "governmentNotes": {
-      "Magistratura electiva de la República de Venecia; los dominios dibujados pertenecen a la República, no al patrimonio personal del dogo.": "Elective Magistrate of the Republic of Venice; the domains drawn belong to the Republic, not to the personal inheritance of the Dogo."
+      "Magistratura electiva de la República de Venecia; los dominios dibujados pertenecen a la República, no al patrimonio personal del dogo.": "Elective office of the Republic of Venice; the territories shown belong to the Republic, not to the doge’s personal patrimony."
     }
   },
   "HELVIGSCHAU": {
@@ -2400,7 +2400,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Schaumburg dynasty. Associated with Holstein and Oldenburg.",
+    "summary": "Consort from the House of Schaumburg. Her life was linked to Holstein and Oldenburg.",
     "sections": []
   },
   "LUIS4PAL": {
@@ -2408,10 +2408,10 @@
     "role": "Elector",
     "nickname": "",
     "aliases": [],
-    "summary": "Son of Louis III, he agreed to be a minor. A tutelar council administered the Kurpfalz until it personally assumed the government in 1442.",
+    "summary": "Son of Louis III, he succeeded as a minor. A council of guardians administered the Electoral Palatinate until he took over the government in person in 1442.",
     "sections": [],
     "governmentNotes": {
-      "Menor de edad hasta 1442; el consejo tutelar ejerció la regencia.": "A minor up to 1442; the guardianship council exercised the regency."
+      "Menor de edad hasta 1442; el consejo tutelar ejerció la regencia.": "A minor until 1442; the guardianship council acted as regent."
     }
   },
   "ANABORBMARCH": {
@@ -2419,7 +2419,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Bourbon dynasty. Associated with Bavaria.",
+    "summary": "Consort from the House of Bourbon. Her life was linked to Bavaria.",
     "sections": []
   },
   "FRED2PAL": {
@@ -2427,10 +2427,10 @@
     "role": "Elector",
     "nickname": "",
     "aliases": [],
-    "summary": "Brother and successor of Louis V, he ruled the electoral palatinate until 1556. He was followed by Otto Henry, from the branch of Neuburg.",
+    "summary": "Brother and successor of Louis V, he ruled the Electoral Palatinate until 1556. He was followed by Otto Henry, from the Neuburg branch.",
     "sections": [],
     "governmentNotes": {
-      "Gobierno tutelar del principado creado en 1505; investidura feudal como tutor el 23 de mayo de 1510 y entrega del gobierno a sus sobrinos el 2 de junio de 1522. No se confunde con su posterior mandato de elector palatino.": "Government of the principality created in 1505; he investites feudal as guardian on May 23, 1510 and gives the government to his nephews on June 2, 1522. It is not confused with his subsequent mandate as a palatine elector."
+      "Gobierno tutelar del principado creado en 1505; investidura feudal como tutor el 23 de mayo de 1510 y entrega del gobierno a sus sobrinos el 2 de junio de 1522. No se confunde con su posterior mandato de elector palatino.": "Government as guardian of the principality created in 1505; he received feudal investiture as guardian on 23 May 1510 and handed the government to his nephews on 2 June 1522. This is distinct from his later rule as Elector Palatine."
     }
   },
   "PAND3MAL": {
@@ -2438,7 +2438,7 @@
     "role": "Lord / Condottiere",
     "nickname": "",
     "aliases": [],
-    "summary": "Lord of Fano, 1385–1427. Lord of the Malatesta dynasty.",
+    "summary": "Lord of Fano, 1385–1427. Member of the House of Malatesta.",
     "sections": []
   },
   "PRIJEZDA1BOS": {
@@ -2446,10 +2446,10 @@
     "role": "Ban",
     "nickname": "",
     "aliases": [],
-    "summary": "Ban of Bosnia, 1254–1287. Ban of the Kotromanić dynasty.",
+    "summary": "Ban of Bosnia, 1254–1287. Member of the House of Kotromanić.",
     "sections": [],
     "governmentNotes": {
-      "Selección conservadora desde 1254 hasta la carta documentada de 1287; última mención, no fecha de muerte. Usora y Soli quedan fuera.": "Conservative selection from 1254 to the documented 1287 letter; last mention, not date of death. Usora and Soli are out."
+      "Selección conservadora desde 1254 hasta la carta documentada de 1287; última mención, no fecha de muerte. Usora y Soli quedan fuera.": "Cautious selection from 1254 to the documented charter of 1287; last mention, not a date of death. Usora and Soli are excluded."
     }
   },
   "MUSACELEBI": {
@@ -2459,11 +2459,11 @@
     "aliases": [
       "Mûsâ Çelebi"
     ],
-    "summary": "Emir of Ottoman Empire, 1410–1410. Emir of the Ottoman dynasty.",
+    "summary": "Ottoman emir, 1410. Member of the Ottoman dynasty.",
     "sections": [],
     "governmentNotes": {
-      "Ocupación temporal de Edirne tras la victoria de Yanbolu en febrero de 1410, antes de las derrotas de junio y julio. Se muestra solo la celda de Edirne; no se convierte la campaña en control de toda Rumelia.": "Temporary occupation of Edirne following Yanbolu's victory in February 1410, before the defeats of June and July. It is shown only Edirne's cell; it does not turn the campaign into control of all Rumelia.",
-      "Gobierno regional desde la toma de Edirne en febrero de 1411 hasta su derrota y muerte en julio de 1413. Rival de Mehmed, con fronteras y alianzas cambiantes. El mapa mantiene un núcleo conservador; no afirma dominio de Constantinopla, Tesalónica, los principados tributarios ni Dobruja de Mircea.": "Regional government from the Edirne takeover in February 1411 to its defeat and death in July 1413. Rival de Mehmed, with changing borders and alliances. The map maintains a conservative core; it does not affirm the dominion of Constantinople, Thessaloniki, the principalities of the tributaries and Dobruja of Mircea."
+      "Ocupación temporal de Edirne tras la victoria de Yanbolu en febrero de 1410, antes de las derrotas de junio y julio. Se muestra solo la celda de Edirne; no se convierte la campaña en control de toda Rumelia.": "Temporary occupation of Edirne after the victory at Yanbolu in February 1410, before the defeats of June and July. Only the Edirne cell is shown; the campaign is not turned into control of all Rumelia.",
+      "Gobierno regional desde la toma de Edirne en febrero de 1411 hasta su derrota y muerte en julio de 1413. Rival de Mehmed, con fronteras y alianzas cambiantes. El mapa mantiene un núcleo conservador; no afirma dominio de Constantinopla, Tesalónica, los principados tributarios ni Dobruja de Mircea.": "Regional rule from the capture of Edirne in February 1411 until his defeat and death in July 1413. He was a rival of Mehmed, with shifting borders and alliances. The map keeps a cautious core; it does not claim control of Constantinople, Thessalonica, the tributary principalities or Mircea’s Dobruja."
     }
   },
   "CATALINAVENDOME": {
@@ -2471,10 +2471,10 @@
     "role": "Countess",
     "nickname": "",
     "aliases": [],
-    "summary": "Countess of Vendôme, 1372–1412 (Co-ruler). Countess of the Montoire dynasty.",
+    "summary": "Countess of Vendôme, 1372–1412 (co-ruler). Member of the House of Montoire.",
     "sections": [],
     "governmentNotes": {
-      "Derechos hereditarios compartidos con su hijo desde 1393.": "Likely rights shared with your child since 1393."
+      "Derechos hereditarios compartidos con su hijo desde 1393.": "Hereditary rights shared with her son from 1393."
     }
   },
   "PAPA_GREGORIO9": {
@@ -2482,7 +2482,7 @@
     "role": "Pope",
     "nickname": "",
     "aliases": [],
-    "summary": "Pope of strong legal and political personality, great adversary of Frederick II. His pontificate reinforced the pontifical Inquisition and deepened the conflict between papacy and Empire.",
+    "summary": "A pope of strong legal and political character and a great adversary of Frederick II. His pontificate strengthened the papal Inquisition and deepened the conflict between papacy and Empire.",
     "sections": [],
     "slugName": "Gregorio IX"
   },
@@ -2491,7 +2491,7 @@
     "role": "Pope",
     "nickname": "",
     "aliases": [],
-    "summary": "Giacomo Savelli, nephew of Honour III, was pope from 1285 and 1287. He continued to support the Angevines in front of the Aragon Crown in the war for Sicily.",
+    "summary": "Giacomo Savelli, a grandnephew of Honorius III, was pope from 1285 to 1287. He continued to support the Angevins against the Crown of Aragon in the war over Sicily.",
     "sections": []
   },
   "BERNACORR": {
@@ -2499,7 +2499,7 @@
     "role": "Noble",
     "nickname": "",
     "aliases": [],
-    "summary": "Noble. Associated with Milan.",
+    "summary": "Noble. Her life was linked to Milan.",
     "sections": []
   },
   "LUCREZIATORNABUONI": {
@@ -2507,7 +2507,7 @@
     "role": "Noble / Patron",
     "nickname": "",
     "aliases": [],
-    "summary": "Noble of the Tornabuoni dynasty. Associated with Florence.",
+    "summary": "Member of the House of Tornabuoni. Her life was linked to Florence.",
     "sections": []
   },
   "BOCSKAI": {
@@ -2515,7 +2515,7 @@
     "role": "Prince",
     "nickname": "",
     "aliases": [],
-    "summary": "He led a rebellion against the Habsburg policy and obtained recognition of Transylvania and religious guarantees for Hungarian Protestants. The peace of Vienna of 1606 turned a military victory into a lasting political agreement.",
+    "summary": "He led a rebellion against Habsburg policy and secured the recognition of Transylvania and religious guarantees for Hungarian Protestants. The Peace of Vienna of 1606 turned a military victory into a lasting political settlement.",
     "sections": []
   },
   "GALSANSEV": {
@@ -2523,7 +2523,7 @@
     "role": "Count",
     "nickname": "",
     "aliases": [],
-    "summary": "Count of the Sanseverino dynasty. Associated with Milan and France.",
+    "summary": "Count of the House of Sanseverino. His life was linked to Milan and France.",
     "sections": []
   },
   "DAUMANTASPSKOV": {
@@ -2533,10 +2533,10 @@
     "aliases": [
       "Dovmont"
     ],
-    "summary": "Prince of Lithuanian origin also known as Dovmont, was established in Pskov and was elected prince in 1266. He defended the city until his death in 1299; his government lived with the local political community.",
+    "summary": "A prince of Lithuanian origin, also known as Dovmont, he settled in Pskov and was elected prince in 1266. He defended the city until his death in 1299; his rule coexisted with the local political community.",
     "sections": [],
     "governmentNotes": {
-      "Príncipe invitado por Pskov, con instituciones comunales propias; no monarca hereditario de toda la tierra de Nóvgorod.": "Prince invited by Pskov, with community institutions of his own; not hereditary monarch of all the land of Novgorod."
+      "Príncipe invitado por Pskov, con instituciones comunales propias; no monarca hereditario de toda la tierra de Nóvgorod.": "Prince invited by Pskov, which had its own communal institutions; not a hereditary monarch of the whole land of Novgorod."
     }
   },
   "THOMASCROMWELL": {
@@ -2544,7 +2544,7 @@
     "role": "Minister",
     "nickname": "",
     "aliases": [],
-    "summary": "Minister. Associated with England.",
+    "summary": "Minister. His life was linked to England.",
     "sections": []
   },
   "ZOFIADAN": {
@@ -2552,7 +2552,7 @@
     "role": "Noble",
     "nickname": "",
     "aliases": [],
-    "summary": "Noble of the Daniłowicz dynasty. Associated with Poland.",
+    "summary": "Member of the House of Daniłowicz. Her life was linked to Poland.",
     "sections": []
   },
   "FRED3PAL": {
@@ -2560,7 +2560,7 @@
     "role": "Elector",
     "nickname": "",
     "aliases": [],
-    "summary": "Elector since 1559, he has driven Calvinism in the Palatinate. His son Louis VI changed the confessional policy again.",
+    "summary": "Elector from 1559, he promoted Calvinism in the Palatinate. His son Louis VI changed religious policy again.",
     "sections": []
   },
   "ISABELSABRAN": {
@@ -2568,7 +2568,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Sabran dynasty. Associated with Majorca.",
+    "summary": "Consort from the House of Sabran. Her life was linked to Majorca.",
     "sections": []
   },
   "JUANAPONTHIEU": {
@@ -2576,7 +2576,7 @@
     "role": "Consort / Countess",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Dammartin dynasty. Associated with Castile and Ponthieu.",
+    "summary": "Consort from the House of Dammartin. Her life was linked to Castile and Ponthieu.",
     "sections": []
   },
   "OTTAVIANOMEDICI": {
@@ -2584,7 +2584,7 @@
     "role": "Noble",
     "nickname": "",
     "aliases": [],
-    "summary": "Noble of the Medici dynasty. Associated with Florence.",
+    "summary": "Member of the House of Medici. His life was linked to Florence.",
     "sections": []
   },
   "BARBCEL": {
@@ -2600,7 +2600,7 @@
     "role": "Pope",
     "nickname": "",
     "aliases": [],
-    "summary": "Adriano de Utrecht, a preceptor of Charles V and governor of Castile during the Communities, was pope from 1522 and 1523. He was the last non-Italian pope until 1978.",
+    "summary": "Adrian of Utrecht, tutor to Charles V and governor of Castile during the Revolt of the Comuneros, was pope from 1522 to 1523. He was the last non-Italian pope until 1978.",
     "sections": []
   },
   "ALBRECHTEIS": {
@@ -2608,10 +2608,10 @@
     "role": "Duke",
     "nickname": "",
     "aliases": [],
-    "summary": "Duke of Saxony-Eisenach, 1640–1644. Duke of the Wettin dynasty.",
+    "summary": "Duke of Saxe-Eisenach, 1640–1644. Member of the House of Wettin.",
     "sections": [],
     "governmentNotes": {
-      "Mandato de la rama ernestina; los repartos territoriales se fechan en series independientes.": "The mandate of the Ernestine branch; the territorial repayments are dated in independent series."
+      "Mandato de la rama ernestina; los repartos territoriales se fechan en series independientes.": "Rule of the Ernestine branch; the territorial partitions are dated in independent series."
     }
   },
   "JUANADEMENDOZA": {
@@ -2619,7 +2619,7 @@
     "role": "Noble",
     "nickname": "",
     "aliases": [],
-    "summary": "Noble of the Mendoza dynasty. Associated with Castile.",
+    "summary": "Member of the House of Mendoza. Her life was linked to Castile.",
     "sections": []
   },
   "PICCARDBUERI": {
@@ -2627,7 +2627,7 @@
     "role": "Noble",
     "nickname": "",
     "aliases": [],
-    "summary": "Noble of the Bueri dynasty. Associated with Florence.",
+    "summary": "Member of the House of Bueri. Her life was linked to Florence.",
     "sections": []
   },
   "PAPA_MARCELO2": {
@@ -2635,7 +2635,7 @@
     "role": "Pope",
     "nickname": "",
     "aliases": [],
-    "summary": "Marcello Cervini, a humanist and president of the Council of Trento, served as pope for twenty-two days in 1555. Palestrina dedicated the Missa Papae Marcelli to him.",
+    "summary": "Marcello Cervini, a humanist and president of the Council of Trent, served as pope for twenty-two days in 1555. Palestrina dedicated the Missa Papae Marcelli to him.",
     "sections": []
   },
   "ISABELBEAUVAU": {
@@ -2643,7 +2643,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Beauvau dynasty. Associated with Vendôme.",
+    "summary": "Consort from the House of Beauvau. Her life was linked to Vendôme.",
     "sections": []
   },
   "JUANTALBOT": {
@@ -2651,7 +2651,7 @@
     "role": "Count / Commander",
     "nickname": "",
     "aliases": [],
-    "summary": "Count of the Talbot dynasty. Associated with England and France.",
+    "summary": "Earl of the House of Talbot. His life was linked to England and France.",
     "sections": []
   },
   "MARGCLEVESBAV": {
@@ -2667,7 +2667,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Beaumont dynasty. Associated with Scotland.",
+    "summary": "Consort from the House of Beaumont. Her life was linked to Scotland.",
     "sections": []
   },
   "ELEONOREOLBREUSE": {
@@ -2675,7 +2675,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Olbreuse dynasty. Associated with Brunswick.",
+    "summary": "Consort from the House of Olbreuse. Her life was linked to Brunswick.",
     "sections": []
   },
   "SANTOTOMAS": {
@@ -2693,7 +2693,7 @@
     "role": "Count",
     "nickname": "",
     "aliases": [],
-    "summary": "Count of the Douglas dynasty. Associated with Scotland.",
+    "summary": "Earl of the House of Douglas. His life was linked to Scotland.",
     "sections": []
   },
   "JOHNHOLLAND2": {
@@ -2701,7 +2701,7 @@
     "role": "Duke",
     "nickname": "",
     "aliases": [],
-    "summary": "Duke of the Holland dynasty. Associated with England.",
+    "summary": "Duke of the House of Holland. His life was linked to England.",
     "sections": []
   },
   "PAPA_INOCENCIO7": {
@@ -2709,7 +2709,7 @@
     "role": "Pope",
     "nickname": "",
     "aliases": [],
-    "summary": "Cosimo Migliorati was the Pope of Roman obedience between 1404 and 1406. A revolt in Rome forced him to take refuge in Viterbo in 1405.",
+    "summary": "Cosimo Migliorati was pope of the Roman obedience from 1404 to 1406. A revolt in Rome forced him to take refuge in Viterbo in 1405.",
     "sections": []
   },
   "PAPA_SIXTO5": {
@@ -2717,7 +2717,7 @@
     "role": "Pope",
     "nickname": "",
     "aliases": [],
-    "summary": "Pope of short but energetic pontificate, reorganized the administration of the curia and transformed Rome urbanistically through great works and new monumental ways.",
+    "summary": "A pope whose pontificate was short but energetic, he reorganised the administration of the curia and transformed Rome with great building works and monumental new streets.",
     "sections": []
   },
   "OSMAN2OSM": {
@@ -2725,10 +2725,10 @@
     "role": "Sultan",
     "nickname": "",
     "aliases": [],
-    "summary": "Sultan of Ottoman Empire, 1618–1622. Sultan of the Ottoman dynasty.",
+    "summary": "Ottoman sultan, 1618–1622. Member of the Ottoman dynasty.",
     "sections": [],
     "governmentNotes": {
-      "La ficha enlaza las provincias bajo administración otomana directa según las conquistas fechadas; no absorbe los principados tributarios. Los relevos del mismo año no implican gobierno simultáneo de todo el Imperio.": "The file links the provinces under direct Ottoman administration according to the dated conquests; it does not absorb the tax principalities. The same year's relics do not imply simultaneous rule of the whole Empire."
+      "La ficha enlaza las provincias bajo administración otomana directa según las conquistas fechadas; no absorbe los principados tributarios. Los relevos del mismo año no implican gobierno simultáneo de todo el Imperio.": "The record links the provinces under direct Ottoman administration according to the dated conquests; it does not absorb the tributary principalities. Changes within the same year do not imply simultaneous rule over the whole empire."
     }
   },
   "DEMETRIOSMOREA": {
@@ -2736,10 +2736,10 @@
     "role": "Despot",
     "nickname": "",
     "aliases": [],
-    "summary": "Despot of the Morea, 1449–1460 (Branch rule). Despot of the Palaiologos dynasty.",
+    "summary": "Despot of the Morea, 1449–1460 (branch line). Member of the Palaiologos dynasty.",
     "sections": [],
     "governmentNotes": {
-      "Gobierno compartido con Tomás; su ámbito de Mistra y el sur no comprende toda la Morea.": "Government shared with Thomas; its scope of Mistra and the south does not cover all the Morea."
+      "Gobierno compartido con Tomás; su ámbito de Mistra y el sur no comprende toda la Morea.": "Rule shared with Thomas; his sphere of Mystras and the south did not cover the whole Morea."
     }
   },
   "MUSTAFA3OSM": {
@@ -2747,10 +2747,10 @@
     "role": "Sultan",
     "nickname": "",
     "aliases": [],
-    "summary": "Sultan of Ottoman Empire, 1757–1774. Sultan of the Ottoman dynasty.",
+    "summary": "Ottoman sultan, 1757–1774. Member of the Ottoman dynasty.",
     "sections": [],
     "governmentNotes": {
-      "Conquistas y cesiones se fechan por provincia; el tributo de un príncipe no convierte su estado en provincia directa.": "Conquests and cessions are dated by province; the tribute of a prince does not turn his state into a direct province."
+      "Conquistas y cesiones se fechan por provincia; el tributo de un príncipe no convierte su estado en provincia directa.": "Conquests and cessions are dated province by province; a prince’s payment of tribute does not turn his state into a directly governed province."
     }
   },
   "MAHMUD1OSM": {
@@ -2758,10 +2758,10 @@
     "role": "Sultan",
     "nickname": "",
     "aliases": [],
-    "summary": "Sultan of Ottoman Empire, 1730–1754. Sultan of the Ottoman dynasty.",
+    "summary": "Ottoman sultan, 1730–1754. Member of the Ottoman dynasty.",
     "sections": [],
     "governmentNotes": {
-      "Conquistas y cesiones se fechan por provincia; el tributo de un príncipe no convierte su estado en provincia directa.": "Conquests and cessions are dated by province; the tribute of a prince does not turn his state into a direct province."
+      "Conquistas y cesiones se fechan por provincia; el tributo de un príncipe no convierte su estado en provincia directa.": "Conquests and cessions are dated province by province; a prince’s payment of tribute does not turn his state into a directly governed province."
     }
   },
   "ORHANOSM": {
@@ -2769,10 +2769,10 @@
     "role": "Emir",
     "nickname": "",
     "aliases": [],
-    "summary": "Emir of Ottoman Empire, 1324–1362. Emir of the Ottoman dynasty.",
+    "summary": "Ottoman emir, 1324–1362. Member of the Ottoman dynasty.",
     "sections": [],
     "governmentNotes": {
-      "Conquistas y cesiones se fechan por provincia; el tributo de un príncipe no convierte su estado en provincia directa.": "Conquests and cessions are dated by province; the tribute of a prince does not turn his state into a direct province."
+      "Conquistas y cesiones se fechan por provincia; el tributo de un príncipe no convierte su estado en provincia directa.": "Conquests and cessions are dated province by province; a prince’s payment of tribute does not turn his state into a directly governed province."
     }
   },
   "JAIMEFADRIQUE": {
@@ -2782,10 +2782,10 @@
     "aliases": [
       "Jaume Frederic d’Aragó"
     ],
-    "summary": "The son of Alfonso Fadrique, succeeded his brother Peter as Count of Salona in 1355. His son Louis followed him in 1365.",
+    "summary": "A son of Alfonso Fadrique, he succeeded his brother Peter as Count of Salona in 1355. His son Louis followed him in 1365.",
     "sections": [],
     "governmentNotes": {
-      "Sucedió a su hermano Pedro; le siguió su hijo Luis en 1365.": "Succeeded his brother Peter; his son Louis followed him in 1365."
+      "Sucedió a su hermano Pedro; le siguió su hijo Luis en 1365.": "He succeeded his brother Peter; his son Louis followed him in 1365."
     }
   },
   "KSENIASH": {
@@ -2793,7 +2793,7 @@
     "role": "Noble",
     "nickname": "",
     "aliases": [],
-    "summary": "Noble of the Shestov dynasty. Associated with Russia.",
+    "summary": "Member of the House of Shestov. Her life was linked to Russia.",
     "sections": []
   },
   "JOHNCOMYN3": {
@@ -2801,7 +2801,7 @@
     "role": "Noble / Guardian of Scotland",
     "nickname": "",
     "aliases": [],
-    "summary": "Scottish magnate and Robert Bruce's rival in the fight for the crown. His death at Bruce's hands in Dumfries immediately preceded the coronation of Robert I.",
+    "summary": "Scottish magnate and rival of Robert Bruce in the struggle for the crown. His death at Bruce’s hands in Dumfries immediately preceded the coronation of Robert I.",
     "sections": []
   },
   "ALEXANDRAPOLOTSK": {
@@ -2809,7 +2809,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Rurikid dynasty. Associated with Polotsk and Vladimir.",
+    "summary": "Consort from the Rurikid dynasty. Her life was linked to Polotsk and Vladimir.",
     "sections": []
   },
   "JUANCIFU": {
@@ -2817,7 +2817,7 @@
     "role": "Noble",
     "nickname": "",
     "aliases": [],
-    "summary": "Noble. Associated with Castile.",
+    "summary": "Noble. Her life was linked to Castile.",
     "sections": []
   },
   "HELENADRAGAS": {
@@ -2833,7 +2833,7 @@
     "role": "Noble",
     "nickname": "",
     "aliases": [],
-    "summary": "Noble of the Magalotti dynasty. Associated with Rome.",
+    "summary": "Member of the House of Magalotti. Her life was linked to Rome.",
     "sections": []
   },
   "MLADEN2SUBIC": {
@@ -2843,7 +2843,7 @@
     "aliases": [
       "Mladin II Bribirski"
     ],
-    "summary": "Ban of Bosnia, 1305–1312 (Delegated government). Ban of Croatia and Bosnia of the Šubić dynasty.",
+    "summary": "Ban of Bosnia, 1305–1312 (delegated government). Ban of the Croats and of Bosnia, from the House of Šubić.",
     "sections": []
   },
   "ORTENSIABORGHESE": {
@@ -2851,7 +2851,7 @@
     "role": "Noble",
     "nickname": "",
     "aliases": [],
-    "summary": "Noble of the Borghese dynasty. Associated with Rome.",
+    "summary": "Member of the House of Borghese. Her life was linked to Rome.",
     "sections": []
   },
   "ALVISE_MOCENIGO_I_DOGE": {
@@ -2859,10 +2859,10 @@
     "role": "Doge",
     "nickname": "",
     "aliases": [],
-    "summary": "Doge of the Republic of Venice between 1570 and 1577. The office was elective: the dogeship marks institutional continuity, not family ownership of the Venetian territories.",
+    "summary": "Doge of the Republic of Venice from 1570 to 1577. The office was elective: his term shows institutional continuity but does not imply family ownership of the Venetian territories.",
     "sections": [],
     "governmentNotes": {
-      "Cargo electivo de la República de Venecia, no señorío familiar.": "Elective position of the Republic of Venice, not family lordship."
+      "Cargo electivo de la República de Venecia, no señorío familiar.": "An elective office of the Republic of Venice, not a family lordship."
     }
   },
   "ELEONORAFIESCHI": {
@@ -2870,7 +2870,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Fieschi dynasty. Associated with Liguria.",
+    "summary": "Consort from the House of Fieschi. Her life was linked to Liguria.",
     "sections": []
   },
   "CAMILLOPAMPHILJ_SR": {
@@ -2878,7 +2878,7 @@
     "role": "Noble",
     "nickname": "",
     "aliases": [],
-    "summary": "Noble of the Pamphilj dynasty. Associated with Rome.",
+    "summary": "Member of the House of Pamphilj. His life was linked to Rome.",
     "sections": []
   },
   "ROFFREDOCAETANI_PATER": {
@@ -2886,7 +2886,7 @@
     "role": "Noble",
     "nickname": "",
     "aliases": [],
-    "summary": "Noble of the Caetani dynasty. Associated with Anagni.",
+    "summary": "Member of the House of Caetani. His life was linked to Anagni.",
     "sections": []
   },
   "HRVATINSTJEPANIC": {
@@ -2894,10 +2894,10 @@
     "role": "Count of Donji Kraji",
     "nickname": "",
     "aliases": [],
-    "summary": "Count of Donji Kraji, 1299–1305. Count of Donji Kraji of the Hrvatinić dynasty.",
+    "summary": "Count of Donji Kraji, 1299–1305. Count of Donji Kraji, from the House of Hrvatinić.",
     "sections": [],
     "governmentNotes": {
-      "Ventana documental de 1299–1305; comes de Donji Kraji. No fecha el principio del señorío ni su muerte.": "Documentary window of 1299-1305; you eat from Donji Kraji. It does not date the beginning of the lordship or his death."
+      "Ventana documental de 1299–1305; comes de Donji Kraji. No fecha el principio del señorío ni su muerte.": "Documented between 1299 and 1305 as comes of Donji Kraji. This dates neither the beginning of the lordship nor his death."
     }
   },
   "BASARABLAIOTA": {
@@ -2905,10 +2905,10 @@
     "role": "Voivode",
     "nickname": "",
     "aliases": [],
-    "summary": "Voivode of Wallachia, 1473-1473. Voivode.",
+    "summary": "Voivode of Wallachia, 1473.",
     "sections": [],
     "governmentNotes": {
-      "Gobierno propio del principado; el tributo y la intervención exterior no equivalen a administración provincial otomana. Los relevos del mismo año se conservan en la escala anual. Mandatos interrumpidos por rivales y campañas. La escala anual agrupa relevos del mismo año.": "Government of the principality; tribute and external intervention do not amount to Ottoman provincial administration. The same year's relays are kept on the annual scale. Mandates interrupted by rivals and campaigns. The annual scale brings together the same year's concerns."
+      "Gobierno propio del principado; el tributo y la intervención exterior no equivalen a administración provincial otomana. Los relevos del mismo año se conservan en la escala anual. Mandatos interrumpidos por rivales y campañas. La escala anual agrupa relevos del mismo año.": "The principality had its own government; tribute and external intervention do not amount to Ottoman provincial administration. Changes of ruler within the same year are kept at annual scale. Terms interrupted by rivals and campaigns. The annual scale groups changes of ruler within the same year."
     }
   },
   "MARKOMRNJAVCEVIC": {
@@ -2927,7 +2927,7 @@
     "role": "Noble",
     "nickname": "",
     "aliases": [],
-    "summary": "Noble of the Forteguerri dynasty. Associated with Siena.",
+    "summary": "Member of the House of Forteguerri. Her life was linked to Siena.",
     "sections": []
   },
   "ALEXANDREL": {
@@ -2935,10 +2935,10 @@
     "role": "Voivode",
     "nickname": "",
     "aliases": [],
-    "summary": "Voivode of Moldavia, 1449-1449. Voivode.",
+    "summary": "Voivode of Moldavia, 1449.",
     "sections": [],
     "governmentNotes": {
-      "Gobierno propio del principado; el tributo y la intervención exterior no equivalen a administración provincial otomana. Los relevos del mismo año se conservan en la escala anual. Restauraciones y rivalidad con Petru Aron; el mapa no afirma continuidad entre los mandatos.": "Government of the principality; tribute and external intervention do not amount to Ottoman provincial administration. The same year's relays are kept on the annual scale. Restorations and rivalry with Petru Aron; the map does not affirm continuity between mandates."
+      "Gobierno propio del principado; el tributo y la intervención exterior no equivalen a administración provincial otomana. Los relevos del mismo año se conservan en la escala anual. Restauraciones y rivalidad con Petru Aron; el mapa no afirma continuidad entre los mandatos.": "The principality had its own government; tribute and external intervention do not amount to Ottoman provincial administration. Changes of ruler within the same year are kept at annual scale. Restorations and rivalry with Petru Aron; the map does not imply continuity between the terms."
     }
   },
   "PAOLORIARIO": {
@@ -2946,7 +2946,7 @@
     "role": "Noble",
     "nickname": "",
     "aliases": [],
-    "summary": "Noble of the Riario dynasty. Associated with Liguria.",
+    "summary": "Member of the House of Riario. His life was linked to Liguria.",
     "sections": []
   },
   "LORENZO_PRIULI_DOGE": {
@@ -2954,10 +2954,10 @@
     "role": "Doge",
     "nickname": "",
     "aliases": [],
-    "summary": "Doge of the Republic of Venice between 1556 and 1559. The office was elective: the dogeship marks institutional continuity, not family ownership of the Venetian territories.",
+    "summary": "Doge of the Republic of Venice from 1556 to 1559. The office was elective: his term shows institutional continuity but does not imply family ownership of the Venetian territories.",
     "sections": [],
     "governmentNotes": {
-      "Cargo electivo de la República de Venecia, no señorío familiar.": "Elective position of the Republic of Venice, not family lordship."
+      "Cargo electivo de la República de Venecia, no señorío familiar.": "An elective office of the Republic of Venice, not a family lordship."
     }
   },
   "MUJERX3": {
@@ -2967,7 +2967,7 @@
     "aliases": [
       "Mujer X (Madre de Leonor)"
     ],
-    "summary": "Noble. Associated with Castile.",
+    "summary": "Noble. Her life was linked to Castile.",
     "sections": []
   },
   "ENGELBREKT": {
@@ -2975,10 +2975,10 @@
     "role": "Regent",
     "nickname": "",
     "aliases": [],
-    "summary": "Noble mining man who led the Swedish revolt against Erica of Pomerania in 1434. Elected captain of the kingdom in 1435, he was killed in 1436.",
+    "summary": "A mining nobleman who led the Swedish revolt against Erik of Pomerania in 1434. Elected captain of the realm in 1435, he was murdered in 1436.",
     "sections": [],
     "governmentNotes": {
-      "Rikshövitsman durante la rebelión contra Erik; gobierno compartido con Karl Knutsson en 1436. La trama expresa control disputado y no ocupación uniforme de todas las fortalezas.": "Rikshövitsman during the rebellion against Erik; government shared with Karl Knutsson in 1436. The plot expresses disputed control and not uniform occupation of all strengths."
+      "Rikshövitsman durante la rebelión contra Erik; gobierno compartido con Karl Knutsson en 1436. La trama expresa control disputado y no ocupación uniforme de todas las fortalezas.": "Rikshövitsman during the rebellion against Erik; government shared with Karl Knutsson in 1436. The hatching shows disputed control, not uniform occupation of every fortress."
     }
   },
   "SOPHIASOMMERSCHENBURG": {
@@ -2986,7 +2986,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort of the Sommerschenburg dynasty. Associated with Thuringia.",
+    "summary": "Consort from the House of Sommerschenburg. Her life was linked to Thuringia.",
     "sections": []
   },
   "BERENICEDELLACIAIA": {
@@ -2994,7 +2994,7 @@
     "role": "Noble",
     "nickname": "",
     "aliases": [],
-    "summary": "Noble of the Della Ciaia dynasty. Associated with Siena.",
+    "summary": "Member of the House of Della Ciaia. Her life was linked to Siena.",
     "sections": []
   },
   "IVAN2SMILETSBUL": {
@@ -3002,7 +3002,7 @@
     "role": "Tsar",
     "nickname": "",
     "aliases": [],
-    "summary": "Tsar of Bulgaria, 1298–1299. Tsar of the Smits dynasty.",
+    "summary": "Tsar of Bulgaria, 1298–1299. Member of the Smilets dynasty.",
     "sections": []
   },
   "ULIANAFEODOROVNA": {
@@ -3010,7 +3010,7 @@
     "role": "Consort",
     "nickname": "",
     "aliases": [],
-    "summary": "Consort. Associated with Russia.",
+    "summary": "Consort. Her life was linked to Russia.",
     "sections": []
   },
   "MARCANTONIO_TREVISAN_DOGE": {
@@ -3018,10 +3018,10 @@
     "role": "Doge",
     "nickname": "",
     "aliases": [],
-    "summary": "Doge of the Republic of Venice between 1553 and 1554. The office was elective: the dogeship marks institutional continuity, not family ownership of the Venetian territories.",
+    "summary": "Doge of the Republic of Venice from 1553 to 1554. The office was elective: his term shows institutional continuity but does not imply family ownership of the Venetian territories.",
     "sections": [],
     "governmentNotes": {
-      "Cargo electivo de la República de Venecia, no señorío familiar.": "Elective position of the Republic of Venice, not family lordship."
+      "Cargo electivo de la República de Venecia, no señorío familiar.": "An elective office of the Republic of Venice, not a family lordship."
     }
   },
   "ANDREA_VENDRAMIN_DOGE": {
@@ -3029,10 +3029,10 @@
     "role": "Doge",
     "nickname": "",
     "aliases": [],
-    "summary": "Doge of the Republic of Venice between 1476 and 1478. The office was elective: the dogeship marks institutional continuity, not family ownership of the Venetian territories.",
+    "summary": "Doge of the Republic of Venice from 1476 to 1478. The office was elective: his term shows institutional continuity but does not imply family ownership of the Venetian territories.",
     "sections": [],
     "governmentNotes": {
-      "Cargo electivo de la República de Venecia, no señorío familiar.": "Elective position of the Republic of Venice, not family lordship."
+      "Cargo electivo de la República de Venecia, no señorío familiar.": "An elective office of the Republic of Venice, not a family lordship."
     }
   },
   "FRANCESCO_DONA_DOGE": {
@@ -3040,10 +3040,10 @@
     "role": "Doge",
     "nickname": "",
     "aliases": [],
-    "summary": "Doge of the Republic of Venice between 1545 and 1553. The office was elective: the dogeship marks institutional continuity, not family ownership of the Venetian territories.",
+    "summary": "Doge of the Republic of Venice from 1545 to 1553. The office was elective: his term shows institutional continuity but does not imply family ownership of the Venetian territories.",
     "sections": [],
     "governmentNotes": {
-      "Cargo electivo de la República de Venecia, no señorío familiar.": "Elective position of the Republic of Venice, not family lordship."
+      "Cargo electivo de la República de Venecia, no señorío familiar.": "An elective office of the Republic of Venice, not a family lordship."
     }
   },
   "STEFAN1MOLD": {
@@ -3051,10 +3051,10 @@
     "role": "Voivode",
     "nickname": "",
     "aliases": [],
-    "summary": "Voivode of Moldavia, 1394-1399. Voivode.",
+    "summary": "Voivode of Moldavia, 1394–1399.",
     "sections": [],
     "governmentNotes": {
-      "Sucesor de Roman I documentado por la cronología y emisiones monetarias. No se infieren fechas vitales ni parentescos.": "Roman I's successor documented by the chronology and monetary emissions. No life dates or parentheses are inferred."
+      "Sucesor de Roman I documentado por la cronología y emisiones monetarias. No se infieren fechas vitales ni parentescos.": "Successor of Roman I, documented by the chronology and by coinage. No dates of birth or death and no family ties are inferred."
     }
   },
   "ALLEGRAMORI": {
@@ -3062,7 +3062,7 @@
     "role": "Noble",
     "nickname": "",
     "aliases": [],
-    "summary": "Noble of the Mori Castellano dynasty. Associated with Brescia and Rimini.",
+    "summary": "Member of the House of Mori Castellano. Her life was linked to Brescia and Rimini.",
     "sections": []
   },
   "ALEXANDRU2MIRCEA": {
@@ -3070,10 +3070,10 @@
     "role": "Voivode",
     "nickname": "",
     "aliases": [],
-    "summary": "Voivode of Wallachia, 1568-1577. Voivode.",
+    "summary": "Voivode of Wallachia, 1568–1577.",
     "sections": [],
     "governmentNotes": {
-      "Gobierno propio del principado; el tributo y la intervención exterior no equivalen a administración provincial otomana. Los relevos del mismo año se conservan en la escala anual. La breve deposición de 1574 se distingue como control disputado.": "Government of the principality; tribute and external intervention do not amount to Ottoman provincial administration. The same year's relays are kept on the annual scale. The short deposition of 1574 is distinguished as a disputed control."
+      "Gobierno propio del principado; el tributo y la intervención exterior no equivalen a administración provincial otomana. Los relevos del mismo año se conservan en la escala anual. La breve deposición de 1574 se distingue como control disputado.": "The principality had its own government; tribute and external intervention do not amount to Ottoman provincial administration. Changes of ruler within the same year are kept at annual scale. The brief deposition of 1574 is marked as disputed control."
     }
   },
   "JOHN3VATATZES": {
@@ -3081,7 +3081,7 @@
     "role": "Emperor",
     "nickname": "the Merciful",
     "aliases": [],
-    "summary": "Emperor of Nicea since 1221. It expanded the Empire of Nicaea in Asia Minor and the Balkans and prepared for the recovery of Constantinople. The Orthodox Church will venerate him as a saint.",
+    "summary": "Emperor of Nicaea from 1221. He expanded the Nicaean state in Asia Minor and the Balkans and paved the way for the recovery of Constantinople. The Orthodox Church venerates him as a saint.",
     "sections": []
   },
   "LEONTOMSA": {
@@ -3089,10 +3089,10 @@
     "role": "Voivode",
     "nickname": "",
     "aliases": [],
-    "summary": "Voivode of Wallachia, 1629-1632. Voivode.",
+    "summary": "Voivode of Wallachia, 1629–1632.",
     "sections": [],
     "governmentNotes": {
-      "Gobierno propio del principado. La relación tributaria con la Puerta y la intervención de potencias vecinas no convierten este mandato en administración provincial otomana. Los relevos ocurridos dentro del mismo año pueden mostrar más de una autoridad.": "Government of the principality. The tax relationship with the Gate and the intervention of neighbouring powers do not turn this mandate into Ottoman provincial administration. Releases that occurred within the same year may show more than one authority."
+      "Gobierno propio del principado. La relación tributaria con la Puerta y la intervención de potencias vecinas no convierten este mandato en administración provincial otomana. Los relevos ocurridos dentro del mismo año pueden mostrar más de una autoridad.": "The principality had its own government. Its tributary relationship with the Porte and the intervention of neighbouring powers do not turn this rule into Ottoman provincial administration. Changes within the same year may show more than one authority."
     }
   },
   "FILIPPUSBAGLER": {
@@ -3100,7 +3100,7 @@
     "role": "King",
     "nickname": "",
     "aliases": [],
-    "summary": "King of Norway, 1207-1217 (rival). King.",
+    "summary": "King of Norway, 1207–1217 (rival claimant).",
     "sections": [],
     "governmentNotes": {
       "Rey bagler durante la guerra civil; no se sustituye por él al rey birkebeiner ni se le asigna soberanía exclusiva sobre toda Noruega.": "King bagler during the civil war; he is not replaced by King Birkebeiner or given exclusive sovereignty over all Norway."
@@ -3111,10 +3111,10 @@
     "role": "Judge",
     "nickname": "",
     "aliases": [],
-    "summary": "Judge of Cagliari Judicate, 1214-1232. Judge.",
+    "summary": "Judge of Cagliari, 1214–1232.",
     "sections": [],
     "governmentNotes": {
-      "Mandato judicial con coautoridades y fuertes intervenciones pisanos; 1232 es un extremo anual convencional, no un día de defunción documentado.": "Judicial mandate with co-authorities and strong Pisan interventions; 1232 is a conventional annual end, not a day of documented death."
+      "Mandato judicial con coautoridades y fuertes intervenciones pisanos; 1232 es un extremo anual convencional, no un día de defunción documentado.": "Rule as judge, with co-authorities and strong Pisan intervention; 1232 is a conventional annual limit, not a documented day of death."
     }
   },
   "MIHAIL1WAL": {
@@ -3122,10 +3122,10 @@
     "role": "Voivode",
     "nickname": "",
     "aliases": [],
-    "summary": "Voivode of Wallachia, 1418-1420. Voivode.",
+    "summary": "Voivode of Wallachia, 1418–1420.",
     "sections": [],
     "governmentNotes": {
-      "Gobierno propio del principado; el tributo y la intervención exterior no equivalen a administración provincial otomana. Los relevos del mismo año se conservan en la escala anual.": "Government of the principality; tribute and external intervention do not amount to Ottoman provincial administration. The same year's relays are kept on the annual scale."
+      "Gobierno propio del principado; el tributo y la intervención exterior no equivalen a administración provincial otomana. Los relevos del mismo año se conservan en la escala anual.": "The principality had its own government; tribute and external intervention do not amount to Ottoman provincial administration. Changes of ruler within the same year are kept at annual scale."
     }
   },
   "ALEXANDRUALDEA": {
@@ -3133,10 +3133,10 @@
     "role": "Voivode",
     "nickname": "",
     "aliases": [],
-    "summary": "Voivode of Wallachia, 1431-1436. Voivode.",
+    "summary": "Voivode of Wallachia, 1431–1436.",
     "sections": [],
     "governmentNotes": {
-      "Gobierno propio del principado; el tributo y la intervención exterior no equivalen a administración provincial otomana. Los relevos del mismo año se conservan en la escala anual.": "Government of the principality; tribute and external intervention do not amount to Ottoman provincial administration. The same year's relays are kept on the annual scale."
+      "Gobierno propio del principado; el tributo y la intervención exterior no equivalen a administración provincial otomana. Los relevos del mismo año se conservan en la escala anual.": "The principality had its own government; tribute and external intervention do not amount to Ottoman provincial administration. Changes of ruler within the same year are kept at annual scale."
     }
   },
   "PETRUCERCEL": {
@@ -3144,10 +3144,10 @@
     "role": "Voivode",
     "nickname": "",
     "aliases": [],
-    "summary": "Voivode of Wallachia, 1583-1585. Voivode.",
+    "summary": "Voivode of Wallachia, 1583–1585.",
     "sections": [],
     "governmentNotes": {
-      "Gobierno propio del principado; el tributo y la intervención exterior no equivalen a administración provincial otomana. Los relevos del mismo año se conservan en la escala anual.": "Government of the principality; tribute and external intervention do not amount to Ottoman provincial administration. The same year's relays are kept on the annual scale."
+      "Gobierno propio del principado; el tributo y la intervención exterior no equivalen a administración provincial otomana. Los relevos del mismo año se conservan en la escala anual.": "The principality had its own government; tribute and external intervention do not amount to Ottoman provincial administration. Changes of ruler within the same year are kept at annual scale."
     }
   },
   "CHAKABUL": {
@@ -3155,10 +3155,10 @@
     "role": "Tsar",
     "nickname": "",
     "aliases": [],
-    "summary": "Tsar of Bulgaria, 1299–1300. Tsar of the Borjigin dynasty.",
+    "summary": "Tsar of Bulgaria, 1299–1300. Member of the Borjigin dynasty.",
     "sections": [],
     "governmentNotes": {
-      "Gobierno breve en Tarnovo; la condición regia y su cronología se discuten. No ampliar el ámbito a todo el zarato.": "Short government in Tarnovo; the status of the region and its chronology are discussed. Do not extend the scope to the whole zarate."
+      "Gobierno breve en Tarnovo; la condición regia y su cronología se discuten. No ampliar el ámbito a todo el zarato.": "Brief rule in Tarnovo; his royal status and its chronology are debated. His sphere should not be extended to the whole tsardom."
     }
   },
   "MARIANO5ARBOREA": {
@@ -3166,7 +3166,7 @@
     "role": "Judge",
     "nickname": "",
     "aliases": [],
-    "summary": "Judge of Arborea Judicate, 1387-1407. Judge.",
+    "summary": "Judge of Arborea, 1387–1407.",
     "sections": []
   },
   "UGONE2ARBOREA": {
@@ -3174,7 +3174,7 @@
     "role": "Judge",
     "nickname": "",
     "aliases": [],
-    "summary": "Judge of Arborea Judicate, 1321-1335. Judge.",
+    "summary": "Judge of Arborea, 1321–1335.",
     "sections": []
   }
 }

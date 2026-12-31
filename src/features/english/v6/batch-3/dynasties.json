@@ -1792,7 +1792,7 @@
           "titulo": "King",
           "clase": "reign",
           "condicion": "cash",
-          "nota": "Chronologies 1534-1558 are also documented; 1527-1556 are adopted.",
+          "nota": "Chronologies of 1534–1558 are also documented; 1527–1556 is adopted here.",
           "persona": {
             "id": "LUARSAB1KARTLI",
             "nombre": "Luarsab I of Kartli",
@@ -11706,7 +11706,7 @@
           "titulo": "Count",
           "clase": "county",
           "condicion": "cash",
-          "nota": "Succeeded his brother Peter; his son Louis followed him in 1365.",
+          "nota": "He succeeded his brother Peter; his son Louis followed him in 1365.",
           "persona": {
             "id": "JAIMEFADRIQUE",
             "nombre": "James Fadrique",
@@ -11786,7 +11786,7 @@
           "titulo": "Vicar General",
           "clase": "government",
           "condicion": "Government",
-          "nota": "Confirmed by Peter IV in the chapters of Athens, by joining the duchies to the Crown.",
+          "nota": "Confirmed by Peter IV in the Capitulations of Athens, when the duchies were united to the Crown.",
           "soberano": "PEDRO4ARAG",
           "persona": {
             "id": "LUISFADRIQUE",
@@ -11807,7 +11807,7 @@
           "titulo": "Vicar General",
           "clase": "government",
           "condicion": "Government",
-          "nota": "Confirmed by Peter IV in the chapters of Athens.",
+          "nota": "Confirmed by Peter IV in the Capitulations of Athens.",
           "soberano": "PEDRO4ARAG",
           "persona": {
             "id": "LUISFADRIQUE",
@@ -11828,7 +11828,7 @@
           "titulo": "Countess",
           "clase": "county",
           "condicion": "cash",
-          "nota": "Last Countess: Bayaceto I occupied Salona in 1394.",
+          "nota": "The last countess: Bayezid I occupied Salona in 1394.",
           "persona": {
             "id": "MARIAFADRIQUE",
             "nombre": "Maria Fadrique",
@@ -15296,7 +15296,7 @@
           "titulo": "Dogo",
           "clase": "government",
           "condicion": "cash",
-          "nota": "Elective Magistrate of the Republic of Venice; the domains drawn belong to the Republic, not to the personal inheritance of the Dogo.",
+          "nota": "Elective office of the Republic of Venice; the territories shown belong to the Republic, not to the doge’s personal patrimony.",
           "persona": {
             "id": "TOMMOCENIGODOGE",
             "nombre": "Tommaso Mocenigo",
@@ -15315,7 +15315,7 @@
           "titulo": "Dogo",
           "clase": "government",
           "condicion": "cash",
-          "nota": "Elective position of the Republic of Venice, not family lordship.",
+          "nota": "An elective office of the Republic of Venice, not a family lordship.",
           "persona": {
             "id": "PIETRO_MOCENIGO_DOGE",
             "nombre": "Pietro Mocenigo",
@@ -15332,7 +15332,7 @@
           "titulo": "Dogo",
           "clase": "government",
           "condicion": "cash",
-          "nota": "Elective position of the Republic of Venice, not family lordship.",
+          "nota": "An elective office of the Republic of Venice, not a family lordship.",
           "persona": {
             "id": "GIOVANNI_MOCENIGO_DOGE",
             "nombre": "Giovanni Mocenigo",
@@ -15349,7 +15349,7 @@
           "titulo": "Dogo",
           "clase": "government",
           "condicion": "cash",
-          "nota": "Elective position of the Republic of Venice, not family lordship.",
+          "nota": "An elective office of the Republic of Venice, not a family lordship.",
           "persona": {
             "id": "ALVISE_MOCENIGO_I_DOGE",
             "nombre": "Alvise I Mocenigo",
@@ -16123,7 +16123,7 @@
           "titulo": "Dogo",
           "clase": "government",
           "condicion": "cash",
-          "nota": "Elective position of the Republic of Venice, not family lordship.",
+          "nota": "An elective office of the Republic of Venice, not a family lordship.",
           "persona": {
             "id": "MARCO_BARBARIGO_DOGE",
             "nombre": "Marco Barbarigo",
@@ -16140,7 +16140,7 @@
           "titulo": "Dogo",
           "clase": "government",
           "condicion": "cash",
-          "nota": "Elective Magistrate of the Republic of Venice; the domains drawn belong to the Republic, not to the personal inheritance of the Dogo.",
+          "nota": "Elective office of the Republic of Venice; the territories shown belong to the Republic, not to the doge’s personal patrimony.",
           "persona": {
             "id": "AGOBAREDOGE",
             "nombre": "Agostino Barbarigo",
@@ -17377,7 +17377,7 @@
           "titulo": "Count",
           "clase": "county",
           "condicion": "jure uxoris",
-          "nota": "For her marriage to Countess Sibila in 1297.",
+          "nota": "Through his marriage to Countess Sibylla in 1297.",
           "persona": {
             "id": "HUGO1PALLARS",
             "nombre": "Hugh I de Pallars",
@@ -17454,7 +17454,7 @@
           "titulo": "Dogo",
           "clase": "government",
           "condicion": "cash",
-          "nota": "Elective Magistrate of the Republic of Venice; the domains drawn belong to the Republic, not to the personal inheritance of the Dogo.",
+          "nota": "Elective office of the Republic of Venice; the territories shown belong to the Republic, not to the doge’s personal patrimony.",
           "persona": {
             "id": "FRANFOSCARIDOGE",
             "nombre": "Francesco Foscari",
@@ -17532,7 +17532,7 @@
           "titulo": "Count",
           "clase": "county",
           "condicion": "cash",
-          "nota": "He left the county to his niece Teresa de Enguza.",
+          "nota": "He left the county to his niece Teresa of Entenza.",
           "persona": {
             "id": "ERMENGOL10URGEL",
             "nombre": "Ermengol X de Urgell",
@@ -17609,7 +17609,7 @@
           "titulo": "Countess",
           "clase": "county",
           "condicion": "co-ruler",
-          "nota": "Likely rights shared with your child since 1393.",
+          "nota": "Hereditary rights shared with her son from 1393.",
           "persona": {
             "id": "CATALINAVENDOME",
             "nombre": "Catherine of Vendôme",
@@ -17833,7 +17833,7 @@
           "titulo": "Dogo",
           "clase": "government",
           "condicion": "cash",
-          "nota": "Elective position of the Republic of Venice, not family lordship.",
+          "nota": "An elective office of the Republic of Venice, not a family lordship.",
           "persona": {
             "id": "PASQUALE_MALIPIERO_DOGE",
             "nombre": "Pasquale Malipiero",
@@ -18578,7 +18578,7 @@
           "titulo": "Dogo",
           "clase": "government",
           "condicion": "cash",
-          "nota": "Elective position of the Republic of Venice, not family lordship.",
+          "nota": "An elective office of the Republic of Venice, not a family lordship.",
           "persona": {
             "id": "NICOLO_TRON_DOGE",
             "nombre": "Nicolò Tron",

@@ -85,11 +85,11 @@ export const IBERIAN_ENGLISH_PROFILES = {
   },
   "ALF3POR": {
     "name": "Afonso III of Portugal",
-    "nickname": "the Boulonnais",
+    "nickname": "of Boulogne",
     "summary": "His reign completed the Portuguese conquest of the Algarve. Territorial consolidation and the strengthening of royal authority coexisted with conflicts with the Church.",
     "role": "King of Portugal",
     "aliases": [
-      "Afonso the Boulonnais",
+      "Afonso of Boulogne",
       "Afonso of Boulogne",
       "Alfonso III of Portugal"
     ]
@@ -1082,6 +1082,6 @@ export const IBERIAN_ENGLISH_PROFILES = {
   "IBNHUDMURCIA": {
     "name": "Muhammad ibn Hud",
     "summary": "Hudid emir in al-Andalus from 1228 to 1238.",
-    "role": "Emir in al-Andalus"
+    "role": "Emir of al-Andalus"
   }
 };

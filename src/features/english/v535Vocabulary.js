@@ -36,7 +36,7 @@ export const V535_LABELS = {
   'Corona de Castilla':'Crown of Castile', 'Corona de Aragón':'Crown of Aragon', 'Estados borgoñones':'Burgundian State', 'Sacro Imperio (Alemania)':'Holy Roman Empire (Germany)', 'Países Bajos habsbúrgicos':'Habsburg Netherlands', 'Monarquía prusiana':'Prussian monarchy',
   // Scopes of individual governments, also used by earlier profiles.
   'Alta Navarra tras la conquista':'Upper Navarre after the conquest', 'Dinastía Albret-Borbón; Baja Navarra tras la conquista':'Albret-Bourbon dynasty; Lower Navarre after the conquest',
-  'Ocupación imperial de los núcleos de Neuburg y Burglengenfeld':'Imperial occupation of the Neuburg and Burglengenfeld cores',
+  'Ocupación imperial de los núcleos de Neuburg y Burglengenfeld':'Imperial occupation of the centres of Neuburg and Burglengenfeld',
   'Núcleos reales de Brno y Olomouc; autoridad regional del margraviato, distinta de toda la geografía del título bohemio':'Royal centres of Brno and Olomouc; regional authority over the margraviate, distinct from the full geography of the Bohemian title',
   'Soberanía superior de la Corona de Bohemia sobre los ducados silesianos; no propiedad ducal directa':'Overlordship of the Bohemian crown over the Silesian duchies; not direct ducal possession',
   'Olomouc; capitulación de diciembre de 1741 y ocupación de 1742':'Olomouc; capitulation of December 1741 and occupation in 1742',
