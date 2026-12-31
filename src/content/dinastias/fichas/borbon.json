@@ -98,7 +98,9 @@
    ],
    "miembros": [
     "ANABORBMARCH",
-    "CHARLOTTEBOURBONORANGE"
+    "CHARLOTTEBOURBONORANGE",
+    "MARIAESTOUTEVILLE",
+    "MARIAMONTPENSIER"
    ],
    "de": "duques",
    "texto": "Línea de Jaime I, hijo menor de Luis I. Juan I obtuvo Vendôme por matrimonio y de esa herencia salió Antonio de Borbón, rey consorte de Navarra.",
@@ -155,12 +157,9 @@
    "raices": [
     "FELIPE1ORLEANS"
    ],
-   "miembros": [
-    "LUISAISABELORL"
-   ],
    "de": "francia",
-   "texto": "Línea de Felipe I, hermano de Luis XIV. Felipe II fue regente de Francia durante la minoría de Luis XV.",
-   "text": "The line of Philip I, brother of Louis XIV. Philip II was regent of France during the minority of Louis XV."
+   "texto": "Línea de Felipe I, hermano de Luis XIV. Felipe II fue regente de Francia durante la minoría de Luis XV y Luis Felipe I, último rey de Francia, abdicó en 1848.",
+   "text": "The line of Philip I, brother of Louis XIV. Philip II was regent of France during the minority of Louis XV, and Louis Philippe I, the last king of France, abdicated in 1848."
   },
   {
    "id": "espana",
@@ -186,6 +185,9 @@
    "hasta": 1861,
    "raices": [
     "FERN4NAP"
+   ],
+   "miembros": [
+    "MARIACAROLINABERRY"
    ],
    "de": "espana",
    "texto": "Carlos, hijo de Felipe V, dejó los reinos del sur a su hijo Fernando IV en 1759, al heredar España.",
