@@ -44,7 +44,7 @@ const WITHOUT_EARLY_CARTOGRAPHY=new Set(['OTTO2BRAND|Brandeburgo','MATEO1LORENA|
  // The Polish partitions predate the reviewed ducal geography of 1200.
  'CASIMIRO2POL|Ducado de Cracovia', 'CASIMIRO2POL|Ducado de Sandomierz', 'LESZEKBLANCO|Ducado de Cracovia', 'LESZEKBLANCO|Ducado de Sandomierz', 'MIESZKO3POL|Ducado de Cracovia', 'MIESZKO3POL|Ducado de Gran Polonia', 'WLADYSLAW2EXILIO|Ducado de Cracovia',
  'BOLESLAO4POL|Mazovia', 'BOLESLAO4POL|Ducado de Cracovia',
- // v17-03 · Neither has the county of Albon (Beatrice and Hugh III of Burgundy, her husband) before 1200.
+ // v17-03 · Neither has the county of Albon (Beatrice and Hugh III of Burgundy, her husband) before 1200, nor the county of Valois of the Vermandois.
  'BEATRIZALBON|Delfinado','HUGO3BORG|Delfinado','LEONORVERM|Valois','ISABELVERM|Valois','RAUL2VERM|Valois','RAUL1VERM|Valois']);
 // V13 · The rulers of these territories are documented before 1200, where their reviewed geometry starts.
 const TERRITORIES_FROM_1200=new Set(['Principado de Vladímir-Súzdal','Galicia-Volinia','Principado de Smolensk','Principado de Riazán','Principado de Múrom',

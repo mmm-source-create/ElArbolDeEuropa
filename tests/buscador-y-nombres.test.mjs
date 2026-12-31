@@ -52,7 +52,7 @@ test('el buscador responde a un parentesco, en los dos idiomas', () => {
   assert.deepEqual(kin('padre de Enrique IV').map(group => group.title), ['Padre de Enrique IV de Francia', 'Padre de Enrique IV de Inglaterra', 'Padre de Enrique IV de Castilla']);
   assert.match(kin('padre de Juana la Beltraneja')[0].items[0].context, /parentesco discutido/);
   assert.deepEqual(kin('madre de Voltaire').map(group => [group.title, group.total]), [['Madre de Voltaire: sin datos en el Atlas', 0]]);
-  for (const query of ['wives of Henry VIII', 'Henry VIII’s wives', "henry viii's wives", 'henry viii wives', 'esposas de Enrique VIII']) assert.deepEqual([kin(query, 'en')[0].title, kin(query, 'en')[0].total], ['Wives of Henry VIII of England', 4], query);
+  for (const query of ['wives of Henry VIII', 'Henry VIII’s wives', "henry viii's wives", 'henry viii wives', 'esposas de Enrique VIII']) assert.deepEqual([kin(query, 'en')[0].title, kin(query, 'en')[0].total], ['Wives of Henry VIII of England', 6], query);
   assert.deepEqual(kin('grandfather of Charles V', 'en')[0].items.map(item => item.context), ['Paternal grandfather · 1459–1519', 'Maternal grandfather · 1452–1516']);
 });
 test('una búsqueda corriente no pide los parentescos', () => {
