@@ -5,6 +5,7 @@ import React, {act} from 'react';
 import {JSDOM} from 'jsdom';
 import {rankedMatches} from '../src/features/search/rankedMatches.js';
 import {groupedMatches, yearItems} from '../src/features/search/searchModel.js';
+import {kinGroups, readKin, relativesOf} from '../src/features/search/kinSearch.js';
 import {SEARCH_TOOLS} from '../src/features/search/tools.js';
 import {kinLabel} from '../src/domain/genealogy/kinship.js';
 import {splitLinkedText} from '../src/domain/people/biographyLinks.js';
@@ -35,6 +36,35 @@ test('el buscador encuentra cada clase de página por su nombre', () => {
   assert.equal(first('peace of westphalia', 'en'), '/en/event/peace-of-westphalia');
   for (const locale of ['es', 'en']) assert.deepEqual([...new Set(index[locale].map(item => item.type))].sort(), ['dynasty', 'event', 'person', 'question', 'story', 'territory', 'year']);
   assert.deepEqual(rankedMatches(index.es, 'c'), []);
+});
+
+const family = read('catalogos/familia');
+const kin = (query, locale = 'es') => kinGroups(index[locale], family, readKin(query, locale), locale);
+const names = group => group.items.map(item => item.name);
+test('el buscador responde a un parentesco, en los dos idiomas', () => {
+  const [grandfathers] = kin('¿Quién fue el abuelo de Carlos 5?');
+  assert.equal(grandfathers.title, 'Abuelo de Carlos V');
+  assert.deepEqual(grandfathers.items.map(item => [item.name, item.context]), [['Maximiliano I', 'Abuelo paterno · 1459–1519'], ['Fernando II de Aragón', 'Abuelo materno · 1452–1516']]);
+  assert.deepEqual(names(kin('abuela materna de Carlos V')[0]), ['Isabel I de Castilla']);
+  assert.equal(kin('hijos de Isabel la Católica')[0].total, 5);
+  assert.deepEqual(names(kin('hermanastros de Felipe II')[0]), ['Margarita de Parma', 'Juan de Austria']);
+  assert.match(kin('cuñados de Carlos V')[0].items.find(item => item.name === 'Francisco I de Francia').context, /^Cuñado · casado con Leonor de Austria · /);
+  assert.deepEqual(kin('padre de Enrique IV').map(group => group.title), ['Padre de Enrique IV de Francia', 'Padre de Enrique IV de Inglaterra', 'Padre de Enrique IV de Castilla']);
+  assert.match(kin('padre de Juana la Beltraneja')[0].items[0].context, /parentesco discutido/);
+  assert.deepEqual(kin('madre de Voltaire').map(group => [group.title, group.total]), [['Madre de Voltaire: sin datos en el Atlas', 0]]);
+  for (const query of ['wives of Henry VIII', 'Henry VIII’s wives', "henry viii's wives", 'henry viii wives', 'esposas de Enrique VIII']) assert.deepEqual([kin(query, 'en')[0].title, kin(query, 'en')[0].total], ['Wives of Henry VIII of England', 4], query);
+  assert.deepEqual(kin('grandfather of Charles V', 'en')[0].items.map(item => item.context), ['Paternal grandfather · 1459–1519', 'Maternal grandfather · 1452–1516']);
+});
+test('una búsqueda corriente no pide los parentescos', () => {
+  for (const query of ['carlos v', 'casa de Austria', 'paz de Westfalia', 'abuelo', 'abuelo de', '1500', 'house of York']) assert.equal(readKin(query), null, query);
+  assert.deepEqual(kin('nietos de zzz'), []);
+});
+test('medios hermanos, tíos y primos salen de los padres que constan', () => {
+  // 0 grandfather, 1 father, 2 uncle, 3 mother, 4 person, 5 half brother, 6 cousin, 7 wife of the father.
+  const ties = {p: [-1, 0, 0, -1, 1, 1, 2, -1], m: [-1, -1, -1, -1, 3, 7, -1, -1], s: 'mmmfmmmf', c: [[], [3, 7], [], [], [], [], [], []], dp: {6: 'd'}, dm: {}};
+  const people = kind => relativesOf(ties, 4, kind).map(item => item.person);
+  assert.deepEqual(['halfSibling', 'uncle', 'cousin', 'stepparent', 'grandparent', 'nephew'].map(people), [[5], [2], [6], [7], [0], []]);
+  assert.equal(relativesOf(ties, 4, 'cousin')[0].doubt, 'd');
 });
 
 test('un año abre su página, si la tiene, y Europa en el mapa', () => {
@@ -107,6 +137,24 @@ test('Ctrl K abre el buscador, las flechas recorren los resultados y Escape lo c
   assert.equal(input.getAttribute('aria-activedescendant'), chosen.id);
   await act(async () => document.querySelector('.site-search').dispatchEvent(new Event('cancel', {cancelable: true})));
   assert.equal(document.querySelector('.site-search'), null);
+});
+
+test('los lazos de familia se descargan solo al preguntar por un pariente', async () => {
+  const asked = [], real = globalThis.fetch;
+  globalThis.fetch = url => { asked.push(String(url)); return real(url); };
+  try {
+    const {default: SearchDialog} = await import('../src/features/search/SearchDialog.jsx');
+    await mount(React.createElement(SearchDialog, {locale: 'es', close() {}}));
+    const input = document.querySelector('.site-search input');
+    const type = value => act(async () => { Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype, 'value').set.call(input, value); input.dispatchEvent(new Event('input', {bubbles: true})); });
+    await type('carlos v');
+    await until(() => document.querySelector('.site-search [role=option][href="/es/persona/carlos-v"]'));
+    assert.ok(!asked.some(url => url.includes('familia')));
+    await type('abuelo de carlos v');
+    await until(() => document.querySelector('.site-search h2')?.textContent === 'Abuelo de Carlos V');
+    assert.equal(document.querySelectorAll('.site-search [role=option]').length, 2);
+    assert.equal(asked.filter(url => url.includes('familia')).length, 1);
+  } finally { globalThis.fetch = real; }
 });
 
 const pointer = (type, target, pointerType, init = {}) => { const event = new MouseEvent(type, {bubbles: true, cancelable: true, ...init}); Object.defineProperty(event, 'pointerType', {value: pointerType}); target.dispatchEvent(event); return event; };

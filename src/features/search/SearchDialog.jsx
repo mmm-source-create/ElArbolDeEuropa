@@ -3,15 +3,16 @@ import {ArrowRight, BookOpen, ChartColumn, CalendarDays, CircleHelp, Crown, GitB
 import {loadJsonAsset} from '../../utils/loadAsset.js';
 import SITE_META from '../../generated/siteMeta.json' with {type: 'json'};
 import {groupedMatches} from './searchModel.js';
+import {kinGroups, readKin} from './kinSearch.js';
 import {SEARCH_TOOLS} from './tools.js';
 import './search.css';
 
 const COPY = {
-  es: {title: 'Buscar en toda la web', placeholder: 'Un nombre, un lugar, un año…', close: 'Cerrar', clear: 'Borrar', loading: 'Buscando…', error: 'No se pudo cargar el buscador.', retry: 'Reintentar',
+  es: {title: 'Buscar en toda la web', placeholder: 'Un nombre, un lugar, un año…', kin: 'También por parentesco:', examples: ['Abuelos de Carlos V', 'Hijos de Isabel la Católica'], close: 'Cerrar', clear: 'Borrar', loading: 'Buscando…', error: 'No se pudo cargar el buscador.', retry: 'Reintentar',
     empty: 'Sin resultados. Prueba con otra forma del nombre.', count: n => `${n} ${n === 1 ? 'resultado' : 'resultados'}`, move: 'moverse', open: 'abrir', leave: 'cerrar',
     types: {person: 'Personas', dynasty: 'Dinastías', territory: 'Territorios', event: 'Acontecimientos', story: 'Historias', question: 'Preguntas', year: 'Años', tool: 'Herramientas del Atlas'},
     all: {person: ['Ver todas las personas', '/es/personas'], dynasty: ['Ver todas las dinastías', '/es/dinastias'], territory: ['Ver todos los territorios', '/es/territorios']}},
-  en: {title: 'Search the whole site', placeholder: 'A name, a place, a year…', close: 'Close', clear: 'Clear', loading: 'Searching…', error: 'Search could not load.', retry: 'Try again',
+  en: {title: 'Search the whole site', placeholder: 'A name, a place, a year…', kin: 'Relatives too:', examples: ['Grandparents of Charles V', 'Philip II’s wives'], close: 'Close', clear: 'Clear', loading: 'Searching…', error: 'Search could not load.', retry: 'Try again',
     empty: 'No results. Try another form of the name.', count: n => `${n} ${n === 1 ? 'result' : 'results'}`, move: 'move', open: 'open', leave: 'close',
     types: {person: 'People', dynasty: 'Dynasties', territory: 'Territories', event: 'Events', story: 'Stories', question: 'Questions', year: 'Years', tool: 'Atlas tools'},
     all: {person: ['See all the people', '/en/people'], dynasty: ['See all the dynasties', '/en/dynasties'], territory: ['See all the territories', '/en/territories']}},
@@ -38,13 +39,24 @@ export default function SearchDialog({locale = 'es', close}) {
     return () => { cancelled = true; };
   }, [en, attempt]);
 
-  const groups = useMemo(() => searching ? groupedMatches(items || [], asked, {locale: en ? 'en' : 'es', tools}) : [{type: 'tool', total: tools.length, items: tools}], [items, asked, searching, en, tools]);
+  // The family ties are downloaded only when a relative is asked for: «abuelo de Carlos V».
+  const relative = useMemo(() => readKin(asked, en ? 'en' : 'es'), [asked, en]), wantsFamily = Boolean(relative);
+  const [family, setFamily] = useState(null), [noFamily, setNoFamily] = useState(false), broken = failed || (wantsFamily && noFamily);
+  useEffect(() => {
+    if (!wantsFamily) return;
+    let cancelled = false;
+    setNoFamily(false);
+    loadJsonAsset(`/catalogos/familia.json?v=${encodeURIComponent(SITE_META.buildVersion)}`).then(data => { if (!cancelled) setFamily(data); }).catch(() => { if (!cancelled) setNoFamily(true); });
+    return () => { cancelled = true; };
+  }, [wantsFamily, attempt]);
+
+  const groups = useMemo(() => searching ? [...kinGroups(items || [], family, relative, en ? 'en' : 'es'), ...groupedMatches(items || [], asked, {locale: en ? 'en' : 'es', tools})] : [{type: 'tool', total: tools.length, items: tools}], [items, asked, searching, en, tools, family, relative]);
   // The rows in the order in which they are read: the arrows go through them.
   const rows = useMemo(() => groups.flatMap(group => {
     const all = copy.all[group.type], more = searching && all && group.total > group.items.length;
     return [...group.items.map(item => ({group: group.type, item, path: item.path})), ...(more ? [{group: group.type, all: all[0], path: `${all[1]}?q=${encodeURIComponent(asked.trim())}`}] : [])];
   }), [groups, copy, searching, asked]);
-  const total = groups.reduce((sum, group) => sum + group.total, 0), waiting = searching && !items && !failed;
+  const total = groups.reduce((sum, group) => sum + group.total, 0), waiting = searching && (!items || (wantsFamily && !family)) && !broken;
   const chosen = Math.min(active, rows.length - 1);
   useEffect(() => { setActive(0); list.current?.scrollTo?.({top: 0}); }, [asked]);
 
@@ -75,11 +87,12 @@ export default function SearchDialog({locale = 'es', close}) {
         <button type="button" className="site-search-close" aria-label={copy.close} onClick={close}><X size={20} strokeWidth={1.65} aria-hidden="true"/></button>
       </div>
       <div className="site-search-results" ref={list} aria-busy={waiting}>
-        <p role="status" className={failed || waiting || (searching && !rows.length) ? 'site-search-note' : 'site-search-status'}>{failed ? copy.error : waiting ? copy.loading : !searching ? '' : rows.length ? copy.count(total) : copy.empty}</p>
-        {failed && <button type="button" className="site-search-retry" onClick={() => setAttempt(value => value + 1)}>{copy.retry}</button>}
+        <p role="status" className={broken || waiting || (searching && !rows.length) ? 'site-search-note' : 'site-search-status'}>{broken ? copy.error : waiting ? copy.loading : !searching ? '' : rows.length ? copy.count(total) : copy.empty}</p>
+        {broken && <button type="button" className="site-search-retry" onClick={() => setAttempt(value => value + 1)}>{copy.retry}</button>}
+        {!searching && <p className="site-search-kin">{copy.kin} {copy.examples.map(example => <button type="button" key={example} onClick={() => { setQuery(example); input.current.focus(); }}>{example}</button>)}</p>}
         <div role="listbox" id={`${id}-list`} aria-label={copy.title}>
           {!waiting && groups.map(group => <div role="group" key={group.type} aria-labelledby={`${id}-${group.type}`}>
-            <h2 id={`${id}-${group.type}`}>{copy.types[group.type]}</h2>
+            <h2 id={`${id}-${group.type}`}>{group.title || copy.types[group.type]}</h2>
             {rows.filter(entry => entry.group === group.type).map(({item, all, path}) => {
               row += 1;
               const own = row;
