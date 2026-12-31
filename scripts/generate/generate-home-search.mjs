@@ -1,5 +1,6 @@
 // The index of the search of the site (src/features/search) and of the box of the home page, in
-// public/catalogos/search-<language>.json: names and addresses only, never the records. The people whom the
+// public/catalogos/search-<language>.json: names and addresses only, never the records. The family ties, for searches such
+// as «abuelo de Carlos V», go apart in familia.json, which the browser asks for only then. The people whom the
 // other biographies and stories mention most go first, and that order settles equal matches («Isabel»). Runs last among the pages, whose catalogues it reads.
 import '../../src/features/public/tables/all.js';
 import fs from 'node:fs/promises';
@@ -8,6 +9,8 @@ import {dynastyAliasesFor} from '../../src/data/dynastyNames.js';
 import {collectionLabels} from '../../src/features/stories/storyThemes.js';
 import {shortLife} from '../../src/domain/time/shortLife.js';
 import {smallPortrait} from '../../src/features/public/portraitEntry.js';
+import {sexIndex} from '../../src/domain/genealogy/kinship.js';
+import {listaConyuges} from '../../src/domain/genealogy/relations.js';
 import {armsOf} from '../../src/components/armsOf.js';
 import {armsImage} from '../../src/components/armsImage.js';
 import {TERRITORY_CLASSES, territoryLabel} from '../../src/features/public/territoryCatalog.js';
@@ -47,8 +50,25 @@ async function index(locale) {
     ...(await items('europa-por-anos', 'europe-by-year')).map(y => entry({name: y.nombre, path: y.path, type: 'year', year: y.anio, context: en ? `${y.estados} states and lands on the map` : `${y.estados} Estados y tierras en el mapa`})),
   ];
 }
+// Father, mother, spouses (each couple once) and man or woman, by the place of each person in the index, the same in both
+// languages. `dp` and `dm`: a father or a mother that is disputed (d) or only inferred (i).
+async function family() {
+  const slugs = new Map((await read('catalogos/personas')).items.map(p => [p.id, p.slug])), ids = [...slugs.keys()].toSorted((a, b) => weights.get(b) - weights.get(a));
+  const place = new Map(ids.map((id, i) => [id, i])), sex = sexIndex(PERSONAS), other = {m: 'f', f: 'm'};
+  const spouses = id => listaConyuges(byId.get(id)).filter(spouse => place.has(spouse));
+  const parents = field => ids.map(id => place.get(byId.get(id)[field]) ?? -1), doubts = {Padre: {}, Madre: {}};
+  for (const id of ids) for (const {field, certainty} of (await read(`personas-meta/${slugs.get(id)}`)).claims || []) if (doubts[field] && ['disputed', 'inferred'].includes(certainty)) doubts[field][place.get(id)] = certainty[0];
+  // The husband of a queen is a man, even when nothing else says it.
+  const sexOf = id => sex(id) || other[spouses(id).map(sex).find(Boolean)] || '-';
+  return {ids, p: parents('padre'), m: parents('madre'), s: ids.map(sexOf).join(''), c: ids.map((id, i) => spouses(id).map(spouse => place.get(spouse)).filter(spouse => spouse > i)), dp: doubts.Padre, dm: doubts.Madre};
+}
+const {ids, ...ties} = await family();
+await fs.writeFile('public/catalogos/familia.json', JSON.stringify(ties));
 for (const locale of ['es', 'en']) {
   const list = await index(locale);
+  // The ties go by place, so the order of the people has to be this one.
+  const paths = new Map((await read(`catalogos/${locale === 'en' ? 'people-en' : 'personas'}`)).items.map(p => [p.id, p.path || `/es/persona/${p.slug}`]));
+  ids.forEach((id, i) => { if (list[i].path !== paths.get(id)) throw Error(`Family ties out of order: ${id}`); });
   await fs.writeFile(`public/catalogos/search-${locale}.json`, JSON.stringify({items: list}));
   console.log(`Buscador ${locale}: ${list.length} entradas.`);
 }
