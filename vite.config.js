@@ -2,6 +2,7 @@ import {defineConfig} from 'vite';
 import {readFileSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 import {isDeepStrictEqual} from 'node:util';
+import {MONTHLY_FROM, MONTHLY_THROUGH} from './src/domain/time/atlasDate.js';
 
 // Research data is kept indented in the repository for review; `?url` emits
 // it verbatim. The Atlas downloads and parses it on load, so ship it compact.
@@ -35,6 +36,29 @@ const lightCards = () => ({
     if (options?.ssr || !CARD_FILES.test(id.split('?')[0].replaceAll('\\', '/'))) return null;
     const light = stripLongTexts(code);
     return light && {code: light, map: null};
+  },
+});
+
+// V17.5 · The source passages of birth and death dates in the data batches. The browser shows them only in «En este
+// mes», which exists for the months of 1789–1815 (one year of margin for the Julian calendar). The generators, the
+// evidence audits and the static pages read the whole files.
+const PEOPLE_FILES = /\/src\/lotes\/[^/]+\/(personas|cambios)\.json$/;
+export const stripDatePassages = text => JSON.stringify(JSON.parse(text), (key, value) => {
+  if (key !== 'fechas' || !value || typeof value !== 'object') return value;
+  return Object.fromEntries(Object.entries(value).map(([field, date]) => {
+    const year = Number.parseInt(date.valor, 10);
+    if (year >= MONTHLY_FROM - 1 && year <= MONTHLY_THROUGH + 1) return [field, date];
+    const {fuentes: _fuentes, ...rest} = date;
+    return [field, rest];
+  }));
+});
+const lightPeople = () => ({
+  name: 'light-people',
+  apply: 'build',
+  enforce: 'pre',
+  transform(code, id, options) {
+    if (options?.ssr || !PEOPLE_FILES.test(id.split('?')[0].replaceAll('\\', '/'))) return null;
+    return {code: stripDatePassages(code), map: null};
   },
 });
 
@@ -91,7 +115,7 @@ const lightData = () => ({
 // imports and map assets bundled by the same build as the Atlas.
 export default defineConfig({
   publicDir: process.env.VITE_HOSTING_PROVIDER === 'cloudflare' ? false : 'public',
-  plugins: [minifyJsonAssets(), lightCards(), lightData()],
+  plugins: [minifyJsonAssets(), lightCards(), lightPeople(), lightData()],
   build: {
     // Public profiles and the Atlas share chunks. Keep module initialization
     // in source order so a lazy profile cannot call an uninitialized icon factory.
