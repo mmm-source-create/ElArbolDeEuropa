@@ -1573,7 +1573,7 @@
           "titulo": "Margrave",
           "clase": "Margraviate",
           "condicion": "Co-ruler",
-          "nota": "The partition distinguishes between Meißen, Osterland and Thuringia; the title does not attribute all the Wettin lands.",
+          "nota": "The partition distinguishes Meissen, Osterland and Thuringia; the title does not cover all the Wettin lands.",
           "persona": {
             "id": "WILHELM1MEISSEN",
             "nombre": "William I of Meissen",
@@ -1592,7 +1592,7 @@
           "titulo": "Margrave",
           "clase": "Margraviate",
           "condicion": "Effective rule",
-          "ambito": "Osterland since 1382.",
+          "ambito": "Osterland from 1382",
           "persona": {
             "id": "FRED1SAX",
             "nombre": "Frederick I of Saxony",
@@ -1612,7 +1612,7 @@
           "titulo": "Landgrave",
           "clase": "landgraviate",
           "condicion": "Effective rule",
-          "nota": "The partition distinguishes between Meißen, Osterland and Thuringia; the title does not attribute all the Wettin lands.",
+          "nota": "The partition distinguishes Meissen, Osterland and Thuringia; the title does not cover all the Wettin lands.",
           "persona": {
             "id": "BALTHASARTHUR",
             "nombre": "Balthasar of Thuringia",
@@ -1631,7 +1631,7 @@
           "titulo": "Margrave",
           "clase": "Margraviate",
           "condicion": "Effective rule",
-          "nota": "The partition distinguishes between Meißen, Osterland and Thuringia; the title does not attribute all the Wettin lands.",
+          "nota": "The partition distinguishes Meissen, Osterland and Thuringia; the title does not cover all the Wettin lands.",
           "persona": {
             "id": "WILHELM2MEISSEN",
             "nombre": "William II of Meissen",
@@ -1650,7 +1650,7 @@
           "titulo": "Landgrave",
           "clase": "landgraviate",
           "condicion": "Effective rule",
-          "nota": "The partition distinguishes between Meißen, Osterland and Thuringia; the title does not attribute all the Wettin lands.",
+          "nota": "The partition distinguishes Meissen, Osterland and Thuringia; the title does not cover all the Wettin lands.",
           "persona": {
             "id": "FRED4THUR",
             "nombre": "Frederick IV of Thuringia",
@@ -1760,7 +1760,7 @@
           "titulo": "Landgrave",
           "clase": "landgraviate",
           "condicion": "Effective rule",
-          "nota": "The partition distinguishes between Meißen, Osterland and Thuringia; the title does not attribute all the Wettin lands.",
+          "nota": "The partition distinguishes Meissen, Osterland and Thuringia; the title does not cover all the Wettin lands.",
           "persona": {
             "id": "WILHELM3THUR",
             "nombre": "William III of Saxony",
@@ -1998,7 +1998,7 @@
           "titulo": "Duke",
           "clase": "Duchy",
           "condicion": "Effective rule",
-          "nota": "Rama albertina; the electoral dignity was obtained in 1547.",
+          "nota": "Albertine branch; the electoral dignity was obtained in 1547.",
           "persona": {
             "id": "MORITZSAX",
             "nombre": "Maurice of Saxony",
@@ -5077,7 +5077,7 @@
               "id": "JUANLUDSAL",
               "nombre": "John Ludovico of Saluzzo",
               "dinastia": "Saluzzo",
-              "titulo": "Marquis and Pretense",
+              "titulo": "Marquis and claimant",
               "aliases": [
                 "Giovanni Ludovico di Saluzzo"
               ],
@@ -6348,7 +6348,7 @@
           "titulo": "King",
           "clase": "Kingship",
           "condicion": "Titular",
-          "nota": "Section on Amalric's government and captivity in Armenia.",
+          "nota": "Removed from government by Amalric and held captive in Armenia.",
           "persona": {
             "id": "HENRY2CYPRUS",
             "nombre": "Henry II of Cyprus",
@@ -8684,7 +8684,7 @@
             "fechas": {
               "muer": {
                 "tipo": "Then",
-                "nota": "It is still recorded alive after June 1587. That doesn't make that a certain year of death.",
+                "nota": "She is still recorded alive after June 1587. That mention is not treated as a certain year of death.",
                 "desde": 1586
               }
             },
@@ -8692,7 +8692,7 @@
               {
                 "campo": "mother",
                 "estado": "clarification",
-                "texto": "His mother was Maria, first wife of Petru Rareș, still without a personal registration. Elena Branković was his stepmother."
+                "texto": "His mother was Maria, Petru Rareș’s first wife, who does not yet have a profile. Elena Branković was his stepmother."
               }
             ]
           },
@@ -9317,7 +9317,7 @@
               "fechas": {
                 "muer": {
                   "tipo": "Then",
-                  "nota": "It is still recorded alive after June 1587. That doesn't make that a certain year of death.",
+                  "nota": "She is still recorded alive after June 1587. That mention is not treated as a certain year of death.",
                   "desde": 1586
                 }
               },
@@ -9325,7 +9325,7 @@
                 {
                   "campo": "mother",
                   "estado": "clarification",
-                  "texto": "His mother was Maria, first wife of Petru Rareș, still without a personal registration. Elena Branković was his stepmother."
+                  "texto": "His mother was Maria, Petru Rareș’s first wife, who does not yet have a profile. Elena Branković was his stepmother."
                 }
               ]
             },
@@ -9356,7 +9356,7 @@
                 "fechas": {
                   "muer": {
                     "tipo": "Then",
-                    "nota": "It is still recorded alive after June 1587. That doesn't make that a certain year of death.",
+                    "nota": "She is still recorded alive after June 1587. That mention is not treated as a certain year of death.",
                     "desde": 1586
                   }
                 },
@@ -9364,7 +9364,7 @@
                   {
                     "campo": "mother",
                     "estado": "clarification",
-                    "texto": "His mother was Maria, first wife of Petru Rareș, still without a personal registration. Elena Branković was his stepmother."
+                    "texto": "His mother was Maria, Petru Rareș’s first wife, who does not yet have a profile. Elena Branković was his stepmother."
                   }
                 ]
               },
@@ -11958,8 +11958,8 @@
           "titulo": "Duke",
           "clase": "Duchy",
           "condicion": "Effective rule",
-          "ambito": "Duke's nucleus of Brzeg; fiefdom of the Crown of Bohemia",
-          "nota": "The Prince of Pista's own government is under the supreme sovereignty of the Crown. It is not to be confused with the direct rule of the king over Wrocław.",
+          "ambito": "Ducal centre of Brzeg; fief of the Bohemian Crown",
+          "nota": "The Piast prince’s own government under the higher sovereignty of the Crown. It should not be confused with the king’s direct rule over Wrocław.",
           "persona": {
             "id": "JERZY2BRZEG",
             "nombre": "George II de Brzeg",
@@ -12414,7 +12414,7 @@
               {
                 "campo": "Numbering",
                 "estado": "Other",
-                "texto": "He appears as John V or John VI as John de Montfort, pretender to 1341–1345, is included in the ducal numeral. Both forms designate the same person."
+                "texto": "He appears as John V or John VI depending on whether John of Montfort, claimant in 1341–1345, is included in the ducal numbering. Both forms refer to the same person."
               }
             ]
           },
@@ -12479,7 +12479,7 @@
               {
                 "campo": "Numbering",
                 "estado": "Other",
-                "texto": "He appears as John V or John VI as John de Montfort, pretender to 1341–1345, is included in the ducal numeral. Both forms designate the same person."
+                "texto": "He appears as John V or John VI depending on whether John of Montfort, claimant in 1341–1345, is included in the ducal numbering. Both forms refer to the same person."
               }
             ]
           },
@@ -12626,7 +12626,7 @@
                 {
                   "campo": "Numbering",
                   "estado": "Other",
-                  "texto": "He appears as John V or John VI as John de Montfort, pretender to 1341–1345, is included in the ducal numeral. Both forms designate the same person."
+                  "texto": "He appears as John V or John VI depending on whether John of Montfort, claimant in 1341–1345, is included in the ducal numbering. Both forms refer to the same person."
                 }
               ]
             },
@@ -12779,7 +12779,7 @@
                   {
                     "campo": "Numbering",
                     "estado": "Other",
-                    "texto": "He appears as John V or John VI as John de Montfort, pretender to 1341–1345, is included in the ducal numeral. Both forms designate the same person."
+                    "texto": "He appears as John V or John VI depending on whether John of Montfort, claimant in 1341–1345, is included in the ducal numbering. Both forms refer to the same person."
                   }
                 ]
               },
@@ -14432,7 +14432,7 @@
           "id": "JUANLUDSAL",
           "nombre": "John Ludovico of Saluzzo",
           "dinastia": "Saluzzo",
-          "titulo": "Marquis and Pretense",
+          "titulo": "Marquis and claimant",
           "aliases": [
             "Giovanni Ludovico di Saluzzo"
           ],
@@ -14565,7 +14565,7 @@
             "id": "JUANLUDSAL",
             "nombre": "John Ludovico of Saluzzo",
             "dinastia": "Saluzzo",
-            "titulo": "Marquis and Pretense",
+            "titulo": "Marquis and claimant",
             "aliases": [
               "Giovanni Ludovico di Saluzzo"
             ],
@@ -14620,7 +14620,7 @@
             "id": "JUANLUDSAL",
             "nombre": "John Ludovico of Saluzzo",
             "dinastia": "Saluzzo",
-            "titulo": "Marquis and Pretense",
+            "titulo": "Marquis and claimant",
             "aliases": [
               "Giovanni Ludovico di Saluzzo"
             ],
@@ -14803,7 +14803,7 @@
     "editorial": true,
     "sources": [
       {
-        "titulo": "Biblioteca Nacional of Russia · Cuatrocientos años de los Romanov",
+        "titulo": "National Library of Russia · Four hundred years of the Romanovs",
         "url": "https://expositions.nlr.ru/ex_plehanov/monarhist/index3.php"
       }
     ],
@@ -15403,7 +15403,7 @@
       "ramas": [],
       "fuentes": [
         {
-          "titulo": "Biblioteca Nacional of Russia · Cuatrocientos años de los Romanov",
+          "titulo": "National Library of Russia · Four hundred years of the Romanovs",
           "url": "https://expositions.nlr.ru/ex_plehanov/monarhist/index3.php"
         }
       ],
@@ -16884,7 +16884,7 @@
             }
           ],
           "ambito": "Tarnovo",
-          "nota": "rival government in the capital with Byzantine support; it does not imply uniform control of the whole lot.",
+          "nota": "Rival rule in the capital with Byzantine support; it does not imply uniform control of the whole tsardom.",
           "persona": {
             "id": "IVANASEN3BUL",
             "nombre": "Iván Asen III of Bulgaria",
@@ -18368,7 +18368,7 @@
           "titulo": "Despot",
           "clase": "Unseasoned",
           "condicion": "Effective rule",
-          "nota": "It succeeded Charles I in 1429. He lost Ioannina in October 1430 and retained Arta and the domain of Vonitsa and Angelokastro as Ottoman tributary prince; the payment of tribute is distinguished from the direct provincial government.",
+          "nota": "He succeeded Carlo I in 1429. He lost Ioannina in October 1430 and kept Arta and the area of Vonitsa and Angelokastro as an Ottoman tributary prince; payment of tribute is distinguished from direct provincial government.",
           "persona": {
             "id": "CARLO2TOCCO",
             "nombre": "Carlo II Tocco",
@@ -19317,7 +19317,7 @@
           "titulo": "Regent",
           "clase": "Regency",
           "condicion": "Regency",
-          "nota": "Regent during the break with Eric; an office preceding and separate from his later kingship.",
+          "nota": "Riksföreståndare during the break with Erik; an earlier office, separate from his later kingship.",
           "persona": {
             "id": "CARLOS8SUE",
             "nombre": "Charles VIII of Sweden",
@@ -19515,14 +19515,14 @@
               {
                 "campo": "Mother",
                 "estado": "clarification",
-                "texto": "Treccani considers the maternity of Gabriella di Bartolomeo Sestio likely. The relationship is preserved as inferred, with source in the statement of affiliation."
+                "texto": "Treccani considers it probable that Gabriella di Bartolomeo Sestio was the mother. The relationship is kept as inferred, with its source given in the parentage claim."
               }
             ],
             "fechas": {
               "nac": {
                 "tipo": "approximate",
                 "valor": 1407,
-                "nota": "Treccani places the birth around 1407; the year is not accurate."
+                "nota": "Treccani places the birth around 1407; the year is not exact."
               }
             }
           },
@@ -19541,7 +19541,7 @@
               {
                 "campo": "Mother",
                 "estado": "clarification",
-                "texto": "Treccani considers the maternity of Gabriella di Bartolomeo Sestio likely. The relationship is preserved as inferred, with source in the statement of affiliation."
+                "texto": "Treccani considers it probable that Gabriella di Bartolomeo Sestio was the mother. The relationship is kept as inferred, with its source given in the parentage claim."
               }
             ]
           },
@@ -19573,14 +19573,14 @@
               {
                 "campo": "Mother",
                 "estado": "clarification",
-                "texto": "Treccani considers the maternity of Gabriella di Bartolomeo Sestio likely. The relationship is preserved as inferred, with source in the statement of affiliation."
+                "texto": "Treccani considers it probable that Gabriella di Bartolomeo Sestio was the mother. The relationship is kept as inferred, with its source given in the parentage claim."
               }
             ],
             "fechas": {
               "nac": {
                 "tipo": "approximate",
                 "valor": 1407,
-                "nota": "Treccani places the birth around 1407; the year is not accurate."
+                "nota": "Treccani places the birth around 1407; the year is not exact."
               }
             }
           },
@@ -19599,7 +19599,7 @@
               {
                 "campo": "Mother",
                 "estado": "clarification",
-                "texto": "Treccani considers the maternity of Gabriella di Bartolomeo Sestio likely. The relationship is preserved as inferred, with source in the statement of affiliation."
+                "texto": "Treccani considers it probable that Gabriella di Bartolomeo Sestio was the mother. The relationship is kept as inferred, with its source given in the parentage claim."
               }
             ]
           },
@@ -23262,7 +23262,7 @@
           "id": "WILLIAMWALLACE",
           "nombre": "William Wallace",
           "dinastia": "Wallace",
-          "titulo": "Scottish Guard / Military",
+          "titulo": "Guardian of Scotland / Soldier",
           "aliases": [],
           "nac": 1270,
           "muer": 1305,
@@ -23275,7 +23275,7 @@
           "id": "WILLIAMWALLACE",
           "nombre": "William Wallace",
           "dinastia": "Wallace",
-          "titulo": "Scottish Guard / Military",
+          "titulo": "Guardian of Scotland / Soldier",
           "aliases": [],
           "nac": 1270,
           "muer": 1305,

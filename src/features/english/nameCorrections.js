@@ -186,7 +186,20 @@ export const ENGLISH_NAME_CORRECTIONS={
   "Palatine county of Cephalonia and Zacinto": "County Palatine of Cephalonia and Zakynthos",
   "Rodolfo III of Habsburg": "Rudolf III of Habsburg",
   "Transylvania habsburgica": "Habsburg Transylvania",
-  "Lordship of Malinas": "Lordship of Mechelen"
+  "Lordship of Malinas": "Lordship of Mechelen",
+  "Eugenio IV": "Eugene IV",
+  "Benedicto XIV": "Benedict XIV",
+  "John VIII Paleologist": "John VIII Palaiologos",
+  "Michael IX Paleologist": "Michael IX Palaiologos",
+  "Theodore II Paleologist": "Theodore II Palaiologos",
+  "Hesse- Kassel": "Hesse-Kassel",
+  "Petru el Cojo": "Peter the Lame",
+  "Emilia de Guarcino": "Emilia of Guarcino",
+  "Arnaud-Amanieu de Albret": "Arnaud-Amanieu d’Albret",
+  "William Raymond de Moncada": "William Raymond of Moncada",
+  "Charles I of Orleans": "Charles I of Orléans",
+  "Paleologist-Monferrate": "Palaiologos-Montferrat",
+  "Paleologist": "Palaiologos"
 };
 const keys=Object.keys(ENGLISH_NAME_CORRECTIONS).sort((a,b)=>b.length-a.length);
 const pattern=new RegExp('(?<![\\p{L}\\p{N}])(?:'+keys.map(key=>key.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')(?![\\p{L}\\p{N}])','gu');
@@ -195,6 +208,8 @@ export function repairEnglishPresentation(value,key='') {
  if(['path','esPath','slug','enSlug','esSlug','sourceFile','searchAliases','id','key','dinastia'].includes(key))return value; // V13: `dinastia` is the key that the links to the house are built from; its English name comes from `englishLabels`.
  if(typeof value==='string')return /^(?:https?:|\/)/.test(value)?value:englishNameText(englishCredit(value));
  if(Array.isArray(value))return value.map(item=>repairEnglishPresentation(item,key));
+ // The Spanish text that a page looks up in these two tables is repaired too, so the table answers to both spellings.
+ if(value&&['englishLabels','englishNotes'].includes(key))return Object.fromEntries(Object.entries(value).flatMap(([text,item])=>[[text,repairEnglishPresentation(item)],[englishNameText(englishCredit(text)),repairEnglishPresentation(item)]]));
  if(value&&typeof value==='object')return Object.fromEntries(Object.entries(value).map(([field,item])=>[field,repairEnglishPresentation(item,field)]));
  return value;
 }

@@ -1154,7 +1154,7 @@
           "titulo": "Grand duke",
           "clase": "grand duchy",
           "condicion": "Effective rule",
-          "nota": "Effective government until March 1799. The 1799 / 1800 versions do not maintain that geometry as a uniform effective domain.",
+          "nota": "Effective government until the departure of March 1799. The versions for 1799 and 1800 do not keep that area as a uniform effective domain.",
           "persona": {
             "id": "FERN3TOSC",
             "nombre": "Ferdinand III of Tuscany",
@@ -5010,7 +5010,7 @@
           "titulo": "Emir",
           "clase": "Emirate",
           "condicion": "Effective rule",
-          "nota": "Conquests and cessions are dated by province and a prince's tribute does not turn his state into a direct province.",
+          "nota": "Conquests and cessions are dated province by province; a prince’s payment of tribute does not turn his state into a directly governed province.",
           "persona": {
             "id": "ORHANOSM",
             "nombre": "Orhan",
@@ -5027,7 +5027,7 @@
           "titulo": "Sultan",
           "clase": "Sultanate",
           "condicion": "Effective rule",
-          "nota": "Conquests and cessions are dated by province and a prince's tribute does not turn his state into a direct province.",
+          "nota": "Conquests and cessions are dated province by province; a prince’s payment of tribute does not turn his state into a directly governed province.",
           "persona": {
             "id": "MURAD1OSM",
             "nombre": "Murad I",
@@ -5061,7 +5061,7 @@
           "titulo": "Emir",
           "clase": "Emirate",
           "condicion": "Effective rule",
-          "ambito": "Rumelia's inner core during interregno",
+          "ambito": "Inner core of Rumelia during the interregnum",
           "controlDisputado": [
             {
               "desde": 1402,
@@ -5095,7 +5095,7 @@
               "hasta": 1410
             }
           ],
-          "nota": "Temporary occupation of Edirne following Yanbolu's victory in February 1410, before the defeats of June and July. It is shown only Edirne's cell; it does not turn the campaign into control of all Rumelia.",
+          "nota": "Temporary occupation of Edirne after the victory at Yanbolu in February 1410, before the defeats of June and July. Only the Edirne cell is shown; the campaign is not turned into control of all Rumelia.",
           "persona": {
             "id": "MUSACELEBI",
             "nombre": "Musa Çelebi",
@@ -5114,14 +5114,14 @@
           "titulo": "Emir",
           "clase": "Emirate",
           "condicion": "Effective rule",
-          "ambito": "Rumelia's inner core during interregno",
+          "ambito": "Inner core of Rumelia during the interregnum",
           "controlDisputado": [
             {
               "desde": 1411,
               "hasta": 1413
             }
           ],
-          "nota": "Regional government from the Edirne takeover in February 1411 to its defeat and death in July 1413. Rival de Mehmed, with changing borders and alliances. The map maintains a conservative core; it does not affirm the dominion of Constantinople, Thessaloniki, the principalities of the tributaries and Dobruja of Mircea.",
+          "nota": "Regional rule from the capture of Edirne in February 1411 until his defeat and death in July 1413. He was a rival of Mehmed, with shifting borders and alliances. The map keeps a cautious core; it does not claim control of Constantinople, Thessalonica, the tributary principalities or Mircea’s Dobruja.",
           "persona": {
             "id": "MUSACELEBI",
             "nombre": "Musa Çelebi",
@@ -5463,7 +5463,7 @@
           "titulo": "Sultan",
           "clase": "Sultanate",
           "condicion": "Effective rule",
-          "nota": "Conquests and cessions are dated by province and a prince's tribute does not turn his state into a direct province.",
+          "nota": "Conquests and cessions are dated province by province; a prince’s payment of tribute does not turn his state into a directly governed province.",
           "persona": {
             "id": "SULEIMAN2OSM",
             "nombre": "Süleyman II",
@@ -5480,7 +5480,7 @@
           "titulo": "Sultan",
           "clase": "Sultanate",
           "condicion": "Effective rule",
-          "nota": "Conquests and cessions are dated by province and a prince's tribute does not turn his state into a direct province.",
+          "nota": "Conquests and cessions are dated province by province; a prince’s payment of tribute does not turn his state into a directly governed province.",
           "persona": {
             "id": "AHMED2OSM",
             "nombre": "Ahmed II",
@@ -5497,7 +5497,7 @@
           "titulo": "Sultan",
           "clase": "Sultanate",
           "condicion": "Effective rule",
-          "nota": "Conquests and cessions are dated by province and a prince's tribute does not turn his state into a direct province.",
+          "nota": "Conquests and cessions are dated province by province; a prince’s payment of tribute does not turn his state into a directly governed province.",
           "persona": {
             "id": "MUSTAFA2OSM",
             "nombre": "Mustafa II",
@@ -5514,7 +5514,7 @@
           "titulo": "Sultan",
           "clase": "Sultanate",
           "condicion": "Effective rule",
-          "nota": "Conquests and cessions are dated by province and a prince's tribute does not turn his state into a direct province.",
+          "nota": "Conquests and cessions are dated province by province; a prince’s payment of tribute does not turn his state into a directly governed province.",
           "persona": {
             "id": "AHMED3OSM",
             "nombre": "Ahmed III",
@@ -5531,7 +5531,7 @@
           "titulo": "Sultan",
           "clase": "Sultanate",
           "condicion": "Effective rule",
-          "nota": "Conquests and cessions are dated by province and a prince's tribute does not turn his state into a direct province.",
+          "nota": "Conquests and cessions are dated province by province; a prince’s payment of tribute does not turn his state into a directly governed province.",
           "persona": {
             "id": "MAHMUD1OSM",
             "nombre": "Mahmud I",
@@ -5548,7 +5548,7 @@
           "titulo": "Sultan",
           "clase": "Sultanate",
           "condicion": "Effective rule",
-          "nota": "Conquests and cessions are dated by province and a prince's tribute does not turn his state into a direct province.",
+          "nota": "Conquests and cessions are dated province by province; a prince’s payment of tribute does not turn his state into a directly governed province.",
           "persona": {
             "id": "OSMAN3OSM",
             "nombre": "Osman III",
@@ -5565,7 +5565,7 @@
           "titulo": "Sultan",
           "clase": "Sultanate",
           "condicion": "Effective rule",
-          "nota": "Conquests and cessions are dated by province and a prince's tribute does not turn his state into a direct province.",
+          "nota": "Conquests and cessions are dated province by province; a prince’s payment of tribute does not turn his state into a directly governed province.",
           "persona": {
             "id": "MUSTAFA3OSM",
             "nombre": "Mustafa III",
@@ -5582,7 +5582,7 @@
           "titulo": "Sultan",
           "clase": "Sultanate",
           "condicion": "Effective rule",
-          "nota": "Conquests and cessions are dated by province and a prince's tribute does not turn his state into a direct province.",
+          "nota": "Conquests and cessions are dated province by province; a prince’s payment of tribute does not turn his state into a directly governed province.",
           "persona": {
             "id": "ABDULHAMID1OSM",
             "nombre": "Abdülhamid I",
@@ -5599,7 +5599,7 @@
           "titulo": "Sultan",
           "clase": "Sultanate",
           "condicion": "Effective rule",
-          "nota": "Conquests and cessions are dated by province and a prince's tribute does not turn his state into a direct province.",
+          "nota": "Conquests and cessions are dated province by province; a prince’s payment of tribute does not turn his state into a directly governed province.",
           "persona": {
             "id": "SELIM3OSM",
             "nombre": "Selim III",
@@ -6050,8 +6050,8 @@
           "titulo": "Despot",
           "clase": "Despotate",
           "condicion": "Branch rule",
-          "ambito": "Mistro and possessions of Teodoro II",
-          "nota": "The destitute was divided among his brothers and sisters and was not a succession of unique rulers.",
+          "ambito": "Mystras and the possessions of Theodore II",
+          "nota": "The despotate was divided between brothers; it was not a succession of sole rulers.",
           "persona": {
             "id": "THEODORE2MOREA",
             "nombre": "Theodore II Palaiologos",
@@ -6132,7 +6132,7 @@
           "titulo": "Despot",
           "clase": "Despotate",
           "condicion": "Branch rule",
-          "nota": "Government shared with Thomas; its scope of Mistra and the south does not cover all the Morea.",
+          "nota": "Rule shared with Thomas; his sphere of Mystras and the south did not cover the whole Morea.",
           "ambito": "Mistra and eastern area of the 1449 division",
           "persona": {
             "id": "DEMETRIOSMOREA",
@@ -6933,7 +6933,7 @@
           "titulo": "King",
           "clase": "Kingship",
           "condicion": "Effective rule",
-          "nota": "Mandates separated by deposition. The kingdom was pledged to creditors; royal sovereignty coexisted with other powers in the provinces.",
+          "nota": "Terms separated by his deposition. A kingdom pledged to creditors: royal sovereignty does not amount to exclusive control of every province.",
           "persona": {
             "id": "CHRIST2DEN",
             "nombre": "Christopher II of Denmark",
@@ -6974,7 +6974,7 @@
           "titulo": "King",
           "clase": "Kingship",
           "condicion": "Effective rule",
-          "nota": "Mandates separated by deposition. The kingdom was pledged to creditors; royal sovereignty coexisted with other powers in the provinces.",
+          "nota": "Terms separated by his deposition. A kingdom pledged to creditors: royal sovereignty does not amount to exclusive control of every province.",
           "controlDisputado": [
             {
               "desde": 1329,
@@ -7057,7 +7057,7 @@
           "titulo": "Queen",
           "clase": "Kingship",
           "condicion": "Co-ruler",
-          "nota": "Recognised as lady and ruler; she continued directing policy alongside King Eric. The label Queen summarises this authority; each kingdom had its own arrangements for her recognition.",
+          "nota": "Recognised as lady and ruler; she continued to direct policy alongside King Erik. The label Queen sums up this authority and does not mean a single coronation for the three kingdoms.",
           "persona": {
             "id": "MARGARITA1NORD",
             "nombre": "Margaret I of Denmark",
@@ -7076,7 +7076,7 @@
           "titulo": "Queen",
           "clase": "Kingship",
           "condicion": "Co-ruler",
-          "nota": "Recognised as lady and ruler; she continued directing policy alongside King Eric. The label Queen summarises this authority; each kingdom had its own arrangements for her recognition.",
+          "nota": "Recognised as lady and ruler; she continued to direct policy alongside King Erik. The label Queen sums up this authority and does not mean a single coronation for the three kingdoms.",
           "persona": {
             "id": "MARGARITA1NORD",
             "nombre": "Margaret I of Denmark",
@@ -7095,7 +7095,7 @@
           "titulo": "Queen",
           "clase": "Kingship",
           "condicion": "Co-ruler",
-          "nota": "Recognised as lady and ruler; she continued directing policy alongside King Eric. The label Queen summarises this authority; each kingdom had its own arrangements for her recognition.",
+          "nota": "Recognised as lady and ruler; she continued to direct policy alongside King Erik. The label Queen sums up this authority and does not mean a single coronation for the three kingdoms.",
           "persona": {
             "id": "MARGARITA1NORD",
             "nombre": "Margaret I of Denmark",
@@ -7745,7 +7745,7 @@
           "titulo": "Duke",
           "clase": "Duchy",
           "condicion": "Branch rule",
-          "ambito": "Güstrow and after Schwerin",
+          "ambito": "Güstrow and later Schwerin",
           "nota": "Territorial government by one branch; no exclusive rule over the entire grouping.",
           "persona": {
             "id": "JOHNALBERT1MECK",
@@ -8852,7 +8852,7 @@
           "titulo": "Duke",
           "clase": "Duchy",
           "condicion": "Effective rule",
-          "nota": "First Catalan Duke, appointed child at the request of the Company. He did not leave Sicily: vicars-general were ruled.",
+          "nota": "First Catalan duke, appointed as a child at the Company’s request. He never left Sicily: vicars-general governed.",
           "persona": {
             "id": "MANFREDOATENAS",
             "nombre": "Manfred of Athens",
@@ -11342,7 +11342,7 @@
           "titulo": "Countess",
           "clase": "County",
           "condicion": "Effective rule",
-          "nota": "His authority was originally resisted by the commune.",
+          "nota": "His authority was initially resisted by the commune.",
           "persona": {
             "id": "LUCYTRIP",
             "nombre": "Lucia of Tripoli",
@@ -12528,7 +12528,7 @@
               {
                 "campo": "Father",
                 "estado": "discutida",
-                "texto": "Conn Bacach recognized Matthew as his son and heir and his biological paternity remains under discussion. John Kelly's alternative is recorded in his statement, without his becoming another confirmed father."
+                "texto": "Conn Bacach recognised Matthew as his son and heir; his biological paternity is still disputed. The alternative of John Kelly is recorded in the claim, without making him another confirmed father."
               }
             ]
           },
@@ -12625,7 +12625,7 @@
               {
                 "campo": "Father",
                 "estado": "discutida",
-                "texto": "Conn Bacach recognized Matthew as his son and heir and his biological paternity remains under discussion. John Kelly's alternative is recorded in his statement, without his becoming another confirmed father."
+                "texto": "Conn Bacach recognised Matthew as his son and heir; his biological paternity is still disputed. The alternative of John Kelly is recorded in the claim, without making him another confirmed father."
               }
             ]
           },
@@ -12963,7 +12963,7 @@
           "titulo": "Viscount",
           "clase": "Viscounty",
           "condicion": "Effective rule",
-          "nota": "He paid tribute to Peter II of Aragon for his castles.",
+          "nota": "In 1213 he did homage to Peter II of Aragon for his castles.",
           "persona": {
             "id": "GASTON6BEARN",
             "nombre": "Bearne Gaston VI",
@@ -12983,7 +12983,7 @@
           "titulo": "Count",
           "clase": "County",
           "condicion": "Jure uxoris",
-          "nota": "To his marriage to Countess Petronila in 1196.",
+          "nota": "Through his marriage to Countess Petronilla in 1196.",
           "persona": {
             "id": "GASTON6BEARN",
             "nombre": "Bearne Gaston VI",
@@ -13515,7 +13515,7 @@
           "url": "https://www.treccani.it/enciclopedia/taddeo-barberini"
         },
         {
-          "titulo": "Dizionario Biografico degli Italiani · Antonio Barberini, el joven",
+          "titulo": "Dizionario Biografico degli Italiani · Antonio Barberini the Younger",
           "url": "https://www.treccani.it/enciclopedia/antonio-barberini_(Dizionario-Biografico)"
         }
       ],
@@ -16042,7 +16042,7 @@
               {
                 "campo": "Family origin",
                 "estado": "discutida",
-                "texto": "The exact provenance of Euphemia has been discussed. The names Rügen and Arnstein are preserved, without introducing an unsolved father's filiation."
+                "texto": "The exact origin of Euphemia has been debated. The names Rügen and Arnstein are kept, without introducing an unresolved paternal descent."
               }
             ]
           },
@@ -16066,7 +16066,7 @@
               {
                 "campo": "Family origin",
                 "estado": "discutida",
-                "texto": "The exact provenance of Euphemia has been discussed. The names Rügen and Arnstein are preserved, without introducing an unsolved father's filiation."
+                "texto": "The exact origin of Euphemia has been debated. The names Rügen and Arnstein are kept, without introducing an unresolved paternal descent."
               }
             ]
           },
@@ -16233,7 +16233,7 @@
           "titulo": "Duchess",
           "clase": "Duchy",
           "condicion": "Effective rule",
-          "nota": "Reaper of Conan IV, who abdicated in 1166. Henry II ruled his Duct as a tutor until his marriage _ alliance with Godfredo in 1181.",
+          "nota": "Heiress of Conan IV, who abdicated in 1166; Henry II governed the duchy as guardian until her marriage to Geoffrey in 1181.",
           "persona": {
             "id": "CONSTANZABRET",
             "nombre": "Constance of Brittany",
@@ -17630,7 +17630,7 @@
           "id": "NICCOLOMACHIAVELLI",
           "nombre": "Niccolò Machiavelli",
           "dinastia": "Machiavelli",
-          "titulo": "Diplomat / Historier",
+          "titulo": "Diplomat / Historian",
           "aliases": [],
           "nac": 1469,
           "muer": 1527,
@@ -17642,7 +17642,7 @@
           "id": "NICCOLOMACHIAVELLI",
           "nombre": "Niccolò Machiavelli",
           "dinastia": "Machiavelli",
-          "titulo": "Diplomat / Historier",
+          "titulo": "Diplomat / Historian",
           "aliases": [],
           "nac": 1469,
           "muer": 1527,
@@ -17958,7 +17958,7 @@
           "id": "JEANBUREAU",
           "nombre": "Jean Bureau",
           "dinastia": "Bureau",
-          "titulo": "Artillery / Commander",
+          "titulo": "Artilleryman / Commander",
           "aliases": [],
           "nac": 1390,
           "muer": 1463,
@@ -17971,7 +17971,7 @@
           "id": "JEANBUREAU",
           "nombre": "Jean Bureau",
           "dinastia": "Bureau",
-          "titulo": "Artillery / Commander",
+          "titulo": "Artilleryman / Commander",
           "aliases": [],
           "nac": 1390,
           "muer": 1463,

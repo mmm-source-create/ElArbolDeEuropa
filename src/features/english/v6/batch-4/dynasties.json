@@ -3282,7 +3282,7 @@
           "titulo": "Ban",
           "clase": "banate",
           "condicion": "Effective rule",
-          "nota": "Conservative selection from 1254 to the documented 1287 letter; last mention, not date of death. Usora and Soli are out.",
+          "nota": "Cautious selection from 1254 to the documented charter of 1287; last mention, not a date of death. Usora and Soli are excluded.",
           "persona": {
             "id": "PRIJEZDA1BOS",
             "nombre": "Prijezda I of Bosnia",
@@ -3299,7 +3299,7 @@
           "titulo": "Ban",
           "clase": "banate",
           "condicion": "Co-ruler",
-          "nota": "Conventional chronology c.1287-1290; the letter of 1290 quotes the brothers together. No vital dates are added.",
+          "nota": "Conventional chronology, c. 1287–1290; the charter of 1290 names the brothers together. No dates of birth or death are added.",
           "persona": {
             "id": "PRIJEZDA2BOS",
             "nombre": "Prijezda II of Bosnia",
@@ -3350,7 +3350,7 @@
           "titulo": "Ban",
           "clase": "banate",
           "condicion": "Titular",
-          "nota": "Nominal successor during exile in Dubrovnik; it is not coloured as an effective domain.",
+          "nota": "Nominal successor during his exile in Dubrovnik; not coloured as effective rule.",
           "persona": {
             "id": "STEPHEN2BOS",
             "nombre": "Stephen II of Bosnia",
@@ -3371,7 +3371,7 @@
           "clase": "banate",
           "condicion": "Delegated government",
           "soberano": "MLADEN2SUBIC",
-          "nota": "Return under Mladen II before the summer of 1319; small and approximate scope.",
+          "nota": "Return under the guardianship of Mladen II before the summer of 1319; limited and approximate sphere.",
           "persona": {
             "id": "STEPHEN2BOS",
             "nombre": "Stephen II of Bosnia",
@@ -3444,7 +3444,7 @@
           "titulo": "Ban",
           "clase": "banate",
           "condicion": "Effective rule",
-          "nota": "Proclaimed in the 1366 revolt, with limited and disputed eastern control; expelled in 1367. Annual representation.",
+          "nota": "Proclaimed ban in the revolt of 1366, with limited and disputed control in the east; expelled in 1367. Annual representation.",
           "controlDisputado": [
             {
               "desde": 1366,
@@ -3605,7 +3605,7 @@
           "titulo": "King",
           "clase": "Kingship",
           "condicion": "Effective rule",
-          "nota": "King from 1418 to 1421; Tvrtko II reappeared as a rival in 1420 and moved him in 1421. The plot points to this dispute and does not adjudge all Bosnia exclusively.",
+          "nota": "King from 1418 to 1421; Tvrtko II reappeared as a rival in 1420 and displaced him in 1421. The hatching marks this dispute and does not assign him all Bosnia exclusively.",
           "controlDisputado": [
             {
               "desde": 1420,
@@ -3638,7 +3638,7 @@
               "hasta": 1435
             }
           ],
-          "nota": "Candidature rival since 1420 and government since 1421. Disguise with Radivoj in 1433-1435 and leave Bosnia in 1434. The plot points to those intervals and not uniform possession of the kingdom.",
+          "nota": "Rival claimant from 1420 and ruler from 1421. He was in conflict with Radivoj in 1433–1435 and left Bosnia in 1434. The hatching marks those intervals, not uniform possession of the kingdom.",
           "persona": {
             "id": "TVRTKO2BOS",
             "nombre": "Tvrtko II of Bosnia",
@@ -4091,7 +4091,7 @@
           "texto": "Jelena, daughter of Despot Lazar Branković, married Stephen Tomašević. The couple linked the last courts of Serbia and Bosnia. After the Ottoman conquest of Bosnia and her husband’s death in 1463, Jelena took refuge outside the kingdom.",
           "fuentes": [
             {
-              "titulo": "Hrvatska encicklotija · Stephen Tomašević",
+              "titulo": "Hrvatska enciklopedija · Stephen Tomašević",
               "url": "https://www.enciklopedija.hr/clanak/stjepan-tomasevic"
             }
           ],
@@ -4168,7 +4168,7 @@
               "url": "https://www.enciklopedija.hr/clanak/kosaca-stjepan-vukcic"
             },
             {
-              "titulo": "Hrvatska encicklotija · Stephen Tomašević",
+              "titulo": "Hrvatska enciklopedija · Stephen Tomašević",
               "url": "https://www.enciklopedija.hr/clanak/stjepan-tomasevic"
             }
           ],
@@ -4200,7 +4200,7 @@
           "url": "https://www.enciklopedija.hr/clanak/tvrtko-i-kotromanic"
         },
         {
-          "titulo": "Hrvatska encicklotija · Stephen Tomašević",
+          "titulo": "Hrvatska enciklopedija · Stephen Tomašević",
           "url": "https://www.enciklopedija.hr/clanak/stjepan-tomasevic"
         }
       ],
@@ -5300,7 +5300,7 @@
           "titulo": "Emperor",
           "clase": "empire",
           "condicion": "Effective rule",
-          "nota": "Access at 1349 and coronation at January 1350.",
+          "nota": "Accession in 1349 and coronation in January 1350.",
           "persona": {
             "id": "ALEXIOS3TREB",
             "nombre": "Alexios III of Trebizond",
@@ -7746,7 +7746,7 @@
               "muer": {
                 "tipo": "Then",
                 "desde": 1209,
-                "nota": "Last vital news; it's not an exact year of death."
+                "nota": "Last record of him alive; this is not an exact year of death."
               }
             }
           },
@@ -7839,7 +7839,7 @@
                 "muer": {
                   "tipo": "Then",
                   "desde": 1209,
-                  "nota": "Last vital news; it's not an exact year of death."
+                  "nota": "Last record of him alive; this is not an exact year of death."
                 }
               }
             },
@@ -7980,7 +7980,7 @@
           "titulo": "King",
           "clase": "Kingship",
           "condicion": "Effective rule",
-          "nota": "It retains domains of Rudnik and Arilje after Abdiction1282 and Mačva, Belgrade, Usora and Soli have been acquired from 1284. It's not the modern province of Syria to the north of the Sava.",
+          "nota": "He kept lands in Rudnik and Arilje after his abdication in 1282; Mačva, Belgrade, Usora and Soli were acquired from 1284. This is not the modern province of Syrmia north of the Sava.",
           "persona": {
             "id": "DRAGUTINSER",
             "nombre": "Stefan Dragustin",
@@ -8245,7 +8245,7 @@
       ],
       "fuentes": [
         {
-          "titulo": "Hrvatska encicklotija · Nemanjići",
+          "titulo": "Hrvatska enciklopedija · Nemanjići",
           "url": "https://enciklopedija.hr/clanak/nemanjici"
         }
       ],
@@ -8772,7 +8772,7 @@
           "titulo": "Count",
           "clase": "County",
           "condicion": "Branch rule",
-          "ambito": "Urach after partition of 1442",
+          "ambito": "Urach after the partition of 1442",
           "nota": "Territorial government by one branch; no exclusive rule over the entire grouping.",
           "persona": {
             "id": "LUDWIG1WURTT",
@@ -8792,7 +8792,7 @@
           "titulo": "Count",
           "clase": "County",
           "condicion": "Branch rule",
-          "ambito": "Stuttgart after partition of 1442",
+          "ambito": "Stuttgart after the partition of 1442",
           "nota": "Territorial government by one branch; no exclusive rule over the entire grouping.",
           "persona": {
             "id": "ULRICH5WURTT",
@@ -9772,7 +9772,7 @@
       ],
       "fuentes": [
         {
-          "titulo": "Museo Nacional de Szczecin · Bogislaw X y la consolidación de Pomerania",
+          "titulo": "National Museum in Szczecin · Bogislaw X and the consolidation of Pomerania",
           "url": "https://e-zbiory.muzeum.szczecin.pl/kategorie/numizmatyka/monety-pomorskie/mns-n-5522-287.html"
         }
       ],
@@ -10102,7 +10102,7 @@
           "titulo": "Prince",
           "clase": "Principality",
           "condicion": "Effective rule",
-          "nota": "Principality with its own institutions and government under Ottoman sovereignty; it is distinguished from real Hungary and the provinces directly administered by the Sultan.",
+          "nota": "A principality with its own institutions and government under Ottoman sovereignty; it is distinguished from Royal Hungary and from the provinces administered directly by the sultan.",
           "persona": {
             "id": "SIGISMUNDRAKOCZI",
             "nombre": "Sigismund Rákóczi",
@@ -10280,7 +10280,7 @@
           "texto": "Sophia Báthory and George II Rákóczi were the parents of Francis I. During the crisis that followed the Zrinski conspiracy, Sophia interceded to obtain her son’s pardon.",
           "fuentes": [
             {
-              "titulo": "Hrvatska encicklotija · Francis I Rákóczi",
+              "titulo": "Hrvatska enciklopedija · Francis I Rákóczi",
               "url": "https://www.enciklopedija.hr/clanak/rakoczy-ferenc-i"
             },
             {
@@ -10385,7 +10385,7 @@
               "url": "https://www.enciklopedija.hr/clanak/zrinski-jelena"
             },
             {
-              "titulo": "Hrvatska encicklotija · Francis I Rákóczi",
+              "titulo": "Hrvatska enciklopedija · Francis I Rákóczi",
               "url": "https://www.enciklopedija.hr/clanak/rakoczy-ferenc-i"
             }
           ],
@@ -10411,15 +10411,15 @@
           "url": "https://mek.oszk.hu/02200/02210/html/01.htm"
         },
         {
-          "titulo": "Hrvatska encicklotija · Francis I Rákóczi",
+          "titulo": "Hrvatska enciklopedija · Francis I Rákóczi",
           "url": "https://www.enciklopedija.hr/clanak/rakoczy-ferenc-i"
         },
         {
-          "titulo": "Hrvatska encicklotija · Francis II Rákoczi",
+          "titulo": "Hrvatska enciklopedija · Francis II Rákóczi",
           "url": "https://www.enciklopedija.hr/clanak/rakoczy-ferenc-ii"
         },
         {
-          "titulo": "History of Transylvania · The principality of Francis II Rákoczi",
+          "titulo": "History of Transylvania · The principality of Francis II Rákóczi",
           "url": "https://mek.oszk.hu/02100/02109/html/282.html"
         }
       ],
@@ -11527,7 +11527,7 @@
           "titulo": "Ban",
           "clase": "banate",
           "condicion": "Effective rule",
-          "nota": "Selection since the return of 1276, not the first appointment of 1274.",
+          "nota": "Selection from the restoration of 1276, not from the first appointment of 1274.",
           "persona": {
             "id": "PAVAO1SUBIC",
             "nombre": "Paul I Šubić of Bribir",
@@ -11550,7 +11550,7 @@
           "titulo": "Sir",
           "clase": "Government",
           "condicion": "Effective rule",
-          "nota": "Superior Lord; since 1305 he is called Lord of all Bosnia, with territorial resistance of Stephen I.",
+          "nota": "Overlord; from 1305 he was styled lord of all Bosnia, with territorial resistance from Stephen I.",
           "controlDisputado": [
             {
               "desde": 1299,
@@ -11606,7 +11606,7 @@
           "titulo": "Sir",
           "clase": "Lordship",
           "condicion": "Effective rule",
-          "nota": "The regional predominance under the Šubić; since 1305 the title of the Lordship of Hum has been in the show.",
+          "nota": "Regional predominance under the Šubić; the title of lord of Hum appears from 1305.",
           "persona": {
             "id": "PAVAO1SUBIC",
             "nombre": "Paul I Šubić of Bribir",
@@ -12263,7 +12263,7 @@
           "clase": "Government",
           "condicion": "Delegated government",
           "soberano": "CARLOS6HRE",
-          "nota": "Governor General of the State of Milan after the victory of Turin (1706), on behalf of the Austrian Habsburg, Joseph I appointed him and Charles VI held him.",
+          "nota": "Governor-general of the State of Milan after the victory at Turin (1706), on behalf of the Austrian Habsburgs; Joseph I appointed him and Charles VI kept him in office.",
           "persona": {
             "id": "EUGENIOSABOYA",
             "nombre": "Eugenio de Savoya",
@@ -12719,7 +12719,7 @@
           "titulo": "Grand Duke",
           "clase": "Grand duchy",
           "condicion": "Effective rule",
-          "nota": "Start about 1295, no exact date of enronization.",
+          "nota": "Start around 1295; not an exact date of enthronement.",
           "persona": {
             "id": "VYTENISLIT",
             "nombre": "Vytennis",
@@ -12823,7 +12823,7 @@
           "titulo": "Grand Duke",
           "clase": "Grand duchy",
           "condicion": "Effective rule",
-          "nota": "From the end of 1381 to the mid-1382; the annual map conserves the conflict with Jogaila.",
+          "nota": "From the end of 1381 to the middle of 1382; the annual map retains the conflict with Jogaila.",
           "controlDisputado": [
             {
               "desde": 1381,
@@ -12851,7 +12851,7 @@
           "titulo": "Governor",
           "clase": "Government",
           "condicion": "Delegated government",
-          "nota": "Lugar de Jogaila, and his court of 1387 followed his his chronology. Non-independent sovereign.",
+          "nota": "Jogaila’s lieutenant; the boundary of 1387 follows the chronology of the VLE. Not an independent sovereign.",
           "soberano": "LADI2",
           "persona": {
             "id": "SKIRGAILALIT",
@@ -12915,7 +12915,7 @@
           "titulo": "Grand Duke",
           "clase": "Grand duchy",
           "condicion": "Effective rule",
-          "nota": "Government initially Western, expanded after the defeat of Švitrigaila.",
+          "nota": "Rule initially limited to the west, extended after the defeat of Švitrigaila.",
           "persona": {
             "id": "ZYGIMANTASLIT",
             "nombre": "Sigismund Kęstutaitis",
@@ -12937,7 +12937,7 @@
           "titulo": "Grand Duke",
           "clase": "Grand duchy",
           "condicion": "Rival",
-          "nota": "Reunited government in the eastern provinces with progressive losses between 1435 and 1438. He doesn't look as an effective sovereign of Vilnius.",
+          "nota": "Rival rule in the eastern provinces, with progressive losses between 1435 and 1438. He is not shown as the effective sovereign of Vilnius.",
           "persona": {
             "id": "SVITRIGAILALIT",
             "nombre": "Švitrigaila",
@@ -13123,7 +13123,7 @@
           "titulo": "Count",
           "clase": "County",
           "condicion": "Effective rule",
-          "nota": "He left Anjou and Maine his son Godfredo as he left for Jerusalem in 1129.",
+          "nota": "He left Anjou and Maine to his son Geoffrey when he set out for Jerusalem in 1129.",
           "persona": {
             "id": "FULK5JER",
             "nombre": "Fulk V of Anjou",
@@ -13142,7 +13142,7 @@
           "titulo": "Count",
           "clase": "County",
           "condicion": "Jure uxoris",
-          "nota": "For her marriage to Eremburga, Maine's heir.",
+          "nota": "Through his marriage to Eremburga, heiress of Maine.",
           "persona": {
             "id": "FULK5JER",
             "nombre": "Fulk V of Anjou",
@@ -15426,7 +15426,7 @@
           "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/comtat-de-tolosa"
         },
         {
-          "titulo": "Gran Enciclopèdia Catalana · Comtat de Tripoli",
+          "titulo": "Gran Enciclopèdia Catalana · Comtat de Trípoli",
           "url": "https://www.enciclopedia.cat/gran-enciclopedia-catalana/comtat-de-tripoli"
         }
       ],
@@ -17529,7 +17529,7 @@
           "titulo": "Despoto",
           "clase": "been stripped",
           "condicion": "Effective rule",
-          "nota": "The title of despot after Ankara, cessions of Mačva and Belgrado1403 / 04 and inheritance of Zeta1421 dated in its fields.",
+          "nota": "Title of despot after Ankara; the cessions of Mačva and Belgrade (1403/04) and the inheritance of Zeta (1421) are dated in their own areas.",
           "persona": {
             "id": "STEFANLAZAREVIC",
             "nombre": "Stefan Lazareć",
@@ -18040,7 +18040,7 @@
           "titulo": "King",
           "clase": "Kingship",
           "condicion": "Rival",
-          "nota": "Elected without coronation; renunciation in the Peace of Nikolsburg.",
+          "nota": "Elected but not crowned; he renounced the title in the Peace of Nikolsburg.",
           "persona": {
             "id": "GABRIELBETHLEN",
             "nombre": "Gabriel Bethlen",
@@ -18214,7 +18214,7 @@
           "titulo": "Count",
           "clase": "County",
           "condicion": "Titular",
-          "nota": "Jacobite title, and not independent territorial sovereignty.",
+          "nota": "Jacobite title; not independent territorial sovereignty.",
           "persona": {
             "id": "PATRICKSARSFIELD",
             "nombre": "Patrick Sarsfield",
@@ -18372,7 +18372,7 @@
           "titulo": "Sir",
           "clase": "Lordship",
           "condicion": "Effective rule",
-          "nota": "Sire of Katrioti in Kruja and own possessions. The Lezhë League does not deliver all the allied domains or Venetian ports.",
+          "nota": "Lordship of the Kastrioti at Krujë and their own possessions. The League of Lezhë does not give him all the allied lands or the Venetian ports.",
           "persona": {
             "id": "SKANDERBEG",
             "nombre": "Gjergj Katrioti, Skanderbeg",
