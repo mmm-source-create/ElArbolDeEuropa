@@ -1326,7 +1326,7 @@
           "titulo": "Duke",
           "clase": "Duchy",
           "condicion": "co-regent",
-          "nota": "Shared authority; is not interpreted as exclusive succession.",
+          "nota": "Shared authority; not treated as an exclusive succession.",
           "persona": {
             "id": "ROD3HAB",
             "nombre": "Rudolf III of Habsburg",
@@ -1480,7 +1480,7 @@
           "titulo": "Duke",
           "clase": "Duchy",
           "condicion": "co-regent",
-          "nota": "Shared authority; is not interpreted as exclusive succession.",
+          "nota": "Shared authority; not treated as an exclusive succession.",
           "persona": {
             "id": "OTONAUST",
             "nombre": "Otto of Austria",
@@ -5318,7 +5318,7 @@
           "titulo": "Sovereign",
           "clase": "Government",
           "condicion": "co-regent",
-          "nota": "Shared authority; is not interpreted as exclusive succession.",
+          "nota": "Shared authority; not treated as an exclusive succession.",
           "persona": {
             "id": "ALB7AUST",
             "nombre": "Albert VII, Archduke of Austria",
@@ -5413,7 +5413,7 @@
           "titulo": "Sovereign",
           "clase": "Government",
           "condicion": "co-regent",
-          "nota": "Shared authority; is not interpreted as exclusive succession.",
+          "nota": "Shared authority; not treated as an exclusive succession.",
           "persona": {
             "id": "ISABCLARAEUG",
             "nombre": "Isabella Clara Eugenia",

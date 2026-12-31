@@ -6094,7 +6094,7 @@
           "clase": "Stadtholderate",
           "condicion": "Government",
           "ambito": "Provinces with dated commissions: Holland, Utrecht, Zeeland",
-          "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
+          "nota": "Provincial office delegated by the States, with documented scope and dates for each holder; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "WILLIAMSILENT",
             "nombre": "William of Orange",
@@ -6194,7 +6194,7 @@
           "clase": "Stadtholderate",
           "condicion": "Government",
           "ambito": "Provinces with dated commissions: Drenthe, Groningen, Guelders, Holland, Overijssel, Utrecht, Zeeland",
-          "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
+          "nota": "Provincial office delegated by the States, with documented scope and dates for each holder; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "MAURICEORANGE",
             "nombre": "Mauricio of Orange",
@@ -6371,7 +6371,7 @@
           "clase": "Stadtholderate",
           "condicion": "Government",
           "ambito": "Provinces with dated commissions: Drenthe, Friesland, Groningen",
-          "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
+          "nota": "Provincial office delegated by the States, with documented scope and dates for each holder; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "ERNSTCASIMIRNASSAU",
             "nombre": "Ernest Casimir of Nassau-Dietz",
@@ -6485,7 +6485,7 @@
           "clase": "Stadtholderate",
           "condicion": "Government",
           "ambito": "Provinces with dated commissions: Drenthe, Groningen, Guelders, Holland, Overijssel, Utrecht, Zeeland",
-          "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
+          "nota": "Provincial office delegated by the States, with documented scope and dates for each holder; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "FREDERICKHENRYORANGE",
             "nombre": "Frederick Henry of Orange",
@@ -6502,7 +6502,7 @@
           "clase": "Stadtholderate",
           "condicion": "Government",
           "ambito": "Provinces with dated commissions: Drenthe, Friesland, Groningen",
-          "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
+          "nota": "Provincial office delegated by the States, with documented scope and dates for each holder; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "HENRYCASIMIR1",
             "nombre": "Henry Casimir I of Nassau-Dietz",
@@ -6519,7 +6519,7 @@
           "clase": "Stadtholderate",
           "condicion": "Government",
           "ambito": "Provinces with dated commissions: Drenthe, Friesland, Groningen",
-          "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
+          "nota": "Provincial office delegated by the States, with documented scope and dates for each holder; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "WILLIAMFREDNASSAU",
             "nombre": "William Frederick of Nassau-Dietz",
@@ -6536,7 +6536,7 @@
           "clase": "Stadtholderate",
           "condicion": "Government",
           "ambito": "Provinces with dated commissions: Drenthe, Groningen, Guelders, Holland, Overijssel, Utrecht, Zeeland",
-          "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
+          "nota": "Provincial office delegated by the States, with documented scope and dates for each holder; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "WILLIAM2ORANGE",
             "nombre": "William II of Orange",
@@ -6553,7 +6553,7 @@
           "clase": "Stadtholderate",
           "condicion": "Government",
           "ambito": "Provinces with dated commissions: Drenthe, Friesland, Groningen",
-          "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
+          "nota": "Provincial office delegated by the States, with documented scope and dates for each holder; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "HENRYCASIMIR2",
             "nombre": "Henry Casimir II of Nassau-Dietz",
@@ -6650,7 +6650,7 @@
           "clase": "Stadtholderate",
           "condicion": "Government",
           "ambito": "Provinces with dated commissions: Drenthe, Guelders, Holland, Overijssel, Utrecht, Zeeland",
-          "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
+          "nota": "Provincial office delegated by the States, with documented scope and dates for each holder; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "WILLIAM3ORANGE",
             "nombre": "William III of England",
@@ -6667,7 +6667,7 @@
           "clase": "Stadtholderate",
           "condicion": "Government",
           "ambito": "Provinces with dated commissions: Friesland, Groningen",
-          "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
+          "nota": "Provincial office delegated by the States, with documented scope and dates for each holder; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "JOHNWILLIAMFRISO",
             "nombre": "John William Friso of Orange-Nassau",
@@ -7005,7 +7005,7 @@
           "clase": "Stadtholderate",
           "condicion": "Government",
           "ambito": "Provinces with dated commissions: Drenthe, Friesland, Groningen, Guelders, Holland, Overijssel, Utrecht, Zeeland",
-          "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
+          "nota": "Provincial office delegated by the States, with documented scope and dates for each holder; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "WILLIAM4ORANGE",
             "nombre": "William IV of Orange-Nassau",
@@ -18786,7 +18786,7 @@
           "clase": "Stadtholderate",
           "condicion": "Government",
           "ambito": "Provinces with dated commissions: Holland, Utrecht, Zeeland",
-          "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
+          "nota": "Provincial office delegated by the States, with documented scope and dates for each holder; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "WILLIAMSILENT",
             "nombre": "William of Orange",
@@ -18854,7 +18854,7 @@
           "clase": "Stadtholderate",
           "condicion": "Government",
           "ambito": "Provinces with dated commissions: Drenthe, Groningen, Guelders, Holland, Overijssel, Utrecht, Zeeland",
-          "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
+          "nota": "Provincial office delegated by the States, with documented scope and dates for each holder; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "MAURICEORANGE",
             "nombre": "Mauricio of Orange",
@@ -18903,7 +18903,7 @@
           "clase": "Stadtholderate",
           "condicion": "Government",
           "ambito": "Provinces with dated commissions: Drenthe, Friesland, Groningen",
-          "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
+          "nota": "Provincial office delegated by the States, with documented scope and dates for each holder; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "ERNSTCASIMIRNASSAU",
             "nombre": "Ernest Casimir of Nassau-Dietz",
@@ -18938,7 +18938,7 @@
           "clase": "Stadtholderate",
           "condicion": "Government",
           "ambito": "Provinces with dated commissions: Drenthe, Groningen, Guelders, Holland, Overijssel, Utrecht, Zeeland",
-          "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
+          "nota": "Provincial office delegated by the States, with documented scope and dates for each holder; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "FREDERICKHENRYORANGE",
             "nombre": "Frederick Henry of Orange",
@@ -18955,7 +18955,7 @@
           "clase": "Stadtholderate",
           "condicion": "Government",
           "ambito": "Provinces with dated commissions: Drenthe, Friesland, Groningen",
-          "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
+          "nota": "Provincial office delegated by the States, with documented scope and dates for each holder; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "HENRYCASIMIR1",
             "nombre": "Henry Casimir I of Nassau-Dietz",
@@ -18972,7 +18972,7 @@
           "clase": "Stadtholderate",
           "condicion": "Government",
           "ambito": "Provinces with dated commissions: Drenthe, Friesland, Groningen",
-          "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
+          "nota": "Provincial office delegated by the States, with documented scope and dates for each holder; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "WILLIAMFREDNASSAU",
             "nombre": "William Frederick of Nassau-Dietz",
@@ -18989,7 +18989,7 @@
           "clase": "Stadtholderate",
           "condicion": "Government",
           "ambito": "Provinces with dated commissions: Drenthe, Groningen, Guelders, Holland, Overijssel, Utrecht, Zeeland",
-          "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
+          "nota": "Provincial office delegated by the States, with documented scope and dates for each holder; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "WILLIAM2ORANGE",
             "nombre": "William II of Orange",
@@ -19006,7 +19006,7 @@
           "clase": "Stadtholderate",
           "condicion": "Government",
           "ambito": "Provinces with dated commissions: Drenthe, Friesland, Groningen",
-          "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
+          "nota": "Provincial office delegated by the States, with documented scope and dates for each holder; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "HENRYCASIMIR2",
             "nombre": "Henry Casimir II of Nassau-Dietz",
@@ -19023,7 +19023,7 @@
           "clase": "Stadtholderate",
           "condicion": "Government",
           "ambito": "Provinces with dated commissions: Drenthe, Guelders, Holland, Overijssel, Utrecht, Zeeland",
-          "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
+          "nota": "Provincial office delegated by the States, with documented scope and dates for each holder; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "WILLIAM3ORANGE",
             "nombre": "William III of England",
@@ -19040,7 +19040,7 @@
           "clase": "Stadtholderate",
           "condicion": "Government",
           "ambito": "Provinces with dated commissions: Friesland, Groningen",
-          "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
+          "nota": "Provincial office delegated by the States, with documented scope and dates for each holder; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "JOHNWILLIAMFRISO",
             "nombre": "John William Friso of Orange-Nassau",
@@ -19108,7 +19108,7 @@
           "clase": "Stadtholderate",
           "condicion": "Government",
           "ambito": "Provinces with dated commissions: Drenthe, Friesland, Groningen, Guelders, Holland, Overijssel, Utrecht, Zeeland",
-          "nota": "Provincial position delegated by the States, with documented personal fields and dates; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
+          "nota": "Provincial office delegated by the States, with documented scope and dates for each holder; not hereditary sovereignty over the whole Republic or the Spanish provinces.",
           "persona": {
             "id": "WILLIAM4ORANGE",
             "nombre": "William IV of Orange-Nassau",
@@ -29692,7 +29692,7 @@
     "es": "travunia",
     "en": "travunia",
     "name": "Travunia",
-    "summary": "The area of Trebinje was part of the historical Travunia. After the Nemanjić and Vojinović, the superiority of the Balšić, the expansion of Tvrtko and the Lordes Pavlović and Kosača do not constitute a uniform succession of owners from all over the region. Cartographic dates are regional courts; personal succession still requires the completion of its documented mandates.",
+    "summary": "The Trebinje area was part of historical Travunia. After the Nemanjić and the Vojinović, the overlordship of the Balšić, the expansion of Tvrtko and the lordships of the Pavlović and the Kosača do not form a uniform succession of holders of the whole region. The map dates are regional cut-offs; the documented terms of the personal succession still need to be completed.",
     "notes": "Trebinje area: regional superiority of the Balšić and Pavlović lordships before the Kosača. The map's cuts do not prove a uniform administration or a complete personal succession.",
     "translatedSource": {
       "sourceFile": "travunia.json",
@@ -29707,7 +29707,7 @@
       "naturaleza": "entity",
       "componentes": [],
       "nota": "Trebinje area: regional superiority of the Balšić and Pavlović lordships before the Kosača. The map's cuts do not prove a uniform administration or a complete personal succession.",
-      "resumen": "The area of Trebinje was part of the historical Travunia. After the Nemanjić and Vojinović, the superiority of the Balšić, the expansion of Tvrtko and the Lordes Pavlović and Kosača do not constitute a uniform succession of owners from all over the region. Cartographic dates are regional courts; personal succession still requires the completion of its documented mandates.",
+      "resumen": "The Trebinje area was part of historical Travunia. After the Nemanjić and the Vojinović, the overlordship of the Balšić, the expansion of Tvrtko and the lordships of the Pavlović and the Kosača do not form a uniform succession of holders of the whole region. The map dates are regional cut-offs; the documented terms of the personal succession still need to be completed.",
       "evolucion": [
         {
           "anio": 1373,

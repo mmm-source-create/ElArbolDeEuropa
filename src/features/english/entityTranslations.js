@@ -63,7 +63,7 @@ export const ENGLISH_TERRITORIES=([{...KAZAKH_KHANATE_EN,translatedSource:{resum
  },
  notes:{
  'Conquistó Normandía en nombre de su esposa durante la guerra civil inglesa y la cedió a su hijo Enrique en 1150.':'He conquered Normandy on his wife’s behalf during the English civil war and transferred it to his son Henry in 1150.',
- 'Dominio angevino anterior a la conquista francesa de 1204; el corte representa años completos.':'Angevin dominion before the French conquest of 1204; the boundary represents complete years.',
+ 'Dominio angevino anterior a la conquista francesa de 1204; el corte representa años completos.':'Angevin dominion before the French conquest of 1204; the cut-off represents full years.',
  },
 },...V6_TERRITORIES,
  // 6.8.0: the kingdoms of 1801–1815.

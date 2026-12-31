@@ -5502,7 +5502,7 @@
           "titulo": "King",
           "clase": "Kingship",
           "condicion": "Rival",
-          "nota": "King bagler during the civil war; he is not replaced by King birkebeiner nor is he assigned exclusive sovereignty over all of Norway.",
+          "nota": "Bagler king during the civil war; he does not replace the Birkebeiner king, nor is he assigned exclusive sovereignty over all Norway.",
           "persona": {
             "id": "ERLINGBAGLER",
             "nombre": "Erling Steinvegg",
@@ -5532,7 +5532,7 @@
           "titulo": "King",
           "clase": "Kingship",
           "condicion": "Rival",
-          "nota": "King bagler during the civil war; he is not replaced by King birkebeiner nor is he assigned exclusive sovereignty over all of Norway.",
+          "nota": "Bagler king during the civil war; he does not replace the Birkebeiner king, nor is he assigned exclusive sovereignty over all Norway.",
           "persona": {
             "id": "FILIPPUSBAGLER",
             "nombre": "Philip Simonsson",
@@ -31623,7 +31623,7 @@
     "es": "usora-y-soli",
     "en": "usora-and-soli",
     "name": "Usora and Soli",
-    "summary": "Usora and Soli were counties in northern Bosnia. From 1253 they formed a border banate under Hungarian superiority, later ceded to Dragutin. Its death did not leave the lands without authority: they returned to the Crown before the Bosnian incorporation of 1324. Real superiority is distinguished from the rule of local lords and strongholds.",
+    "summary": "Usora and Soli were districts of northern Bosnia. From 1253 they formed a border banate under Hungarian overlordship, later ceded to Dragutin. His death did not leave the lands without an authority: they returned to the Crown before their incorporation into Bosnia in 1324. Royal overlordship is distinguished from the rule of local lords and strongholds.",
     "notes": "Border Banato under Hungarian superiority from 1253, with cede to Dragutin and return to the Crown. It is not to be confused with the whole of Bosnia or with direct real administration of each point.",
     "translatedSource": {
       "sourceFile": "usora-y-soli.json",
@@ -31638,7 +31638,7 @@
       "naturaleza": "entity",
       "componentes": [],
       "nota": "Border Banato under Hungarian superiority from 1253, with cede to Dragutin and return to the Crown. It is not to be confused with the whole of Bosnia or with direct real administration of each point.",
-      "resumen": "Usora and Soli were counties in northern Bosnia. From 1253 they formed a border banate under Hungarian superiority, later ceded to Dragutin. Their death did not leave the lands without authority: they returned to the Crown before the Bosnian incorporation of 1324. Real superiority is distinguished from the rule of local lords and strongholds.",
+      "resumen": "Usora and Soli were districts of northern Bosnia. From 1253 they formed a border banate under Hungarian overlordship, later ceded to Dragutin. His death did not leave the lands without an authority: they returned to the Crown before their incorporation into Bosnia in 1324. Royal overlordship is distinguished from the rule of local lords and strongholds.",
       "evolucion": [
         {
           "anio": 1253,

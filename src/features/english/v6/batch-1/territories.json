@@ -14131,7 +14131,7 @@
           "titulo": "Queen",
           "clase": "reign",
           "condicion": "co-regent",
-          "nota": "Shared authority; is not interpreted as exclusive succession.",
+          "nota": "Shared authority; not treated as an exclusive succession.",
           "persona": {
             "id": "MELISENDEJER",
             "nombre": "Melisende of Jerusalem",
@@ -22272,7 +22272,7 @@
           "titulo": "Duke",
           "clase": "Duchy",
           "condicion": "co-regent",
-          "nota": "Shared authority; is not interpreted as exclusive succession.",
+          "nota": "Shared authority; not treated as an exclusive succession.",
           "persona": {
             "id": "LUIS10BAV",
             "nombre": "Louis X of Bavaria",
