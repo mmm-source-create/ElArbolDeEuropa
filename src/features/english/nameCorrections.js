@@ -208,6 +208,8 @@ export function repairEnglishPresentation(value,key='') {
  if(['path','esPath','slug','enSlug','esSlug','sourceFile','searchAliases','id','key','dinastia'].includes(key))return value; // V13: `dinastia` is the key that the links to the house are built from; its English name comes from `englishLabels`.
  if(typeof value==='string')return /^(?:https?:|\/)/.test(value)?value:englishNameText(englishCredit(value));
  if(Array.isArray(value))return value.map(item=>repairEnglishPresentation(item,key));
+ // The Spanish text that a page looks up in these two tables is repaired too, so the table answers to both spellings.
+ if(value&&['englishLabels','englishNotes'].includes(key))return Object.fromEntries(Object.entries(value).flatMap(([text,item])=>[[text,repairEnglishPresentation(item)],[englishNameText(englishCredit(text)),repairEnglishPresentation(item)]]));
  if(value&&typeof value==='object')return Object.fromEntries(Object.entries(value).map(([field,item])=>[field,repairEnglishPresentation(item,field)]));
  return value;
 }

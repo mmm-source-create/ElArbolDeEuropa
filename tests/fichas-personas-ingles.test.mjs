@@ -33,3 +33,7 @@ test('no profile gives a king the wrong pronoun', () => {
     if (/^(Queen|Duchess|Countess|Princess|Empress|Lady|Margravine) .*\bHis life was\b/.test(person.summary)) assert.fail(`${person.path}: ${person.summary}`);
   }
 });
+
+test('every government note of an English profile has its translation', () => {
+  for (const person of people) for (const g of person.gobiernos || []) if (g.nota) assert.ok(person.englishNotes?.[g.nota], `${person.path}: ${g.nota}`);
+});
