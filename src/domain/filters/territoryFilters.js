@@ -43,7 +43,7 @@ export const TERRITORIOS_DESTACADOS = [
 export const TERRITORIOS_SUB = {
   'Anhalt':['Anhalt-Dessau','Anhalt-Zerbst'],
   Francia: [
-    "Albret", "Dreux", "Alençon", "Angulema", "Anjou", "Aquitania", "Artois", "Auxerre", "Auvernia",
+    "Albret", "Dreux", "Étampes", "Alençon", "Angulema", "Anjou", "Aquitania", "Artois", "Auxerre", "Auvernia",
     "Berry", "Borgoña", "Borbón", "Boulogne", "Bretaña", "Champaña",
     "Clermont", "Évreux", "Foix", "Armagnac", "Rodez", "Guisa", "La Marche", "Montpellier", "Nevers",
     "Orleans", "Poitou", "Toulouse", "Maine", "Normandía", "Ducado de Auvernia", "Ponthieu", "Provenza", "Rethel", "Saint-Pol", "Soissons", "Valois", "Vendôme", "Bearne",

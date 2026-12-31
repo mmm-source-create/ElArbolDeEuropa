@@ -291,6 +291,7 @@ const TERRITORIOS_BASE = Object.freeze({
   },
   "Alençon": {
     "clase": "ducado",
+    "etapas": [{"desde": 1326, "hasta": 1414, "clase": "condado"}],
     "naturaleza": "entidad",
     "componentes": []
   },

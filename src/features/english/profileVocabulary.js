@@ -71,6 +71,9 @@ import runtime from '../../generated/englishVocabularyRuntime.json' with {type:'
 import {CLAIM_TEXTS_621} from './claimTexts621.js';
 // Display translations only: canonical dynasty and territory keys stay intact.
 export const PROFILE_LABELS = {
+  "Delfín": "Dauphin",
+  "Delfín / Duque": "Dauphin / Duke",
+  "Conde / Arzobispo": "Count / Archbishop",
   "Volinia": "Volhynia",
   "Kan de la Horda de Oro": "Khan of the Golden Horde",
   "Vizconde de Limoges": "Viscount of Limoges",

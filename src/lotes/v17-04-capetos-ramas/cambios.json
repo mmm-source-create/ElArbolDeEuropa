@@ -1,0 +1,191 @@
+{
+ "ROBERT1DREUX": {
+  "conyuges": [
+   "INESBRAINE"
+  ]
+ },
+ "ROBERT2DREUX": {
+  "madre": "INESBRAINE",
+  "conyuges": [
+   "YOLANDACOUCY"
+  ]
+ },
+ "ROBERTO3DREUX": {
+  "madre": "YOLANDACOUCY",
+  "conyuges": [
+   "LEONORSTVALERY"
+  ]
+ },
+ "PIERRE1BRET": {
+  "madre": "YOLANDACOUCY"
+ },
+ "JUAN1DREUX": {
+  "madre": "LEONORSTVALERY",
+  "conyuges": [
+   "MARIABORBDREUX"
+  ]
+ },
+ "VIOLDREUX": {
+  "madre": "LEONORSTVALERY"
+ },
+ "ROBERTO4DREUX": {
+  "madre": "MARIABORBDREUX",
+  "conyuges": [
+   "BEATRIZMONTFORT"
+  ]
+ },
+ "YOLANDEDREUXSCOT": {
+  "madre": "BEATRIZMONTFORT"
+ },
+ "LUISTHOUARS": {
+  "conyuges": [
+   "JUANA2DREUX"
+  ]
+ },
+ "JOHN4BRET": {
+  "conyuges": [
+   "JOANNAVBRET",
+   "MARIAINGBRET",
+   "JUANAHOLLAND"
+  ]
+ },
+ "FRANCOIS1BRET": {
+  "conyuges": [
+   "YOLANDAANJOUBRET",
+   "ISABELESCOCIABRET"
+  ]
+ },
+ "FRANCOIS2BRET": {
+  "conyuges": [
+   "MARGFOIXBRET",
+   "MARGARITABRET"
+  ]
+ },
+ "PIERRE2BRET": {
+  "conyuges": [
+   "FRANCISCAAMBOISE"
+  ]
+ },
+ "ARTURO3BRET": {
+  "conyuges": [
+   "MARGBORGGUYENA",
+   "JUANAALBRETBRET",
+   "CATALINALUXBRET"
+  ]
+ },
+ "ROB3ART": {
+  "padre": "FELART",
+  "madre": "BLANBRET",
+  "conyuges": [
+   "JUANAVALOISARTOIS"
+  ]
+ },
+ "MARIABERRY": {
+  "conyuges": [
+   "JUAN1BORBON",
+   "FELIPEARTOISEU"
+  ]
+ },
+ "PHIL2NEVERS": {
+  "conyuges": [
+   "BONAARTOIS",
+   "ISABELCOUCYNEVERS"
+  ]
+ },
+ "FEL3BORG": {
+  "conyuges": [
+   "MICVAL",
+   "ISABPORTBORG",
+   "BONAARTOIS"
+  ]
+ },
+ "CAR1NEVERS": {
+  "madre": "BONAARTOIS",
+  "conyuges": [
+   "MARIAALBRETNEVERS"
+  ]
+ },
+ "JUAN2NEVERS": {
+  "madre": "BONAARTOIS",
+  "conyuges": [
+   "JACQUELINEAILLY"
+  ]
+ },
+ "JOHN1ALENCON": {
+  "padre": "PEDRO2ALENCON",
+  "madre": "MARIACHAMAILLART",
+  "gobiernos": [
+   {
+    "territorio": "Alençon",
+    "desde": 1404,
+    "hasta": 1414,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "efectivo"
+   },
+   {
+    "territorio": "Alençon",
+    "desde": 1415,
+    "hasta": 1415,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Creado duque el 1 de enero de 1415; murió en Azincourt el 25 de octubre."
+   }
+  ],
+  "conyuges": [
+   "MARIABRETALENCON"
+  ]
+ },
+ "LUIS7BAV": {
+  "conyuges": [
+   "ANABORBMARCH",
+   "CATALINAALENCON"
+  ]
+ },
+ "JOHN2ALENCON": {
+  "madre": "MARIABRETALENCON",
+  "conyuges": [
+   "JUANAORLEANSALENCON",
+   "MARIAARMAGNACALENCON"
+  ]
+ },
+ "RENEALENCON": {
+  "madre": "MARIAARMAGNACALENCON"
+ },
+ "JACOBA": {
+  "conyuges": [
+   "JOHN4BRAB",
+   "JUANTURENA"
+  ]
+ },
+ "JACOBO5ESCOCIA": {
+  "conyuges": [
+   "MARIAGUISA",
+   "MAGDALENAFRAESC"
+  ]
+ },
+ "JOHN1CLEVES": {
+  "conyuges": [
+   "ISABELNEVERSCLEV"
+  ]
+ },
+ "JOHN2CLEVES": {
+  "madre": "ISABELNEVERSCLEV"
+ },
+ "ANNAALENCONMON": {
+  "padre": "RENEALENCON",
+  "madre": "MARGARETLORALEN"
+ },
+ "CHARLES4ALENCON": {
+  "conyuges": [
+   "MARGANGULEMA"
+  ]
+ },
+ "MARGANGULEMA": {
+  "conyuges": [
+   "ENRIQ2NAV",
+   "CHARLES4ALENCON"
+  ]
+ }
+}

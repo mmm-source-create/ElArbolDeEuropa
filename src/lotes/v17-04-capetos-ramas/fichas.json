@@ -1,0 +1,1799 @@
+{
+ "INESBRAINE": {
+  "name": "Agnes of Braine",
+  "role": "Lady of Braine, countess consort of Dreux",
+  "aliases": [
+   "Agnès de Baudement"
+  ],
+  "resumen": "Señora de Braine, tercera esposa de Roberto I de Dreux; con ella pasó Braine a los condes de Dreux.",
+  "summary": "Lady of Braine, third wife of Robert I of Dreux; through her Braine passed to the counts of Dreux.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Dreux & Mantes",
+    "url": "https://fmg.ac/Projects/MedLands/pardreman.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Heredera de Braine",
+    "Heiress of Braine",
+    "Hija y heredera de Guy de Baudement, señor de Braine, era viuda de Milon II de Bar-sur-Seine cuando se casó en 1152 con Roberto I de Dreux, hermano del rey Luis VII. Fueron sus hijos Roberto II de Dreux y Felipe de Dreux, obispo de Beauvais.",
+    "Daughter and heiress of Guy de Baudement, lord of Braine, she was the widow of Milon II of Bar-sur-Seine when in 1152 she married Robert I of Dreux, brother of King Louis VII. Robert II of Dreux and Philip of Dreux, bishop of Beauvais, were their sons."
+   ]
+  ]
+ },
+ "FELIPEDREUXBEAUVAIS": {
+  "name": "Philip of Dreux",
+  "role": "Bishop of Beauvais",
+  "aliases": [
+   "Philippe de Dreux"
+  ],
+  "resumen": "Obispo de Beauvais durante cuatro décadas y nieto de Luis VI de Francia; viajó a Palestina en 1179.",
+  "summary": "Bishop of Beauvais for four decades and grandson of Louis VI of France; he travelled to Palestine in 1179.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Dreux & Mantes",
+    "url": "https://fmg.ac/Projects/MedLands/pardreman.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Obispo de Beauvais",
+    "Bishop of Beauvais",
+    "Hijo de Roberto I de Dreux y de Inés de Braine, fue elegido obispo de Beauvais el 17 de mayo de 1176 y consagrado en Reims en 1180. Guillermo de Tiro lo menciona a su llegada a Palestina en 1179.",
+    "The son of Robert I of Dreux and Agnes of Braine, he was elected bishop of Beauvais on 17 May 1176 and consecrated at Reims in 1180. William of Tyre mentions his arrival in Palestine in 1179."
+   ],
+   [
+    "Sepultura",
+    "Burial",
+    "Murió el 4 de noviembre de 1217 y fue enterrado en la catedral de Beauvais.",
+    "He died on 4 November 1217 and was buried in Beauvais Cathedral."
+   ]
+  ]
+ },
+ "YOLANDACOUCY": {
+  "name": "Yolande of Coucy",
+  "role": "Countess consort of Dreux",
+  "aliases": [
+   "Yolande de Coucy"
+  ],
+  "resumen": "Condesa de Dreux, segunda esposa de Roberto II y madre de Roberto III de Dreux y de Pedro de Dreux, duque de Bretaña.",
+  "summary": "Countess of Dreux, second wife of Robert II and mother of Robert III of Dreux and Peter of Dreux, duke of Brittany.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Dreux & Mantes",
+    "url": "https://fmg.ac/Projects/MedLands/pardreman.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Una familia numerosa",
+    "A large family",
+    "Hija de Raúl I de Coucy y de Inés de Henao, se casó en 1184 con Roberto II de Dreux. La crónica de Alberico de Trois-Fontaines enumera a sus hijos varones, entre ellos Roberto III de Dreux, Pedro de Dreux y Enrique de Dreux, arzobispo de Reims, y cuenta siete hijas.",
+    "A daughter of Ralph I of Coucy and Agnes of Hainaut, she married Robert II of Dreux in 1184. The chronicle of Alberic of Trois-Fontaines lists their sons, among them Robert III of Dreux, Peter of Dreux and Henry of Dreux, archbishop of Reims, and counts seven daughters."
+   ]
+  ]
+ },
+ "ENRIQUEDREUXREIMS": {
+  "name": "Henry of Dreux",
+  "role": "Archbishop of Reims",
+  "aliases": [
+   "Henri de Braine",
+   "Henri de Dreux"
+  ],
+  "resumen": "Arzobispo de Reims desde 1227, hermano de Roberto III de Dreux y de Pedro de Dreux, duque de Bretaña.",
+  "summary": "Archbishop of Reims from 1227, brother of Robert III of Dreux and Peter of Dreux, duke of Brittany.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Dreux & Mantes",
+    "url": "https://fmg.ac/Projects/MedLands/pardreman.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Arzobispo de Reims",
+    "Archbishop of Reims",
+    "Hijo de Roberto II de Dreux y de Yolanda de Coucy, era arcediano de Reims cuando fue elegido arzobispo en 1227, en una segunda elección, después de que el obispo de Lieja rechazara el cargo.",
+    "The son of Robert II of Dreux and Yolande of Coucy, he was archdeacon of Reims when he was chosen archbishop in 1227, at a second election, after the bishop of Liège declined the office."
+   ],
+   [
+    "Muerte",
+    "Death",
+    "Murió en el castillo de Courville, cerca de Reims, el 6 de julio de 1240.",
+    "He died at the castle of Courville, near Reims, on 6 July 1240."
+   ]
+  ]
+ },
+ "LEONORSTVALERY": {
+  "name": "Eleanor of Saint-Valery",
+  "role": "Lady of Saint-Valery, countess consort of Dreux",
+  "aliases": [
+   "Aénor de Saint-Valery"
+  ],
+  "resumen": "Señora de Saint-Valéry, esposa de Roberto III de Dreux y madre de Juan I de Dreux.",
+  "summary": "Lady of Saint-Valery, wife of Robert III of Dreux and mother of John I of Dreux.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Dreux & Mantes",
+    "url": "https://fmg.ac/Projects/MedLands/pardreman.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Señora de Saint-Valéry",
+    "Lady of Saint-Valery",
+    "Hija de Thomas de Saint-Valéry y de Adela de Ponthieu, se casó en 1210 con Roberto III de Dreux. En 1240, ya viuda y casada de nuevo con Enrique de Sully, acordó con su hijo Juan I de Dreux la tutela de los hermanos menores.",
+    "A daughter of Thomas of Saint-Valery and Adela of Ponthieu, she married Robert III of Dreux in 1210. In 1240, widowed and remarried to Henry of Sully, she settled with her son John I of Dreux the guardianship of his younger brothers."
+   ]
+  ]
+ },
+ "MARIABORBDREUX": {
+  "name": "Mary of Bourbon, countess of Dreux",
+  "role": "Countess consort of Dreux",
+  "aliases": [
+   "Marie de Bourbon-Dampierre"
+  ],
+  "resumen": "Condesa de Dreux por su matrimonio con Juan I y madre de Roberto IV de Dreux.",
+  "summary": "Countess of Dreux by her marriage to John I and mother of Robert IV of Dreux.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Dreux & Mantes",
+    "url": "https://fmg.ac/Projects/MedLands/pardreman.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Condesa viuda",
+    "Dowager countess",
+    "Hija de Archambaud VIII de Borbón, se casó hacia abril de 1240 con Juan I de Dreux, que murió en Chipre en 1249. En 1265 aparece todavía como condesa de Dreux y señora de Braine, junto a su hijo Roberto IV de Dreux.",
+    "A daughter of Archambaud VIII of Bourbon, she married John I of Dreux around April 1240; he died in Cyprus in 1249. In 1265 she still appears as countess of Dreux and lady of Braine, alongside her son Robert IV of Dreux."
+   ]
+  ]
+ },
+ "BEATRIZMONTFORT": {
+  "name": "Beatrice of Montfort",
+  "role": "Countess of Montfort-l’Amaury, countess consort of Dreux",
+  "aliases": [
+   "Béatrix de Montfort"
+  ],
+  "resumen": "Condesa de Montfort-l’Amaury, esposa de Roberto IV de Dreux y madre de Yolanda de Dreux, reina de Escocia.",
+  "summary": "Countess of Montfort-l’Amaury, wife of Robert IV of Dreux and mother of Yolande of Dreux, queen of Scots.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Dreux & Mantes",
+    "url": "https://fmg.ac/Projects/MedLands/pardreman.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Heredera de Montfort",
+    "Heiress of Montfort",
+    "Hija de Juan I de Montfort y de Jeanne de Châteaudun, se casó en 1260 con Roberto IV de Dreux, que fue conde de Montfort por ella. A su muerte, en 1311, el condado pasó a su hija Yolanda de Dreux, y por ella a los duques de Bretaña.",
+    "A daughter of John I of Montfort and Jeanne of Châteaudun, she married Robert IV of Dreux in 1260, and he was count of Montfort in her right. On her death in 1311 the county passed to her daughter Yolande of Dreux, and through her to the dukes of Brittany."
+   ]
+  ]
+ },
+ "JUAN2DREUX": {
+  "name": "John II of Dreux",
+  "role": "Count of Dreux, chamberlain of France",
+  "nickname": "the Good",
+  "aliases": [
+   "Jean II de Dreux"
+  ],
+  "resumen": "Conde de Dreux desde 1282 y chambelán de Francia; tres de sus hijos y una hija heredaron sucesivamente el condado.",
+  "summary": "Count of Dreux from 1282 and chamberlain of France; three of his sons and one daughter inherited the county in turn.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Dreux & Mantes",
+    "url": "https://fmg.ac/Projects/MedLands/pardreman.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Conde y chambelán",
+    "Count and chamberlain",
+    "Hijo de Roberto IV de Dreux y de Beatriz de Montfort, sucedió a su padre en 1282. En 1308 aparece como chambelán de Francia.",
+    "The son of Robert IV of Dreux and Beatrice of Montfort, he succeeded his father in 1282. In 1308 he appears as chamberlain of France."
+   ],
+   [
+    "Dos matrimonios",
+    "Two marriages",
+    "Se casó en 1292 con Juana de Beaujeu, señora de Montpensier, y a comienzos de 1309 con Pernelle de Sully. De la primera nacieron Roberto V, Juan III y Pedro I de Dreux; de la segunda, después de la muerte del conde, Juana II de Dreux.",
+    "He married Joan of Beaujeu, lady of Montpensier, in 1292, and Pernelle of Sully early in 1309. The first was the mother of Robert V, John III and Peter I of Dreux; the second bore Joan II of Dreux after the count’s death."
+   ]
+  ]
+ },
+ "JUANABEAUJEUDREUX": {
+  "name": "Joan of Beaujeu",
+  "role": "Lady of Montpensier, countess consort of Dreux",
+  "aliases": [
+   "Jeanne de Montpensier"
+  ],
+  "resumen": "Señora de Montpensier, primera esposa de Juan II de Dreux.",
+  "summary": "Lady of Montpensier, first wife of John II of Dreux.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Dreux & Mantes",
+    "url": "https://fmg.ac/Projects/MedLands/pardreman.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Señora de Montpensier",
+    "Lady of Montpensier",
+    "Hija de Humbert de Beaujeu, señor de Montpensier y condestable de Francia, se casó en 1292 con Juan II de Dreux. Sus hijos Roberto V, Juan III y Pedro I de Dreux fueron condes uno tras otro.",
+    "A daughter of Humbert of Beaujeu, lord of Montpensier and constable of France, she married John II of Dreux in 1292. Her sons Robert V, John III and Peter I of Dreux were counts one after another."
+   ]
+  ]
+ },
+ "PERNELLESULLY": {
+  "name": "Pernelle of Sully",
+  "role": "Countess consort of Dreux",
+  "aliases": [
+   "Péronelle de Sully"
+  ],
+  "resumen": "Segunda esposa de Juan II de Dreux y madre de Juana II de Dreux.",
+  "summary": "Second wife of John II of Dreux and mother of Joan II of Dreux.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Dreux & Mantes",
+    "url": "https://fmg.ac/Projects/MedLands/pardreman.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Condesa viuda",
+    "Dowager countess",
+    "Hija de Enrique III de Sully y viuda de Geoffroy de Lusignan, se casó a comienzos de 1309 con Juan II de Dreux, que murió semanas después. Defendió ante sus hijastros la herencia de su hija póstuma, Juana II de Dreux. Vivía aún el 9 de enero de 1336.",
+    "The daughter of Henry III of Sully and widow of Geoffroy of Lusignan, she married John II of Dreux early in 1309; he died weeks later. She defended the inheritance of her posthumous daughter, Joan II of Dreux, against her stepsons. She was still alive on 9 January 1336."
+   ]
+  ]
+ },
+ "ROBERTO5DREUX": {
+  "name": "Robert V of Dreux",
+  "role": "Count of Dreux",
+  "aliases": [
+   "Robert V de Dreux"
+  ],
+  "resumen": "Conde de Dreux desde 1309, el mayor de los tres hermanos que se sucedieron en el condado.",
+  "summary": "Count of Dreux from 1309, the eldest of the three brothers who followed one another in the county.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Dreux & Mantes",
+    "url": "https://fmg.ac/Projects/MedLands/pardreman.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Conde de Dreux",
+    "Count of Dreux",
+    "Hijo de Juan II de Dreux y de Juana de Beaujeu, sucedió a su padre en 1309. Pactó en 1318 y 1320 con la viuda de su padre, Pernelle de Sully, la parte de su hermanastra, la futura Juana II de Dreux.",
+    "The son of John II of Dreux and Joan of Beaujeu, he succeeded his father in 1309. In 1318 and 1320 he settled with his father’s widow, Pernelle of Sully, the share of his half-sister, the future Joan II of Dreux."
+   ],
+   [
+    "La sucesión",
+    "The succession",
+    "Fue enterrado en Saint-Étienne de Dreux. La fuente fecha su muerte el 22 de marzo de 1330 y la sucesión de su hermano Juan III de Dreux en 1329, diferencia que puede deberse al comienzo del año en Pascua.",
+    "He was buried in Saint-Étienne at Dreux. The source dates his death to 22 March 1330 and the succession of his brother John III of Dreux to 1329, a gap that may come from the year beginning at Easter."
+   ]
+  ]
+ },
+ "JUAN3DREUX": {
+  "name": "John III of Dreux",
+  "role": "Count of Dreux and lord of Montpensier",
+  "aliases": [
+   "Jean III de Dreux"
+  ],
+  "resumen": "Señor de Montpensier y conde de Dreux tras su hermano Roberto V.",
+  "summary": "Lord of Montpensier and count of Dreux after his brother Robert V.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Dreux & Mantes",
+    "url": "https://fmg.ac/Projects/MedLands/pardreman.htm"
+   }
+  ],
+  "parts": [
+   [
+    "De Montpensier a Dreux",
+    "From Montpensier to Dreux",
+    "Hijo de Juan II de Dreux y de Juana de Beaujeu, heredó Montpensier de su madre y Dreux de su hermano Roberto V de Dreux. Se casó con Ida Mauvoisin y le sucedió otro hermano, Pedro I de Dreux.",
+    "The son of John II of Dreux and Joan of Beaujeu, he inherited Montpensier from his mother and Dreux from his brother Robert V of Dreux. He married Ida Mauvoisin and was succeeded by another brother, Peter I of Dreux."
+   ]
+  ]
+ },
+ "PEDRO1DREUX": {
+  "name": "Peter I of Dreux",
+  "role": "Count of Dreux",
+  "aliases": [
+   "Pierre de Dreux, conde de Dreux"
+  ],
+  "resumen": "Conde de Dreux desde 1331, último varón de la línea condal.",
+  "summary": "Count of Dreux from 1331, the last male of the comital line.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Dreux & Mantes",
+    "url": "https://fmg.ac/Projects/MedLands/pardreman.htm"
+   }
+  ],
+  "parts": [
+   [
+    "El último conde de su línea",
+    "The last count of his line",
+    "Hijo de Juan II de Dreux y de Juana de Beaujeu, sucedió a su hermano Juan III de Dreux en 1331. Se casó hacia 1343 con Isabel de Melun, y solo dejó una hija recién nacida, Juana I de Dreux.",
+    "The son of John II of Dreux and Joan of Beaujeu, he succeeded his brother John III of Dreux in 1331. Around 1343 he married Isabella of Melun, and left only a newborn daughter, Joan I of Dreux."
+   ]
+  ]
+ },
+ "JUANA1DREUX": {
+  "name": "Joan I of Dreux",
+  "role": "Countess of Dreux",
+  "aliases": [
+   "Jeanne I de Dreux"
+  ],
+  "resumen": "Condesa de Dreux en la cuna: heredó el condado en 1345 y murió al año siguiente.",
+  "summary": "Countess of Dreux in the cradle: she inherited the county in 1345 and died the following year.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Dreux & Mantes",
+    "url": "https://fmg.ac/Projects/MedLands/pardreman.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Una condesa de meses",
+    "An infant countess",
+    "Hija de Pedro I de Dreux y de Isabel de Melun, nació en el castillo de Gamaches en 1345 y sucedió enseguida a su padre bajo la tutela de su madre. Murió el 22 de agosto de 1346, y el condado pasó a su tía Juana II de Dreux.",
+    "The daughter of Peter I of Dreux and Isabella of Melun, she was born at Gamaches castle in 1345 and soon succeeded her father under her mother’s guardianship. She died on 22 August 1346, and the county passed to her aunt Joan II of Dreux."
+   ]
+  ]
+ },
+ "JUANA2DREUX": {
+  "name": "Joan II of Dreux",
+  "role": "Countess of Dreux and viscountess consort of Thouars",
+  "aliases": [
+   "Jeanne II de Dreux"
+  ],
+  "resumen": "Condesa de Dreux desde 1346; con ella el condado salió de la casa que descendía de Luis VI.",
+  "summary": "Countess of Dreux from 1346; with her the county left the house descended from Louis VI.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Dreux & Mantes",
+    "url": "https://fmg.ac/Projects/MedLands/pardreman.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Hija póstuma",
+    "A posthumous daughter",
+    "Hija de Juan II de Dreux y de su segunda esposa, Pernelle de Sully, nació meses después de la muerte de su padre. Heredó el condado de su sobrina Juana I de Dreux en 1346.",
+    "The daughter of John II of Dreux and his second wife, Pernelle of Sully, she was born months after her father’s death. She inherited the county from her niece Joan I of Dreux in 1346."
+   ],
+   [
+    "Dreux y Thouars",
+    "Dreux and Thouars",
+    "Se casó hacia 1330 con Luis de Thouars, vizconde de Thouars. Vivía aún el 31 de agosto de 1354.",
+    "Around 1330 she married Louis of Thouars, viscount of Thouars. She was still alive on 31 August 1354."
+   ]
+  ]
+ },
+ "JUANBRETRICHMOND": {
+  "name": "John of Brittany",
+  "role": "Earl of Richmond, guardian of Scotland",
+  "aliases": [
+   "Jean de Bretagne, conde de Richmond"
+  ],
+  "resumen": "Príncipe bretón al servicio de los reyes de Inglaterra: teniente en Aquitania, guardián de Escocia y conde de Richmond.",
+  "summary": "A Breton prince in the service of the kings of England: lieutenant in Aquitaine, guardian of Scotland and earl of Richmond.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Brittany",
+    "url": "https://fmg.ac/Projects/MedLands/BRITTANY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Al servicio de Inglaterra",
+    "In English service",
+    "Hijo de Juan II de Bretaña y de Beatriz de Inglaterra, fue nombrado teniente de Aquitania en 1294. Su tío Eduardo I de Inglaterra lo hizo guardián de Escocia el 15 de octubre de 1305 y conde de Richmond un año después.",
+    "The son of John II of Brittany and Beatrice of England, he was appointed lieutenant of Aquitaine in 1294. His uncle Edward I of England made him guardian of Scotland on 15 October 1305 and earl of Richmond a year later."
+   ],
+   [
+    "Muerte",
+    "Death",
+    "Murió en Escocia el 17 de enero de 1334 y fue enterrado en los franciscanos de Nantes.",
+    "He died in Scotland on 17 January 1334 and was buried with the Franciscans at Nantes."
+   ]
+  ]
+ },
+ "MARIAINGBRET": {
+  "name": "Mary of England, duchess of Brittany",
+  "role": "Duchess consort of Brittany",
+  "aliases": [
+   "María de Waltham",
+   "Mary of Waltham"
+  ],
+  "resumen": "Hija de Eduardo III de Inglaterra y primera esposa de Juan IV de Bretaña.",
+  "summary": "Daughter of Edward III of England and first wife of John IV of Brittany.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Brittany",
+    "url": "https://fmg.ac/Projects/MedLands/BRITTANY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Un matrimonio breve",
+    "A brief marriage",
+    "Hija de Eduardo III de Inglaterra y de Felipa de Henao, nació en Waltham el 10 de octubre de 1344. Se casó en Woodstock en el verano de 1361 con Juan IV de Bretaña, criado en la corte inglesa, y murió después del 25 de diciembre de 1362, sin hijos.",
+    "The daughter of Edward III of England and Philippa of Hainaut, she was born at Waltham on 10 October 1344. In the summer of 1361 she married John IV of Brittany, raised at the English court, at Woodstock, and died after 25 December 1362 without children."
+   ]
+  ]
+ },
+ "JUANAHOLLAND": {
+  "name": "Joan Holland",
+  "role": "Duchess consort of Brittany",
+  "aliases": [
+   "Joan Holland de Kent"
+  ],
+  "resumen": "Segunda esposa de Juan IV de Bretaña y hermanastra de Ricardo II de Inglaterra.",
+  "summary": "Second wife of John IV of Brittany and half-sister of Richard II of England.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Brittany",
+    "url": "https://fmg.ac/Projects/MedLands/BRITTANY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Duquesa de Bretaña",
+    "Duchess of Brittany",
+    "Hija de Tomás de Holland, conde de Kent, y de Juana de Kent, se casó en Londres en mayo de 1366 con Juan IV de Bretaña. Por el segundo matrimonio de su madre fue hermanastra de Ricardo II de Inglaterra. Murió en Nantes en noviembre de 1384.",
+    "The daughter of Thomas Holland, Earl of Kent, and Joan of Kent, she married John IV of Brittany in London in May 1366. Through her mother’s second marriage she was a half-sister of Richard II of England. She died at Nantes in November 1384."
+   ]
+  ]
+ },
+ "YOLANDAANJOUBRET": {
+  "name": "Yolande of Anjou, countess of Montfort",
+  "role": "Countess consort of Montfort, wife of Francis I of Brittany",
+  "aliases": [
+   "Yolande d’Anjou"
+  ],
+  "resumen": "Hija de Luis II de Anjou y primera esposa del futuro Francisco I de Bretaña.",
+  "summary": "Daughter of Louis II of Anjou and first wife of the future Francis I of Brittany.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Brittany",
+    "url": "https://fmg.ac/Projects/MedLands/BRITTANY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Condesa de Montfort",
+    "Countess of Montfort",
+    "Nacida en Arlés, hija de Luis II de Anjou y de Yolanda de Aragón, y hermana de la reina María de Anjou, se casó en Amboise el 20 de agosto de 1431 con el heredero bretón. Murió cerca de Vannes en 1440, dos años antes de que su marido fuera Francisco I de Bretaña.",
+    "Born at Arles, a daughter of Louis II of Anjou and Yolande of Aragon and sister of Queen Marie of Anjou, she married the Breton heir at Amboise on 20 August 1431. She died near Vannes in 1440, two years before her husband became Francis I of Brittany."
+   ]
+  ]
+ },
+ "ISABELESCOCIABRET": {
+  "name": "Isabella of Scotland",
+  "role": "Duchess consort of Brittany",
+  "aliases": [
+   "Isabel Estuardo",
+   "Isabel Stewart"
+  ],
+  "resumen": "Hija de Jacobo I de Escocia y duquesa de Bretaña por su matrimonio con Francisco I.",
+  "summary": "Daughter of James I of Scotland and duchess of Brittany by her marriage to Francis I.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Brittany",
+    "url": "https://fmg.ac/Projects/MedLands/BRITTANY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "De Escocia a Bretaña",
+    "From Scotland to Brittany",
+    "Hija de Jacobo I de Escocia y de Juana Beaufort, había sido prometida a Juan VI de Bretaña, que murió antes de la boda religiosa. El 30 de octubre de 1442 se casó en Auray con el nuevo duque, Francisco I de Bretaña.",
+    "A daughter of James I of Scotland and Joan Beaufort, she had been promised to John VI of Brittany, who died before the religious ceremony. On 30 October 1442 she married the new duke, Francis I of Brittany, at Auray."
+   ],
+   [
+    "Dos hijas",
+    "Two daughters",
+    "Tuvo dos hijas, Margarita de Bretaña, que fue duquesa, y María de Bretaña, vizcondesa de Rohan. Sobrevivió casi medio siglo a su marido.",
+    "She had two daughters, Margaret of Brittany, who became duchess, and Mary of Brittany, viscountess of Rohan. She outlived her husband by almost half a century."
+   ]
+  ]
+ },
+ "MARGARITABRET": {
+  "name": "Margaret of Brittany",
+  "role": "Duchess consort of Brittany",
+  "aliases": [
+   "Marguerite de Bretagne"
+  ],
+  "resumen": "Hija mayor de Francisco I de Bretaña y primera esposa de Francisco II de Bretaña.",
+  "summary": "Elder daughter of Francis I of Brittany and first wife of Francis II of Brittany.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Brittany",
+    "url": "https://fmg.ac/Projects/MedLands/BRITTANY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Unir las dos líneas",
+    "Joining two lines",
+    "Hija de Francisco I de Bretaña y de Isabel de Escocia, no heredó el ducado, que pasó a los varones de la familia. En noviembre de 1455 se casó en Vannes con su primo, el futuro Francisco II de Bretaña.",
+    "The daughter of Francis I of Brittany and Isabella of Scotland, she did not inherit the duchy, which passed to the men of the family. In November 1455 she married her cousin, the future Francis II, Duke of Brittany, at Vannes."
+   ],
+   [
+    "Muerte",
+    "Death",
+    "Murió el 25 de septiembre de 1469. Francisco II de Bretaña se casó después con Margarita de Foix, madre de Ana de Bretaña.",
+    "She died on 25 September 1469. Francis II, Duke of Brittany, later married Margaret of Foix, the mother of Anne of Brittany."
+   ]
+  ]
+ },
+ "MARIABRETROHAN": {
+  "name": "Mary of Brittany",
+  "role": "Viscountess consort of Rohan",
+  "aliases": [
+   "Marie de Bretagne"
+  ],
+  "resumen": "Hija menor de Francisco I de Bretaña y vizcondesa de Rohan.",
+  "summary": "Younger daughter of Francis I of Brittany and viscountess of Rohan.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Brittany",
+    "url": "https://fmg.ac/Projects/MedLands/BRITTANY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Vizcondesa de Rohan",
+    "Viscountess of Rohan",
+    "Hija de Francisco I de Bretaña y de Isabel de Escocia, se casó el 8 de marzo de 1461 con Juan II de Rohan, uno de los grandes señores del ducado. Murió entre noviembre de 1506 y noviembre de 1511.",
+    "The daughter of Francis I of Brittany and Isabella of Scotland, she married John II of Rohan, one of the great lords of the duchy, on 8 March 1461. She died between November 1506 and November 1511."
+   ]
+  ]
+ },
+ "GILLESBRET": {
+  "name": "Gilles of Brittany",
+  "role": "Lord of Chantocé and Ingrande",
+  "aliases": [
+   "Gilles de Bretagne"
+  ],
+  "resumen": "Hijo menor de Juan VI de Bretaña, asesinado en 1450 en el castillo de La Hardouinais.",
+  "summary": "Younger son of John VI of Brittany, murdered in 1450 at the castle of La Hardouinais.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Brittany",
+    "url": "https://fmg.ac/Projects/MedLands/BRITTANY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Un príncipe asesinado",
+    "A murdered prince",
+    "Hijo de Juan VI de Bretaña y de Juana de Francia, y hermano de Francisco I de Bretaña y de Pedro II de Bretaña, fue señor de Chantocé y de Ingrande. Se casó en 1444 con la heredera Françoise de Dinan. Lo estrangularon en el castillo de La Hardouinais el 24 de abril de 1450.",
+    "The son of John VI of Brittany and Joan of France, and brother of Francis I of Brittany and Peter II of Brittany, he was lord of Chantocé and Ingrande. In 1444 he married the heiress Françoise de Dinan. He was strangled at the castle of La Hardouinais on 24 April 1450."
+   ]
+  ]
+ },
+ "FRANCISCAAMBOISE": {
+  "name": "Frances of Amboise",
+  "role": "Duchess consort of Brittany",
+  "aliases": [
+   "Françoise d’Amboise"
+  ],
+  "resumen": "Duquesa de Bretaña, esposa de Pedro II.",
+  "summary": "Duchess of Brittany, wife of Peter II.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Brittany",
+    "url": "https://fmg.ac/Projects/MedLands/BRITTANY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Duquesa de Bretaña",
+    "Duchess of Brittany",
+    "Hija de Luis de Amboise, vizconde de Thouars, y de Marie de Rieux, nació en Thouars y se casó en 1442 con el futuro Pedro II de Bretaña, duque desde 1450. Enviudó en 1457 y murió en Les Couëts, cerca de Nantes, el 4 de noviembre de 1485.",
+    "A daughter of Louis of Amboise, viscount of Thouars, and Marie de Rieux, she was born at Thouars and in 1442 married the future Peter II of Brittany, duke from 1450. Widowed in 1457, she died at Les Couëts, near Nantes, on 4 November 1485."
+   ]
+  ]
+ },
+ "MARGBORGGUYENA": {
+  "name": "Margaret of Burgundy, duchess of Guyenne",
+  "role": "Dauphine of France, later countess of Richemont",
+  "aliases": [
+   "Marguerite de Bourgogne"
+  ],
+  "resumen": "Hija de Juan I de Borgoña, delfina de Francia y después esposa de Arturo de Bretaña, el futuro duque Arturo III.",
+  "summary": "Daughter of John I of Burgundy, dauphine of France and later wife of Arthur of Brittany, the future Duke Arthur III.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Brittany",
+    "url": "https://fmg.ac/Projects/MedLands/BRITTANY.htm"
+   },
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Kings of France (Capet)",
+    "url": "https://fmg.ac/Projects/MedLands/CAPET.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Delfina",
+    "Dauphine",
+    "Hija mayor de Juan I de Borgoña y de Margarita de Baviera-Straubing, se casó en Notre-Dame de París el 30 de agosto de 1404 con el delfín Luis de Guyena, que murió en 1415 sin hijos.",
+    "The eldest daughter of John I of Burgundy and Margaret of Bavaria-Straubing, she married the dauphin Louis of Guyenne at Notre-Dame in Paris on 30 August 1404; he died childless in 1415."
+   ],
+   [
+    "Segundo matrimonio",
+    "Second marriage",
+    "Se casó después con el condestable Arturo, luego Arturo III de Bretaña. Murió en París el 2 de febrero de 1442, antes de que él heredara el ducado.",
+    "She then married the constable Arthur, later Arthur III of Brittany. She died in Paris on 2 February 1442, before he inherited the duchy."
+   ]
+  ]
+ },
+ "JUANAALBRETBRET": {
+  "name": "Joan of Albret, countess of Richemont",
+  "role": "Countess of Dreux, second wife of Arthur of Brittany",
+  "aliases": [
+   "Jeanne d’Albret"
+  ],
+  "resumen": "Hija de Carlos II de Albret y segunda esposa del condestable Arturo de Bretaña.",
+  "summary": "Daughter of Charles II of Albret and second wife of the constable Arthur of Brittany.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Brittany",
+    "url": "https://fmg.ac/Projects/MedLands/BRITTANY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Dos años de matrimonio",
+    "Two years of marriage",
+    "Hija de Carlos II de Albret y de Ana de Armagnac, se casó en Nérac el 29 de agosto de 1442 con el futuro Arturo III de Bretaña. Murió en Parthenay hacia el 20 de septiembre de 1444.",
+    "A daughter of Charles II of Albret and Anne of Armagnac, she married the future Arthur III of Brittany at Nérac on 29 August 1442. She died at Parthenay around 20 September 1444."
+   ]
+  ]
+ },
+ "CATALINALUXBRET": {
+  "name": "Catherine of Luxembourg, duchess of Brittany",
+  "role": "Duchess consort of Brittany",
+  "aliases": [
+   "Catherine de Luxembourg-Saint-Pol"
+  ],
+  "resumen": "Tercera esposa de Arturo III y duquesa de Bretaña durante su breve gobierno.",
+  "summary": "Third wife of Arthur III and duchess of Brittany during his short rule.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Brittany",
+    "url": "https://fmg.ac/Projects/MedLands/BRITTANY.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Duquesa por quince meses",
+    "Duchess for fifteen months",
+    "Hija de Pedro de Luxemburgo, conde de Saint-Pol, y de Margherita del Balzo, se casó el 2 de julio de 1445 con el condestable de Francia, que en 1457 fue Arturo III de Bretaña y murió al año siguiente. Le sobrevivió hasta 1492 y está enterrada en la cartuja de Nantes.",
+    "A daughter of Peter of Luxembourg, count of Saint-Pol, and Margherita del Balzo, she married the constable of France on 2 July 1445; he became Arthur III of Brittany in 1457 and died the next year. She outlived him until 1492 and is buried in the charterhouse of Nantes."
+   ]
+  ]
+ },
+ "JUANAVALOISARTOIS": {
+  "name": "Joan of Valois, lady of Beaumont",
+  "role": "Wife of Robert III of Artois",
+  "aliases": [
+   "Jeanne de Valois"
+  ],
+  "resumen": "Hija de Carlos de Valois y hermanastra de Felipe VI de Francia, casada con Roberto III de Artois.",
+  "summary": "Daughter of Charles of Valois and half-sister of Philip VI of France, married to Robert III of Artois.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Northern France",
+    "url": "https://fmg.ac/Projects/MedLands/NORTHERN%20FRANCE.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Entre su hermano y su marido",
+    "Between brother and husband",
+    "Hija de Carlos de Valois y de Catalina de Courtenay, se casó hacia 1318 con Roberto III de Artois, que reclamó en vano el condado de Artois a su tía Matilde de Artois y acabó enfrentado a Felipe VI de Francia.",
+    "A daughter of Charles of Valois and Catherine of Courtenay, she married around 1318 Robert III of Artois, who claimed the county of Artois in vain from his aunt Mahaut of Artois and ended up at odds with Philip VI of France."
+   ],
+   [
+    "Prisión",
+    "Prison",
+    "Murió presa en Château-Gaillard el 9 de julio de 1363. Fue madre de Juan de Artois, conde de Eu.",
+    "She died a prisoner at Château-Gaillard on 9 July 1363. She was the mother of John of Artois, count of Eu."
+   ]
+  ]
+ },
+ "MARIAARTOISNAMUR": {
+  "name": "Mary of Artois",
+  "role": "Countess consort of Namur",
+  "aliases": [
+   "Marie d’Artois"
+  ],
+  "resumen": "Condesa de Namur, hermana de Roberto III de Artois.",
+  "summary": "Countess of Namur, sister of Robert III of Artois.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Northern France",
+    "url": "https://fmg.ac/Projects/MedLands/NORTHERN%20FRANCE.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Condesa de Namur",
+    "Countess of Namur",
+    "Hija de Felipe de Artois y de Blanca de Bretaña, y hermana de Roberto III de Artois, se casó hacia 1310 con el conde Juan de Namur, hijo de Guido de Dampierre. En 1342 compró el castillo de Poilvache a Juan I de Bohemia y lo cedió en 1353 a su hijo Guillermo, conde de Namur.",
+    "The daughter of Philip of Artois and Blanche of Brittany, and sister of Robert III of Artois, she married around 1310 Count John of Namur, son of Guy of Dampierre. In 1342 she bought the castle of Poilvache from John of Bohemia and in 1353 transferred it to her son William, count of Namur."
+   ]
+  ]
+ },
+ "JUANARTOISEU": {
+  "name": "John of Artois",
+  "role": "Count of Eu",
+  "nickname": "Lackland",
+  "aliases": [
+   "Jean d’Artois",
+   "Juan Sin Tierra de Artois"
+  ],
+  "resumen": "Hijo de Roberto III de Artois; tras años de prisión, Juan II de Francia lo hizo conde de Eu en 1351.",
+  "summary": "Son of Robert III of Artois; after years in prison, John II of France made him count of Eu in 1351.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Normandy: Eu, Arques & Rouen",
+    "url": "https://fmg.ac/Projects/MedLands/normacre.htm"
+   }
+  ],
+  "parts": [
+   [
+    "De la prisión al condado",
+    "From prison to a county",
+    "Hijo de Roberto III de Artois y de Juana de Valois, señora de Beaumont, fue encarcelado en Château-Gaillard tras el proceso de su padre. Lo liberó en 1350 la subida al trono de Juan II de Francia, que lo creó conde de Eu en febrero de 1351.",
+    "The son of Robert III of Artois and Joan of Valois, lady of Beaumont, he was imprisoned at Château-Gaillard after his father’s trial. He was freed in 1350 on the accession of John II of France, who created him count of Eu in February 1351."
+   ],
+   [
+    "La casa de Eu",
+    "The house of Eu",
+    "De su matrimonio con Isabel de Melun nació Felipe de Artois, conde de Eu y condestable de Francia.",
+    "By his marriage to Isabella of Melun he was the father of Philip of Artois, count of Eu and constable of France."
+   ]
+  ]
+ },
+ "ISABELMELUN": {
+  "name": "Isabella of Melun",
+  "role": "Countess consort of Dreux and of Eu",
+  "aliases": [
+   "Isabelle de Melun"
+  ],
+  "resumen": "Condesa de Dreux y después de Eu por sus dos matrimonios.",
+  "summary": "Countess of Dreux and later of Eu through her two marriages.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Normandy: Eu, Arques & Rouen",
+    "url": "https://fmg.ac/Projects/MedLands/normacre.htm"
+   },
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Dreux & Mantes",
+    "url": "https://fmg.ac/Projects/MedLands/pardreman.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Dreux y Eu",
+    "Dreux and Eu",
+    "Hija de Juan I de Melun, conde de Tancarville, se casó primero con Pedro I de Dreux y fue tutora de la hija de ambos, Juana I de Dreux. Viuda, se casó con Juan de Artois, conde de Eu. Murió en Monceaux el 20 de diciembre de 1389.",
+    "A daughter of John I of Melun, count of Tancarville, she first married Peter I of Dreux and was guardian of their daughter, Joan I of Dreux. As a widow she married John of Artois, count of Eu. She died at Monceaux on 20 December 1389."
+   ]
+  ]
+ },
+ "FELIPEARTOISEU": {
+  "name": "Philip of Artois, count of Eu",
+  "role": "Count of Eu, constable of France",
+  "aliases": [
+   "Philippe d’Artois"
+  ],
+  "resumen": "Conde de Eu, muerto en Anatolia en 1397.",
+  "summary": "Count of Eu, who died in Anatolia in 1397.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Normandy: Eu, Arques & Rouen",
+    "url": "https://fmg.ac/Projects/MedLands/normacre.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Conde de Eu",
+    "Count of Eu",
+    "Hijo de Juan de Artois y de Isabel de Melun, se casó por contrato del 27 de enero de 1393 con María de Berry, sobrina de Carlos V de Francia. Fueron sus hijos Carlos de Artois y Bona de Artois.",
+    "The son of John of Artois and Isabella of Melun, he married, by a contract of 27 January 1393, Mary of Berry, a niece of Charles V of France. Charles of Artois and Bonne of Artois were their children."
+   ],
+   [
+    "Muerte en Oriente",
+    "Death in the East",
+    "Murió en Mihaliççik, en Anatolia, el 16 de junio de 1397.",
+    "He died at Mihalıççık, in Anatolia, on 16 June 1397."
+   ]
+  ]
+ },
+ "CARLOSARTOISEU": {
+  "name": "Charles of Artois",
+  "role": "Count of Eu",
+  "aliases": [
+   "Charles d’Artois"
+  ],
+  "resumen": "Conde de Eu desde 1397, prisionero en Inglaterra tras Azincourt y último de su linaje.",
+  "summary": "Count of Eu from 1397, a prisoner in England after Agincourt and the last of his line.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Normandy: Eu, Arques & Rouen",
+    "url": "https://fmg.ac/Projects/MedLands/normacre.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Veintitrés años preso",
+    "Twenty-three years a prisoner",
+    "Hijo de Felipe de Artois, conde de Eu, y de María de Berry, cayó prisionero en Azincourt en 1415 y no volvió de Inglaterra hasta 1438, canjeado por el conde de Somerset.",
+    "The son of Philip of Artois, count of Eu, and Mary of Berry, he was captured at Agincourt in 1415 and did not return from England until 1438, exchanged for the earl of Somerset."
+   ],
+   [
+    "Al servicio del rey",
+    "In the king’s service",
+    "Fue teniente general en Normandía y gobernador de París en 1465. A su muerte, el 25 de julio de 1471, reclamó el condado su sobrino Juan II de Nevers.",
+    "He was lieutenant general in Normandy and governor of Paris in 1465. On his death, on 25 July 1471, his nephew John II of Nevers claimed the county."
+   ]
+  ]
+ },
+ "BONAARTOIS": {
+  "name": "Bonne of Artois",
+  "role": "Countess consort of Nevers and duchess consort of Burgundy",
+  "aliases": [
+   "Bonne d’Artois"
+  ],
+  "resumen": "Condesa de Nevers, regente por sus hijos y segunda esposa de Felipe III de Borgoña.",
+  "summary": "Countess of Nevers, regent for her sons and second wife of Philip III of Burgundy.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Nevers",
+    "url": "https://fmg.ac/Projects/MedLands/burgdnevers.htm"
+   },
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Normandy: Eu, Arques & Rouen",
+    "url": "https://fmg.ac/Projects/MedLands/normacre.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Regente de Nevers",
+    "Regent of Nevers",
+    "Hija de Felipe de Artois, conde de Eu, y de María de Berry, se casó en 1413 con Felipe II de Nevers, muerto en Azincourt dos años después. Fue regente por sus hijos Carlos I de Nevers y Juan II de Nevers.",
+    "The daughter of Philip of Artois, count of Eu, and Mary of Berry, she married Philip II of Nevers in 1413; he was killed at Agincourt two years later. She was regent for her sons Charles I of Nevers and John II of Nevers."
+   ],
+   [
+    "Duquesa de Borgoña",
+    "Duchess of Burgundy",
+    "En 1424 se casó con el sobrino de su marido, Felipe III de Borgoña. Murió de parto en Dijon el 17 de septiembre de 1425.",
+    "In 1424 she married her late husband’s nephew, Philip III of Burgundy. She died in childbirth at Dijon on 17 September 1425."
+   ]
+  ]
+ },
+ "CARLOSETAMPES": {
+  "name": "Charles of Étampes",
+  "role": "Count of Étampes",
+  "aliases": [
+   "Charles d’Évreux"
+  ],
+  "resumen": "Conde de Étampes desde 1327, hermano de Felipe III de Navarra y de la reina Juana de Évreux.",
+  "summary": "Count of Étampes from 1327, brother of Philip III of Navarre and Queen Joan of Évreux.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Kings of France (Capet)",
+    "url": "https://fmg.ac/Projects/MedLands/CAPET.htm"
+   }
+  ],
+  "parts": [
+   [
+    "La línea de Étampes",
+    "The Étampes line",
+    "Hijo de Luis de Évreux y de Margarita de Artois, era barón de Étampes en 1319 y conde desde septiembre de 1327, cuando su hermana Juana de Évreux era reina de Francia. Se casó en 1335 con María de la Cerda y fue padre de Luis de Étampes.",
+    "The son of Louis of Évreux and Margaret of Artois, he was baron of Étampes in 1319 and count from September 1327, when his sister Joan of Évreux was queen of France. In 1335 he married Mary de la Cerda and was the father of Louis of Étampes."
+   ]
+  ]
+ },
+ "MARIACERDA": {
+  "name": "Mary de la Cerda",
+  "role": "Countess consort of Étampes and of Alençon",
+  "aliases": [
+   "María de Lara",
+   "Marie d’Espagne"
+  ],
+  "resumen": "Nieta de los infantes de la Cerda y condesa de Étampes y de Alençon, que reclamó Lara y Vizcaya a Enrique II de Castilla.",
+  "summary": "A descendant of the infantes de la Cerda and countess of Étampes and of Alençon, who claimed Lara and Biscay from Henry II of Castile.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Kings of France (Capet)",
+    "url": "https://fmg.ac/Projects/MedLands/CAPET.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Dos condes franceses",
+    "Two French counts",
+    "Hija de Fernando de la Cerda y de Juana Núñez de Lara, se casó en 1335 con Carlos de Étampes y, viuda al año siguiente, con Carlos II de Alençon, hermano de Felipe VI de Francia.",
+    "The daughter of Ferdinand de la Cerda and Juana Núñez de Lara, she married Charles of Étampes in 1335 and, widowed the following year, Charles II of Alençon, brother of Philip VI of France."
+   ],
+   [
+    "La herencia castellana",
+    "The Castilian inheritance",
+    "Según la crónica de Pedro López de Ayala, en 1373 reclamó a Enrique II de Castilla los señoríos de Lara y de Vizcaya. Murió en París el 13 de marzo de 1375.",
+    "According to the chronicle of Pedro López de Ayala, in 1373 she claimed the lordships of Lara and Biscay from Henry II of Castile. She died in Paris on 13 March 1375."
+   ]
+  ]
+ },
+ "LUISETAMPES": {
+  "name": "Louis of Étampes",
+  "role": "Count of Étampes and Gien",
+  "aliases": [
+   "Louis d’Évreux",
+   "Luis I de Étampes"
+  ],
+  "resumen": "Conde de Étampes desde la cuna hasta 1400, último de su línea.",
+  "summary": "Count of Étampes from the cradle until 1400, the last of his line.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Kings of France (Capet)",
+    "url": "https://fmg.ac/Projects/MedLands/CAPET.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Sesenta y cuatro años de conde",
+    "Sixty-four years a count",
+    "Hijo de Carlos de Étampes y de María de la Cerda, heredó el condado el año en que nació. Fue también conde de Gien y señor de Lunel, y se casó en 1358 con Jeanne de Brienne, viuda del duque titular de Atenas. Murió en París el 6 de mayo de 1400.",
+    "The son of Charles of Étampes and Mary de la Cerda, he inherited the county in the year of his birth. He was also count of Gien and lord of Lunel, and in 1358 married Jeanne of Brienne, widow of the titular duke of Athens. He died in Paris on 6 May 1400."
+   ]
+  ]
+ },
+ "FELIPENAVLONG": {
+  "name": "Philip of Navarre",
+  "role": "Count of Longueville",
+  "aliases": [
+   "Philippe de Navarre",
+   "Felipe de Longueville"
+  ],
+  "resumen": "Infante de Navarra y conde de Longueville, lugarteniente en Francia de su hermano Carlos II.",
+  "summary": "Infante of Navarre and count of Longueville, lieutenant in France for his brother Charles II.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Navarre",
+    "url": "https://fmg.ac/Projects/MedLands/NAVARRE.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Con Carlos el Malo",
+    "With Charles the Bad",
+    "Hijo de Felipe III de Navarra y de Juana II de Navarra, estuvo en Burgos en 1351 con su hermano Carlos II de Navarra. Cuando Juan II de Francia encarceló al rey navarro, luchó en Poitiers, en septiembre de 1356, del lado del Príncipe Negro.",
+    "The son of Philip III of Navarre and Joan II of Navarre, he was at Burgos in 1351 with his brother Charles II of Navarre. When John II of France imprisoned the Navarrese king, he fought at Poitiers in September 1356 on the side of the Black Prince."
+   ],
+   [
+    "Lugarteniente en Normandía",
+    "Lieutenant in Normandy",
+    "Desde el 15 de octubre de 1361 fue lugarteniente general de las tierras francesas de su hermano. Se casó con Yolanda de Flandes, viuda de Enrique IV de Bar, y murió en Vernon el 29 de agosto de 1363.",
+    "From 15 October 1361 he was lieutenant general of his brother’s French lands. He married Yolande of Flanders, widow of Henry IV of Bar, and died at Vernon on 29 August 1363."
+   ]
+  ]
+ },
+ "LUISNAVBEAUMONT": {
+  "name": "Louis of Navarre",
+  "role": "Count of Beaumont-le-Roger",
+  "aliases": [
+   "Luis de Beaumont",
+   "Louis de Navarre"
+  ],
+  "resumen": "Infante de Navarra, lugarteniente del reino y conde de Beaumont-le-Roger, muerto cuando preparaba la reconquista de Durazzo.",
+  "summary": "Infante of Navarre, lieutenant of the kingdom and count of Beaumont-le-Roger, who died preparing to retake Durazzo.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Navarre",
+    "url": "https://fmg.ac/Projects/MedLands/NAVARRE.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Gobernar por su hermano",
+    "Ruling for his brother",
+    "Hijo de Felipe III de Navarra y de Juana II de Navarra, gobernó el reino en ausencia de su hermano Carlos II de Navarra, que lo nombró virrey en 1353 y le dio el condado de Beaumont-le-Roger en 1365.",
+    "The son of Philip III of Navarre and Joan II of Navarre, he governed the kingdom in the absence of his brother Charles II of Navarre, who named him viceroy in 1353 and gave him the county of Beaumont-le-Roger in 1365."
+   ],
+   [
+    "El sueño de Durazzo",
+    "The Durazzo venture",
+    "En 1366 se casó en Nápoles con Juana, duquesa de Durazzo, hija de Carlos de Durazzo. Reunió tropas navarras para recuperar la ciudad, tomada por los albaneses en 1368, y murió en Apulia en 1372 durante los preparativos.",
+    "In 1366 he married Joan, duchess of Durazzo, daughter of Charles of Durazzo, at Naples. He gathered Navarrese troops to retake the city, captured by the Albanians in 1368, and died in Apulia in 1372 during the preparations."
+   ]
+  ]
+ },
+ "PEDRONAVMORTAIN": {
+  "name": "Peter of Navarre",
+  "role": "Count of Mortain",
+  "aliases": [
+   "Pierre de Navarre",
+   "Pedro de Mortain"
+  ],
+  "resumen": "Infante de Navarra y conde de Mortain, lugarteniente en Francia de su hermano Carlos III.",
+  "summary": "Infante of Navarre and count of Mortain, lieutenant in France for his brother Charles III.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Navarre",
+    "url": "https://fmg.ac/Projects/MedLands/NAVARRE.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Conde de Mortain",
+    "Count of Mortain",
+    "Hijo de Carlos II de Navarra y de Juana de Valois, nació en Évreux el 31 de marzo de 1366. Representó en Francia a su hermano Carlos III de Navarra y recibió el condado de Mortain en mayo de 1408.",
+    "The son of Charles II of Navarre and Joan of Valois, he was born at Évreux on 31 March 1366. He represented his brother Charles III of Navarre in France and received the county of Mortain in May 1408."
+   ],
+   [
+    "Matrimonio y muerte",
+    "Marriage and death",
+    "En 1411 se casó con Catalina de Alençon. Murió en Nevers el 29 de julio de 1412.",
+    "In 1411 he married Catherine of Alençon. He died at Nevers on 29 July 1412."
+   ]
+  ]
+ },
+ "CARLOS2ALENCON": {
+  "name": "Charles II of Alençon",
+  "role": "Count of Alençon and Perche",
+  "nickname": "the Magnanimous",
+  "aliases": [
+   "Charles II d’Alençon"
+  ],
+  "resumen": "Hermano de Felipe VI de Francia y fundador de los Valois de Alençon, muerto en Crécy.",
+  "summary": "Brother of Philip VI of France and founder of the Valois of Alençon, killed at Crécy.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Kings of France (Capet)",
+    "url": "https://fmg.ac/Projects/MedLands/CAPET.htm"
+   }
+  ],
+  "parts": [
+   [
+    "El primero de los Valois de Alençon",
+    "First of the Valois of Alençon",
+    "Hijo de Carlos de Valois y de Margarita de Anjou, y hermano menor de Felipe VI de Francia, sucedió a su padre en Alençon y Perche en abril de 1326.",
+    "The son of Charles of Valois and Margaret of Anjou, and younger brother of Philip VI of France, he succeeded his father in Alençon and Perche in April 1326."
+   ],
+   [
+    "Crécy",
+    "Crécy",
+    "Se casó primero con Juana de Joigny y en 1336 con María de la Cerda, madre de sus cuatro hijos: Carlos III, Felipe, Pedro II y Roberto de Alençon. Murió en la batalla de Crécy, el 26 de agosto de 1346.",
+    "He first married Joan of Joigny and in 1336 Mary de la Cerda, the mother of his four sons: Charles III, Philip, Peter II and Robert of Alençon. He was killed at the battle of Crécy on 26 August 1346."
+   ]
+  ]
+ },
+ "JUANAJOIGNY": {
+  "name": "Joan of Joigny",
+  "role": "Countess of Joigny, countess consort of Alençon",
+  "aliases": [
+   "Jeanne de Joigny"
+  ],
+  "resumen": "Condesa de Joigny y primera esposa de Carlos II de Alençon.",
+  "summary": "Countess of Joigny and first wife of Charles II of Alençon.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Kings of France (Capet)",
+    "url": "https://fmg.ac/Projects/MedLands/CAPET.htm"
+   }
+  ],
+  "parts": [
+   [
+    "El hospital de Joigny",
+    "The hospital of Joigny",
+    "Hija de Juan II de Joigny y de Inés de Brienne, se casó en 1314 con Carlos II de Alençon. El necrologio del hospital de Joigny la recuerda como su fundadora. No tuvo hijos conocidos.",
+    "A daughter of John II of Joigny and Agnes of Brienne, she married Charles II of Alençon in 1314. The necrology of the hospital of Joigny remembers her as its founder. No children are recorded."
+   ]
+  ]
+ },
+ "CARLOS3ALENCON": {
+  "name": "Charles III of Alençon",
+  "role": "Count of Alençon, later archbishop of Lyon",
+  "aliases": [
+   "Charles III d’Alençon"
+  ],
+  "resumen": "Conde de Alençon que renunció en 1361 para hacerse dominico y murió como arzobispo de Lyon.",
+  "summary": "Count of Alençon who resigned in 1361 to become a Dominican and died as archbishop of Lyon.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Kings of France (Capet)",
+    "url": "https://fmg.ac/Projects/MedLands/CAPET.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Del condado al convento",
+    "From county to convent",
+    "Hijo de Carlos II de Alençon y de María de la Cerda, heredó con nueve años, tras la batalla de Crécy. En 1361 dejó el condado a su hermano Felipe de Alençon e ingresó en los dominicos de Saint-Jacques, en París.",
+    "The son of Charles II of Alençon and Mary de la Cerda, he inherited at the age of nine, after the battle of Crécy. In 1361 he left the county to his brother Philip of Alençon and entered the Dominicans of Saint-Jacques in Paris."
+   ],
+   [
+    "Arzobispo de Lyon",
+    "Archbishop of Lyon",
+    "Fue arzobispo de Lyon desde el 13 de julio de 1365 y murió en el castillo de Pierre-Scize el 5 de julio de 1375.",
+    "He was archbishop of Lyon from 13 July 1365 and died at the castle of Pierre-Scize on 5 July 1375."
+   ]
+  ]
+ },
+ "FELIPEALENCON": {
+  "name": "Philip of Alençon",
+  "role": "Count of Alençon, archbishop of Rouen and cardinal",
+  "aliases": [
+   "Philippe d’Alençon"
+  ],
+  "resumen": "Conde de Alençon entre 1361 y 1367, arzobispo de Ruan y cardenal, enterrado en Roma.",
+  "summary": "Count of Alençon from 1361 to 1367, archbishop of Rouen and cardinal, buried in Rome.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Kings of France (Capet)",
+    "url": "https://fmg.ac/Projects/MedLands/CAPET.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Conde y arzobispo",
+    "Count and archbishop",
+    "Segundo hijo de Carlos II de Alençon y de María de la Cerda, recibió Alençon y Perche cuando su hermano Carlos III de Alençon se hizo dominico. En enero de 1367 los repartió entre sus hermanos menores, Pedro II de Alençon y Roberto de Alençon.",
+    "The second son of Charles II of Alençon and Mary de la Cerda, he received Alençon and Perche when his brother Charles III of Alençon became a Dominican. In January 1367 he divided them between his younger brothers, Peter II of Alençon and Robert of Alençon."
+   ],
+   [
+    "Cardenal en Roma",
+    "A cardinal in Rome",
+    "Obispo electo de Beauvais en 1356 y arzobispo de Ruan desde 1362, fue cardenal en septiembre de 1378. Murió en Roma el 15 de agosto de 1397 y está enterrado en Santa María in Trastevere.",
+    "Bishop-elect of Beauvais in 1356 and archbishop of Rouen from 1362, he became a cardinal in September 1378. He died in Rome on 15 August 1397 and is buried in Santa Maria in Trastevere."
+   ]
+  ]
+ },
+ "PEDRO2ALENCON": {
+  "name": "Peter II of Alençon",
+  "role": "Count of Alençon",
+  "nickname": "the Noble",
+  "aliases": [
+   "Pierre II d’Alençon"
+  ],
+  "resumen": "Conde de Alençon desde 1367, rehén en Inglaterra por el rescate de Juan II de Francia.",
+  "summary": "Count of Alençon from 1367, a hostage in England for the ransom of John II of France.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Kings of France (Capet)",
+    "url": "https://fmg.ac/Projects/MedLands/CAPET.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Rehén del rey",
+    "The king’s hostage",
+    "Hijo de Carlos II de Alençon y de María de la Cerda, fue entregado a los ingleses como rehén por Juan II de Francia. Recibió Alençon en 1367, por cesión de su hermano Felipe de Alençon.",
+    "The son of Charles II of Alençon and Mary de la Cerda, he was handed to the English as a hostage for John II of France. He received Alençon in 1367, ceded by his brother Philip of Alençon."
+   ],
+   [
+    "Alençon y Argentan",
+    "Alençon and Argentan",
+    "Compró Argentan y se casó en 1371 con María Chamaillart, vizcondesa de Beaumont. Murió en Argentan el 20 de septiembre de 1404; le sucedió su hijo Juan I de Alençon.",
+    "He bought Argentan and in 1371 married Mary Chamaillart, viscountess of Beaumont. He died at Argentan on 20 September 1404 and was succeeded by his son John I of Alençon."
+   ]
+  ]
+ },
+ "MARIACHAMAILLART": {
+  "name": "Mary Chamaillart",
+  "role": "Viscountess of Beaumont, countess consort of Alençon",
+  "aliases": [
+   "Marie Chamaillart"
+  ],
+  "resumen": "Heredera del vizcondado de Beaumont y madre de Juan I de Alençon.",
+  "summary": "Heiress of the viscounty of Beaumont and mother of John I of Alençon.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Kings of France (Capet)",
+    "url": "https://fmg.ac/Projects/MedLands/CAPET.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Heredera de Beaumont",
+    "Heiress of Beaumont",
+    "Hija y heredera de Guillaume Chamaillart, señor de Anthenaise, y de Marie de Beaumont, se casó el 20 de octubre de 1371 con Pedro II de Alençon. Murió en Argentan un 18 de noviembre, probablemente de 1415, semanas después de que su hijo Juan I de Alençon cayera en Azincourt.",
+    "Daughter and heiress of Guillaume Chamaillart, lord of Anthenaise, and Marie of Beaumont, she married Peter II of Alençon on 20 October 1371. She died at Argentan on an 18 November, probably in 1415, weeks after her son John I of Alençon fell at Agincourt."
+   ]
+  ]
+ },
+ "ROBERTOPERCHE": {
+  "name": "Robert of Alençon",
+  "role": "Count of Perche",
+  "aliases": [
+   "Robert d’Alençon"
+  ],
+  "resumen": "Conde de Perche, el menor de los hijos de Carlos II de Alençon.",
+  "summary": "Count of Perche, the youngest son of Charles II of Alençon.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Kings of France (Capet)",
+    "url": "https://fmg.ac/Projects/MedLands/CAPET.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Conde de Perche",
+    "Count of Perche",
+    "Hijo de Carlos II de Alençon y de María de la Cerda, usaba el título de conde de Perche en 1362 y recibió el condado en el reparto que hizo su hermano Felipe de Alençon en 1367. Se casó con Jeanne de Rohan por contrato de 1374 y murió tres años después.",
+    "The son of Charles II of Alençon and Mary de la Cerda, he was using the title of count of Perche in 1362 and received the county in the division made by his brother Philip of Alençon in 1367. He married Jeanne of Rohan by a contract of 1374 and died three years later."
+   ]
+  ]
+ },
+ "CATALINAALENCON": {
+  "name": "Catherine of Alençon",
+  "role": "Countess of Mortain, later duchess consort of Bavaria-Ingolstadt",
+  "aliases": [
+   "Catherine d’Alençon"
+  ],
+  "resumen": "Condesa de Mortain por su primer matrimonio y esposa después de Luis VII de Baviera-Ingolstadt, hermano de la reina de Francia.",
+  "summary": "Countess of Mortain by her first marriage and later wife of Louis VII of Bavaria-Ingolstadt, brother of the queen of France.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Kings of France (Capet)",
+    "url": "https://fmg.ac/Projects/MedLands/CAPET.htm"
+   },
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Navarre",
+    "url": "https://fmg.ac/Projects/MedLands/NAVARRE.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Mortain y Baviera",
+    "Mortain and Bavaria",
+    "Hija de Pedro II de Alençon y de María Chamaillart, se casó en 1411 con Pedro de Navarra, conde de Mortain, que murió al año siguiente. El 1 de octubre de 1413 se casó en París con Luis VII de Baviera-Ingolstadt. Murió en París en junio de 1462.",
+    "The daughter of Peter II of Alençon and Mary Chamaillart, she married Peter of Navarre, count of Mortain, in 1411; he died the next year. On 1 October 1413 she married Louis VII of Bavaria-Ingolstadt in Paris. She died in Paris in June 1462."
+   ]
+  ]
+ },
+ "MARIABRETALENCON": {
+  "name": "Mary of Brittany, duchess of Alençon",
+  "role": "Duchess consort of Alençon, lady of La Guerche",
+  "aliases": [
+   "Marie de Bretagne"
+  ],
+  "resumen": "Hija de Juan IV de Bretaña y primera duquesa de Alençon.",
+  "summary": "Daughter of John IV of Brittany and first duchess of Alençon.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Kings of France (Capet)",
+    "url": "https://fmg.ac/Projects/MedLands/CAPET.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Duquesa de Alençon",
+    "Duchess of Alençon",
+    "Hija de Juan IV de Bretaña y de Juana de Navarra, la prometieron con cinco años, en 1396, al futuro Juan I de Alençon, duque desde el 1 de enero de 1415 y muerto en Azincourt ese mismo año. Fue madre de Juan II de Alençon.",
+    "The daughter of John IV of Brittany and Joan of Navarre, she was contracted at the age of five, in 1396, to the future John I of Alençon, duke from 1 January 1415 and killed at Agincourt that same year. She was the mother of John II of Alençon."
+   ]
+  ]
+ },
+ "JUANAORLEANSALENCON": {
+  "name": "Joan of Orléans",
+  "role": "Duchess consort of Alençon",
+  "aliases": [
+   "Jeanne d’Orléans"
+  ],
+  "resumen": "Única hija de Carlos I de Orleans e Isabel de Valois, y primera esposa de Juan II de Alençon.",
+  "summary": "Only child of Charles I of Orléans and Isabella of Valois, and first wife of John II of Alençon.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Kings of France (Capet)",
+    "url": "https://fmg.ac/Projects/MedLands/CAPET.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Hija del duque poeta",
+    "Daughter of the poet duke",
+    "Nació en Blois en agosto de 1409, hija de Carlos I de Orleans y de su primera esposa, Isabel de Valois, que había sido reina de Inglaterra. Se casó en Blois en 1423 con Juan II de Alençon y murió en Angers a los veintidós años.",
+    "She was born at Blois in August 1409, the daughter of Charles I of Orléans and his first wife, Isabella of Valois, formerly queen of England. She married John II of Alençon at Blois in 1423 and died at Angers aged twenty-two."
+   ]
+  ]
+ },
+ "MARIAARMAGNACALENCON": {
+  "name": "Mary of Armagnac",
+  "role": "Duchess consort of Alençon",
+  "aliases": [
+   "Marie d’Armagnac"
+  ],
+  "resumen": "Segunda esposa de Juan II de Alençon y madre de Renato de Alençon.",
+  "summary": "Second wife of John II of Alençon and mother of René of Alençon.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Kings of France (Capet)",
+    "url": "https://fmg.ac/Projects/MedLands/CAPET.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Entre Armagnac y Alençon",
+    "Between Armagnac and Alençon",
+    "Hija de Juan IV de Armagnac y de Isabel de Navarra, condesa de Armagnac, se casó en 1437 con Juan II de Alençon. Por ella heredó Armagnac en 1497 su nieto Carlos IV de Alençon. Murió en Mortagne-au-Perche el 25 de julio de 1473.",
+    "The daughter of John IV of Armagnac and Isabella of Navarre, Countess of Armagnac, she married John II of Alençon in 1437. Through her, her grandson Charles IV of Alençon inherited Armagnac in 1497. She died at Mortagne-au-Perche on 25 July 1473."
+   ]
+  ]
+ },
+ "MARIAFRABAR": {
+  "name": "Mary of France, duchess of Bar",
+  "role": "Duchess consort of Bar",
+  "aliases": [
+   "Marie de France"
+  ],
+  "resumen": "Hija de Juan II de Francia y duquesa de Bar.",
+  "summary": "Daughter of John II of France and duchess of Bar.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Kings of France (Capet)",
+    "url": "https://fmg.ac/Projects/MedLands/CAPET.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Duquesa de Bar",
+    "Duchess of Bar",
+    "Hija de Juan II de Francia y de Bona de Luxemburgo, y hermana de Carlos V de Francia, se casó el 1 de diciembre de 1364 con Roberto I, primer duque de Bar. Murió a mediados de octubre de 1404 y fue enterrada en Bar-le-Duc. Por ella los duques de Bar descendían de los reyes de Francia.",
+    "The daughter of John II of France and Bona of Luxembourg, and sister of Charles V of France, she married Robert I, first duke of Bar, on 1 December 1364. She died in mid-October 1404 and was buried at Bar-le-Duc. Through her the dukes of Bar descended from the kings of France."
+   ]
+  ]
+ },
+ "LUISGUYENA": {
+  "name": "Louis of Guyenne",
+  "role": "Dauphin of France, duke of Guyenne",
+  "aliases": [
+   "Luis de Francia, duque de Guyena",
+   "Louis de Guyenne"
+  ],
+  "resumen": "Delfín de Francia desde 1401 y jefe del Consejo de su padre, Carlos VI, durante la guerra entre armañacs y borgoñones.",
+  "summary": "Dauphin of France from 1401 and head of the council of his father, Charles VI, during the war between Armagnacs and Burgundians.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Kings of France (Capet)",
+    "url": "https://fmg.ac/Projects/MedLands/CAPET.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Heredero de Carlos VI",
+    "Heir of Charles VI",
+    "Hijo de Carlos VI de Francia y de Isabel de Baviera-Ingolstadt, fue delfín en enero de 1401, al morir su hermano Carlos, y enseguida duque de Guyena. Desde el 31 de diciembre de 1409 encabezó el Consejo del rey, incapacitado por su enfermedad.",
+    "The son of Charles VI of France and Isabeau of Bavaria, he became dauphin in January 1401 on the death of his brother Charles, and at once duke of Guyenne. From 31 December 1409 he headed the council of the king, who was incapacitated by illness."
+   ],
+   [
+    "Muerte sin hijos",
+    "Childless death",
+    "Se casó en 1404 con Margarita de Borgoña, duquesa de Guyena, hija de Juan I de Borgoña. Murió en París el 18 de diciembre de 1415, menos de dos meses después de Azincourt, y le sucedió como delfín su hermano Juan de Turena.",
+    "In 1404 he married Margaret of Burgundy, duchess of Guyenne, daughter of John I of Burgundy. He died in Paris on 18 December 1415, less than two months after Agincourt, and was succeeded as dauphin by his brother John of Touraine."
+   ]
+  ]
+ },
+ "JUANTURENA": {
+  "name": "John of Touraine",
+  "role": "Dauphin of France, duke of Touraine and Berry",
+  "aliases": [
+   "Juan de Francia, duque de Turena",
+   "Jean de Touraine"
+  ],
+  "resumen": "Delfín de Francia entre 1415 y 1417, primer marido de Jacoba de Baviera.",
+  "summary": "Dauphin of France from 1415 to 1417, first husband of Jacqueline of Bavaria.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Kings of France (Capet)",
+    "url": "https://fmg.ac/Projects/MedLands/CAPET.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Educado en Henao",
+    "Raised in Hainaut",
+    "Hijo de Carlos VI de Francia y de Isabel de Baviera-Ingolstadt, fue duque de Turena desde 1401. Se casó con Jacoba de Baviera, heredera de Henao y Holanda, y vivió en la corte de su suegro, Guillermo II de Baviera-Straubing.",
+    "The son of Charles VI of France and Isabeau of Bavaria, he was duke of Touraine from 1401. He married Jacqueline of Bavaria, heiress of Hainaut and Holland, and lived at the court of his father-in-law, William II of Bavaria-Straubing."
+   ],
+   [
+    "Delfín por dieciséis meses",
+    "Dauphin for sixteen months",
+    "Heredó el rango de delfín en diciembre de 1415, a la muerte de Luis de Guyena, y Berry en 1416. Murió en Compiègne a primeros de abril de 1417; el nuevo delfín fue su hermano, el futuro Carlos VII de Francia.",
+    "He became dauphin in December 1415, on the death of Louis of Guyenne, and received Berry in 1416. He died at Compiègne early in April 1417; the new dauphin was his brother, the future Charles VII of France."
+   ]
+  ]
+ },
+ "FELIPEVERTUS": {
+  "name": "Philip of Orléans, count of Vertus",
+  "role": "Count of Vertus",
+  "aliases": [
+   "Philippe d’Orléans",
+   "Felipe de Vertus"
+  ],
+  "resumen": "Hijo de Luis I de Orleans, sostuvo la causa del delfín mientras su hermano Carlos estaba preso en Inglaterra.",
+  "summary": "Son of Louis I of Orléans, he upheld the dauphin’s cause while his brother Charles was a prisoner in England.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Kings of France (Capet)",
+    "url": "https://fmg.ac/Projects/MedLands/CAPET.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Conde de Vertus",
+    "Count of Vertus",
+    "Hijo de Luis I de Orleans y de Valentina Visconti, y hermano de Carlos I de Orleans, recibió el condado de Vertus por el testamento de su padre; se lo quitaron y le fue devuelto en agosto de 1412.",
+    "The son of Louis I of Orléans and Valentina Visconti, and brother of Charles I of Orléans, he received the county of Vertus under his father’s will; it was withdrawn and restored to him in August 1412."
+   ],
+   [
+    "Partidario del delfín",
+    "The dauphin’s supporter",
+    "Fue fiel al delfín, el futuro Carlos VII de Francia. Murió en Beaugency el 1 de septiembre de 1420.",
+    "He was loyal to the dauphin, the future Charles VII of France. He died at Beaugency on 1 September 1420."
+   ]
+  ]
+ },
+ "CARLOSGUYENA": {
+  "name": "Charles of France, duke of Guyenne",
+  "role": "Duke of Berry, Normandy and Guyenne",
+  "aliases": [
+   "Carlos de Berry",
+   "Charles de Berry",
+   "Charles de Valois"
+  ],
+  "resumen": "Hermano menor de Luis XI de Francia, duque de Berry, de Normandía y de Guyena.",
+  "summary": "Younger brother of Louis XI of France, duke of Berry, Normandy and Guyenne.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Kings of France (Capet)",
+    "url": "https://fmg.ac/Projects/MedLands/CAPET.htm"
+   }
+  ],
+  "parts": [
+   [
+    "El hermano rebelde",
+    "The rebel brother",
+    "Hijo de Carlos VII de Francia y de María de Anjou, fue duque de Berry. En 1465 su hermano Luis XI de Francia tuvo que cederle Normandía, de la que tomó posesión en la catedral de Ruan el 1 de diciembre; después se la quitó.",
+    "The son of Charles VII of France and Marie of Anjou, he was duke of Berry. In 1465 his brother Louis XI of France had to cede him Normandy, where he was enthroned in Rouen cathedral on 1 December; it was later taken from him."
+   ],
+   [
+    "Duque de Guyena",
+    "Duke of Guyenne",
+    "Recibió Guyena en abril de 1469. Murió en Burdeos el 24 de mayo de 1472. Las fuentes dan su nacimiento el 12 o el 28 de diciembre de 1446.",
+    "He received Guyenne in April 1469. He died at Bordeaux on 24 May 1472. Sources give his birth as 12 or 28 December 1446."
+   ]
+  ]
+ },
+ "CARLOSORLANDO": {
+  "name": "Charles Orland of France",
+  "role": "Dauphin of France",
+  "aliases": [
+   "Charles-Orland"
+  ],
+  "resumen": "Delfín de Francia, primogénito de Carlos VIII y de Ana de Bretaña, muerto a los tres años.",
+  "summary": "Dauphin of France, eldest son of Charles VIII and Anne of Brittany, who died at three.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Kings of France (Capet)",
+    "url": "https://fmg.ac/Projects/MedLands/CAPET.htm"
+   }
+  ],
+  "parts": [
+   [
+    "El heredero de Francia y Bretaña",
+    "Heir to France and Brittany",
+    "Hijo de Carlos VIII de Francia y de Ana de Bretaña, fue delfín desde su nacimiento en el castillo de Plessis-lès-Tours. Murió en Amboise el 16 de diciembre de 1495, según su inscripción funeraria, y está enterrado en la catedral de Tours.",
+    "The son of Charles VIII of France and Anne of Brittany, he was dauphin from his birth at the castle of Plessis-lès-Tours. He died at Amboise on 16 December 1495, according to his funerary inscription, and is buried in Tours Cathedral."
+   ],
+   [
+    "Una sucesión abierta",
+    "An open succession",
+    "Ninguno de sus hermanos sobrevivió, y en 1498 la corona pasó a Luis XII de Francia.",
+    "None of his siblings survived, and in 1498 the crown passed to Louis XII of France."
+   ]
+  ]
+ },
+ "FRANCISCODELFIN": {
+  "name": "Francis of France, dauphin",
+  "role": "Dauphin of France and duke of Brittany",
+  "aliases": [
+   "Francisco III de Bretaña",
+   "François III de Bretagne"
+  ],
+  "resumen": "Primogénito de Francisco I de Francia y duque de Bretaña, rehén en España entre 1526 y 1530.",
+  "summary": "Eldest son of Francis I of France and duke of Brittany, a hostage in Spain from 1526 to 1530.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Kings of France (Capet)",
+    "url": "https://fmg.ac/Projects/MedLands/CAPET.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Rehén de Carlos V",
+    "Hostage of Charles V",
+    "Hijo de Francisco I de Francia y de Claudia de Francia, heredó de su madre el ducado de Bretaña en 1524. En marzo de 1526 él y su hermano, el futuro Enrique II de Francia, fueron canjeados por su padre, preso en Madrid, y no volvieron hasta julio de 1530.",
+    "The son of Francis I of France and Claude of France, he inherited the duchy of Brittany from his mother in 1524. In March 1526 he and his brother, the future Henry II of France, were exchanged for their father, imprisoned in Madrid, and did not return until July 1530."
+   ],
+   [
+    "Duque coronado en Rennes",
+    "Crowned duke at Rennes",
+    "Entró en Rennes el 13 de agosto de 1532 y fue consagrado duque al día siguiente. Murió en Tournon el 10 de agosto de 1536, a los dieciocho años.",
+    "He entered Rennes on 13 August 1532 and was consecrated duke the next day. He died at Tournon on 10 August 1536, aged eighteen."
+   ]
+  ]
+ },
+ "MAGDALENAFRAESC": {
+  "name": "Madeleine of France, queen of Scots",
+  "role": "Queen consort of Scots",
+  "aliases": [
+   "Magdalena de Valois",
+   "Madeleine de France"
+  ],
+  "resumen": "Hija de Francisco I de Francia y reina de Escocia durante seis meses, primera esposa de Jacobo V.",
+  "summary": "Daughter of Francis I of France and queen of Scots for six months, first wife of James V.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Kings of France (Capet)",
+    "url": "https://fmg.ac/Projects/MedLands/CAPET.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Reina durante seis meses",
+    "Queen for six months",
+    "Hija de Francisco I de Francia y de Claudia de Francia, se casó en Notre-Dame de París el 1 de enero de 1537 con Jacobo V de Escocia. Murió en Holyrood el 2 de julio de ese año, a los dieciséis. Jacobo V de Escocia se casó después con María de Guisa.",
+    "The daughter of Francis I of France and Claude of France, she married James V of Scotland at Notre-Dame in Paris on 1 January 1537. She died at Holyrood on 2 July of that year, aged sixteen. James V of Scotland later married Mary of Guise."
+   ]
+  ]
+ },
+ "CARLOSORLEANS1522": {
+  "name": "Charles of France, duke of Orléans",
+  "role": "Duke of Orléans, Angoulême and Bourbon",
+  "aliases": [
+   "Carlos II de Orleans",
+   "Charles d’Orléans",
+   "Carlos de Angulema"
+  ],
+  "resumen": "Tercer hijo varón de Francisco I de Francia, al que la paz de Crépy prometía una boda con la familia de Carlos V.",
+  "summary": "Third son of Francis I of France, to whom the Peace of Crépy promised a marriage into the family of Charles V.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Kings of France (Capet)",
+    "url": "https://fmg.ac/Projects/MedLands/CAPET.htm"
+   }
+  ],
+  "parts": [
+   [
+    "La campaña de Luxemburgo",
+    "The Luxembourg campaign",
+    "Hijo de Francisco I de Francia y de Claudia de Francia, y hermano de Enrique II de Francia, fue duque de Orleans desde 1540. En 1542 mandó el ejército que conquistó Luxemburgo a las tropas de Carlos V.",
+    "The son of Francis I of France and Claude of France, and brother of Henry II of France, he was duke of Orléans from 1540. In 1542 he commanded the army that captured Luxembourg from the forces of Charles V."
+   ],
+   [
+    "Una muerte que deshizo un tratado",
+    "A death that undid a treaty",
+    "La paz de Crépy, de septiembre de 1544, preveía su matrimonio con la infanta María, hija de Carlos V. Murió en Forest-Montiers el 9 de septiembre de 1545.",
+    "The Peace of Crépy, in September 1544, provided for his marriage to the Infanta Maria, daughter of Charles V. He died at Forest-Montiers on 9 September 1545."
+   ]
+  ]
+ },
+ "CARLOSMAINE": {
+  "name": "Charles of Maine",
+  "role": "Count of Maine and Guise",
+  "aliases": [
+   "Carlos IV de Anjou",
+   "Charles d’Anjou"
+  ],
+  "resumen": "Conde del Maine, hermano de Renato I de Anjou y de la reina María, teniente general de Carlos VII de Francia.",
+  "summary": "Count of Maine, brother of René I of Anjou and Queen Mary, lieutenant general for Charles VII of France.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Anjou & Maine",
+    "url": "https://fmg.ac/Projects/MedLands/ANJOU,%20MAINE.htm"
+   }
+  ],
+  "parts": [
+   [
+    "El hermano menor",
+    "The youngest brother",
+    "Hijo de Luis II de Anjou y de Yolanda de Aragón, era hermano de Renato I de Anjou y cuñado de Carlos VII de Francia, al que sirvió como gobernador de París y de Languedoc.",
+    "The son of Louis II of Anjou and Yolande of Aragon, he was the brother of René I of Anjou and brother-in-law of Charles VII of France, whom he served as governor of Paris and Languedoc."
+   ],
+   [
+    "El Maine",
+    "Maine",
+    "Renato I de Anjou le cedió el condado del Maine, por el que prestó homenaje en 1441, aunque solo lo ocupó en 1448, tras la salida de los ingleses. Se casó en 1444 con Isabel de Luxemburgo, condesa del Maine, y está enterrado en la catedral de Le Mans.",
+    "René I of Anjou ceded him the county of Maine, for which he did homage in 1441, though he only took possession in 1448, after the English left. In 1444 he married Isabella of Luxembourg, countess of Maine, and he is buried in Le Mans Cathedral."
+   ]
+  ]
+ },
+ "ISABELLUXMAINE": {
+  "name": "Isabella of Luxembourg, countess of Maine",
+  "role": "Countess consort of Maine",
+  "aliases": [
+   "Isabelle de Luxembourg-Saint-Pol"
+  ],
+  "resumen": "Condesa del Maine y madre de Carlos V de Anjou, último conde de Provenza de su casa.",
+  "summary": "Countess of Maine and mother of Charles V of Anjou, the last count of Provence of his house.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Anjou & Maine",
+    "url": "https://fmg.ac/Projects/MedLands/ANJOU,%20MAINE.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Condesa del Maine",
+    "Countess of Maine",
+    "Hija de Pedro I de Luxemburgo, conde de Saint-Pol, y de Margherita del Balzo, se casó en Angers en mayo de 1444 con Carlos del Maine. Era hermana de Catalina de Luxemburgo, duquesa de Bretaña, y madre de Carlos V de Anjou.",
+    "The daughter of Peter I of Luxembourg, count of Saint-Pol, and Margherita del Balzo, she married Charles of Maine at Angers in May 1444. She was the sister of Catherine of Luxembourg, duchess of Brittany, and mother of Charles V of Anjou."
+   ]
+  ]
+ },
+ "CARLOS5ANJOU": {
+  "name": "Charles V of Anjou",
+  "role": "Count of Provence and Maine, titular king of Sicily",
+  "aliases": [
+   "Carlos III de Provenza",
+   "Charles du Maine"
+  ],
+  "resumen": "Heredero de Renato I de Anjou y último conde de Provenza antes de su unión a Francia.",
+  "summary": "Heir of René I of Anjou and last count of Provence before its union with France.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Anjou & Maine",
+    "url": "https://fmg.ac/Projects/MedLands/ANJOU,%20MAINE.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Heredero de Renato",
+    "René’s heir",
+    "Hijo de Carlos del Maine y de Isabel de Luxemburgo, condesa del Maine, sucedió a su padre en 1473. Su tío Renato I de Anjou lo nombró heredero en 1474, y en 1480 recibió de él Provenza y el título de rey de Sicilia.",
+    "The son of Charles of Maine and Isabella of Luxembourg, countess of Maine, he succeeded his father in 1473. His uncle René I of Anjou named him heir in 1474, and in 1480 he received from him Provence and the title of king of Sicily."
+   ],
+   [
+    "El fin de los Anjou",
+    "The end of the Angevins",
+    "En 1474 se casó con Juana de Lorena. Hizo testamento el 10 de diciembre de 1481 y murió en Marsella al día siguiente, sin hijos legítimos; fue enterrado en Aix. Con él se extinguieron los condes de Provenza de la casa de Anjou.",
+    "He married Joan of Lorraine. He made his will on 10 December 1481 and died at Marseille the next day without legitimate children; he was buried at Aix. With him the Angevin counts of Provence came to an end."
+   ]
+  ]
+ },
+ "JUANALORENAANJ": {
+  "name": "Joan of Lorraine",
+  "role": "Countess consort of Provence and Maine",
+  "aliases": [
+   "Jeanne de Lorraine"
+  ],
+  "resumen": "Nieta de Renato I de Anjou y esposa de Carlos V de Anjou.",
+  "summary": "Granddaughter of René I of Anjou and wife of Charles V of Anjou.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Anjou & Maine",
+    "url": "https://fmg.ac/Projects/MedLands/ANJOU,%20MAINE.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Una boda de familia",
+    "A family marriage",
+    "Hija de Federico II de Vaudémont y de Yolanda de Anjou, y nieta de Renato I de Anjou, se casó por contrato del 21 de enero de 1474 con el heredero de su abuelo, Carlos V de Anjou. Murió en Aix-en-Provence el 25 de enero de 1480.",
+    "The daughter of Frederick II of Vaudémont and Yolande of Anjou, and granddaughter of René I of Anjou, she married her grandfather’s heir, Charles V of Anjou, by a contract of 21 January 1474. She died at Aix-en-Provence on 25 January 1480."
+   ]
+  ]
+ },
+ "ISABELCOUCYNEVERS": {
+  "name": "Isabella of Coucy",
+  "role": "Countess of Soissons, countess consort of Nevers",
+  "aliases": [
+   "Isabelle de Coucy"
+  ],
+  "resumen": "Condesa de Soissons y primera esposa de Felipe II de Nevers.",
+  "summary": "Countess of Soissons and first wife of Philip II of Nevers.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Nevers",
+    "url": "https://fmg.ac/Projects/MedLands/burgdnevers.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Condesa de Nevers",
+    "Countess of Nevers",
+    "Hija de Enguerrando VII de Coucy y de su segunda esposa, Isabel de Lorena, se casó en Soissons el 23 de abril de 1409 con Felipe II de Nevers. Murió en 1411.",
+    "The daughter of Enguerrand VII of Coucy and his second wife, Isabella of Lorraine, she married Philip II of Nevers at Soissons on 23 April 1409. She died in 1411."
+   ]
+  ]
+ },
+ "MARIAALBRETNEVERS": {
+  "name": "Mary of Albret, countess of Nevers",
+  "role": "Countess consort of Nevers and Rethel",
+  "aliases": [
+   "Marie d’Albret"
+  ],
+  "resumen": "Hija de Carlos II de Albret y esposa de Carlos I de Nevers.",
+  "summary": "Daughter of Charles II of Albret and wife of Charles I of Nevers.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Nevers",
+    "url": "https://fmg.ac/Projects/MedLands/burgdnevers.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Condesa de Nevers",
+    "Countess of Nevers",
+    "Hija de Carlos II de Albret y de Ana de Armagnac, se casó con Carlos I de Nevers en junio de 1456, con dispensa del papa Calixto III por su parentesco. Enviudó en 1464 y vivía aún el 4 de enero de 1485.",
+    "The daughter of Charles II of Albret and Anne of Armagnac, she married Charles I of Nevers in June 1456, with a dispensation from Pope Callixtus III for their kinship. She was widowed in 1464 and was still alive on 4 January 1485."
+   ]
+  ]
+ },
+ "JACQUELINEAILLY": {
+  "name": "Jacqueline of Ailly",
+  "role": "Countess consort of Nevers",
+  "aliases": [
+   "Jacqueline d’Ailly de Engelmunster"
+  ],
+  "resumen": "Primera esposa de Juan II de Nevers y madre de Isabel de Nevers.",
+  "summary": "First wife of John II of Nevers and mother of Elisabeth of Nevers.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Nevers",
+    "url": "https://fmg.ac/Projects/MedLands/burgdnevers.htm"
+   }
+  ],
+  "parts": [
+   [
+    "Condesa de Nevers",
+    "Countess of Nevers",
+    "Hija de Raoul d’Ailly, vidame de Amiens, y de Jacqueline de Béthune, y heredera de Engelmunster, se casó en Amiens el 24 de noviembre de 1435 con Juan II de Nevers. Su hija Isabel de Nevers llevó la herencia a la casa de Cléveris.",
+    "The daughter of Raoul d’Ailly, vidame of Amiens, and Jacqueline of Béthune, and heiress of Engelmunster, she married John II of Nevers at Amiens on 24 November 1435. Her daughter Elisabeth of Nevers carried the inheritance to the house of Cleves."
+   ]
+  ]
+ },
+ "ISABELNEVERSCLEV": {
+  "name": "Elisabeth of Nevers",
+  "role": "Duchess consort of Cleves, heiress of Nevers and Eu",
+  "aliases": [
+   "Isabel de Borgoña, duquesa de Cléveris",
+   "Élisabeth de Nevers"
+  ],
+  "resumen": "Duquesa de Cléveris, por la que Nevers pasó a los La Marck.",
+  "summary": "Duchess of Cleves, through whom Nevers passed to the La Marck family.",
+  "refs": [
+   {
+    "titulo": "Foundation for Medieval Genealogy · MedLands, Nevers",
+    "url": "https://fmg.ac/Projects/MedLands/burgdnevers.htm"
+   }
+  ],
+  "parts": [
+   [
+    "La heredera de Nevers",
+    "Heiress of Nevers",
+    "Hija de Juan II de Nevers y de Jacqueline d’Ailly, se casó por contrato del 25 de marzo de 1455 con Juan I de Cléveris. Murió antes que su padre, que repartió la sucesión entre los hijos de ella y su otra hija, Charlotte.",
+    "The daughter of John II of Nevers and Jacqueline of Ailly, she married John I of Cleves by a contract of 25 March 1455. She died before her father, who divided his succession between her children and his other daughter, Charlotte."
+   ],
+   [
+    "Cléveris",
+    "Cleves",
+    "Fue madre de Juan II de Cléveris.",
+    "She was the mother of John II of Cleves."
+   ]
+  ]
+ }
+}
