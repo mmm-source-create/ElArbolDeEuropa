@@ -13202,7 +13202,7 @@
           "titulo": "Viscount",
           "clase": "Viscounty",
           "condicion": "Cash",
-          "nota": "In 1157 he recognized the sovereignty of Ramon Berenguer IV of Barcelona.",
+          "nota": "In 1157 he recognised the overlordship of Ramon Berenguer IV of Barcelona.",
           "persona": {
             "id": "TRENCAVEL1",
             "nombre": "Raimundo Trencavel I",
@@ -13223,7 +13223,7 @@
           "titulo": "Viscount",
           "clase": "Viscounty",
           "condicion": "Cash",
-          "nota": "In 1167 he recognized the sovereignty of Alfonso II of Aragon.",
+          "nota": "In 1167 he recognised the overlordship of Alfonso II of Aragon.",
           "persona": {
             "id": "ROGER2TRENCAVEL",
             "nombre": "Roger II Trencavel",
@@ -13436,7 +13436,7 @@
           "titulo": "Count",
           "clase": "county",
           "condicion": "Cash",
-          "nota": "Concession of 1391 and last mention of 1401. The documentary ending does not amount to death or extinction of the county.",
+          "nota": "Granted in 1391 and last mentioned in 1401. The end of the documentary record does not mean the death of the holder or the extinction of the county.",
           "persona": {
             "id": "DRAGISAVUKCIC",
             "nombre": "Dragiša Vukčić Hrvatinić",
@@ -14458,7 +14458,7 @@
           "id": "PETRONILABIGORRA",
           "nombre": "Petronila de Bigorra",
           "dinastia": "Comminges",
-          "titulo": "Countess of Bigorra",
+          "titulo": "Countess of Bigorre",
           "aliases": [
             "Peronella I de Bigorra",
             "Pétronille de Bigorre"
@@ -14470,7 +14470,7 @@
           "id": "ROGER1PALLARS",
           "nombre": "Roger I of Pallars",
           "dinastia": "Comminges",
-          "titulo": "Count of Pallars Sobirà · Viscount of Coserans",
+          "titulo": "Count of Pallars Sobirà · Viscount of Couserans",
           "aliases": [
             "Roger II de Coserans"
           ],
@@ -14491,7 +14491,7 @@
           "id": "PETRONILABIGORRA",
           "nombre": "Petronila de Bigorra",
           "dinastia": "Comminges",
-          "titulo": "Countess of Bigorra",
+          "titulo": "Countess of Bigorre",
           "aliases": [
             "Peronella I de Bigorra",
             "Pétronille de Bigorre"
@@ -14503,7 +14503,7 @@
           "id": "ROGER1PALLARS",
           "nombre": "Roger I of Pallars",
           "dinastia": "Comminges",
-          "titulo": "Count of Pallars Sobirà · Viscount of Coserans",
+          "titulo": "Count of Pallars Sobirà · Viscount of Couserans",
           "aliases": [
             "Roger II de Coserans"
           ],
@@ -14524,7 +14524,7 @@
             "id": "PETRONILABIGORRA",
             "nombre": "Petronila de Bigorra",
             "dinastia": "Comminges",
-            "titulo": "Countess of Bigorra",
+            "titulo": "Countess of Bigorre",
             "aliases": [
               "Peronella I de Bigorra",
               "Pétronille de Bigorre"
@@ -14545,7 +14545,7 @@
             "id": "ROGER1PALLARS",
             "nombre": "Roger I of Pallars",
             "dinastia": "Comminges",
-            "titulo": "Count of Pallars Sobirà · Viscount of Coserans",
+            "titulo": "Count of Pallars Sobirà · Viscount of Couserans",
             "aliases": [
               "Roger II de Coserans"
             ],
@@ -15514,7 +15514,7 @@
           "titulo": "Dogo",
           "clase": "Government",
           "condicion": "Cash",
-          "nota": "Elective position of the Republic of Venice, not family lordship.",
+          "nota": "An elective office of the Republic of Venice, not a family lordship.",
           "persona": {
             "id": "LORENZO_PRIULI_DOGE",
             "nombre": "Lorenzo Priuli",
@@ -15531,7 +15531,7 @@
           "titulo": "Dogo",
           "clase": "Government",
           "condicion": "Cash",
-          "nota": "Elective position of the Republic of Venice, not family lordship.",
+          "nota": "An elective office of the Republic of Venice, not a family lordship.",
           "persona": {
             "id": "GIROLAMO_PRIULI_DOGE",
             "nombre": "Girolamo Priuli",
@@ -16779,7 +16779,7 @@
           "titulo": "Dogo",
           "clase": "Government",
           "condicion": "Cash",
-          "nota": "Elective position of the Republic of Venice, not family lordship.",
+          "nota": "An elective office of the Republic of Venice, not a family lordship.",
           "persona": {
             "id": "NICOLO_MARCELLO_DOGE",
             "nombre": "Nicolò Marcello",

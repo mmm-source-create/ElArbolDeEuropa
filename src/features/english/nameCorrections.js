@@ -186,7 +186,20 @@ export const ENGLISH_NAME_CORRECTIONS={
   "Palatine county of Cephalonia and Zacinto": "County Palatine of Cephalonia and Zakynthos",
   "Rodolfo III of Habsburg": "Rudolf III of Habsburg",
   "Transylvania habsburgica": "Habsburg Transylvania",
-  "Lordship of Malinas": "Lordship of Mechelen"
+  "Lordship of Malinas": "Lordship of Mechelen",
+  "Eugenio IV": "Eugene IV",
+  "Benedicto XIV": "Benedict XIV",
+  "John VIII Paleologist": "John VIII Palaiologos",
+  "Michael IX Paleologist": "Michael IX Palaiologos",
+  "Theodore II Paleologist": "Theodore II Palaiologos",
+  "Hesse- Kassel": "Hesse-Kassel",
+  "Petru el Cojo": "Peter the Lame",
+  "Emilia de Guarcino": "Emilia of Guarcino",
+  "Arnaud-Amanieu de Albret": "Arnaud-Amanieu d’Albret",
+  "William Raymond de Moncada": "William Raymond of Moncada",
+  "Charles I of Orleans": "Charles I of Orléans",
+  "Paleologist-Monferrate": "Palaiologos-Montferrat",
+  "Paleologist": "Palaiologos"
 };
 const keys=Object.keys(ENGLISH_NAME_CORRECTIONS).sort((a,b)=>b.length-a.length);
 const pattern=new RegExp('(?<![\\p{L}\\p{N}])(?:'+keys.map(key=>key.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')(?![\\p{L}\\p{N}])','gu');

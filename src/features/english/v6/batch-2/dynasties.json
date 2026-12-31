@@ -3112,7 +3112,7 @@
           "titulo": "Elective",
           "clase": "electorate",
           "condicion": "Cash",
-          "nota": "Restored by Westphalia with reduced territory; Bavaria retained the Palatinate High.",
+          "nota": "Restored by the Peace of Westphalia with reduced territory; Bavaria kept the Upper Palatinate.",
           "persona": {
             "id": "KARLLUDWIGPAL",
             "nombre": "Carlos Luis del Palatinate",
@@ -3390,7 +3390,7 @@
           "titulo": "Duke",
           "clase": "Duchy",
           "condicion": "Cash",
-          "ambito": "Nucleus of Neuburg and Burglengenfeld",
+          "ambito": "Centres of Neuburg and Burglengenfeld",
           "persona": {
             "id": "CARLOS3PHILIPPAL",
             "nombre": "Charles III Philip of the Palatinate-Neoburg",
@@ -3632,7 +3632,7 @@
           "titulo": "Elective",
           "clase": "electorate",
           "condicion": "Cash",
-          "nota": "It happens to his father, Emperor Charles VII, in 1745. Last elector of the Bavarian line of the Wittelsbach; upon his death Bavaria passes to Charles Theodore.",
+          "nota": "He succeeded his father, Emperor Charles VII, in 1745. He was the last elector of the Bavarian line of the Wittelsbachs; on his death Bavaria passed to Charles Theodore.",
           "persona": {
             "id": "MAX3JOSEBAV",
             "nombre": "Maximilian III Joseph of Bavaria",
@@ -18014,7 +18014,7 @@
           "titulo": "Doge",
           "clase": "Government",
           "condicion": "Cash",
-          "nota": "Elective position of the Republic of Venice, not family lordship.",
+          "nota": "An elective office of the Republic of Venice, not a family lordship.",
           "persona": {
             "id": "FRANCESCO_DONA_DOGE",
             "nombre": "Francesco Donà",
