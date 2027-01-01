@@ -154,8 +154,8 @@ const ES = {reinos: ['España']}, CA = {reinos: ['Castilla']};
 const TO = {dinastia: 'Álvarez de Toledo'}, SI = {dinastia: 'Silva'}, FJ = {dinastia: 'Fitz-James Stuart'}, SC = {dinastia: 'Sin casa identificada'};
 const con = (...r) => ({reinos: r});
 const BD = 'birth death', FM = 'father mother', ALL = 'birth death father mother';
-/** The duchy. From 1811, when the seigneurial jurisdictions ended, it is only a title. */
-const alba = (from, to, es, en, extra = {}) => gov(A, from, to, extra.femenino ? 'Duquesa' : 'Duque', 'ducado', es, en, {...(from >= 1802 ? {condicion: 'titular'} : {}), ...extra.fechas});
+/** The duchy: every holder of the title in one list. It is only a title since 1811; the note of the fourteenth duke and the page of Alba de Tormes say so. */
+const alba = (from, to, es, en, extra = {}) => gov(A, from, to, extra.femenino ? 'Duquesa' : 'Duque', 'ducado', es, en, {...extra.fechas});
 
 // The first count and the first three dukes
 p('FERNANDO1CALBA', 'Fernando Álvarez de Toledo y Sarmiento|Fernando Álvarez de Toledo y Sarmiento|1st Count of Alba de Tormes', {...TO, ...con('Castilla', A), titulo: 'Conde', m: 1464, aliases: ['Fernán Álvarez de Toledo', 'I conde de Alba de Tormes'],
