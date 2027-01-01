@@ -166,6 +166,7 @@ export const PROFILE_LABELS = {
  "Priora":"Prioress",
  "Sacerdote":"Priest",
  "Monja":"Nun",
+ "Monje":"Monk",
  "Barón":"Baron",
  "Caballero":"Knight",
  "Marquesa":"Marchioness",

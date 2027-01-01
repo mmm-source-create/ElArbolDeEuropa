@@ -784,5 +784,347 @@ export const PORTRAITS_CAPETIANS_EN={
     "fecha": "17th century",
     "alt": "Drawing of the countess of Soissons with curls, a dark headdress and a large open collar",
     "derechos": "Public domain"
+  },
+  "TERESAPORTLEON": {
+    "tipo": "Later miniature",
+    "obra": "Theresa, queen of León, Genealogy of the Kings of Portugal (London, British Library)",
+    "autor": "António de Holanda",
+    "fecha": "1530–1534",
+    "alt": "Theresa in a crown, white headdress, green ribbon and blue mantle",
+    "nota": "An idealised image painted centuries after the sitter’s death.",
+    "derechos": "Public domain"
+  },
+  "SANCHAPORTALENQUER": {
+    "tipo": "Later miniature",
+    "obra": "Sancha of Portugal, Genealogy of the Kings of Portugal (London, British Library)",
+    "autor": "António de Holanda",
+    "fecha": "1530–1534",
+    "alt": "Sancha in profile, in a grey nun’s habit, with a crozier",
+    "nota": "An idealised image painted centuries after the sitter’s death.",
+    "derechos": "Public domain"
+  },
+  "PEDROURGELMALLORCA": {
+    "tipo": "Later miniature",
+    "obra": "Peter of Portugal, Book of Privileges of Mallorca",
+    "autor": "Attributed to Joan Loert",
+    "fecha": "1334",
+    "alt": "Peter of Portugal in a helmet, with a sword on his shoulder and a blue shield with the quinas",
+    "nota": "An idealised image painted more than seventy years after his death.",
+    "derechos": "Public domain"
+  },
+  "FERNANDOFLANDES": {
+    "tipo": "Later miniature",
+    "obra": "Ferdinand, count of Flanders, Genealogy of the Kings of Portugal (London, British Library)",
+    "autor": "António de Holanda",
+    "fecha": "1530–1534",
+    "alt": "Ferdinand in a green cap with a red feather, with a lance and the shield of Portugal",
+    "nota": "An idealised image painted centuries after the sitter’s death.",
+    "derechos": "Public domain"
+  },
+  "MARIAPAISRIBEIRA": {
+    "tipo": "Later engraving",
+    "obra": "Maria Pais Ribeira",
+    "autor": "Melchior Tavernier",
+    "fecha": "1630",
+    "alt": "Engraving of Maria Pais in profile, with a veil and a crown",
+    "nota": "An imaginary portrait, engraved four centuries after her lifetime.",
+    "derechos": "Public domain"
+  },
+  "LEONORPORTDINAM": {
+    "tipo": "Later miniature",
+    "obra": "Eleanor, queen of Denmark, Genealogy of the Kings of Portugal (London, British Library)",
+    "autor": "António de Holanda",
+    "fecha": "1530–1534",
+    "alt": "Eleanor in a crown, a veil and a red gown, with a letter in her hands",
+    "nota": "An idealised image painted centuries after the sitter’s death.",
+    "derechos": "Public domain"
+  },
+  "FERNANDOSERPA": {
+    "tipo": "Later miniature",
+    "obra": "Ferdinand, lord of Serpa, Genealogy of the Kings of Portugal (London, British Library)",
+    "autor": "António de Holanda",
+    "fecha": "1530–1534",
+    "alt": "Ferdinand in profile, bearded, in a tall blue cap and a purple tunic",
+    "nota": "An idealised image painted centuries after the sitter’s death.",
+    "derechos": "Public domain"
+  },
+  "BLANCAPORTHUELGAS": {
+    "tipo": "Later miniature",
+    "obra": "Blanche, infanta of Portugal, Genealogy of the Kings of Portugal (London, British Library)",
+    "autor": "António de Holanda",
+    "fecha": "1530–1534",
+    "alt": "Blanche in a nun’s habit, reading a book",
+    "nota": "An idealised image painted centuries after the sitter’s death.",
+    "derechos": "Public domain"
+  },
+  "ALFONSOSANCHESALB": {
+    "tipo": "Later miniature",
+    "obra": "Afonso Sanches, lord of Alburquerque, Genealogy of the Kings of Portugal (London, British Library)",
+    "autor": "António de Holanda",
+    "fecha": "1530–1534",
+    "alt": "Afonso Sanches in full armour and helmet, behind his shield",
+    "nota": "An idealised image painted centuries after the sitter’s death.",
+    "derechos": "Public domain"
+  },
+  "PEDROBARCELOS": {
+    "tipo": "Later miniature",
+    "obra": "Pedro, count of Barcelos, Genealogy of the Kings of Portugal (London, British Library)",
+    "autor": "António de Holanda",
+    "fecha": "1530–1534",
+    "alt": "Count Pedro with long hair, in a white cap, a fur cape and a blue tunic",
+    "nota": "An idealised image painted centuries after the sitter’s death.",
+    "derechos": "Public domain"
+  },
+  "LEONORPORTARAG": {
+    "tipo": "Later miniature",
+    "obra": "Eleanor, queen of Aragon, Genealogy of the Kings of Portugal (London, British Library)",
+    "autor": "António de Holanda",
+    "fecha": "1530–1534",
+    "alt": "Eleanor in profile, in a crown and a long purple veil",
+    "nota": "An idealised image painted centuries after the sitter’s death.",
+    "derechos": "Public domain"
+  },
+  "CATALINAPORT1436": {
+    "tipo": "Later miniature",
+    "obra": "Catherine, daughter of King Edward, Genealogy of the Kings of Portugal (London, British Library)",
+    "autor": "António de Holanda",
+    "fecha": "1530–1534",
+    "alt": "Catherine with braided hair, a white veil and a necklace, holding two fruits",
+    "nota": "An idealised image painted centuries after the sitter’s death.",
+    "derechos": "Public domain"
+  },
+  "ENRIQUENAVEGANTE": {
+    "tipo": "Portrait of disputed identity",
+    "obra": "Saint Vincent Panels, detail (Lisbon, Museu Nacional de Arte Antiga)",
+    "autor": "Attributed to Nuno Gonçalves",
+    "fecha": "About 1470",
+    "alt": "Man with a moustache and a large black chaperon, traditionally identified as Henry the Navigator",
+    "nota": "The identification with Henry is traditional but disputed.",
+    "derechos": "Public domain"
+  },
+  "FERNANDOINFSANTO": {
+    "tipo": "Portrait of disputed identity",
+    "obra": "Saint Vincent Panels, detail (Lisbon, Museu Nacional de Arte Antiga)",
+    "autor": "Attributed to Nuno Gonçalves",
+    "fecha": "About 1470",
+    "alt": "Man with a dark beard and long hair, in a black helmet, in whom Ferdinand, the Holy Prince, has been seen",
+    "nota": "The identification with Ferdinand is a proposal, not a certainty. The panel was painted after his death.",
+    "derechos": "Public domain"
+  },
+  "BEATRIZRAVENSTEIN": {
+    "tipo": "Later portrait",
+    "obra": "Beatrice of Coimbra, Recueil d’Arras, folio 84",
+    "autor": "Jacques Le Boucq",
+    "fecha": "Before 1573",
+    "alt": "Drawing of Beatrice in a hood, a necklace and a wide-sleeved gown, with her hands joined",
+    "nota": "A sixteenth-century drawing, made a century after her death.",
+    "derechos": "Public domain"
+  },
+  "ADOLFORAVENSTEIN": {
+    "tipo": "Contemporary portrait",
+    "obra": "Adolf of Cleves, lord of Ravenstein",
+    "autor": "Master of the Portraits of Princes",
+    "fecha": "About 1490",
+    "alt": "Adolf in old age, in a straw hat, a collar and a fur-lined coat, with a stick and a dog beside him",
+    "derechos": "Public domain"
+  },
+  "JUANASANTAPORT": {
+    "tipo": "Contemporary portrait",
+    "obra": "Joan of Portugal (Aveiro, Museu de Aveiro)",
+    "autor": "Attributed to Nuno Gonçalves",
+    "fecha": "About 1475",
+    "alt": "Joan facing forward, in a large jewelled crown, with loose reddish hair and a dark gown",
+    "derechos": "Public domain"
+  },
+  "LUISDUQUEBEJA": {
+    "tipo": "Later portrait",
+    "obra": "Louis, duke of Beja (Lisbon, Casa Pia)",
+    "autor": "Henrique Ferreira",
+    "fecha": "1720",
+    "alt": "Infante Louis with a beard, in dark armour, a fur-lined mantle and a cross at his neck",
+    "nota": "Painted more than a century and a half after his death.",
+    "derechos": "Public domain"
+  },
+  "ALFONSOCARDPORT": {
+    "tipo": "Later portrait",
+    "obra": "Afonso of Portugal, cardinal",
+    "autor": "Unknown Portuguese painter",
+    "fecha": "Date uncertain",
+    "alt": "Cardinal Afonso standing, in a red biretta and mozzetta and a lace alb",
+    "nota": "The date of the painting is unknown; its style is later than his death.",
+    "derechos": "Public domain"
+  },
+  "ANTONIOCRATO": {
+    "tipo": "Later engraving",
+    "obra": "Dom António, king of Portugal",
+    "autor": "Christiaan Hagen",
+    "fecha": "17th century",
+    "alt": "Engraving of Dom António with a beard, a ruff and armour, with a crown on the table",
+    "nota": "Engraved after his death.",
+    "derechos": "Public domain"
+  },
+  "MANUELPORTCRATO": {
+    "tipo": "Early portrait",
+    "obra": "Manuel of Portugal",
+    "autor": "Unknown artist",
+    "fecha": "Date uncertain",
+    "alt": "Manuel of Portugal with a moustache and goatee, a large ruff and a breastplate",
+    "nota": "It bears his name in Dutch.",
+    "derechos": "Public domain"
+  },
+  "EMILIANASSAU": {
+    "tipo": "Contemporary portrait",
+    "obra": "Emilia of Nassau",
+    "autor": "After Daniël van den Queborn",
+    "fecha": "1580–1605",
+    "alt": "Emilia of Nassau in a plumed hat, a large lace ruff and slashed sleeves",
+    "derechos": "Public domain"
+  },
+  "JUANAPRINCBEIRA": {
+    "tipo": "Contemporary portrait",
+    "obra": "Joana of Braganza, princess of Beira",
+    "autor": "Unknown painter",
+    "fecha": "Before 1653",
+    "alt": "Princess Joana in a headdress, a lace collar, slashed sleeves and a green and gold gown",
+    "derechos": "Public domain"
+  },
+  "CATALINABRAGING": {
+    "tipo": "Contemporary portrait",
+    "obra": "Catherine of Braganza (Royal Collection)",
+    "autor": "Peter Lely",
+    "fecha": "About 1663–1665",
+    "alt": "Catherine of Braganza seated, with dark ringlets, pearls and a silver satin gown",
+    "derechos": "Public domain"
+  },
+  "MARIAFRANCISCASABOYA": {
+    "tipo": "Contemporary portrait",
+    "obra": "Marie Françoise of Savoy at prayer",
+    "autor": "Unknown painter",
+    "fecha": "17th century",
+    "alt": "The queen kneeling with joined hands, in a red and gold gown, with an angel above her",
+    "derechos": "Public domain"
+  },
+  "ISABELLUISAPORT": {
+    "tipo": "Contemporary portrait",
+    "obra": "Isabel Luísa Josefa (Lisbon, Museu Nacional dos Coches)",
+    "autor": "Unknown painter",
+    "fecha": "About 1680",
+    "alt": "Isabel Luísa with a jewel in her hair, a white blouse, a blue bodice and a red book",
+    "nota": "Formerly attributed to Josefa de Óbidos.",
+    "derechos": "Public domain"
+  },
+  "ANTONIOFRANPORT": {
+    "tipo": "Contemporary portrait",
+    "obra": "Infante António of Portugal",
+    "autor": "Unknown Portuguese painter",
+    "fecha": "1740",
+    "alt": "Infante António in a short wig and a blue coat, with a decoration and a fur-lined mantle",
+    "derechos": "Public domain"
+  },
+  "MANUELJOSEPORT": {
+    "tipo": "Contemporary portrait",
+    "obra": "Infante Manuel, count of Ourém",
+    "autor": "Domenico Duprà",
+    "fecha": "18th century",
+    "alt": "Infante Manuel in a grey wig, a lace cravat, a breastplate and a red mantle lined with ermine",
+    "derechos": "Public domain"
+  },
+  "FRANCISCAJOSEFAPORT": {
+    "tipo": "Contemporary portrait",
+    "obra": "Infanta Francisca Josefa",
+    "autor": "Unknown Portuguese painter",
+    "fecha": "18th century",
+    "alt": "Infanta Francisca with powdered hair and flowers, in a green gown and a reddish mantle",
+    "derechos": "Public domain"
+  },
+  "PEDROPRINCBRASIL": {
+    "tipo": "Later portrait",
+    "obra": "Prince Peter, detail of the portrait with his sister Maria Bárbara (Vila Viçosa)",
+    "autor": "Domenico Duprà",
+    "fecha": "About 1725",
+    "alt": "Prince Peter as a small child, seated in an armchair in a plumed cap and a striped gown",
+    "nota": "Painted some ten years after his death.",
+    "derechos": "Public domain"
+  },
+  "JOSEPALHAVA": {
+    "tipo": "Contemporary engraving",
+    "obra": "José of Braganza, inquisitor general (Biblioteca Nacional de Portugal)",
+    "autor": "João Silvério Carpinetti",
+    "fecha": "1758",
+    "alt": "Engraving of José of Braganza in clerical dress, in an oval frame",
+    "derechos": "Public domain"
+  },
+  "MARIAANAFRANPORT": {
+    "tipo": "Contemporary portrait",
+    "obra": "Infanta Maria Ana Francisca",
+    "autor": "Vieira Lusitano",
+    "fecha": "18th century",
+    "alt": "Infanta Maria Ana with flowers in her hair, in a green gown and a red mantle, beside a harpsichord with sheet music",
+    "derechos": "Public domain"
+  },
+  "FRANCISCADOROTEA": {
+    "tipo": "Contemporary portrait",
+    "obra": "Infanta Maria Francisca Doroteia",
+    "autor": "Vieira Lusitano",
+    "fecha": "1753",
+    "alt": "Infanta Francisca Doroteia in a pink gown and a green mantle, with a closed fan in her hand",
+    "derechos": "Public domain"
+  },
+  "FRANCISCOBEJA1691": {
+    "tipo": "Contemporary portrait",
+    "obra": "Francisco of Braganza, duke of Beja",
+    "autor": "Domenico Duprà",
+    "fecha": "About 1729–1730",
+    "alt": "Infante Francisco in a white wig, a red coat and a breastplate, leaning on a helmet",
+    "derechos": "Public domain"
+  },
+  "JOSEPRINCBRASIL": {
+    "tipo": "Contemporary portrait",
+    "obra": "José, prince of Brazil (Rio de Janeiro, Museu Histórico Nacional)",
+    "autor": "Unknown painter",
+    "fecha": "Last quarter of the 18th century",
+    "alt": "Prince José in an embroidered blue coat, beside a globe and maps",
+    "derechos": "Public domain"
+  },
+  "GABRIELBORBON": {
+    "tipo": "Contemporary portrait",
+    "obra": "Infante Gabriel of Bourbon (Madrid, Museo del Prado)",
+    "autor": "Anton Raphael Mengs",
+    "fecha": "1767",
+    "alt": "Infante Gabriel as a youth in a white wig, a grey coat embroidered in gold and sashes",
+    "derechos": "Public domain"
+  },
+  "PEDROCARLOSBORBON": {
+    "tipo": "Portrait of probable identity",
+    "obra": "Gentleman in a blue coat embroidered with silver",
+    "autor": "Attributed to Juan Bauzil",
+    "fecha": "About 1805",
+    "alt": "Young man with short grey hair, a blue coat embroidered in silver, a blue and white sash and decorations",
+    "nota": "The miniature’s title does not name him; the identification with Pedro Carlos is probable.",
+    "derechos": "Public domain"
+  },
+  "MARIATERESABRAG": {
+    "tipo": "Contemporary portrait",
+    "obra": "Maria Teresa of Braganza, princess of Beira",
+    "autor": "Nicolas-Antoine Taunay",
+    "fecha": "About 1817",
+    "alt": "Maria Teresa with black curls, pearls, a black gown and a pink sash",
+    "derechos": "Public domain"
+  },
+  "MARIAISABELBRAG": {
+    "tipo": "Contemporary portrait",
+    "obra": "Maria Isabel of Braganza, queen of Spain",
+    "autor": "Vicente López",
+    "fecha": "First half of the 19th century",
+    "alt": "Maria Isabel with brown curls, a pearl necklace, a red gown with lace and a sash",
+    "derechos": "Public domain"
+  },
+  "BENEDITAPORT": {
+    "tipo": "Contemporary portrait",
+    "obra": "Maria Francisca Benedita, princess of Brazil",
+    "autor": "Giuseppe Troni",
+    "fecha": "1785–1790",
+    "alt": "Princess Benedita with a tall powdered wig, a pearl-trimmed veil, a blue gown and flowers",
+    "derechos": "Public domain"
   }
 };

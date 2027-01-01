@@ -32,7 +32,7 @@ test('7.0.7: four transfers known only to their year now carry the day of their 
 test('7.0.7: fourteen more battles of 1792–1813, each dated by its source', () => {
   assert.equal(KEY_EVENTS_707.length, 14);
   assert(KEY_EVENTS_707.every(e => e.tipo === 'batalla' && e.inicio.precision === 'dia' && e.fuentes[0].locator.includes(e.inicio.valor.slice(0, 4))));
-  const month = value => sucesosEnMes({personas: PERSONAS, eventos: HISTORICAL_EVENTS, month: value}).map(item => item.evento?.id);
+  const month = value => sucesosEnMes({personas: PERSONAS, eventos: HISTORICAL_EVENTS, month: value}).flatMap(item => item.evento?.id ?? []);
   assert.deepEqual(month('1813-05'), ['key707-lutzen-1813', 'key707-bautzen-1813']);
   assert(month('1807-02').includes('key707-eylau-1807'));
 });
