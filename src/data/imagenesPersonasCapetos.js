@@ -2018,15 +2018,15 @@ export const PORTRAITS_CAPETIANS={
     "derechosUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
   },
   "DIANAPOITIERS": {
-    "archivo": "/personas-img/DIANAPOITIERS_CAPET.webp",
+    "archivo": "/personas-img/DIANAPOITIERS_CAPET2.webp",
     "encuadre": "50% 15%",
-    "tipo": "Retrato contemporáneo",
-    "obra": "Diana de Poitiers (Chantilly, Museo Condé, MN 202)",
-    "autor": "François Clouet",
-    "fecha": "Hacia 1555",
-    "alt": "Dibujo a lápiz de Diana de Poitiers ya madura, con cofia, velo y vestido de escote cuadrado",
+    "tipo": "Dibujo del siglo XVI, según un original anterior a 1525",
+    "obra": "Diana de Poitiers, la gran senescala (París, Biblioteca Nacional de Francia, Estampas, Rés. Na 22)",
+    "autor": "Artista desconocido",
+    "fecha": "Siglo XVI",
+    "alt": "Dibujo a lápiz negro y sanguina de Diana de Poitiers joven, con el pelo rubio recogido bajo una cofia y un velo oscuro",
     "fuente": "Wikimedia Commons",
-    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:François_Clouet_-_Diane_de_Poitiers,_duchesse_de_Valentinois_-_Musée_Condé_-_MN_202.jpg",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Diane_de_Poitiers6.jpg",
     "derechos": "Dominio público",
     "derechosUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
   },
@@ -2287,6 +2287,19 @@ export const PORTRAITS_CAPETIANS={
     "nota": "No consta la fecha del dibujo.",
     "fuente": "Wikimedia Commons",
     "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Henri_de_Valois-Angoulême.jpg",
+    "derechos": "Dominio público",
+    "derechosUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "FRANC2FRA": {
+    "archivo": "/personas-img/FRANC2FRA_CAPET.webp",
+    "encuadre": "50% 20%",
+    "tipo": "Retrato contemporáneo",
+    "obra": "Retrato del rey de Francia Francisco II (colección particular)",
+    "autor": "Atribuido a François Clouet",
+    "fecha": "1558",
+    "alt": "Francisco II de Francia, adolescente, con gorra negra de pluma blanca, gorguera y abrigo forrado de piel",
+    "fuente": "Wikimedia Commons",
+    "fuenteUrl": "https://commons.wikimedia.org/wiki/File:Portrait_du_roi_de_France_François_II.jpg",
     "derechos": "Dominio público",
     "derechosUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
   }
