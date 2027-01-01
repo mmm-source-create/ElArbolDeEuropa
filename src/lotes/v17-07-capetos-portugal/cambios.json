@@ -1,0 +1,99 @@
+{
+ "ALF9LEON": {
+  "conyuges": [
+   "BERENGCAST",
+   "TERESAPORTLEON"
+  ]
+ },
+ "TOMAS2SAB": {
+  "conyuges": [
+   "BEATRICEFIESCHI",
+   "JUANAFLANDESCOND"
+  ]
+ },
+ "ENRIQ1CAST": {
+  "conyuges": [
+   "MAFALDAPORTCAST"
+  ]
+ },
+ "ALFONSO2PORT": {
+  "conyuges": [
+   "URRACACASTPORT"
+  ]
+ },
+ "SANCHO2PORT": {
+  "madre": "URRACACASTPORT",
+  "conyuges": [
+   "MENCIAHARO"
+  ]
+ },
+ "ALF3POR": {
+  "madre": "URRACACASTPORT",
+  "conyuges": [
+   "BEATCAST",
+   "MATILDEBOULOGNE"
+  ]
+ },
+ "PEDFERCAST": {
+  "conyuges": [
+   "BEATRIZCASTROPORT"
+  ]
+ },
+ "PEDRO4ARAG": {
+  "conyuges": [
+   "LEONORSIC",
+   "SIBILAFORTIA",
+   "MARIANAVARRA",
+   "LEONORPORTARAG"
+  ]
+ },
+ "JOHNHOLLAND2": {
+  "conyuges": [
+   "BEATRIZARUNDEL"
+  ]
+ },
+ "CHARLOTTECYPRUS": {
+  "conyuges": [
+   "LOUISSAVOYCYP",
+   "JUANANTIOQUIA"
+  ]
+ },
+ "ISABELDELENCASTREBRAG": {
+  "padre": "DIONISLEMOS",
+  "madre": "BEATRIZLEMOS"
+ },
+ "JAIME1BRAG": {
+  "conyuges": [
+   "LEONORDEMENDONCABRAG",
+   "JUANAMENDOZABRAG"
+  ]
+ },
+ "TEOD1BRAG": {
+  "conyuges": [
+   "ISABELDELENCASTREBRAG",
+   "BEATRIZLENCASTREBRAG"
+  ]
+ },
+ "CARLOS2ING": {
+  "conyuges": [
+   "CATALINABRAGING"
+  ]
+ },
+ "ALFONSO6PORT": {
+  "conyuges": [
+   "MARIAFRANCISCASABOYA"
+  ]
+ },
+ "PEDRO2PORT": {
+  "conyuges": [
+   "MARIASOFNEU",
+   "MARIAFRANCISCASABOYA"
+  ]
+ },
+ "FERN7ESP": {
+  "conyuges": [
+   "MARIAJOSEFASAJESP",
+   "MARIAISABELBRAG"
+  ]
+ }
+}

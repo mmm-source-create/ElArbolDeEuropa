@@ -46,7 +46,7 @@ test('the fourteen Montfort records form the Breton Dreux branch; the earlier ho
 
 test('the Portuguese first dynasty is distinct from both ducal Burgundy and the Ivrea house, and connects to Avís',()=>{
   const p=house('Borgoña-Portugal');
-  assert.equal(p.total,20); // v17-03: Count Henry, Afonso I, Urraca of León and Teresa of Flanders; 7.7.0: Berengaria, queen of Denmark; lote 975: Beatrice, queen of Castile
+  assert.equal(p.total,65); // v17-07: the infantes and recognised children of the first nine kings; v17-03: Count Henry, Afonso I, Urraca of León and Teresa of Flanders; 7.7.0: Berengaria, queen of Denmark; lote 975: Beatrice, queen of Castile
   assert(p.editorial&&p.origen&&p.trayectoria&&p.legado&&p.fuentes.length);
   assert.deepEqual(p.casasOrigen.map(h=>h.nombre),['Borgoña']);
   assert(p.casasDerivadas.some(h=>h.nombre==='Avís'));

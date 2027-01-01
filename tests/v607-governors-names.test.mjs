@@ -40,7 +40,9 @@ test('Mehmed IV and every child and grandchild of Joanna of Castile in the Atlas
   const grandchildren = PERSONAS.filter(p => children.some(c => p.padre === c.id || p.madre === c.id));
   assert.equal(children.length, 6);
   assert(grandchildren.length >= 16);
-  for (const p of [...children, ...grandchildren]) {
+  // v17-07: three sons of John III and Catherine of Austria who died in early childhood; no portrait of them is known to us
+  const noPortrait = new Set(['MANUELPRINCPORT', 'FELIPEPRINCPORT', 'DIONISPORT1535']);
+  for (const p of [...children, ...grandchildren].filter(p => !noPortrait.has(p.id))) {
     const portrait = IMAGENES_PERSONAS[p.id];
     assert(portrait?.archivo, p.id);
     const served = IMAGE_VARIANTS[portrait.archivo]?.variants.map(v => v.src) || [portrait.archivo];
