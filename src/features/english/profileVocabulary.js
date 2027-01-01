@@ -71,6 +71,11 @@ import runtime from '../../generated/englishVocabularyRuntime.json' with {type:'
 import {CLAIM_TEXTS_621} from './claimTexts621.js';
 // Display translations only: canonical dynasty and territory keys stay intact.
 export const PROFILE_LABELS = {
+  "Gran dragomán": "Grand Dragoman",
+  "Dragomán de la Flota": "Dragoman of the Fleet",
+  "Diplomático": "Diplomat",
+  "General": "General",
+  "Comerciante": "Merchant",
   "Delfín": "Dauphin",
   "Cardenal": "Cardinal",
   "Gran prior": "Grand prior",

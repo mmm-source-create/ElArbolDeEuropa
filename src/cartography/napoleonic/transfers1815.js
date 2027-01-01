@@ -511,7 +511,7 @@ export const NAPOLEONIC_TRANSFERS = Object.freeze([
     'Sajonia fue reino desde diciembre de 1806; el mapa de fin de 1806 la nombra «Kgr. Sachsen».',
     'Saxony was a kingdom from December 1806; the end-of-1806 map calls it “Kgr. Sachsen”.',
     [map(IEG(344, 'mappEu806_31.12Serie1.htm', 'Europa 31.12.1806'), 'Sachsen')]),
-  t('principados-1806', 1806, 'ocupacion-rusa-principados', {labels: ['Principado de Moldavia', 'Principado de Valaquia']},
+  t('principados-1806', 1806, 'ocupacion-rusa-principados', {labels: ['Moldavia', 'Valaquia']},
     'Moldavia y Valaquia figuran ocupadas por Rusia en los mapas de 1806, 1807 y 1809.',
     'Moldavia and Wallachia appear occupied by Russia on the maps of 1806, 1807 and 1809.',
     [map(M.se1806, 'Moldau, Walachei (russisch besetzt)'), map(M.se1809, 'Moldau, Walachei (russisch besetzt)')],

@@ -51,6 +51,11 @@ export const RULER_GAP_REASONS = Object.freeze([
   {label:  "Piamonte", from:  1798, through:  1801, kind:  "ocupacion", note:  "Piamonte bajo ocupación francesa desde 1798; el rey de Cerdeña conserva la isla.", noteEn:  "Piedmont under French occupation from 1798; the King of Sardinia keeps the island."},
   {label:  "República Romana", from:  1798, through:  1799, kind:  "colectivo"},
   {label:  "Principado de Moldavia", from:  1789, through:  1815, kind:  "fuera-del-arbol"},
+  // v17-11: the years without a ruler of the tree after the Phanariot princes.
+  {label: "Valaquia", from: 1812, through: 1815, kind: "fuera-del-arbol"},
+  {label: "Gran Principado de Transilvania / Valaquia", from: 1808, through: 1811, kind: "ocupacion"},
+  {label: "Gran Principado de Transilvania / Valaquia", from: 1812, through: 1815, kind: "fuera-del-arbol"},
+  {label: "Gran Principado de Transilvania / Moldavia", from: 1808, through: 1811, kind: "ocupacion"},
   {label:  "Regencia de Trípoli", from:  1789, through:  1815, kind:  "fuera-del-arbol"},
   {label:  "Desierto sirio · tribus beduinas", from:  1789, through:  1815, kind:  "sin-estado"},
   {label:  "Reino de Kartli-Kajetia", from:  1789, through:  1800, kind:  "fuera-del-arbol"},
