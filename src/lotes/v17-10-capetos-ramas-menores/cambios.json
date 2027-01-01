@@ -1,0 +1,61 @@
+{
+ "ADAWARENNE": {
+  "padre": "GUILLERMOSURREY",
+  "madre": "ISABELMEULAN"
+ },
+ "YOLANDACOUCY": {
+  "padre": "RAUL1COUCY"
+ },
+ "ENGUERRANDO3COUCY": {
+  "padre": "RAUL1COUCY",
+  "madre": "ALIXDREUXCOUCY"
+ },
+ "JUANCHATILLONBLOIS": {
+  "conyuges": [
+   "ALIXBRETBLOIS"
+  ]
+ },
+ "JUANACHATILLONBLOIS": {
+  "madre": "ALIXBRETBLOIS"
+ },
+ "MATICHAT": {
+  "padre": "GUY3STPOL",
+  "madre": "MARIABRETSTPOL"
+ },
+ "FELIPENAVLONG": {
+  "conyuges": [
+   "YOLANDACASSEL"
+  ]
+ },
+ "GASTON1FOIX": {
+  "conyuges": [
+   "JUANAARTOISFOIX"
+  ]
+ },
+ "GASTON2FOIX": {
+  "madre": "JUANAARTOISFOIX"
+ },
+ "JUANAFOIXRIB": {
+  "madre": "JUANAARTOISFOIX"
+ },
+ "ROGERBERNARD1CASTEL": {
+  "madre": "JUANAARTOISFOIX"
+ },
+ "LUISNAVBEAUMONT": {
+  "conyuges": [
+   "JUANADURAZZO"
+  ]
+ },
+ "JOHN1FOIX": {
+  "conyuges": [
+   "JEANNEALBRETFOIX",
+   "JUANANAVFOIX"
+  ]
+ },
+ "JAIME2MARCHE": {
+  "conyuges": [
+   "JUANA2NAP",
+   "BEATRIZNAVMARCHE"
+  ]
+ }
+}

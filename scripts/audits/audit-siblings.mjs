@@ -5,6 +5,15 @@ import {PERSONAS} from '../../src/data/personas.js';
 
 /** Ausencias investigadas en las que el dato no puede registrarse con una fuente. */
 export const EXPLAINED_GAPS = {
+  OLIVERIOMACHECOUL: 'Hijo del segundo matrimonio de Pedro I de Bretaña; su madre, Nicole, no está en el árbol.',
+  ALIXDREUXSOISSONS: 'Hija del segundo matrimonio de Roberto I de Dreux; su madre, Hawise de Salisbury, no está en el árbol.',
+  YOLANDACOUCY: 'Hija del primer matrimonio de Raúl I de Coucy; su madre, Inés de Henao, no está en el árbol.',
+  TANGUYBRET: 'Hijo ilegítimo de Juan VI de Bretaña; no se sabe quién fue su madre.',
+  PEDROBASTALENCON: 'Hijo ilegítimo de Pedro II de Alençon; no se sabe quién fue su madre.',
+  MARIAABADESAALENCON: 'Hija ilegítima de Juan II de Alençon; no se sabe quién fue su madre.',
+  JUANABASTNAV: 'Hija ilegítima de Carlos II de Navarra; su madre, Catalina de Esparza, no está en el árbol.',
+  LEONELNAV: 'Hijo ilegítimo de Carlos II de Navarra; su madre, Catalina de Lizaso, no está en el árbol.',
+  LANCELOTNAV: 'Hijo ilegítimo de Carlos III de Navarra; su madre, María Miguel de Esparza, no está en el árbol.',
   TOMASMARCHE: 'Hijo ilegítimo de Felipe VI; la madre no está en el árbol.',
   DIANAFRANCIA: 'Hija ilegítima de Enrique II de Francia; la madre no está en el árbol.',
   ENRIQUESAINTREMY: 'Hijo ilegítimo de Enrique II de Francia; la madre no está en el árbol.',

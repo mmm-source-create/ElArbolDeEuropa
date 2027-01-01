@@ -1439,5 +1439,102 @@ export const PORTRAITS_CAPETIANS_EN={
     "alt": "Henry of Angoulême in a black cap with gold ornaments, a white ruff and a black doublet",
     "nota": "The date of the drawing is not recorded.",
     "derechos": "Public domain"
+  },
+  "YOLANDABRET": {
+    "tipo": "Later portrait",
+    "obra": "Tomb of Alix of Thouars and her daughter Yolande in Villeneuve Abbey (BnF, Gaignières collection)",
+    "autor": "Louis Boudan",
+    "fecha": "About 1695",
+    "alt": "Colour drawing of a tomb with two effigies lying side by side on a base covered with shields",
+    "nota": "The tomb is for both women; the drawing does not say which is Yolande.",
+    "derechos": "Public domain"
+  },
+  "YOLANDACASSEL": {
+    "tipo": "Medieval seal",
+    "obra": "Seal of Yolande of Flanders, published by S. C. Cockerell",
+    "autor": "Unknown engraver",
+    "fecha": "1373",
+    "alt": "Round seal with the countess standing between two shields held by figures",
+    "derechos": "Public domain"
+  },
+  "ALIXBRETBLOIS": {
+    "tipo": "Medieval seal",
+    "obra": "Seal of Alix of Brittany, published by Natalis de Wailly",
+    "autor": "Unknown engraver",
+    "fecha": "13th century",
+    "alt": "Almond-shaped seal with the countess standing in a gown and mantle",
+    "nota": "A nineteenth-century reproduction of a seal from her lifetime.",
+    "derechos": "Public domain"
+  },
+  "LEONORBRETFONT": {
+    "tipo": "Medieval seal",
+    "obra": "Seal of Eleanor of Brittany, abbess of Fontevraud, Trésor de numismatique et de glyptique",
+    "autor": "Unknown engraver",
+    "fecha": "14th century",
+    "alt": "Almond-shaped seal with the abbess standing under a Gothic arch between two shields",
+    "nota": "A nineteenth-century reproduction of a seal from her lifetime.",
+    "derechos": "Public domain"
+  },
+  "ARTUROBRET1220": {
+    "tipo": "Later portrait",
+    "obra": "Arthur, son of Peter of Dreux, stained glass (BnF, Gaignières collection)",
+    "autor": "Drawing for the collection of Roger de Gaignières",
+    "fecha": "About 1700",
+    "alt": "Arthur kneeling with joined hands, dressed in the arms of Dreux and Brittany",
+    "nota": "A copy of a medieval window. It shows him older than he lived to be.",
+    "derechos": "Public domain"
+  },
+  "OLIVERIOMACHECOUL": {
+    "tipo": "Later portrait",
+    "obra": "Tomb slab of Oliver of Machecoul, Villeneuve Abbey",
+    "autor": "Unknown draughtsman",
+    "fecha": "Undated",
+    "alt": "Drawing of the slab: Oliver in mail behind a large shield with three chevrons",
+    "nota": "A modern drawing of his tomb slab.",
+    "derechos": "Public domain"
+  },
+  "ROBERTODREUXBU": {
+    "tipo": "Later portrait",
+    "obra": "Tomb slab of Robert of Dreux, lord of Bû",
+    "autor": "Unknown draughtsman",
+    "fecha": "17th century",
+    "alt": "Drawing of the slab: a young Robert in mail, a surcoat and a sword, his hands joined",
+    "nota": "A copy of his medieval tomb slab.",
+    "derechos": "Public domain"
+  },
+  "ISABELDREUXCHAT": {
+    "tipo": "Later portrait",
+    "obra": "Seal of Isabel of Dreux, lady of Châtillon (Reims, Bibliothèque municipale)",
+    "autor": "André du Chesne",
+    "fecha": "1624",
+    "alt": "Engraving of an almond-shaped seal with Isabel standing in a veil and mantle, holding a flowering stem",
+    "nota": "A seventeenth-century engraving of a seal from her lifetime.",
+    "derechos": "Public domain"
+  },
+  "ROBERTOBRET1251": {
+    "tipo": "Later portrait",
+    "obra": "Tomb of Robert of Brittany in the Franciscan church at Nantes (BnF, Gaignières collection)",
+    "autor": "Drawing for the collection of Roger de Gaignières",
+    "fecha": "About 1700",
+    "alt": "Colour drawing of the tomb: a boy in a yellow tunic with crossed hands, surrounded by shields",
+    "nota": "A copy of a medieval monument since lost.",
+    "derechos": "Public domain"
+  },
+  "ISABELARTOIS1361": {
+    "tipo": "Later portrait",
+    "obra": "Tomb of Isabel of Artois at Eu, Tombs of Princes and Princesses (Oxford, Bodleian Library)",
+    "autor": "Drawing for the collection of Roger de Gaignières",
+    "fecha": "About 1700",
+    "alt": "Colour drawing of the effigy: Isabel in a circlet, an ermine surcoat and a skirt with fleurs-de-lis",
+    "nota": "A drawing of her effigy, which survives in the crypt at Eu.",
+    "derechos": "Public domain"
+  },
+  "JUANABRETCASSEL": {
+    "tipo": "Medieval seal",
+    "obra": "Seal of Joan of Brittany, published by W. de Gray Birch",
+    "autor": "Unknown engraver",
+    "fecha": "14th century",
+    "alt": "Round seal with Joan standing in the centre, her hands resting on two shields",
+    "derechos": "Public domain"
   }
 };
