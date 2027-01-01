@@ -15,7 +15,7 @@ export function useAtlasGrowth({scope, filters, connection, surface, selection, 
     if (remember) setAtlasUndo(previous => [...previous.slice(-19), atlasIds]);
     scope.setAtlasIds(next);
     const url = writeAtlasIds(new URL(window.location.href), next);
-    window.history[replaceUrl ? 'replaceState' : 'pushState']({eade: 'atlas-selection'}, '', url.pathname + url.search);
+    window.history[replaceUrl ? 'replaceState' : 'pushState']({eade: 'atlas-selection'}, '', url.pathname + url.search + url.hash);
     if (center) viewport.centerOn(center);
   };
   const startAgain = () => { filters.limpiar(); scope.plainTree(); scope.setCollapsedIds([]); };

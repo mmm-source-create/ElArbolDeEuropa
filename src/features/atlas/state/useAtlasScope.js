@@ -25,7 +25,7 @@ export function hiddenUnder(collapsedIds) {
 // Which part of the tree is being explored: the reader's selection, one family in focus or a connection between people.
 export function useAtlasScope({savedSession}) {
   const familyData = useMemo(() => familyIndex(PERSONAS), []);
-  const [atlasIds, setAtlasIds] = useState(() => savedSession ? (savedSession.atlasIds ?? null) : atlasIdsFromLocation(window.location.pathname, window.location.search, familyData));
+  const [atlasIds, setAtlasIds] = useState(() => savedSession ? (savedSession.atlasIds ?? null) : atlasIdsFromLocation(window.location.pathname, window.location.search, familyData, null, window.location.hash));
   const [atlasUndo, setAtlasUndo] = useState([]);
   const [mode, setMode] = useState(savedSession?.mode ?? 'view');
   const [focoId, setFocoId] = useState(savedSession?.focoId ?? null);

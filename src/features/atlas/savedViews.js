@@ -1,17 +1,21 @@
+import {isAtlasIdsHash} from './progressiveAtlas.js';
+
 // 6.5.0 · «Guardar vista»: enlaces del Atlas con nombre, guardados en este navegador.
 export const SAVED_VIEWS_KEY = 'eade.savedViews.v1';
 export const SAVED_VIEWS_LIMIT = 40;
 export const SAVED_VIEW_NAME_LIMIT = 80;
+// Room for a tree with everyone in the Atlas, whose people travel after the «#».
+const HREF_LIMIT = 200_000;
 
 const LOCAL_ATLAS_PATH = /^\/(?:es|en)(?:\/|$)/;
 
-// Only the path and query are kept, so a stored entry always opens on this site.
+// Only the path, the query and the people of a large tree are kept, so a stored entry always opens on this site.
 export function cleanSavedViewHref(value) {
-  if (typeof value !== 'string' || value.length > 6000) return null;
+  if (typeof value !== 'string' || value.length > HREF_LIMIT) return null;
   try {
     const url = new URL(value, 'https://www.treeofeurope.eu');
     if (!/^https?:$/.test(url.protocol) || !LOCAL_ATLAS_PATH.test(url.pathname)) return null;
-    return `${url.pathname}${url.search}`;
+    return `${url.pathname}${url.search}${isAtlasIdsHash(url.hash) ? url.hash : ''}`;
   } catch { return null; }
 }
 
@@ -44,8 +48,8 @@ export function readSavedViews(storage) {
 }
 
 export function writeSavedViews(storage, views) {
-  try { storage.setItem(SAVED_VIEWS_KEY, JSON.stringify(sanitizeSavedViews(views))); }
-  catch { /* The list still works for this visit when storage is blocked or full. */ }
+  try { storage.setItem(SAVED_VIEWS_KEY, JSON.stringify(sanitizeSavedViews(views))); return true; }
+  catch { return false; /* Storage is blocked or full: the caller tells the reader. */ }
 }
 
 // Newest first; a view with the same name replaces the older one.
