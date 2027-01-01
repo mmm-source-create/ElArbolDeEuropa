@@ -16,8 +16,14 @@ export function familyIds(index,id,kind='family') {
  const ids=kind==='parents'?parents:kind==='children'?(children[id]||[]):[id,...parents,...partners[id]||[],...children[id]||[],...parents.flatMap(id=>children[id]||[])];
  return [...new Set(ids)];
 }
-export function atlasIdsFromLocation(pathname,search,index,personId=null) {
+// With thousands of people the address is longer than a request to the server allows. From this length the people
+// go after the «#», which the browser keeps for itself, and `seleccion` stays empty in the query.
+const QUERY_IDS_LIMIT=4000;
+const IDS_HASH='#seleccion=';
+export const isAtlasIdsHash=hash=>typeof hash==='string'&&hash.startsWith(IDS_HASH);
+export function atlasIdsFromLocation(pathname,search,index,personId=null,hash='') {
  const params=new URLSearchParams(search);
+ if(isAtlasIdsHash(hash))return [...new Set((new URLSearchParams(hash.slice(1)).get('seleccion')||'').split(','))].filter(id=>Object.hasOwn(index.byId,id));
  if(params.has('seleccion'))return [...new Set(params.getAll('seleccion'))].filter(id=>Object.hasOwn(index.byId,id));
  if(params.get('arbol')==='completo')return null;
  // A shared connection opens as a tree of its own: only its path.
@@ -29,7 +35,12 @@ export function atlasIdsFromLocation(pathname,search,index,personId=null) {
 }
 export function writeAtlasIds(url,ids) {
  url.searchParams.delete('seleccion');url.searchParams.delete('familia');url.searchParams.delete('arbol');url.searchParams.delete('continuar');
+ if(isAtlasIdsHash(url.hash))url.hash='';
  if(ids===null)url.searchParams.set('arbol','completo');
+ else if(ids.reduce((sum,id)=>sum+id.length+11,0)>QUERY_IDS_LIMIT) {
+  url.searchParams.set('seleccion','');
+  url.hash=IDS_HASH+ids.map(encodeURIComponent).join(',');
+ }
  else if(ids.length)ids.forEach(id=>url.searchParams.append('seleccion',id));
  else url.searchParams.set('seleccion','');
  url.searchParams.set('atlas','1');return url;

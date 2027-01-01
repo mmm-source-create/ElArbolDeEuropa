@@ -63,8 +63,20 @@ export function consumeLanguageHandoff(storage) {
   try { storage.removeItem(HANDOFF_KEY); } catch { /* Optional local storage. */ }
 }
 
+// Opens an Atlas address from the beginning. When only the part after the «#» changes, the browser stays on the same
+// page, so the entry is added and loaded again; what is on screen must not be written over it on the way out.
+let leaving = false;
+export function openAtlasAddress(browser, href) {
+  const url = new URL(href, browser.location.origin), {pathname, search} = browser.location;
+  if (!url.hash || url.pathname !== pathname || url.search !== search) { browser.location.assign(url.href); return; }
+  leaving = true;
+  browser.history.pushState(null, '', url.href);
+  browser.location.reload();
+}
+
 export function rememberAtlasEntry(browser, state) {
   const session = sanitizeSession({...state, version: 1});
+  if (leaving) return session;
   try { browser.history.replaceState({...browser.history.state, atlasSession: session}, '', browser.location.href); }
   catch { /* History storage can be restricted independently of navigation. */ }
   return session;

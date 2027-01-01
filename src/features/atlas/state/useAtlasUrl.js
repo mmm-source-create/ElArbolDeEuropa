@@ -63,7 +63,7 @@ export function useAtlasUrl(atlas) {
       viewport.queueViewport({treeCenter: restored.treeCenter, timelineScroll: restored.timelineScroll, timelineAnchor: restored.timelineAnchor});
     };
     const openAddress = () => {
-      const {pathname, search} = window.location, params = new URLSearchParams(search);
+      const {pathname, search, hash} = window.location, params = new URLSearchParams(search);
       const incomingStory = resolveStoryNavigation(pathname, search, HISTORIAS);
       if (incomingStory) {
         surface.setAtlasScene('atlas');
@@ -80,7 +80,7 @@ export function useAtlasUrl(atlas) {
       const year = yearValue ? Number(yearValue) : scene === 'europa' ? 1500 : null;
       if (year === null || Number.isInteger(year)) date.restore({anioGlobal: year, fechaMes: month && monthYear(month) === year ? month : null});
       story.setStoryReturn(null);
-      scope.setAtlasIds(atlasIdsFromLocation(pathname, search, scope.familyData));
+      scope.setAtlasIds(atlasIdsFromLocation(pathname, search, scope.familyData, null, hash));
       scope.setAtlasUndo([]);
       const linked = connectionFromSearch(search, BY_ID);
       if (linked.ids.length) {
@@ -204,7 +204,7 @@ export function useAtlasUrl(atlas) {
       url.searchParams.delete('conectar'); url.searchParams.delete('vinculos');
       url.searchParams.set('vista', surface.vistaPrincipal);
       writeAtlasIds(url, scope.atlasIds);
-      window.history.replaceState({eade: 'atlas'}, '', url.pathname + url.search);
+      window.history.replaceState({eade: 'atlas'}, '', url.pathname + url.search + url.hash);
     }
     wasConnecting.current = mode === 'conexion';
     // eslint-disable-next-line react-hooks/exhaustive-deps
