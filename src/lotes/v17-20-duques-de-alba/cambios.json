@@ -1,0 +1,216 @@
+{
+ "GARCIAALVAREZ": {
+  "documentacion": {
+   "fechas": {
+    "muer": {
+     "tipo": "precisa",
+     "valor": "1488-06-20",
+     "calendario": "juliano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Real Academia de la Historia · Historia Hispánica, «García Álvarez de Toledo y Carrillo de Toledo»",
+       "url": "https://historia-hispanica.rah.es/biografias/2069-garcia-alvarez-de-toledo-y-carrillo-de-toledo",
+       "locator": "«Duque de Alba (I), Conde de Alba (II).» «20.VI.1488»",
+       "locatorEn": "“Duque de Alba (I), Conde de Alba (II).” “20.VI.1488”"
+      }
+     ]
+    }
+   }
+  },
+  "padre": "FERNANDO1CALBA",
+  "madre": "MENCIACARRILLO",
+  "reinos": [
+   "Castilla",
+   "Alba de Tormes"
+  ],
+  "aliases": [
+   "García Álvarez de Toledo",
+   "I duque de Alba"
+  ],
+  "muer": 1488,
+  "gobiernos": [
+   {
+    "territorio": "Alba de Tormes",
+    "desde": 1464,
+    "hasta": 1472,
+    "titulo": "Conde",
+    "clase": "condado",
+    "condicion": "efectivo",
+    "nota": "Segundo conde de Alba, a la muerte de su padre."
+   },
+   {
+    "territorio": "Alba de Tormes",
+    "desde": 1472,
+    "hasta": 1488,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Enrique IV de Castilla elevó el condado a ducado en 1472."
+   }
+  ]
+ },
+ "FADRIQUEALVAREZ": {
+  "documentacion": {
+   "fechas": {
+    "nac": {
+     "tipo": "precisa",
+     "valor": "1458-12-10",
+     "calendario": "juliano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Real Academia de la Historia · Historia Hispánica, «Fernando Álvarez de Toledo»",
+       "url": "https://historia-hispanica.rah.es/biografias/1991-fernando-alvarez-de-toledo",
+       "locator": "«el 10 de diciembre de 1458 había nacido Fadrique de Toledo, su nieto»",
+       "locatorEn": "“el 10 de diciembre de 1458 había nacido Fadrique de Toledo, su nieto”"
+      }
+     ]
+    }
+   }
+  },
+  "reinos": [
+   "Castilla",
+   "España",
+   "Alba de Tormes"
+  ],
+  "aliases": [
+   "Fadrique Álvarez de Toledo",
+   "II duque de Alba"
+  ],
+  "nac": 1458,
+  "muer": 1531,
+  "gobiernos": [
+   {
+    "territorio": "Alba de Tormes",
+    "desde": 1488,
+    "hasta": 1531,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Segundo duque, a la muerte de su padre."
+   }
+  ]
+ },
+ "ISABZUNIGA": {
+  "reinos": [
+   "Castilla",
+   "Alba de Tormes"
+  ]
+ },
+ "LEONORTOLEDO": {
+  "padre": "PEDROVILLAFRANCA",
+  "madre": "MARIAOSORIO"
+ },
+ "FERN2ALBA": {
+  "documentacion": {
+   "fechas": {
+    "nac": {
+     "tipo": "precisa",
+     "valor": "1507-10-29",
+     "calendario": "juliano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Real Academia de la Historia · Historia Hispánica, «Fernando Álvarez de Toledo»",
+       "url": "https://historia-hispanica.rah.es/biografias/1971-fernando-alvarez-de-toledo",
+       "locator": "«Piedrahíta (Ávila), 29.X.1507 – Lisboa (Portugal), 12.XII.1582»",
+       "locatorEn": "“Piedrahíta (Ávila), 29.X.1507 – Lisboa (Portugal), 12.XII.1582”"
+      }
+     ]
+    },
+    "muer": {
+     "tipo": "precisa",
+     "valor": "1582-12-12",
+     "calendario": "gregoriano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Real Academia de la Historia · Historia Hispánica, «Fernando Álvarez de Toledo»",
+       "url": "https://historia-hispanica.rah.es/biografias/1971-fernando-alvarez-de-toledo",
+       "locator": "«Piedrahíta (Ávila), 29.X.1507 – Lisboa (Portugal), 12.XII.1582»",
+       "locatorEn": "“Piedrahíta (Ávila), 29.X.1507 – Lisboa (Portugal), 12.XII.1582”"
+      }
+     ]
+    }
+   }
+  },
+  "reinos": [
+   "España",
+   "Alba de Tormes",
+   "Milán",
+   "Nápoles",
+   "Países Bajos"
+  ],
+  "nac": 1507,
+  "muer": 1582,
+  "gobiernos": [
+   {
+    "territorio": "Alba de Tormes",
+    "desde": 1531,
+    "hasta": 1582,
+    "titulo": "Duque",
+    "clase": "ducado",
+    "condicion": "efectivo",
+    "nota": "Tercer duque; sucedió a su abuelo Fadrique."
+   },
+   {
+    "territorio": "Milán",
+    "desde": 1555,
+    "hasta": 1556,
+    "titulo": "Gobernador",
+    "clase": "gobierno",
+    "condicion": "gobierno delegado",
+    "nota": "Gobernador por Felipe II, duque de Milán.",
+    "soberano": "FEL2ESP"
+   },
+   {
+    "territorio": "Nápoles",
+    "desde": 1556,
+    "hasta": 1558,
+    "titulo": "Virrey",
+    "clase": "gobierno",
+    "condicion": "gobierno delegado",
+    "nota": "Virrey de Felipe II durante la guerra con el papa Paulo IV.",
+    "soberano": "FEL2ESP"
+   },
+   {
+    "territorio": "Países Bajos",
+    "desde": 1567,
+    "hasta": 1573,
+    "titulo": "Gobernador",
+    "clase": "gobierno",
+    "condicion": "gobierno delegado",
+    "soberano": "FEL2ESP",
+    "nota": "Gobernador general por nombramiento de Felipe II. El cargo no acredita control uniforme durante la revuelta; el mapa distingue sus ámbitos disputados desde 1572."
+   }
+  ],
+  "conyuges": [
+   "MARIAENRIQALBA"
+  ]
+ },
+ "HONORABURKE": {
+  "reinos": [
+   "Irlanda",
+   "Clanricarde",
+   "Francia"
+  ],
+  "titulo": "Duquesa consorte",
+  "conyuges": [
+   "PATRICKSARSFIELD",
+   "BERWICK1"
+  ],
+  "aliases": [
+   "Honora Bourke",
+   "Honorata Burke"
+  ]
+ }
+}

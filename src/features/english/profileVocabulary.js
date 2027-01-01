@@ -161,7 +161,7 @@ export const PROFILE_LABELS = {
  "FitzAlan":"FitzAlan",
  "Duquesa consorte de Gloucester":"Duchess of Gloucester",
  "Duque de Gloucester":"Duke of Gloucester",
- "Dama de corte":"Court lady",
+ "Dama de corte":"Court lady","Marqués / Virrey":"Marquess / Viceroy","Duque / Virrey":"Duke / Viceroy",
  "Abadesa":"Abbess",
  "Priora":"Prioress",
  "Religioso":"Clergyman",

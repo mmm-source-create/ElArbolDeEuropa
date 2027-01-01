@@ -41,7 +41,7 @@ test('7.0.4: the government bounds carry their day or month and their source', (
     for (const field of Object.keys(item.dates)) assert(review.dateSources[field]?.length);
   }
   const report = napoleonicPrecision();
-  assert.deepEqual([report.total, report.dia, report.mes, report.ano], [430, 386, 25, 19]); // V17.5: the end of Philippe Égalité in Orléans (1792). V14: the duchy of Nassau (1806) and Luxembourg (1815). V13: the last prince-bishops of Salzburg, Mainz, Würzburg and Trier. V11.5: Bokei Khan's two year-only bounds (1812–1815). V12: Alexander I in Poland (1815).
+  assert.deepEqual([report.total, report.dia, report.mes, report.ano], [432, 388, 25, 19]); // V17.5: the end of Philippe Égalité in Orléans (1792). V14: the duchy of Nassau (1806) and Luxembourg (1815). V13: the last prince-bishops of Salzburg, Mainz, Würzburg and Trier. V11.5: Bokei Khan's two year-only bounds (1812–1815). V12: Alexander I in Poland (1815).
   assert.equal(report.unexplained.length, 0);
 });
 

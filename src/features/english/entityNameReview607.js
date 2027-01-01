@@ -80,6 +80,7 @@ export const TERRITORY_NAMES_607 = Object.freeze({
   'Judicado de Arborea':'Judicate of Arborea',
   'Transilvania habsbúrgica':'Habsburg Transylvania',
   'Gandía':'Gandia',
+  'Alba de Tormes':'Alba de Tormes',
   'Suabia':'Swabia',
   'La Marche':'La Marche',
   'Condado palatino de Cefalonia y Zacinto':'County Palatine of Cephalonia and Zakynthos',

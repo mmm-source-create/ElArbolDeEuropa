@@ -1,0 +1,63 @@
+{
+ "Alba de Tormes": {
+  "conEnlace": [
+   "FERN2ALBA",
+   "FERNANDO1CALBA",
+   "CAYETANA13ALBA"
+  ],
+  "resumen": "Alba de Tormes es una villa de la provincia de Salamanca y da nombre al ducado de Alba. Juan II de Castilla la hizo condado en 1439 y Enrique IV de Castilla la elevó a ducado en 1472. El título sigue en uso, y lo lleva el decimonoveno duque.",
+  "summary": "Alba de Tormes is a town in the province of Salamanca and gives its name to the duchy of Alba. John II of Castile made it a county in 1439, and Henry IV of Castile raised it to a duchy in 1472. The title is still in use, held by the nineteenth duke.",
+  "historia": {
+   "origen": "Juan II de Castilla dio la villa al obispo Gutierre Gómez de Toledo. En 1439 concedió a su sobrino, Fernando Álvarez de Toledo y Sarmiento, el título de conde, y el obispo le dejó la villa en su testamento de 1446. Enrique IV de Castilla elevó el condado a ducado en 1472 para el hijo del conde, García Álvarez de Toledo y Carrillo de Toledo.",
+   "gobierno": "Los duques fueron generales, virreyes y consejeros de los reyes de España, y en la villa tenían una corte a la que acudieron escritores. Lope de Vega sirvió allí al quinto duque, y Calderón de la Barca vivió tres años en el palacio del sexto. El más conocido de todos fue el tercero, Fernando Álvarez de Toledo y Pimentel, el Gran Duque de Alba.",
+   "desenlace": "La línea de los Toledo terminó en 1755 con María Teresa Álvarez de Toledo y Haro, y el ducado pasó a los Silva. La última de ellos fue María Teresa Cayetana de Silva y Álvarez de Toledo, a la que retrató Goya. Murió sin hijos en 1802 y heredó Carlos Miguel Fitz-James Stuart y Silva, duque de Berwick. Las Cortes de Cádiz abolieron en 1811 la jurisdicción de los señores, y desde entonces el ducado es un título sin gobierno sobre la villa."
+  },
+  "history": {
+   "origen": "John II of Castile gave the town to Bishop Gutierre Gómez de Toledo. In 1439 he granted the title of count to the bishop’s nephew, Fernando Álvarez de Toledo y Sarmiento, and the bishop left him the town in his will of 1446. Henry IV of Castile raised the county to a duchy in 1472 for the count’s son, García Álvarez de Toledo y Carrillo de Toledo.",
+   "gobierno": "The dukes were generals, viceroys and councillors of the kings of Spain, and in the town they kept a court that attracted writers. Lope de Vega served the fifth duke there, and Calderón de la Barca lived for three years in the palace of the sixth. The best known of them all was the third, Fernando Álvarez de Toledo y Pimentel, the Grand Duke of Alba.",
+   "desenlace": "The Toledo line ended in 1755 with María Teresa Álvarez de Toledo y Haro, and the duchy passed to the Silva family. The last of them was María Teresa Cayetana de Silva y Álvarez de Toledo, whom Goya painted. She died without children in 1802, and Carlos Miguel Fitz-James Stuart y Silva, duke of Berwick, inherited. In 1811 the Cortes of Cádiz abolished the jurisdiction of the lords, and since then the duchy has been a title with no government over the town."
+  },
+  "evolucion": [
+   {
+    "anio": 1439,
+    "texto": "Juan II de Castilla da a Fernando Álvarez de Toledo y Sarmiento el título de conde.",
+    "text": "John II of Castile gives Fernando Álvarez de Toledo y Sarmiento the title of count."
+   },
+   {
+    "anio": 1446,
+    "texto": "El obispo Gutierre Gómez de Toledo deja la villa a su sobrino, el conde.",
+    "text": "Bishop Gutierre Gómez de Toledo leaves the town to his nephew, the count."
+   },
+   {
+    "anio": 1472,
+    "texto": "Enrique IV de Castilla eleva el condado a ducado.",
+    "text": "Henry IV of Castile raises the county to a duchy."
+   },
+   {
+    "anio": 1531,
+    "texto": "Fernando Álvarez de Toledo y Pimentel, el Gran Duque, hereda de su abuelo.",
+    "text": "Fernando Álvarez de Toledo y Pimentel, the Grand Duke, inherits from his grandfather."
+   },
+   {
+    "anio": 1755,
+    "texto": "Fernando de Silva y Álvarez de Toledo hereda de su madre, y el ducado pasa a los Silva.",
+    "text": "Fernando de Silva y Álvarez de Toledo inherits from his mother, and the duchy passes to the Silva family."
+   },
+   {
+    "anio": 1802,
+    "texto": "Carlos Miguel Fitz-James Stuart y Silva hereda el ducado.",
+    "text": "Carlos Miguel Fitz-James Stuart y Silva inherits the duchy."
+   },
+   {
+    "anio": 1811,
+    "texto": "Las Cortes de Cádiz abolen la jurisdicción de los señores sobre las villas.",
+    "text": "The Cortes of Cádiz abolish the jurisdiction of lords over their towns."
+   },
+   {
+    "anio": 2014,
+    "texto": "Carlos Fitz-James Stuart y Martínez de Irujo hereda de su madre y es el decimonoveno duque.",
+    "text": "Carlos Fitz-James Stuart y Martínez de Irujo inherits from his mother and is the nineteenth duke."
+   }
+  ]
+ }
+}

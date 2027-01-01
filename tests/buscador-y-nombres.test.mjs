@@ -49,7 +49,7 @@ test('el buscador responde a un parentesco, en los dos idiomas', () => {
   assert.equal(kin('hijos de Isabel la Católica')[0].total, 5);
   assert.deepEqual(names(kin('hermanastros de Felipe II')[0]), ['Margarita de Parma', 'Juan de Austria']);
   assert.match(kin('cuñados de Carlos V')[0].items.find(item => item.name === 'Francisco I de Francia').context, /^Cuñado · casado con Leonor de Austria · /);
-  assert.deepEqual(kin('padre de Enrique IV').map(group => group.title), ['Padre de Enrique IV de Francia', 'Padre de Enrique IV de Inglaterra', 'Padre de Enrique IV de Castilla']);
+  assert.deepEqual(kin('padre de Enrique IV').map(group => group.title), ['Padre de Enrique IV de Francia', 'Padre de Enrique IV de Castilla', 'Padre de Enrique IV de Inglaterra']);
   assert.match(kin('padre de Juana la Beltraneja')[0].items[0].context, /parentesco discutido/);
   assert.deepEqual(kin('madre de Voltaire').map(group => [group.title, group.total]), [['Madre de Voltaire: sin datos en el Atlas', 0]]);
   for (const query of ['wives of Henry VIII', 'Henry VIII’s wives', "henry viii's wives", 'henry viii wives', 'esposas de Enrique VIII']) assert.deepEqual([kin(query, 'en')[0].title, kin(query, 'en')[0].total], ['Wives of Henry VIII of England', 6], query);

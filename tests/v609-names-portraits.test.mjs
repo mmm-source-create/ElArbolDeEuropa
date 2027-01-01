@@ -78,7 +78,7 @@ test('the fourth review of English names removes machine translations and Spanis
   const territory = key => ENGLISH_TERRITORIES.find(t => t.key === key)?.name;
   for (const [key, name] of [['Correr','Correr'],['Estrées','Estrées'],['Hudí','Hudid'],['La Cerda','La Cerda'],['Lencastre','Lencastre'],['Quiñones','Quiñones'],['Cicogna','Cicogna']]) assert.equal(house(key), name, key);
   for (const [key, name] of [['Rávena','Ravenna'],['Pomerelia','Pomerelia'],['Estados Belgas Unidos','United Belgian States'],['República Ligur','Ligurian Republic'],['Beloózero','Beloozero'],['Rus de Kiev','Kievan Rus’'],['Delfinado','Dauphiné'],['Groninga','Groningen']]) assert.equal(territory(key), name, key);
-  for (const t of ENGLISH_TERRITORIES) assert(!/\b(de|del)\b/.test(t.name.replace('Pays de Vaud', '')), t.key);
+  for (const t of ENGLISH_TERRITORIES) assert(!/\b(de|del)\b/.test(t.name.replace(/Pays de Vaud|Alba de Tormes/, '')), t.key);
   assert.equal(COMPLETE_ENGLISH_PROFILES.ALEXIOS4TREB.name, 'Alexios IV of Trebizond');
   assert.equal(COMPLETE_ENGLISH_PROFILES.SOPHIAPALHAN.name, 'Sophia of the Palatinate');
   assert.equal(COMPLETE_ENGLISH_PROFILES.MAX1BAV.nickname, 'the Great');
