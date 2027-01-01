@@ -353,6 +353,18 @@ const TERRITORIOS_BASE = Object.freeze({
     "naturaleza": "entidad",
     "componentes": []
   },
+  "Alba de Tormes": {
+    "clase": "ducado",
+    "naturaleza": "entidad",
+    "componentes": [],
+    "etapas": [{"desde": 1439, "hasta": 1471, "clase": "condado"}],
+    "pertenencias": [
+      {
+        "territorio": "Corona de Castilla",
+        "desde": 1439
+      }
+    ]
+  },
   "Gandía": {
     "clase": "ducado",
     "naturaleza": "entidad",

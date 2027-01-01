@@ -440,9 +440,6 @@ export const FRONTERAS_V28 = Object.freeze({
   "WILLIAM7CLANRICARDE": {
     "biografia": "Perteneció a la rama de los Burkes asentada en Connacht. Sus hijos mantuvieron vínculos con la causa jacobita; el matrimonio de su hija Honora con Sarsfield enlazó el linaje con el exilio militar irlandés."
   },
-  "HONORABURKE": {
-    "biografia": "Hija del conde de Clanricarde, se casó con Patrick Sarsfield y compartió el exilio jacobita. Tras enviudar contrajo matrimonio con el duque de Berwick. Sus alianzas conectan las familias irlandesas con la corte estuarda exiliada en Francia."
-  },
   "JAMES11DESMOND": {
     "biografia": "Su rivalidad con los Butler por el predominio de Munster motivó intentos de acercamiento matrimonial entre ambas casas. Su hija Joan enlazó el patrimonio de Desmond con el de Ormond, conservando una influencia propia entre estos linajes."
   }

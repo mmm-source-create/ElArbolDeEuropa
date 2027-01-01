@@ -7,6 +7,7 @@ import {PORTRAITS_CIEN_EN} from './portraitsCien.js';
 import {PORTRAITS_LISTA_EN} from './portraitsLista.js';
 import {PORTRAITS_CASAS_EN} from './portraitsCasas.js';
 import {PORTRAITS_CAPETIANS_EN} from './portraitsCapetians.js';
+import {PORTRAITS_ALBA_EN} from './portraitsAlba.js';
 import {PORTRAITS_WURTTEMBERG_EN} from './portraitsWurttemberg.js';
 import {PORTRAITS_PRE_V10_EN} from './portraitsPreV10.js';
 import {PORTRAITS_MATEJKO_EN} from './portraitsMatejko.js';
@@ -142,6 +143,7 @@ export const ENGLISH_PROFILE_PORTRAITS = {
  ...PORTRAITS_LISTA_EN,
  ...PORTRAITS_CASAS_EN,
  ...PORTRAITS_CAPETIANS_EN,
+ ...PORTRAITS_ALBA_EN,
  ...PORTRAITS_WURTTEMBERG_EN,
  ...PORTRAITS_MATEJKO_EN,
  ...PORTRAITS_HABSBURG_POPES_EN,

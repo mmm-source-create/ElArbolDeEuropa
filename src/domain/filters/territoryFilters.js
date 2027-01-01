@@ -63,7 +63,7 @@ export const TERRITORIOS_SUB = {
   España: ["Corona de Castilla", "Corona de Aragón", "Navarra", "Granada"],
   // Muslim powers of the Peninsula, apart from the Christian crowns.
   "al-Ándalus": ["Califato almohade", "Emirato de al-Ándalus", "Emirato de Menorca", "Granada"],
-  "Corona de Castilla": ["Castilla", "León"],
+  "Corona de Castilla": ["Castilla", "León", "Alba de Tormes"],
   "Corona de Aragón": ["Aragón", "Condado de Barcelona", "Valencia", "Mallorca", "Cerdeña", "Trinacria", "Nápoles", "Gandía", "Urgel", "Pallars Sobirà"],
   Cerdeña: ["Judicado de Arborea", "Judicado de Cagliari", "Judicado de Torres", "Marquesado de Oristano", "Judicado de Gallura"],
   Portugal: ["Brasil"],
