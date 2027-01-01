@@ -1269,8 +1269,8 @@ export const PORTRAITS_CAPETIANS_EN={
   },
   "DIANAPOITIERS": {
     "tipo": "Contemporary portrait",
-    "obra": "Diane de Poitiers (Chantilly, Musée Condé, MN 204)",
-    "autor": "Workshop of François Clouet",
+    "obra": "Diane de Poitiers (Chantilly, Musée Condé, MN 202)",
+    "autor": "François Clouet",
     "fecha": "About 1555",
     "alt": "Chalk drawing of Diane de Poitiers in middle age, in a hood, a veil and a square-necked gown",
     "derechos": "Public domain"
@@ -1432,11 +1432,12 @@ export const PORTRAITS_CAPETIANS_EN={
     "derechos": "Public domain"
   },
   "ENRIQUEANGULEMA": {
-    "tipo": "Contemporary portrait",
+    "tipo": "Portrait of uncertain date",
     "obra": "Henry of Angoulême, grand prior of France (Paris, Bibliothèque nationale de France)",
     "autor": "Unknown artist",
     "fecha": "16th or 17th century",
     "alt": "Henry of Angoulême in a black cap with gold ornaments, a white ruff and a black doublet",
+    "nota": "The date of the drawing is not recorded.",
     "derechos": "Public domain"
   }
 };

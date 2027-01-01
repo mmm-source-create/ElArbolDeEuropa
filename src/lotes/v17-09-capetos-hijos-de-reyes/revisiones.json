@@ -1254,6 +1254,19 @@
    }
   ]
  },
+ "person:ISABELCHAUMONT:birth": {
+  "reviewedAt": "2027-01-01",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Foundation for Medieval Genealogy · MedLands, Capetian kings",
+    "url": "https://fmg.ac/Projects/MedLands/CAPET.htm",
+    "locator": "«ISABELLE (after [1101/04] before 1108-5 Aug, after 13 Apr 1175)»",
+    "locatorEn": "“ISABELLE (after [1101/04] before 1108-5 Aug, after 13 Apr 1175)”"
+   }
+  ]
+ },
  "person:ISABELCHAUMONT:death": {
   "reviewedAt": "2027-01-01",
   "editor": "El Árbol de Europa",
