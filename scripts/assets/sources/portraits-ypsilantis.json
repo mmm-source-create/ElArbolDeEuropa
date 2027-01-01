@@ -1,0 +1,38 @@
+{
+  "ALEJYPSI": {
+    "cache": ".cache/portraits-ypsilantis/ALEJYPSI.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Alexandros_Ypsilantis_-_Dionysios_Tsokos.jpg/500px-Alexandros_Ypsilantis_-_Dionysios_Tsokos.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Alexandros_Ypsilantis_-_Dionysios_Tsokos.jpg",
+    "reviewedAt": "2027-01-01",
+    "crop": [
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  "ISABELVACARESCU": {
+    "cache": ".cache/portraits-ypsilantis/ISABELVACARESCU.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Elisabeth_V%C4%83c%C4%83rescu_Ypsilanti.jpg/500px-Elisabeth_V%C4%83c%C4%83rescu_Ypsilanti.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Elisabeth_V%C4%83c%C4%83rescu_Ypsilanti.jpg",
+    "reviewedAt": "2027-01-01",
+    "crop": [
+      0.015,
+      0.98,
+      0.02,
+      0.98
+    ]
+  },
+  "IOANCALLIMACHI": {
+    "cache": ".cache/portraits-ypsilantis/IOANCALLIMACHI.raw",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Ioan_Callimachi.jpg",
+    "metadata": "https://commons.wikimedia.org/wiki/File:Ioan_Callimachi.jpg",
+    "reviewedAt": "2027-01-01",
+    "crop": [
+      0,
+      1,
+      0,
+      1
+    ]
+  }
+}
