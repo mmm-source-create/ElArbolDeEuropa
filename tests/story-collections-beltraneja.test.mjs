@@ -42,7 +42,7 @@ test('las colecciones, el orden y la búsqueda filtran las historias y quedan en
     assert.equal(cards().filter(c=>!c.hidden).length,24);
     await press(document.querySelector('.people-more'));
     assert.equal(cards().filter(c=>!c.hidden).length,Math.min(48,total));
-    for(const [label,n] of [['Cruzadas',7],['Cultura Popular',5],['Herencias conflictivas',16]]){
+    for(const [label,n] of [['Cruzadas',8],['Cultura Popular',5],['Herencias conflictivas',16]]){
       await select('Colección',label);
       assert.equal(document.querySelector('.catalog-chips button').textContent,label);
       assert.equal(cards().length,n,label);

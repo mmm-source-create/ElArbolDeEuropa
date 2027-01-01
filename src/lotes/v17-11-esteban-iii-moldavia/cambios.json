@@ -7,19 +7,6 @@
    "Campeón de Cristo",
    "Athleta Christi"
   ],
-  "gobiernos": [
-   {
-    "territorio": "Moldavia",
-    "desde": 1457,
-    "hasta": 1504,
-    "titulo": "Voivoda",
-    "clase": "voivodato",
-    "condicion": "efectivo",
-    "desdeFecha": "1457-04-14",
-    "hastaFecha": "1504-07-02",
-    "calendarioFechas": "juliano"
-   }
-  ],
   "documentacion": {
    "fechas": {
     "muer": {

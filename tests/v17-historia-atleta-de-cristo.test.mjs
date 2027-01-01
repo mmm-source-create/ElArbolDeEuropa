@@ -39,5 +39,5 @@ test('Stephen III can be found as the athlete or champion of Christ and keeps «
   for (const alias of ['Atleta de Cristo', 'Campeón de Cristo']) assert.ok(p.aliases.includes(alias), alias);
   assert.equal(V607_PROFILES.STEPHEN3MOLD.nickname, 'the Great');
   for (const alias of ['Athlete of Christ', 'Champion of Christ']) assert.ok(V607_PROFILES.STEPHEN3MOLD.aliases.includes(alias), alias);
-  assert.equal(p.gobiernos[0].desdeFecha, '1457-04-14');
+  assert.equal(p.gobiernos[0].desde, 1457);
 });
