@@ -1026,19 +1026,6 @@
    }
   ]
  },
- "person:JUANACHATILLONBLOIS:birth": {
-  "reviewedAt": "2026-12-23",
-  "editor": "El Árbol de Europa",
-  "certainty": "documented",
-  "sources": [
-   {
-    "title": "Foundation for Medieval Genealogy · MedLands, Central France: Blois and Chartres",
-    "url": "https://fmg.ac/Projects/MedLands/CENTRAL%20FRANCE.htm",
-    "locator": "«i) JEANNE de Châtillon ([1253]-19 or 29 Jan 1291, bur Abbaye de Laguiche, near Blois).»",
-    "locatorEn": "“i) JEANNE de Châtillon ([1253]-19 or 29 Jan 1291, bur Abbaye de Laguiche, near Blois).”"
-   }
-  ]
- },
  "person:JUANACHATILLONBLOIS:death": {
   "reviewedAt": "2026-12-23",
   "editor": "El Árbol de Europa",
