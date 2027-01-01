@@ -1126,5 +1126,145 @@ export const PORTRAITS_CAPETIANS_EN={
     "fecha": "1785–1790",
     "alt": "Princess Benedita with a tall powdered wig, a pearl-trimmed veil, a blue gown and flowers",
     "derechos": "Public domain"
+  },
+  "ANTONIOGRANBASTARDO": {
+    "tipo": "Contemporary portrait",
+    "obra": "Anthony, bastard of Burgundy (Brussels, Royal Museums of Fine Arts)",
+    "autor": "Rogier van der Weyden",
+    "fecha": "About 1460",
+    "alt": "Anthony in a red cap and the collar of the Golden Fleece, holding an arrow",
+    "derechos": "Public domain"
+  },
+  "BALDUINOLILLE": {
+    "tipo": "Later portrait",
+    "obra": "Baldwin of Burgundy, Recueil d’Arras (Arras, MS 266, f. 102)",
+    "autor": "Jacques Le Boucq",
+    "fecha": "Before 1573",
+    "alt": "Drawing of Baldwin in profile, with long hair, a cap with a badge and a cloak",
+    "nota": "A sixteenth-century copy of an earlier portrait.",
+    "derechos": "Public domain"
+  },
+  "MARIAMANUEL": {
+    "tipo": "Later portrait",
+    "obra": "María Manuel de la Cerda, Recueil d’Arras (Arras, MS 266, f. 103)",
+    "autor": "Jacques Le Boucq",
+    "fecha": "Before 1573",
+    "alt": "Drawing of María Manuel in a long hood and a square-necked gown",
+    "nota": "A sixteenth-century copy of an earlier portrait.",
+    "derechos": "Public domain"
+  },
+  "FELIPEBEVEREN": {
+    "tipo": "Later portrait",
+    "obra": "Philip of Burgundy, lord of Beveren, Recueil d’Arras (Arras, MS 266, f. 104)",
+    "autor": "Jacques Le Boucq",
+    "fecha": "Before 1573",
+    "alt": "Drawing of Philip with long hair and a hat with a wide turned-up brim",
+    "nota": "A sixteenth-century copy of an earlier portrait.",
+    "derechos": "Public domain"
+  },
+  "ADOLFOBEVEREN": {
+    "tipo": "Later portrait",
+    "obra": "Adolf of Burgundy, lord of Beveren, Recueil d’Arras (Arras, MS 266, f. 105)",
+    "autor": "Jacques Le Boucq",
+    "fecha": "Before 1573",
+    "alt": "Drawing of Adolf in later life, with a beard and a flat cap",
+    "nota": "A copy of a portrait by Jan Gossaert.",
+    "derechos": "Public domain"
+  },
+  "CARLOSFALLAIS": {
+    "tipo": "Later portrait",
+    "obra": "Charles of Burgundy, lord of Bredam, Recueil d’Arras (Arras, MS 266, f. 107)",
+    "autor": "Jacques Le Boucq",
+    "fecha": "Before 1573",
+    "alt": "Drawing of Charles with short hair and a flat cap",
+    "nota": "A sixteenth-century copy of an earlier portrait.",
+    "derechos": "Public domain"
+  },
+  "YOLANDABORGAILLY": {
+    "tipo": "Later portrait",
+    "obra": "Yolande, bastard of Burgundy, Recueil d’Arras (Arras, MS 266, f. 108)",
+    "autor": "Jacques Le Boucq",
+    "fecha": "Before 1573",
+    "alt": "Drawing of Yolande in a tall two-horned headdress, a veil and a necklace",
+    "nota": "A sixteenth-century copy of an earlier portrait.",
+    "derechos": "Public domain"
+  },
+  "ANABORGRAVENSTEIN": {
+    "tipo": "Later portrait",
+    "obra": "Anne, bastard of Burgundy, Recueil d’Arras (Arras, MS 266, f. 88)",
+    "autor": "Jacques Le Boucq",
+    "fecha": "Before 1573",
+    "alt": "Drawing of Anne standing, in a long hood and a chain, with her hands crossed",
+    "nota": "A sixteenth-century copy of an earlier portrait.",
+    "derechos": "Public domain"
+  },
+  "LUISACROY": {
+    "tipo": "Contemporary portrait",
+    "obra": "Louise of Croÿ, marchioness of Veere, Recueil d’Arras (Arras, MS 266)",
+    "autor": "Jacques Le Boucq",
+    "fecha": "About 1570",
+    "alt": "Drawing of Louise in a coif and a ruffled collar, with joined hands",
+    "derechos": "Public domain"
+  },
+  "ANABERGBEVEREN": {
+    "tipo": "Contemporary portrait",
+    "obra": "Anna van Bergen, marchioness of Veere (San Antonio, McNay Art Museum)",
+    "autor": "Jan Gossaert",
+    "fecha": "About 1530",
+    "alt": "Anna van Bergen in a black hood and a fur collar, with a jewel on her breast and a letter in her hand",
+    "derechos": "Public domain"
+  },
+  "JUANBORGCAMBRAI": {
+    "tipo": "Later portrait",
+    "obra": "John of Burgundy, bishop of Cambrai",
+    "autor": "Follower of Rogier van der Weyden",
+    "fecha": "About 1513",
+    "alt": "Bishop John in a tall black cap and dark robes, his hands in prayer, beside a crozier",
+    "nota": "Painted some thirty years after his death.",
+    "derechos": "Public domain"
+  },
+  "JUANTRISTAN": {
+    "tipo": "Manuscript miniature",
+    "obra": "John Tristan, Bernard Gui’s family tree of the kings of France (Toulouse, MS 450, f. 191v)",
+    "autor": "Unknown illuminator",
+    "fecha": "14th century",
+    "alt": "John Tristan in profile, in a white and red coif, on a blue medallion",
+    "nota": "An idealised image made after the sitter’s lifetime.",
+    "derechos": "Public domain"
+  },
+  "YOLANDABORGNEVERS": {
+    "tipo": "Funerary effigy",
+    "obra": "Tomb of Yolande of Burgundy (Nevers cathedral)",
+    "autor": "Unknown sculptor; photograph by Antoine Rex",
+    "fecha": "13th century",
+    "alt": "Recumbent effigy of Yolande in dark stone, with a veil and joined hands",
+    "derechos": "Public domain"
+  },
+  "MAXIMILIANOVEERE": {
+    "tipo": "Later engraving",
+    "obra": "Maximilian of Burgundy, marquess of Veere",
+    "autor": "Unknown engraver",
+    "fecha": "1715",
+    "alt": "Engraving of Maximilian, bearded, in armour and a mantle, with the collar of the Golden Fleece and a raised sword",
+    "nota": "Engraved more than a century and a half after his death.",
+    "derechos": "Public domain"
+  },
+  "SIBILABORGSICILIA": {
+    "tipo": "Manuscript miniature",
+    "obra": "Roger II and Sibylla of Burgundy (detail), Liber ad honorem Augusti (Bern, Burgerbibliothek)",
+    "autor": "Workshop of Peter of Eboli",
+    "fecha": "About 1196",
+    "alt": "Queen Sibylla on horseback, in a crown and a red gown",
+    "nota": "An idealised image made after the sitter’s lifetime.",
+    "derechos": "Public domain"
+  },
+  "CONSTANZABORG": {
+    "tipo": "Manuscript miniature",
+    "obra": "Constance, queen of León and Castile, Book of the Genealogy of the Kings of Spain",
+    "autor": "Unknown illuminator",
+    "fecha": "15th century",
+    "alt": "Queen Constance in a gold crown, a white veil and a grey mantle",
+    "nota": "An idealised image made more than three centuries after her lifetime.",
+    "derechos": "Public domain"
   }
 };

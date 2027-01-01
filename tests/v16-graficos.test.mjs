@@ -7,7 +7,8 @@ import fs from 'node:fs';
 const {ARMS_SIZES} = await import('../src/data/armsSizes.js');
 const {armsImage} = await import('../src/components/armsImage.js');
 const {IMAGENES_PERSONAS} = await import('../src/data/imagenesPersonas.js');
-const {slimPortraits} = await import('../vite.config.js');
+const {IMAGE_VARIANTS} = await import('../src/data/imageVariants.js');
+const {slimPortraits, shortVariants, fullVariants} = await import('../vite.config.js');
 const published = file => new URL(`../public${file}`, import.meta.url);
 
 test('each small copy of a coat of arms exists, and belongs to a published drawing', () => {
@@ -50,4 +51,10 @@ test('the Atlas starts with the pictures and leaves their credits to the record 
   const panel = fs.readFileSync(new URL('../src/features/atlas/view/AtlasBiographyPanel.jsx', import.meta.url), 'utf8');
   assert.match(panel, /record\?\.retrato/);
   assert.match(panel, /setCreditOpen/);
+});
+
+test('the browser rebuilds every portrait size from the short list, without writing the addresses again', () => {
+  const short = shortVariants(IMAGE_VARIANTS, IMAGENES_PERSONAS);
+  assert.deepEqual(fullVariants(short, IMAGENES_PERSONAS), IMAGE_VARIANTS);
+  assert(!JSON.stringify(short[0]).includes("personas-img"));
 });

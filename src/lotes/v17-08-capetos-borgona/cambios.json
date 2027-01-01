@@ -1,0 +1,45 @@
+{
+ "ROBERTO1BORG": {
+  "conyuges": [
+   "HELIASEMUR",
+   "ERMENGARDAANJOU"
+  ]
+ },
+ "ROBERT2DREUX": {
+  "conyuges": [
+   "YOLANDACOUCY",
+   "MATILDEBORGNEVERS"
+  ]
+ },
+ "INESNEVERS": {
+  "madre": "MATILDEBORGNEVERS"
+ },
+ "GUILLERMO8MONTP": {
+  "madre": "MATILDEBORGMONTPELLIER"
+ },
+ "GUY2AUVERNIA": {
+  "madre": "MATILDEBORGAUVERNIA"
+ },
+ "ROB3FLAND": {
+  "conyuges": [
+   "YOLANDABORGNEVERS"
+  ]
+ },
+ "LOUISNEVERS": {
+  "madre": "YOLANDABORGNEVERS"
+ },
+ "GUY6LIMOGES": {
+  "conyuges": [
+   "MARGARITABORGLIMOGES"
+  ]
+ },
+ "MARIELIMOGES": {
+  "madre": "MARGARITABORGLIMOGES"
+ },
+ "ADOLFORAVENSTEIN": {
+  "conyuges": [
+   "BEATRIZRAVENSTEIN",
+   "ANABORGRAVENSTEIN"
+  ]
+ }
+}
