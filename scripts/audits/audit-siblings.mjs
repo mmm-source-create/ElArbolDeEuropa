@@ -22,6 +22,16 @@ export const EXPLAINED_GAPS = {
   NIKITAROM: 'Treccani lo da como hermano de Anastasia Románovna, sin nombrar a la madre.',
   CONST2KAKH: 'Sin fuente localizada que nombre a la madre.',
   CHIAJNARARES: 'Sin fuente localizada que nombre a la madre.',
+  ALMIRANTEBORBON: 'Hijo ilegítimo de Carlos I de Borbón; la madre no está en el árbol.',
+  RENATONARBONA: 'Hijo ilegítimo de Carlos I de Borbón; MedLands no nombra a la madre.',
+  HECTORBASTARDO: 'Hijo ilegítimo de Luis II de Borbón; MedLands no nombra a la madre.',
+  JUANOBISPOPUY: 'Hijo ilegítimo de Juan I de Borbón; MedLands no nombra a la madre.',
+  ALEJANDROBASTARDO: 'Hijo ilegítimo de Juan I de Borbón; MedLands no nombra a la madre.',
+  JUANAFRAROUSSILLON: 'Hija legitimada de Luis XI y de Félise Reynard, que no está en el árbol.',
+  LUISAMAISONBLANCHE: 'Hija natural de Luis XIV; la madre no está en el árbol.',
+  ABATEBORBON: 'Hijo ilegítimo de Luis XV y de mademoiselle de Romans, que no está en el árbol.',
+  CABALLEROORLEANS: 'Hijo legitimado de Felipe II de Orleans; la madre no está en el árbol.',
+  FELIPAANGELICASEGUR: 'Hija legitimada de Felipe II de Orleans; la madre no está en el árbol.',
 };
 
 /** Children of one known parent whose siblings have the other parent recorded. */
