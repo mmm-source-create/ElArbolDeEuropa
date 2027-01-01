@@ -1268,11 +1268,11 @@ export const PORTRAITS_CAPETIANS_EN={
     "derechos": "Public domain"
   },
   "DIANAPOITIERS": {
-    "tipo": "Contemporary portrait",
-    "obra": "Diane de Poitiers (Chantilly, Musée Condé, MN 202)",
-    "autor": "François Clouet",
-    "fecha": "About 1555",
-    "alt": "Chalk drawing of Diane de Poitiers in middle age, in a hood, a veil and a square-necked gown",
+    "tipo": "16th-century drawing, after an original made before 1525",
+    "obra": "Diane de Poitiers, the Grand Seneschal’s wife (Paris, Bibliothèque nationale de France, Prints, Rés. Na 22)",
+    "autor": "Unknown artist",
+    "fecha": "16th century",
+    "alt": "Black and red chalk drawing of Diane de Poitiers as a young woman, her fair hair gathered under a hood and a dark veil",
     "derechos": "Public domain"
   },
   "DIANAFRANCIA": {
@@ -1438,6 +1438,14 @@ export const PORTRAITS_CAPETIANS_EN={
     "fecha": "16th or 17th century",
     "alt": "Henry of Angoulême in a black cap with gold ornaments, a white ruff and a black doublet",
     "nota": "The date of the drawing is not recorded.",
+    "derechos": "Public domain"
+  },
+  "FRANC2FRA": {
+    "tipo": "Contemporary portrait",
+    "obra": "Portrait of Francis II, King of France (private collection)",
+    "autor": "Attributed to François Clouet",
+    "fecha": "1558",
+    "alt": "Francis II of France as a boy, in a black cap with a white feather, a ruff and a fur-lined coat",
     "derechos": "Public domain"
   }
 };

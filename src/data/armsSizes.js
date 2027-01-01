@@ -171,6 +171,9 @@ export const ARMS_SIZES = {
  "/escudos/royal-hanover-inescutcheon.svg": [
   288
  ],
+ "/escudos/salviati.png": [
+  288
+ ],
  "/escudos/savoy-carignano.png": [
   288,
   640
@@ -243,9 +246,6 @@ export const ARMS_SIZES = {
  "/escudos/v602-riario.png": [
   288,
   640
- ],
- "/escudos/v602-salviati.png": [
-  288
  ],
  "/escudos/varano.webp": [
   288

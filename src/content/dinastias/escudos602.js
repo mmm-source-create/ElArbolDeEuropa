@@ -234,15 +234,15 @@ export const ARMS_IMAGES_602 = {
     }
   },
   "Salviati": {
-    "archivo": "/escudos/v602-salviati.png",
+    "archivo": "/escudos/salviati.png",
     "titulo": "Coa_fam_ITA_Salviati_HrM.svg",
     "autor": "Horemhat",
     "fuente": "https://commons.wikimedia.org/wiki/File:Coa_fam_ITA_Salviati_HrM.svg",
     "licencia": "CC BY-SA 4.0",
     "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "modificaciones": "Dibujo conservado; versión optimizada para su visualización en el Atlas.",
+    "modificaciones": "Dibujo conservado; recortado el margen vacío para centrar el escudo.",
     "en": {
-      "modifications": "Drawing preserved; version optimised for display in the Atlas."
+      "modifications": "Drawing preserved; empty margin trimmed to centre the shield."
     }
   },
   "Riario": {
