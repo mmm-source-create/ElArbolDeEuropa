@@ -71,9 +71,23 @@ const lightPeople = () => ({
 // - German territories: the entities of a cartographic review, without its map assignments.
 const browserModule = async file => import(new URL(file, import.meta.url));
 export const slimStories = stories => stories.map(story => ({...story, pasos: story.pasos?.map(({texto: _texto, ...step}) => step)}));
-export const shortVariants = variants => Object.entries(variants).map(([src, {width, height, variants: sizes}]) => [src, width, height, sizes.map(size => size.width)]);
-export const fullVariants = list => Object.fromEntries(list.map(([src, width, height, sizes]) => [src, {width, height,
-  variants: sizes.map(size => ({src: src.replace('/personas-img/', '/personas-img/responsive/').replace(/\.[^.]+$/, `-${size}.webp`), width: size}))}]));
+// Most of the files are the portraits of people, which the same chunk already lists: their sizes go in that order, without
+// the address. The usual widths (192, 384, 576 and the whole image) are not written either.
+const usualWidths = width => [192, 384, 576].filter(size => size < width).concat(width);
+export const shortVariants = (variants, portraits = {}) => {
+  const files = [...new Set(Object.values(portraits).map(portrait => portrait.archivo))], known = new Set(files);
+  const sizes = src => {
+    const {width, height, variants: list} = variants[src], widths = list.map(size => size.width);
+    return isDeepStrictEqual(widths, usualWidths(width)) ? [width, height] : [width, height, widths];
+  };
+  return [files.map(src => variants[src] ? sizes(src) : 0), Object.keys(variants).filter(src => !known.has(src)).map(src => [src, ...sizes(src)])];
+};
+export const fullVariants = ([listed, others], portraits = {}) => {
+  const files = [...new Set(Object.values(portraits).map(portrait => portrait.archivo))];
+  const rows = listed.map((row, index) => row && [files[index], ...row]).filter(Boolean).concat(others);
+  return Object.fromEntries(rows.map(([src, width, height, widths = [192, 384, 576].filter(size => size < width).concat(width)]) => [src, {width, height,
+    variants: widths.map(size => ({src: src.replace('/personas-img/', '/personas-img/responsive/').replace(/\.[^.]+$/, `-${size}.webp`), width: size}))}]));
+};
 export const slimPortraits = portraits => Object.fromEntries(Object.entries(portraits).map(([id, {archivo, encuadre, posicion, zoom, alt}]) => [id, {archivo, encuadre, posicion, zoom, alt}]));
 const lightData = () => ({
   name: 'light-data',
@@ -103,9 +117,10 @@ const lightData = () => ({
       return {code: `export const IMAGENES_PERSONAS=${json(slimPortraits(IMAGENES_PERSONAS))};export default IMAGENES_PERSONAS;`, map: null};
     }
     if (file.endsWith('/src/data/imageVariants.js')) {
-      const {IMAGE_VARIANTS} = await browserModule('./src/data/imageVariants.js'), short = shortVariants(IMAGE_VARIANTS);
-      if (!isDeepStrictEqual(fullVariants(short), IMAGE_VARIANTS)) return null;
-      return {code: `const fullVariants=${fullVariants};export const IMAGE_VARIANTS=fullVariants(${json(short)});`, map: null};
+      const {IMAGE_VARIANTS} = await browserModule('./src/data/imageVariants.js'), {IMAGENES_PERSONAS} = await browserModule('./src/data/imagenesPersonas.js');
+      const short = shortVariants(IMAGE_VARIANTS, IMAGENES_PERSONAS);
+      if (!isDeepStrictEqual(fullVariants(short, IMAGENES_PERSONAS), IMAGE_VARIANTS)) return null;
+      return {code: `import {IMAGENES_PERSONAS} from './imagenesPersonas.js';const fullVariants=${fullVariants};export const IMAGE_VARIANTS=fullVariants(${json(short)},IMAGENES_PERSONAS);`, map: null};
     }
     return null;
   },

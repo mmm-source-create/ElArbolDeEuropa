@@ -793,6 +793,7 @@ export function createFanBlueprint(ids) {
       y: second ? TREE_BOX_H + TREE_FAN_LINE_GAP : 0,
       w: TREE_BOX_W,
       h: TREE_BOX_H,
+      mini: false,
     };
   });
   return {

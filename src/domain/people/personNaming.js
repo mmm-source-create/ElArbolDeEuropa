@@ -44,6 +44,13 @@ export const HISTORICAL_NAME_EXCEPTIONS = Object.freeze({
  STEFANSURDUL:'The Deaf distinguishes the Wallachian ruler without inventing a number.',
  ALEXANDRUCELRAU:'The Bad distinguishes the Wallachian ruler without inventing a number.',
  IANCUSASUL:'The Saxon is an established identifying byname in the Moldavian series.',
+ // 17.08: children who died young or had no title. The byname belongs to the father, who tells them apart from their many namesakes of Burgundy.
+ CARLOSBORG1372:'Son of Philip the Bold names the father and distinguishes the child from other members of the house; it is not a byname.',
+ LUISBORG1377:'Son of Philip the Bold names the father and distinguishes the child from other members of the house; it is not a byname.',
+ BONABORG1379:'Daughter of Philip the Bold names the father and distinguishes the child from other members of the house; it is not a byname.',
+ CATALINABORG1391:'Daughter of John the Fearless names the father and distinguishes the child from other members of the house; it is not a byname.',
+ ANTONIOBORG1431:'First son of Philip the Good names the father and distinguishes the child from other members of the house; it is not a byname.',
+ JOSSEBORG:'Son of Philip the Good names the father and distinguishes the child from other members of the house; it is not a byname.',
 });
 
 export function displayedNickname(person) {
