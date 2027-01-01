@@ -45,9 +45,6 @@ export const FRONTERAS_ORIENTALES = Object.freeze({
   ALEXGOODMOLD: {
     resumen: "Príncipe de Moldavia recordado por un largo periodo de estabilidad política. Reforzó las instituciones del principado y maniobró entre Polonia, Hungría y sus vecinos del mar Negro."
   },
-  STEPHEN3MOLD: {
-    resumen: "Príncipe de Moldavia durante casi medio siglo y una de las figuras centrales de la Europa oriental del XV. Defendió su principado frente a otomanos, polacos y húngaros y quedó asociado a una intensa política militar y religiosa."
-  },
   PETRURARESMOLD: {
     resumen: "Príncipe de Moldavia e hijo de Esteban el Grande. Intentó mantener una política activa entre Polonia, Hungría y el Imperio otomano durante una época en la que la autonomía moldava era cada vez más difícil de sostener."
   },

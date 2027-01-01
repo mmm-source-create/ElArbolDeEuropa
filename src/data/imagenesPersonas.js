@@ -8,6 +8,7 @@ import {PORTRAITS_LISTA} from './imagenesPersonasLista.js';
 import {PORTRAITS_CASAS} from './imagenesPersonasCasas.js';
 import {PORTRAITS_CAPETIANS} from './imagenesPersonasCapetos.js';
 import {PORTRAITS_WURTTEMBERG} from './imagenesPersonasWurttemberg.js';
+import {PORTRAITS_V17} from './imagenesPersonasV17.js';
 import {PORTRAITS_PRE_V10} from './imagenesPersonasPreV10.js';
 import {PORTRAITS_MATEJKO} from './imagenesPersonasMatejko.js';
 import {PORTRAITS_830} from './imagenesPersonas830.js';
@@ -3208,6 +3209,7 @@ export const IMAGENES_PERSONAS = {
  ...PORTRAITS_CASAS,
  ...PORTRAITS_CAPETIANS,
  ...PORTRAITS_WURTTEMBERG,
+ ...PORTRAITS_V17,
  ...PORTRAITS_MATEJKO,
  ...PORTRAITS_994,
 };

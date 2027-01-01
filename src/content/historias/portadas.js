@@ -73,6 +73,7 @@ export const PORTADAS = {
   'visconti-sforza': obra('lodi-1454'),
   'braveheart-detras-del-mito': cuadro('52% 35%'),
   'dracula-detras-de-la-leyenda': cuadro('55% 50%'),
+  'atleta-de-cristo': cuadro('50% 22%'),
   'balduino-saladino': cuadro('46% 45%'),
   'sebastian-marruecos': retrato('SEBAS1PORT'),
   'constantinopla-dos-conquistas': obra('constantinopla-1453'),

@@ -1,0 +1,44 @@
+{
+ "STEPHEN3MOLD": {
+  "aliases": [
+   "Ștefan cel Mare",
+   "Stephen the Great",
+   "Atleta de Cristo",
+   "Campeón de Cristo",
+   "Athleta Christi"
+  ],
+  "gobiernos": [
+   {
+    "territorio": "Moldavia",
+    "desde": 1457,
+    "hasta": 1504,
+    "titulo": "Voivoda",
+    "clase": "voivodato",
+    "condicion": "efectivo",
+    "desdeFecha": "1457-04-14",
+    "hastaFecha": "1504-07-02",
+    "calendarioFechas": "juliano"
+   }
+  ],
+  "documentacion": {
+   "fechas": {
+    "muer": {
+     "tipo": "precisa",
+     "valor": "1504-07-02",
+     "calendario": "juliano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Día documentado en la fuente citada.",
+     "fuentes": [
+      {
+       "title": "EBSCO Research Starters · Stephen the Great (Ernest H. Latham, 2022)",
+       "url": "https://www.ebsco.com/research-starters/history/stephen-great",
+       "locator": "Apartado «Significance»: «The years immediately before Stephen’s death on July 2, 1504, were peaceful».",
+       "locatorEn": "Section “Significance”: “The years immediately before Stephen’s death on July 2, 1504, were peaceful”."
+      }
+     ]
+    }
+   }
+  }
+ }
+}
