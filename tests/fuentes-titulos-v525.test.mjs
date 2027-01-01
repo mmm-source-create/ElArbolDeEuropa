@@ -34,7 +34,7 @@ test('Juana de Évreux figura como reina consorte, con fecha aproximada y sus hi
   assert.match(juana.titulo, /Reina consorte de Francia y Navarra/);
   assert.equal(juana.nacAprox, true);
   const daughters = PERSONAS.filter(person => person.madre === 'JUANAEVREUX').map(person => person.id).sort();
-  assert.deepEqual(daughters, ['BLANCAFRANCIAORLEANS', 'MARIAFRANCIA1327']);
+  assert.deepEqual(daughters, ['BLANCAFRANCIAORLEANS', 'JUANAFRA1325', 'MARIAFRANCIA1327']);
   assert.ok(by.BLANCAFRANCIAORLEANS.conyuges.includes('FELIPEORLEANS1336'));
 });
 

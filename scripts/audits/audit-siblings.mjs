@@ -5,6 +5,19 @@ import {PERSONAS} from '../../src/data/personas.js';
 
 /** Ausencias investigadas en las que el dato no puede registrarse con una fuente. */
 export const EXPLAINED_GAPS = {
+  TOMASMARCHE: 'Hijo ilegítimo de Felipe VI; la madre no está en el árbol.',
+  DIANAFRANCIA: 'Hija ilegítima de Enrique II de Francia; la madre no está en el árbol.',
+  ENRIQUESAINTREMY: 'Hijo ilegítimo de Enrique II de Francia; la madre no está en el árbol.',
+  PEDROCHARLOT: 'Hijo ilegítimo de Felipe II de Francia; la madre no está en el árbol.',
+  EUDELINA: 'Hija ilegítima de Luis X; la madre no está en el árbol.',
+  MARIASAINTVALLIER: 'Hija ilegítima de Luis XI; la madre no está en el árbol.',
+  JUANAANGULEMABAR: 'Hija ilegítima de Carlos de Angulema; la madre no está en el árbol.',
+  MAGDALENAJOUARRE: 'Hija ilegítima de Carlos de Angulema; la madre no está en el árbol.',
+  SOUVERAINEANGULEMA: 'Hija ilegítima de Carlos de Angulema; la madre no está en el árbol.',
+  JANETFLEMING: 'Hija ilegítima de Jacobo IV de Escocia; la madre no está en el árbol.',
+  ISABELCHAUMONT: 'Hija ilegítima de Luis VI; la madre no está en el árbol.',
+  EUDESFRA1096: 'Hijo probablemente ilegítimo de Felipe I; la madre no está en el árbol.',
+  ENRIQUETAENTRAGUES: 'Hija del matrimonio de Marie Touchet con François de Balzac, que no está en el árbol.',
   FERNANDOALFONSOALF: 'Hijo ilegítimo de Alfonso I de Portugal; la madre no está en el árbol.',
   PEDROALFONSOAVIS: 'Hijo ilegítimo de Alfonso I de Portugal; la madre no está en el árbol.',
   ALFONSOMAESTREHOSP: 'Hijo ilegítimo de Alfonso I de Portugal; la madre no está en el árbol.',

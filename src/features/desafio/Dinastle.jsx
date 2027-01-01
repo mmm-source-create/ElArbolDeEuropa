@@ -6,6 +6,8 @@ import {buildDinastleModel,dinastleDay,dayNumber,restoreDinastle,submitDinastle,
 import './dinastle.css';
 import {rutaEntidadLocalizada,slugPersonaPorLocale} from '../atlas/atlasRoutes.js';
 import {englishLabel} from '../english/v6/atlasNames.js';
+// «Carlos V» va antes que «Bona, hija de Carlos V»: nombre exacto, nombre que empieza así y el resto.
+const nameRank=(entry,query)=>{const name=normalizarBusquedaPublica(entry.person.nombre),wanted=normalizarBusquedaPublica(query);return name===wanted?0:name.startsWith(wanted)?1:2;};
 
 const STORAGE_KEY='eade.dinastle.v1';
 const columns=['Casa','Territorios vinculados','Función','Nacimiento','Vínculo'];
@@ -23,7 +25,7 @@ export default function Dinastle({people,onBack,locale='es'}) {
  const [query,setQuery]=useState(''),[active,setActive]=useState(0),[open,setOpen]=useState(false),[message,setMessage]=useState(''),[saved,setSaved]=useState(true);
  const input=useRef(null),listId=useId();
  const state=free||daily,secret=model.byId.get(state.secret),won=state.guesses.includes(state.secret),done=won||state.guesses.length>=DINASTLE_MAX;
- const results=useMemo(()=>query.trim()?model.entries.filter(e=>!state.guesses.includes(e.id)&&normalizarBusquedaPublica(e.person.nombre+' '+(e.person.aliases||[]).join(' ')).includes(normalizarBusquedaPublica(query))).sort((a,b)=>a.person.nombre.localeCompare(b.person.nombre,'es')).slice(0,7):[],[model,query,state.guesses]);
+ const results=useMemo(()=>query.trim()?model.entries.filter(e=>!state.guesses.includes(e.id)&&normalizarBusquedaPublica(e.person.nombre+' '+(e.person.aliases||[]).join(' ')).includes(normalizarBusquedaPublica(query))).sort((a,b)=>nameRank(a,query)-nameRank(b,query)||a.person.nombre.localeCompare(b.person.nombre,'es')).slice(0,7):[],[model,query,state.guesses]);
  useEffect(()=>{try{if(!storage())throw new Error();storage().setItem(STORAGE_KEY,JSON.stringify(daily));setSaved(true);}catch{setSaved(false);}},[daily]);
  useEffect(()=>{const check=()=>{const next=dinastleDay();if(next!==day){setDay(next);setDaily(previous=>restoreDinastle(previous,model,next));}};const timer=setInterval(check,60000);document.addEventListener('visibilitychange',check);return()=>{clearInterval(timer);document.removeEventListener('visibilitychange',check);};},[day,model]);
  if(!secret)return <section className="dinastle"><button onClick={onBack}>{tr('Volver a modos','Back to modes')}</button><h1>Dinastle</h1><p>{tr('No hay candidatos con datos suficientes para esta partida.','There are no candidates with enough data for this game.')}</p></section>;

@@ -1,0 +1,84 @@
+{
+ "CONSTANCEANT": {
+  "padre": "BOHEMUNDO2ANT"
+ },
+ "RAMON5TOLOSA": {
+  "conyuges": [
+   "CONSTANZATOLOSA"
+  ]
+ },
+ "RAMON6TOLOSA": {
+  "madre": "CONSTANZATOLOSA"
+ },
+ "LUIS7FRA": {
+  "conyuges": [
+   "ELEANORAQUIT",
+   "ADELACHAMPFRA",
+   "CONSTANZACASTFRA"
+  ]
+ },
+ "HENRY2CHAMPJER": {
+  "madre": "MARIACHAMPANA",
+  "padre": "ENRIQUE1CHAMP"
+ },
+ "TEOB3CHAMP": {
+  "madre": "MARIACHAMPANA",
+  "padre": "ENRIQUE1CHAMP"
+ },
+ "LUIS1BLOIS": {
+  "madre": "ALIXBLOIS",
+  "padre": "TEOBALDO5BLOIS"
+ },
+ "ENRIQUEJOVEN": {
+  "conyuges": [
+   "MARGARITAFRAHUN"
+  ]
+ },
+ "BELA3HUN": {
+  "conyuges": [
+   "INESANTIOQUIA",
+   "MARGARITAFRAHUN"
+  ]
+ },
+ "ENRIQ1BR": {
+  "conyuges": [
+   "MATILDEBOUL",
+   "MARIAFRABRAB"
+  ]
+ },
+ "MATILDEBOULOGNE": {
+  "conyuges": [
+   "ALF3POR",
+   "FELIPEHUREPEL"
+  ]
+ },
+ "JUANACHATILLONBLOIS": {
+  "conyuges": [
+   "PEDROALENCON"
+  ]
+ },
+ "ROD3HAB": {
+  "conyuges": [
+   "ISABRP",
+   "BLANCAFRAAUSTRIA"
+  ]
+ },
+ "GUIGUES8VIENNOIS": {
+  "conyuges": [
+   "ISABELFRADELFINA"
+  ]
+ },
+ "JOHN3BRET": {
+  "conyuges": [
+   "ISABCAST",
+   "ISABELVALBRET"
+  ]
+ },
+ "CHARLESBLOIS": {
+  "madre": "MARGARITAVALBLOIS",
+  "padre": "GUYBLOIS"
+ },
+ "ENRIQUETAENTRAGUES": {
+  "madre": "MARIETOUCHET"
+ }
+}
