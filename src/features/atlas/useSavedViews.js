@@ -26,11 +26,14 @@ export function useSavedViews() {
   }, []);
   // True only when the view is in the list and written in the browser, so the menu never announces a view that is lost.
   const save = useCallback(entry => {
-    const store = storage(), next = addSavedView(views, entry);
-    if (next === views || !store || !writeSavedViews(store, next)) return false;
+    const store = storage();
+    if (!store) return false;
+    // From the browser's own list, which already has what another tab or an earlier press has just saved.
+    const current = readSavedViews(store), next = addSavedView(current, entry);
+    if (next === current || !writeSavedViews(store, next)) return false;
     setViews(next);
     return true;
-  }, [views]);
+  }, []);
   const rename = useCallback((id, name) => setViews(current => renameSavedView(current, id, name)), []);
   const remove = useCallback(id => setViews(current => removeSavedView(current, id)), []);
   const clear = useCallback(() => setViews([]), []);
