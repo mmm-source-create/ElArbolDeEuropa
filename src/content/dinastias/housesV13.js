@@ -1,6 +1,7 @@
 // V13 · Houses that enter the Atlas with the rulers of the painted territories (batches v13-03 and v13-04).
 // Each entry: English name, territories, people, sources and [summary, origin, history, legacy] in both languages.
 import {slugPublico} from '../../domain/people/personLabels.js';
+import {PHANARIOT_HOUSES} from './housesPhanariot.js';
 const page=name=>`https://fmg.ac/Projects/MedLands/${name}.htm`;
 const HOUSES={
  'Zweibrücken':{name:'Zweibrücken',territories:['Deux-Ponts','Deux-Ponts-Bitche'],people:['ENRIQUE2ZWEIBRUCKEN','WALRAM1ZWEIBRUCKEN','WALRAM2ZWEIBRUCKEN','EBERARDOZWEIBRUCKEN','SIMON2BITCHE','HANNEMANN1BITCHE','SIMONWECKERBITCHE'],refs:[page('PALATINATE')],
@@ -54,6 +55,7 @@ const HOUSES={
  'Crispo':{name:'Crispo',territories:['Ducado del Archipiélago'],people:['FRANCESCO1CRISPO'],refs:[page('LATIN%20LORDSHIPS%20IN%20GREECE')],
   es:['Los Crispo gobernaron el ducado del Archipiélago desde 1383 hasta que los otomanos depusieron al último duque, en 1566.','La familia, probablemente de Verona, tenía el señorío de Milo cuando Francesco I Crispo hizo matar al duque Nicolò dalle Carceri y ocupó su lugar.','Francesco repartió islas entre sus hijos y buscó el amparo de Venecia. Sus sucesores pagaron tributo al sultán desde el siglo XV para conservar Naxos.','Jaireddín Barbarroja sometió el ducado en 1537. Tres décadas después el sultán Selim II lo dio a Joseph Nasi, un consejero judío de origen portugués, y los Crispo se retiraron a Venecia.'],
   en:['The Crispo ruled the Duchy of the Archipelago from 1383 until the Ottomans deposed the last duke in 1566.','The family, probably from Verona, held the lordship of Milos when Francesco I Crispo had Duke Nicolò dalle Carceri killed and took his place.','Francesco divided islands among his sons and sought the protection of Venice. His successors paid tribute to the sultan from the fifteenth century in order to keep Naxos.','Hayreddin Barbarossa subdued the duchy in 1537. Three decades later Sultan Selim II gave it to Joseph Nasi, a Jewish councillor of Portuguese origin, and the Crispo withdrew to Venice.']},
+ ...PHANARIOT_HOUSES,
 };
 export const HOUSES_V13=Object.fromEntries(Object.entries(HOUSES).map(([key,r])=>[key,{resumen:r.es[0],origen:r.es[1],trayectoria:r.es[2],legado:r.es[3],territorios:r.territories,protagonistas:r.people,fuentes:r.refs}]));
 export const HOUSES_V13_EN=Object.entries(HOUSES).map(([key,r])=>({key,es:slugPublico(key),en:slugPublico(r.name),name:r.name,summary:r.en[0],origin:r.en[1],history:r.en[2],legacy:r.en[3],houses:{}}));

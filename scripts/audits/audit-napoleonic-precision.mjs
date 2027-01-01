@@ -11,6 +11,15 @@ const pending = (people, territories, motivo, reason) => ({people, territories, 
 
 // Bounds that stay year-only on purpose: the reason says what is missing.
 export const NAPOLEONIC_PENDING = [
+  pending(['CONSTYPSI'], ['Moldavia', 'Valaquia'],
+    'Iorga sitúa en el verano de 1801 el relevo de Moldavia, y la Enciclopedia Italiana y la Columbia Encyclopedia solo dan los años del gobierno de Valaquia (1802–1806) y de la reposición por los rusos (1807).',
+    'Iorga places the change in Moldavia in the summer of 1801, and the Enciclopedia Italiana and the Columbia Encyclopedia give only the years of the rule of Wallachia (1802–1806) and of the restoration by the Russians (1807).'),
+  pending(['SCARLATCALLIMACHI'], ['Moldavia'],
+    'La Enciclopedia Italiana y Iorga solo dan el año en que recibió Moldavia, 1812, tras la paz con Rusia.',
+    'The Enciclopedia Italiana and Iorga give only the year in which he received Moldavia, 1812, after the peace with Russia.'),
+  pending(['ALEJMOUROUZIS'], ['Moldavia', 'Valaquia'],
+    'Marinescu da el mes de casi todos los relevos, pero no el del regreso a Valaquia en 1799 ni el de la última reposición en Moldavia, a finales de 1806.',
+    'Marinescu gives the month of almost every change, but not that of the return to Wallachia in 1799 nor of the last restoration in Moldavia, at the end of 1806.'),
   pending(['CLEMENTEWENCESLAO'], ['Electorado de Tréveris'],
     'La NDB da solo el año (1794) de la ocupación francesa del electorado y de la huida del arzobispo.',
     'The NDB gives only the year (1794) of the French occupation of the electorate and of the archbishop’s flight.'),

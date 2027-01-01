@@ -1,0 +1,2714 @@
+{
+ "person:ALEJYPSIVAL:birth": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Ypsilanti & Catherine Mourouzis",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_161.html",
+    "locator": "«Birth 1726» «Death 13 Jan 1807, Constantinople, Turkey Memo Executed.»",
+    "locatorEn": "“Birth 1726” “Death 13 Jan 1807, Constantinople, Turkey Memo Executed.”"
+   }
+  ]
+ },
+ "person:ALEJYPSIVAL:death": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Ypsilanti & Catherine Mourouzis",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_161.html",
+    "locator": "«Birth 1726» «Death 13 Jan 1807, Constantinople, Turkey Memo Executed.»",
+    "locatorEn": "“Birth 1726” “Death 13 Jan 1807, Constantinople, Turkey Memo Executed.”"
+   }
+  ]
+ },
+ "person:ALEJYPSIVAL:government:Valaquia:1774:1782:Voivoda": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Ypsilanti & Catherine Mourouzis",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_161.html",
+    "locator": "«Named Voivode (governor) of Wallachia (09-1774 - 10-1782 and 08-1796 - 11-1797) and Moldavia (12-1786 - 04-1788).»",
+    "locatorEn": "“Named Voivode (governor) of Wallachia (09-1774 - 10-1782 and 08-1796 - 11-1797) and Moldavia (12-1786 - 04-1788).”"
+   }
+  ]
+ },
+ "person:ALEJYPSIVAL:government:Moldavia:1786:1788:Voivoda": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Ypsilanti & Catherine Mourouzis",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_161.html",
+    "locator": "«Named Voivode (governor) of Wallachia (09-1774 - 10-1782 and 08-1796 - 11-1797) and Moldavia (12-1786 - 04-1788).»",
+    "locatorEn": "“Named Voivode (governor) of Wallachia (09-1774 - 10-1782 and 08-1796 - 11-1797) and Moldavia (12-1786 - 04-1788).”"
+   }
+  ]
+ },
+ "person:ALEJYPSIVAL:government:Valaquia:1796:1797:Voivoda": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Ypsilanti & Catherine Mourouzis",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_161.html",
+    "locator": "«Named Voivode (governor) of Wallachia (09-1774 - 10-1782 and 08-1796 - 11-1797) and Moldavia (12-1786 - 04-1788).»",
+    "locatorEn": "“Named Voivode (governor) of Wallachia (09-1774 - 10-1782 and 08-1796 - 11-1797) and Moldavia (12-1786 - 04-1788).”"
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Christopher Long · Family Group Sheet, Alexander Ypsilanti & Catherine Mourouzis",
+     "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_161.html",
+     "locator": "«Named Voivode (governor) of Wallachia (09-1774 - 10-1782 and 08-1796 - 11-1797) and Moldavia (12-1786 - 04-1788).»",
+     "locatorEn": "“Named Voivode (governor) of Wallachia (09-1774 - 10-1782 and 08-1796 - 11-1797) and Moldavia (12-1786 - 04-1788).”"
+    }
+   ],
+   "hastaFecha": [
+    {
+     "title": "Christopher Long · Family Group Sheet, Alexander Ypsilanti & Catherine Mourouzis",
+     "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_161.html",
+     "locator": "«Named Voivode (governor) of Wallachia (09-1774 - 10-1782 and 08-1796 - 11-1797) and Moldavia (12-1786 - 04-1788).»",
+     "locatorEn": "“Named Voivode (governor) of Wallachia (09-1774 - 10-1782 and 08-1796 - 11-1797) and Moldavia (12-1786 - 04-1788).”"
+    }
+   ]
+  }
+ },
+ "person:ALEJYPSIVAL:spouse:CATMOUROUZIS": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Ypsilanti & Catherine Mourouzis",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_161.html",
+    "locator": "«Spouse Catherine (Dimitrios) Mourouzis»",
+    "locatorEn": "“Spouse Catherine (Dimitrios) Mourouzis”"
+   },
+   {
+    "title": "F. Marinescu · Étude généalogique sur la famille Mourouzi (1987)",
+    "url": "https://archive.org/details/etude-genealogique-sur-la-famille-mourouzi",
+    "locator": "«Fille de Démètre et de Soultane Mavrocordato. Elle épousa Alexandre Ypsilanti»",
+    "locatorEn": "“Fille de Démètre et de Soultane Mavrocordato. Elle épousa Alexandre Ypsilanti”"
+   }
+  ]
+ },
+ "person:CATMOUROUZIS:father": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "F. Marinescu · Étude généalogique sur la famille Mourouzi (1987)",
+    "url": "https://archive.org/details/etude-genealogique-sur-la-famille-mourouzi",
+    "locator": "«Fille de Démètre et de Soultane Mavrocordato. Elle épousa Alexandre Ypsilanti»",
+    "locatorEn": "“Fille de Démètre et de Soultane Mavrocordato. Elle épousa Alexandre Ypsilanti”"
+   }
+  ]
+ },
+ "person:CATMOUROUZIS:mother": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "F. Marinescu · Étude généalogique sur la famille Mourouzi (1987)",
+    "url": "https://archive.org/details/etude-genealogique-sur-la-famille-mourouzi",
+    "locator": "«Fille de Démètre et de Soultane Mavrocordato. Elle épousa Alexandre Ypsilanti»",
+    "locatorEn": "“Fille de Démètre et de Soultane Mavrocordato. Elle épousa Alexandre Ypsilanti”"
+   }
+  ]
+ },
+ "person:CATMOUROUZIS:spouse:ALEJYPSIVAL": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Ypsilanti & Catherine Mourouzis",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_161.html",
+    "locator": "«Spouse Catherine (Dimitrios) Mourouzis»",
+    "locatorEn": "“Spouse Catherine (Dimitrios) Mourouzis”"
+   },
+   {
+    "title": "F. Marinescu · Étude généalogique sur la famille Mourouzi (1987)",
+    "url": "https://archive.org/details/etude-genealogique-sur-la-famille-mourouzi",
+    "locator": "«Fille de Démètre et de Soultane Mavrocordato. Elle épousa Alexandre Ypsilanti»",
+    "locatorEn": "“Fille de Démètre et de Soultane Mavrocordato. Elle épousa Alexandre Ypsilanti”"
+   }
+  ]
+ },
+ "person:CONSTYPSI:birth": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Ypsilanti & Catherine Mourouzis",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_161.html",
+    "locator": "«Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia , 5C8R Birth 1760 Death 1816, Kiev, Ukraine»",
+    "locatorEn": "“Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia , 5C8R Birth 1760 Death 1816, Kiev, Ukraine”"
+   }
+  ]
+ },
+ "person:CONSTYPSI:death": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Ypsilanti & Catherine Mourouzis",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_161.html",
+    "locator": "«Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia , 5C8R Birth 1760 Death 1816, Kiev, Ukraine»",
+    "locatorEn": "“Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia , 5C8R Birth 1760 Death 1816, Kiev, Ukraine”"
+   }
+  ]
+ },
+ "person:CONSTYPSI:father": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Ypsilanti & Catherine Mourouzis",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_161.html",
+    "locator": "«Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia , 5C8R Birth 1760 Death 1816, Kiev, Ukraine»",
+    "locatorEn": "“Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia , 5C8R Birth 1760 Death 1816, Kiev, Ukraine”"
+   }
+  ]
+ },
+ "person:CONSTYPSI:mother": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Ypsilanti & Catherine Mourouzis",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_161.html",
+    "locator": "«Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia , 5C8R Birth 1760 Death 1816, Kiev, Ukraine»",
+    "locatorEn": "“Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia , 5C8R Birth 1760 Death 1816, Kiev, Ukraine”"
+   }
+  ]
+ },
+ "person:CONSTYPSI:government:Moldavia:1799:1801:Voivoda": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Treccani · Enciclopedia Italiana, «Ipsilanti»",
+    "titleEn": "Treccani · Enciclopedia Italiana, “Ipsilanti”",
+    "url": "https://www.treccani.it/enciclopedia/ipsilanti_%28Enciclopedia-Italiana%29/",
+    "locator": "«principe di Moldavia dal 1799 al 1801 e di Valacchia dal 1802 al 1806»",
+    "locatorEn": "“principe di Moldavia dal 1799 al 1801 e di Valacchia dal 1802 al 1806”"
+   },
+   {
+    "title": "N. Iorga · Viața lui Alexandru Vodă Callimachi",
+    "url": "https://archive.org/details/iorga-nicolae-viata-lui-alexandru-voda-callimachi",
+    "locator": "«La 27 Martie st. n. 1799, se află în Constantinopole că Alexandru Callimachi a părăsit de bunăvoie Domnia, că fostul său ginere Ipsi- lanti îi ia locul»",
+    "locatorEn": "“La 27 Martie st. n. 1799, se află în Constantinopole că Alexandru Callimachi a părăsit de bunăvoie Domnia, că fostul său ginere Ipsi- lanti îi ia locul”"
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Treccani · Enciclopedia Italiana, «Ipsilanti»",
+     "titleEn": "Treccani · Enciclopedia Italiana, “Ipsilanti”",
+     "url": "https://www.treccani.it/enciclopedia/ipsilanti_%28Enciclopedia-Italiana%29/",
+     "locator": "«principe di Moldavia dal 1799 al 1801 e di Valacchia dal 1802 al 1806»",
+     "locatorEn": "“principe di Moldavia dal 1799 al 1801 e di Valacchia dal 1802 al 1806”"
+    },
+    {
+     "title": "N. Iorga · Viața lui Alexandru Vodă Callimachi",
+     "url": "https://archive.org/details/iorga-nicolae-viata-lui-alexandru-voda-callimachi",
+     "locator": "«La 27 Martie st. n. 1799, se află în Constantinopole că Alexandru Callimachi a părăsit de bunăvoie Domnia, că fostul său ginere Ipsi- lanti îi ia locul»",
+     "locatorEn": "“La 27 Martie st. n. 1799, se află în Constantinopole că Alexandru Callimachi a părăsit de bunăvoie Domnia, că fostul său ginere Ipsi- lanti îi ia locul”"
+    }
+   ]
+  }
+ },
+ "person:CONSTYPSI:government:Valaquia:1802:1806:Voivoda": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Treccani · Enciclopedia Italiana, «Ipsilanti»",
+    "titleEn": "Treccani · Enciclopedia Italiana, “Ipsilanti”",
+    "url": "https://www.treccani.it/enciclopedia/ipsilanti_%28Enciclopedia-Italiana%29/",
+    "locator": "«principe di Moldavia dal 1799 al 1801 e di Valacchia dal 1802 al 1806»",
+    "locatorEn": "“principe di Moldavia dal 1799 al 1801 e di Valacchia dal 1802 al 1806”"
+   }
+  ]
+ },
+ "person:CONSTYPSI:government:Valaquia:1807:1807:Voivoda": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "The Columbia Encyclopedia · «Ypsilanti (Greek family)»",
+    "titleEn": "The Columbia Encyclopedia · “Ypsilanti (Greek family)”",
+    "url": "https://www.encyclopedia.com/people/history/modern-greek-history-biographies/ypsilanti-greek-family",
+    "locator": "«He was deposed in 1806 for his pro-Russian sympathies, but he was restored (1807) to the government of Walachia by the Russians»",
+    "locatorEn": "“He was deposed in 1806 for his pro-Russian sympathies, but he was restored (1807) to the government of Walachia by the Russians”"
+   }
+  ]
+ },
+ "person:CONSTYPSI:spouse:RALOUCALLIMACHI": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Constantine Ypsilanti & Rallou Callimachi",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_386.html",
+    "locator": "«Spouse Rallou (Alexander) Callimachi , 6C7R Birth 1769 Death 1787»",
+    "locatorEn": "“Spouse Rallou (Alexander) Callimachi , 6C7R Birth 1769 Death 1787”"
+   },
+   {
+    "title": "N. Iorga · Viața lui Alexandru Vodă Callimachi",
+    "url": "https://archive.org/details/iorga-nicolae-viata-lui-alexandru-voda-callimachi",
+    "locator": "«Ralu, fusese măritată cu Constantin, fiul acelui Alexandru Ipsilanti» «dar ea murise înainte de 20 de ani la 1788»",
+    "locatorEn": "“Ralu, fusese măritată cu Constantin, fiul acelui Alexandru Ipsilanti” “dar ea murise înainte de 20 de ani la 1788”"
+   }
+  ]
+ },
+ "person:CONSTYPSI:spouse:ISABELVACARESCU": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Constantine Ypsilanti & Elizabeth Vacarescu",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_163.html",
+    "locator": "«Spouse Elizabeth (Constantine) Vacarescu Birth 1771 Death 2 Nov 1866, Odessa, Ukraine»",
+    "locatorEn": "“Spouse Elizabeth (Constantine) Vacarescu Birth 1771 Death 2 Nov 1866, Odessa, Ukraine”"
+   }
+  ]
+ },
+ "person:DEMYPSI1762:birth": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Dimitrios Ypsilanti",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_165.html",
+    "locator": "«Birth 1762 Death 1783» «Father Prince Alexander (Ioannis) Ypsilanti of Moldavia (1726-1807) Mother Catherine (Dimitrios) Mourouzis»",
+    "locatorEn": "“Birth 1762 Death 1783” “Father Prince Alexander (Ioannis) Ypsilanti of Moldavia (1726-1807) Mother Catherine (Dimitrios) Mourouzis”"
+   }
+  ]
+ },
+ "person:DEMYPSI1762:death": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Dimitrios Ypsilanti",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_165.html",
+    "locator": "«Birth 1762 Death 1783» «Father Prince Alexander (Ioannis) Ypsilanti of Moldavia (1726-1807) Mother Catherine (Dimitrios) Mourouzis»",
+    "locatorEn": "“Birth 1762 Death 1783” “Father Prince Alexander (Ioannis) Ypsilanti of Moldavia (1726-1807) Mother Catherine (Dimitrios) Mourouzis”"
+   }
+  ]
+ },
+ "person:DEMYPSI1762:father": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Dimitrios Ypsilanti",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_165.html",
+    "locator": "«Birth 1762 Death 1783» «Father Prince Alexander (Ioannis) Ypsilanti of Moldavia (1726-1807) Mother Catherine (Dimitrios) Mourouzis»",
+    "locatorEn": "“Birth 1762 Death 1783” “Father Prince Alexander (Ioannis) Ypsilanti of Moldavia (1726-1807) Mother Catherine (Dimitrios) Mourouzis”"
+   }
+  ]
+ },
+ "person:DEMYPSI1762:mother": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Dimitrios Ypsilanti",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_165.html",
+    "locator": "«Birth 1762 Death 1783» «Father Prince Alexander (Ioannis) Ypsilanti of Moldavia (1726-1807) Mother Catherine (Dimitrios) Mourouzis»",
+    "locatorEn": "“Birth 1762 Death 1783” “Father Prince Alexander (Ioannis) Ypsilanti of Moldavia (1726-1807) Mother Catherine (Dimitrios) Mourouzis”"
+   }
+  ]
+ },
+ "person:RALOUCALLIMACHI:birth": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Constantine Ypsilanti & Rallou Callimachi",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_386.html",
+    "locator": "«Spouse Rallou (Alexander) Callimachi , 6C7R Birth 1769 Death 1787»",
+    "locatorEn": "“Spouse Rallou (Alexander) Callimachi , 6C7R Birth 1769 Death 1787”"
+   }
+  ]
+ },
+ "person:RALOUCALLIMACHI:death": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "N. Iorga · Viața lui Alexandru Vodă Callimachi",
+    "url": "https://archive.org/details/iorga-nicolae-viata-lui-alexandru-voda-callimachi",
+    "locator": "«Ralu, fusese măritată cu Constantin, fiul acelui Alexandru Ipsilanti» «dar ea murise înainte de 20 de ani la 1788»",
+    "locatorEn": "“Ralu, fusese măritată cu Constantin, fiul acelui Alexandru Ipsilanti” “dar ea murise înainte de 20 de ani la 1788”"
+   }
+  ]
+ },
+ "person:RALOUCALLIMACHI:father": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Callimachi & Roxandra Ghika",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg24/fg24_068.html",
+    "locator": "«Rallou (Alexander) Callimachi , 6C7R Birth 1769»",
+    "locatorEn": "“Rallou (Alexander) Callimachi , 6C7R Birth 1769”"
+   }
+  ]
+ },
+ "person:RALOUCALLIMACHI:mother": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Callimachi & Roxandra Ghika",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg24/fg24_068.html",
+    "locator": "«Rallou (Alexander) Callimachi , 6C7R Birth 1769»",
+    "locatorEn": "“Rallou (Alexander) Callimachi , 6C7R Birth 1769”"
+   }
+  ]
+ },
+ "person:RALOUCALLIMACHI:spouse:CONSTYPSI": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Constantine Ypsilanti & Rallou Callimachi",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_386.html",
+    "locator": "«Spouse Rallou (Alexander) Callimachi , 6C7R Birth 1769 Death 1787»",
+    "locatorEn": "“Spouse Rallou (Alexander) Callimachi , 6C7R Birth 1769 Death 1787”"
+   },
+   {
+    "title": "N. Iorga · Viața lui Alexandru Vodă Callimachi",
+    "url": "https://archive.org/details/iorga-nicolae-viata-lui-alexandru-voda-callimachi",
+    "locator": "«Ralu, fusese măritată cu Constantin, fiul acelui Alexandru Ipsilanti» «dar ea murise înainte de 20 de ani la 1788»",
+    "locatorEn": "“Ralu, fusese măritată cu Constantin, fiul acelui Alexandru Ipsilanti” “dar ea murise înainte de 20 de ani la 1788”"
+   }
+  ]
+ },
+ "person:ISABELVACARESCU:birth": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Constantine Ypsilanti & Elizabeth Vacarescu",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_163.html",
+    "locator": "«Spouse Elizabeth (Constantine) Vacarescu Birth 1771 Death 2 Nov 1866, Odessa, Ukraine»",
+    "locatorEn": "“Spouse Elizabeth (Constantine) Vacarescu Birth 1771 Death 2 Nov 1866, Odessa, Ukraine”"
+   }
+  ]
+ },
+ "person:ISABELVACARESCU:death": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Constantine Ypsilanti & Elizabeth Vacarescu",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_163.html",
+    "locator": "«Spouse Elizabeth (Constantine) Vacarescu Birth 1771 Death 2 Nov 1866, Odessa, Ukraine»",
+    "locatorEn": "“Spouse Elizabeth (Constantine) Vacarescu Birth 1771 Death 2 Nov 1866, Odessa, Ukraine”"
+   }
+  ]
+ },
+ "person:ISABELVACARESCU:spouse:CONSTYPSI": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Constantine Ypsilanti & Elizabeth Vacarescu",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_163.html",
+    "locator": "«Spouse Elizabeth (Constantine) Vacarescu Birth 1771 Death 2 Nov 1866, Odessa, Ukraine»",
+    "locatorEn": "“Spouse Elizabeth (Constantine) Vacarescu Birth 1771 Death 2 Nov 1866, Odessa, Ukraine”"
+   }
+  ]
+ },
+ "person:ELENAYPSI:birth": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Negri & Eleni Ypsilanti",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_391.html",
+    "locator": "«Spouse Eleni (Constantine) Ypsilanti , 6C7R Birth 1787 Death 1837» «Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Rallou (Alexander) Callimachi»",
+    "locatorEn": "“Spouse Eleni (Constantine) Ypsilanti , 6C7R Birth 1787 Death 1837” “Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Rallou (Alexander) Callimachi”"
+   }
+  ]
+ },
+ "person:ELENAYPSI:death": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Negri & Eleni Ypsilanti",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_391.html",
+    "locator": "«Spouse Eleni (Constantine) Ypsilanti , 6C7R Birth 1787 Death 1837» «Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Rallou (Alexander) Callimachi»",
+    "locatorEn": "“Spouse Eleni (Constantine) Ypsilanti , 6C7R Birth 1787 Death 1837” “Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Rallou (Alexander) Callimachi”"
+   }
+  ]
+ },
+ "person:ELENAYPSI:father": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Negri & Eleni Ypsilanti",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_391.html",
+    "locator": "«Spouse Eleni (Constantine) Ypsilanti , 6C7R Birth 1787 Death 1837» «Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Rallou (Alexander) Callimachi»",
+    "locatorEn": "“Spouse Eleni (Constantine) Ypsilanti , 6C7R Birth 1787 Death 1837” “Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Rallou (Alexander) Callimachi”"
+   }
+  ]
+ },
+ "person:ELENAYPSI:mother": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Negri & Eleni Ypsilanti",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_391.html",
+    "locator": "«Spouse Eleni (Constantine) Ypsilanti , 6C7R Birth 1787 Death 1837» «Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Rallou (Alexander) Callimachi»",
+    "locatorEn": "“Spouse Eleni (Constantine) Ypsilanti , 6C7R Birth 1787 Death 1837” “Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Rallou (Alexander) Callimachi”"
+   }
+  ]
+ },
+ "person:ELENAYPSI:spouse:ALEJNEGRI": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Negri & Eleni Ypsilanti",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_391.html",
+    "locator": "«Spouse Eleni (Constantine) Ypsilanti , 6C7R Birth 1787 Death 1837» «Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Rallou (Alexander) Callimachi»",
+    "locatorEn": "“Spouse Eleni (Constantine) Ypsilanti , 6C7R Birth 1787 Death 1837” “Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Rallou (Alexander) Callimachi”"
+   },
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Negri & Eleni Ypsilanti",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_391.html",
+    "locator": "«Name Alexander (Theodorus) Negri Birth 1784, Phanar, Constantinople, Turkey Death 1856, Odessa, Ukraine»",
+    "locatorEn": "“Name Alexander (Theodorus) Negri Birth 1784, Phanar, Constantinople, Turkey Death 1856, Odessa, Ukraine”"
+   }
+  ]
+ },
+ "person:ALEJNEGRI:birth": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Negri & Eleni Ypsilanti",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_391.html",
+    "locator": "«Name Alexander (Theodorus) Negri Birth 1784, Phanar, Constantinople, Turkey Death 1856, Odessa, Ukraine»",
+    "locatorEn": "“Name Alexander (Theodorus) Negri Birth 1784, Phanar, Constantinople, Turkey Death 1856, Odessa, Ukraine”"
+   }
+  ]
+ },
+ "person:ALEJNEGRI:death": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Negri & Eleni Ypsilanti",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_391.html",
+    "locator": "«Name Alexander (Theodorus) Negri Birth 1784, Phanar, Constantinople, Turkey Death 1856, Odessa, Ukraine»",
+    "locatorEn": "“Name Alexander (Theodorus) Negri Birth 1784, Phanar, Constantinople, Turkey Death 1856, Odessa, Ukraine”"
+   }
+  ]
+ },
+ "person:ALEJNEGRI:spouse:ELENAYPSI": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Negri & Eleni Ypsilanti",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_391.html",
+    "locator": "«Spouse Eleni (Constantine) Ypsilanti , 6C7R Birth 1787 Death 1837» «Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Rallou (Alexander) Callimachi»",
+    "locatorEn": "“Spouse Eleni (Constantine) Ypsilanti , 6C7R Birth 1787 Death 1837” “Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Rallou (Alexander) Callimachi”"
+   },
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Negri & Eleni Ypsilanti",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_391.html",
+    "locator": "«Name Alexander (Theodorus) Negri Birth 1784, Phanar, Constantinople, Turkey Death 1856, Odessa, Ukraine»",
+    "locatorEn": "“Name Alexander (Theodorus) Negri Birth 1784, Phanar, Constantinople, Turkey Death 1856, Odessa, Ukraine”"
+   }
+  ]
+ },
+ "person:ALEJYPSI:birth": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Deutsche Biographie · «Ypsēlantēs, Alexandros»",
+    "titleEn": "Deutsche Biographie · “Ypsēlantēs, Alexandros”",
+    "url": "https://www.deutsche-biographie.de/118978675.html",
+    "locator": "«Lebensdaten 1792-12-12 – 1828-01-31 Geburtsort Istanbul Sterbeort Wien»",
+    "locatorEn": "“Lebensdaten 1792-12-12 – 1828-01-31 Geburtsort Istanbul Sterbeort Wien”"
+   }
+  ]
+ },
+ "person:ALEJYPSI:death": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Deutsche Biographie · «Ypsēlantēs, Alexandros»",
+    "titleEn": "Deutsche Biographie · “Ypsēlantēs, Alexandros”",
+    "url": "https://www.deutsche-biographie.de/118978675.html",
+    "locator": "«Lebensdaten 1792-12-12 – 1828-01-31 Geburtsort Istanbul Sterbeort Wien»",
+    "locatorEn": "“Lebensdaten 1792-12-12 – 1828-01-31 Geburtsort Istanbul Sterbeort Wien”"
+   }
+  ]
+ },
+ "person:ALEJYPSI:father": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Constantine Ypsilanti & Elizabeth Vacarescu",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_163.html",
+    "locator": "«Prince Alexander (Constantine) Ypsilanti , 6C7R Birth 1792 Death 31 Jan 1828, Vienna, Austria»",
+    "locatorEn": "“Prince Alexander (Constantine) Ypsilanti , 6C7R Birth 1792 Death 31 Jan 1828, Vienna, Austria”"
+   }
+  ]
+ },
+ "person:ALEJYPSI:mother": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Constantine Ypsilanti & Elizabeth Vacarescu",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_163.html",
+    "locator": "«Prince Alexander (Constantine) Ypsilanti , 6C7R Birth 1792 Death 31 Jan 1828, Vienna, Austria»",
+    "locatorEn": "“Prince Alexander (Constantine) Ypsilanti , 6C7R Birth 1792 Death 31 Jan 1828, Vienna, Austria”"
+   }
+  ]
+ },
+ "person:DEMYPSI:birth": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Dimitrios Ypsilanti",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_390.html",
+    "locator": "«Birth 1793 Death Aug 1832, Naplion, Greece/Hellenes»",
+    "locatorEn": "“Birth 1793 Death Aug 1832, Naplion, Greece/Hellenes”"
+   }
+  ]
+ },
+ "person:DEMYPSI:death": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Dimitrios Ypsilanti",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_390.html",
+    "locator": "«Birth 1793 Death Aug 1832, Naplion, Greece/Hellenes»",
+    "locatorEn": "“Birth 1793 Death Aug 1832, Naplion, Greece/Hellenes”"
+   },
+   {
+    "title": "Treccani · Enciclopedia Italiana, «Ipsilanti»",
+    "titleEn": "Treccani · Enciclopedia Italiana, “Ipsilanti”",
+    "url": "https://www.treccani.it/enciclopedia/ipsilanti_%28Enciclopedia-Italiana%29/",
+    "locator": "«il 16 agosto 1832 all'età di trentotto anni»",
+    "locatorEn": "“il 16 agosto 1832 all'età di trentotto anni”"
+   }
+  ]
+ },
+ "person:DEMYPSI:father": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Dimitrios Ypsilanti",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_390.html",
+    "locator": "«Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Elizabeth (Constantine) Vacarescu»",
+    "locatorEn": "“Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Elizabeth (Constantine) Vacarescu”"
+   }
+  ]
+ },
+ "person:DEMYPSI:mother": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Dimitrios Ypsilanti",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_390.html",
+    "locator": "«Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Elizabeth (Constantine) Vacarescu»",
+    "locatorEn": "“Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Elizabeth (Constantine) Vacarescu”"
+   }
+  ]
+ },
+ "person:CATYPSI:birth": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Constantine Catacazi & Aikaterine Ypsilanti",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg16/fg16_020.html",
+    "locator": "«Spouse Princess Aikaterine (Constantine) Ypsilanti , 6C7R Birth 1792 Memo Or 1791. Death 9 Mar 1835, Kishinev, Bessarabia»",
+    "locatorEn": "“Spouse Princess Aikaterine (Constantine) Ypsilanti , 6C7R Birth 1792 Memo Or 1791. Death 9 Mar 1835, Kishinev, Bessarabia”"
+   }
+  ]
+ },
+ "person:CATYPSI:death": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Constantine Catacazi & Aikaterine Ypsilanti",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg16/fg16_020.html",
+    "locator": "«Spouse Princess Aikaterine (Constantine) Ypsilanti , 6C7R Birth 1792 Memo Or 1791. Death 9 Mar 1835, Kishinev, Bessarabia»",
+    "locatorEn": "“Spouse Princess Aikaterine (Constantine) Ypsilanti , 6C7R Birth 1792 Memo Or 1791. Death 9 Mar 1835, Kishinev, Bessarabia”"
+   }
+  ]
+ },
+ "person:CATYPSI:father": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Constantine Catacazi & Aikaterine Ypsilanti",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg16/fg16_020.html",
+    "locator": "«Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Elizabeth (Constantine) Vacarescu»",
+    "locatorEn": "“Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Elizabeth (Constantine) Vacarescu”"
+   }
+  ]
+ },
+ "person:CATYPSI:mother": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Constantine Catacazi & Aikaterine Ypsilanti",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg16/fg16_020.html",
+    "locator": "«Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Elizabeth (Constantine) Vacarescu»",
+    "locatorEn": "“Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Elizabeth (Constantine) Vacarescu”"
+   }
+  ]
+ },
+ "person:CATYPSI:spouse:CONSTCATACAZI": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Constantine Catacazi & Aikaterine Ypsilanti",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg16/fg16_020.html",
+    "locator": "«Name Constantine (Antonios) Catacazi Birth 1786» «Marriage 3 Feb 1805, Bucharest, Romania»",
+    "locatorEn": "“Name Constantine (Antonios) Catacazi Birth 1786” “Marriage 3 Feb 1805, Bucharest, Romania”"
+   },
+   {
+    "title": "Christopher Long · Family Group Sheet, Constantine Catacazi & Aikaterine Ypsilanti",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg16/fg16_020.html",
+    "locator": "«Spouse Princess Aikaterine (Constantine) Ypsilanti , 6C7R Birth 1792 Memo Or 1791. Death 9 Mar 1835, Kishinev, Bessarabia»",
+    "locatorEn": "“Spouse Princess Aikaterine (Constantine) Ypsilanti , 6C7R Birth 1792 Memo Or 1791. Death 9 Mar 1835, Kishinev, Bessarabia”"
+   }
+  ]
+ },
+ "person:CONSTCATACAZI:birth": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Constantine Catacazi & Aikaterine Ypsilanti",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg16/fg16_020.html",
+    "locator": "«Name Constantine (Antonios) Catacazi Birth 1786» «Marriage 3 Feb 1805, Bucharest, Romania»",
+    "locatorEn": "“Name Constantine (Antonios) Catacazi Birth 1786” “Marriage 3 Feb 1805, Bucharest, Romania”"
+   }
+  ]
+ },
+ "person:CONSTCATACAZI:spouse:CATYPSI": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Constantine Catacazi & Aikaterine Ypsilanti",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg16/fg16_020.html",
+    "locator": "«Name Constantine (Antonios) Catacazi Birth 1786» «Marriage 3 Feb 1805, Bucharest, Romania»",
+    "locatorEn": "“Name Constantine (Antonios) Catacazi Birth 1786” “Marriage 3 Feb 1805, Bucharest, Romania”"
+   },
+   {
+    "title": "Christopher Long · Family Group Sheet, Constantine Catacazi & Aikaterine Ypsilanti",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg16/fg16_020.html",
+    "locator": "«Spouse Princess Aikaterine (Constantine) Ypsilanti , 6C7R Birth 1792 Memo Or 1791. Death 9 Mar 1835, Kishinev, Bessarabia»",
+    "locatorEn": "“Spouse Princess Aikaterine (Constantine) Ypsilanti , 6C7R Birth 1792 Memo Or 1791. Death 9 Mar 1835, Kishinev, Bessarabia”"
+   }
+  ]
+ },
+ "person:NICYPSI:death": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Nicolas Ypsilanti",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_166.html",
+    "locator": "«Death 1834, Odessa, Ukraine» «Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Elizabeth (Constantine) Vacarescu»",
+    "locatorEn": "“Death 1834, Odessa, Ukraine” “Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Elizabeth (Constantine) Vacarescu”"
+   }
+  ]
+ },
+ "person:NICYPSI:father": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Nicolas Ypsilanti",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_166.html",
+    "locator": "«Death 1834, Odessa, Ukraine» «Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Elizabeth (Constantine) Vacarescu»",
+    "locatorEn": "“Death 1834, Odessa, Ukraine” “Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Elizabeth (Constantine) Vacarescu”"
+   }
+  ]
+ },
+ "person:NICYPSI:mother": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Nicolas Ypsilanti",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_166.html",
+    "locator": "«Death 1834, Odessa, Ukraine» «Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Elizabeth (Constantine) Vacarescu»",
+    "locatorEn": "“Death 1834, Odessa, Ukraine” “Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Elizabeth (Constantine) Vacarescu”"
+   }
+  ]
+ },
+ "person:GEORGEYPSI:death": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, George Ypsilanti & Maria Mourouzis",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg17/fg17_249.html",
+    "locator": "«Name General Prince George (Constantine) Ypsilanti , 6C7R Birth ? Death 1847»",
+    "locatorEn": "“Name General Prince George (Constantine) Ypsilanti , 6C7R Birth ? Death 1847”"
+   }
+  ]
+ },
+ "person:GEORGEYPSI:father": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, George Ypsilanti & Maria Mourouzis",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg17/fg17_249.html",
+    "locator": "«Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Elizabeth (Constantine) Vacarescu»",
+    "locatorEn": "“Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Elizabeth (Constantine) Vacarescu”"
+   }
+  ]
+ },
+ "person:GEORGEYPSI:mother": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, George Ypsilanti & Maria Mourouzis",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg17/fg17_249.html",
+    "locator": "«Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Elizabeth (Constantine) Vacarescu»",
+    "locatorEn": "“Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Elizabeth (Constantine) Vacarescu”"
+   }
+  ]
+ },
+ "person:GEORGEYPSI:spouse:MARIAMOUROUZIS": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "F. Marinescu · Étude généalogique sur la famille Mourouzi (1987)",
+    "url": "https://archive.org/details/etude-genealogique-sur-la-famille-mourouzi",
+    "locator": "«Fille de Constantin (II) et de Ralou Mavrocordato; née à Constantinople en 1809 ou 1810.» «Elle avait épousé en 1830 Georges Ypsilanti» «Elle mourut à Athènes le 28 septembre 1862»",
+    "locatorEn": "“Fille de Constantin (II) et de Ralou Mavrocordato; née à Constantinople en 1809 ou 1810.” “Elle avait épousé en 1830 Georges Ypsilanti” “Elle mourut à Athènes le 28 septembre 1862”"
+   }
+  ]
+ },
+ "person:MARIAMOUROUZIS:birth": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "F. Marinescu · Étude généalogique sur la famille Mourouzi (1987)",
+    "url": "https://archive.org/details/etude-genealogique-sur-la-famille-mourouzi",
+    "locator": "«Fille de Constantin (II) et de Ralou Mavrocordato; née à Constantinople en 1809 ou 1810.» «Elle avait épousé en 1830 Georges Ypsilanti» «Elle mourut à Athènes le 28 septembre 1862»",
+    "locatorEn": "“Fille de Constantin (II) et de Ralou Mavrocordato; née à Constantinople en 1809 ou 1810.” “Elle avait épousé en 1830 Georges Ypsilanti” “Elle mourut à Athènes le 28 septembre 1862”"
+   },
+   {
+    "title": "Christopher Long · Family Group Sheet, George Ypsilanti & Maria Mourouzis",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg17/fg17_249.html",
+    "locator": "«Spouse Princess Maria (Constantine) Mourouzis , 6C7R Birth 3 Nov 1809»",
+    "locatorEn": "“Spouse Princess Maria (Constantine) Mourouzis , 6C7R Birth 3 Nov 1809”"
+   }
+  ]
+ },
+ "person:MARIAMOUROUZIS:death": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "F. Marinescu · Étude généalogique sur la famille Mourouzi (1987)",
+    "url": "https://archive.org/details/etude-genealogique-sur-la-famille-mourouzi",
+    "locator": "«Fille de Constantin (II) et de Ralou Mavrocordato; née à Constantinople en 1809 ou 1810.» «Elle avait épousé en 1830 Georges Ypsilanti» «Elle mourut à Athènes le 28 septembre 1862»",
+    "locatorEn": "“Fille de Constantin (II) et de Ralou Mavrocordato; née à Constantinople en 1809 ou 1810.” “Elle avait épousé en 1830 Georges Ypsilanti” “Elle mourut à Athènes le 28 septembre 1862”"
+   }
+  ]
+ },
+ "person:MARIAMOUROUZIS:father": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "F. Marinescu · Étude généalogique sur la famille Mourouzi (1987)",
+    "url": "https://archive.org/details/etude-genealogique-sur-la-famille-mourouzi",
+    "locator": "«Fille de Constantin (II) et de Ralou Mavrocordato; née à Constantinople en 1809 ou 1810.» «Elle avait épousé en 1830 Georges Ypsilanti» «Elle mourut à Athènes le 28 septembre 1862»",
+    "locatorEn": "“Fille de Constantin (II) et de Ralou Mavrocordato; née à Constantinople en 1809 ou 1810.” “Elle avait épousé en 1830 Georges Ypsilanti” “Elle mourut à Athènes le 28 septembre 1862”"
+   }
+  ]
+ },
+ "person:MARIAMOUROUZIS:mother": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "F. Marinescu · Étude généalogique sur la famille Mourouzi (1987)",
+    "url": "https://archive.org/details/etude-genealogique-sur-la-famille-mourouzi",
+    "locator": "«Fille de Constantin (II) et de Ralou Mavrocordato; née à Constantinople en 1809 ou 1810.» «Elle avait épousé en 1830 Georges Ypsilanti» «Elle mourut à Athènes le 28 septembre 1862»",
+    "locatorEn": "“Fille de Constantin (II) et de Ralou Mavrocordato; née à Constantinople en 1809 ou 1810.” “Elle avait épousé en 1830 Georges Ypsilanti” “Elle mourut à Athènes le 28 septembre 1862”"
+   }
+  ]
+ },
+ "person:MARIAMOUROUZIS:spouse:GEORGEYPSI": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "F. Marinescu · Étude généalogique sur la famille Mourouzi (1987)",
+    "url": "https://archive.org/details/etude-genealogique-sur-la-famille-mourouzi",
+    "locator": "«Fille de Constantin (II) et de Ralou Mavrocordato; née à Constantinople en 1809 ou 1810.» «Elle avait épousé en 1830 Georges Ypsilanti» «Elle mourut à Athènes le 28 septembre 1862»",
+    "locatorEn": "“Fille de Constantin (II) et de Ralou Mavrocordato; née à Constantinople en 1809 ou 1810.” “Elle avait épousé en 1830 Georges Ypsilanti” “Elle mourut à Athènes le 28 septembre 1862”"
+   }
+  ]
+ },
+ "person:SOFIAYPSI:death": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, George Ypsilanti & Maria Mourouzis",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg17/fg17_249.html",
+    "locator": "«Sophia (George) Ypsilanti , 7C6R Birth ? Death 26 Jan 1868, Bucharest, Romania Spouse Count Petros (Giorgio) Roma»",
+    "locatorEn": "“Sophia (George) Ypsilanti , 7C6R Birth ? Death 26 Jan 1868, Bucharest, Romania Spouse Count Petros (Giorgio) Roma”"
+   }
+  ]
+ },
+ "person:SOFIAYPSI:father": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, George Ypsilanti & Maria Mourouzis",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg17/fg17_249.html",
+    "locator": "«Sophia (George) Ypsilanti , 7C6R Birth ? Death 26 Jan 1868, Bucharest, Romania Spouse Count Petros (Giorgio) Roma»",
+    "locatorEn": "“Sophia (George) Ypsilanti , 7C6R Birth ? Death 26 Jan 1868, Bucharest, Romania Spouse Count Petros (Giorgio) Roma”"
+   }
+  ]
+ },
+ "person:SOFIAYPSI:mother": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, George Ypsilanti & Maria Mourouzis",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg17/fg17_249.html",
+    "locator": "«Sophia (George) Ypsilanti , 7C6R Birth ? Death 26 Jan 1868, Bucharest, Romania Spouse Count Petros (Giorgio) Roma»",
+    "locatorEn": "“Sophia (George) Ypsilanti , 7C6R Birth ? Death 26 Jan 1868, Bucharest, Romania Spouse Count Petros (Giorgio) Roma”"
+   }
+  ]
+ },
+ "person:GREGYPSI:father": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Gregory Ypsilanti & Chariclea Scanavi",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_167.html",
+    "locator": "«Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Elizabeth (Constantine) Vacarescu»",
+    "locatorEn": "“Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Elizabeth (Constantine) Vacarescu”"
+   }
+  ]
+ },
+ "person:GREGYPSI:mother": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Gregory Ypsilanti & Chariclea Scanavi",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_167.html",
+    "locator": "«Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Elizabeth (Constantine) Vacarescu»",
+    "locatorEn": "“Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Elizabeth (Constantine) Vacarescu”"
+   }
+  ]
+ },
+ "person:GREGYPSI:spouse:CARICLEASCANAVI": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Gregory Ypsilanti & Chariclea Scanavi",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_167.html",
+    "locator": "«Spouse Chariclea (Nicolas) Scanavi , 5C7R Birth ? Death 3 Mar 1883, Paris, France»",
+    "locatorEn": "“Spouse Chariclea (Nicolas) Scanavi , 5C7R Birth ? Death 3 Mar 1883, Paris, France”"
+   }
+  ]
+ },
+ "person:CARICLEASCANAVI:death": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Gregory Ypsilanti & Chariclea Scanavi",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_167.html",
+    "locator": "«Spouse Chariclea (Nicolas) Scanavi , 5C7R Birth ? Death 3 Mar 1883, Paris, France»",
+    "locatorEn": "“Spouse Chariclea (Nicolas) Scanavi , 5C7R Birth ? Death 3 Mar 1883, Paris, France”"
+   }
+  ]
+ },
+ "person:CARICLEASCANAVI:spouse:GREGYPSI": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Gregory Ypsilanti & Chariclea Scanavi",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_167.html",
+    "locator": "«Spouse Chariclea (Nicolas) Scanavi , 5C7R Birth ? Death 3 Mar 1883, Paris, France»",
+    "locatorEn": "“Spouse Chariclea (Nicolas) Scanavi , 5C7R Birth ? Death 3 Mar 1883, Paris, France”"
+   }
+  ]
+ },
+ "person:MARIAYPSI:birth": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Skinas & Maria Ypsilanti",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_006.html",
+    "locator": "«Spouse Princess Maria (Constantine) Ypsilanti , 6C7R Birth 1802 Death 1862» «Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Elizabeth (Constantine) Vacarescu»",
+    "locatorEn": "“Spouse Princess Maria (Constantine) Ypsilanti , 6C7R Birth 1802 Death 1862” “Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Elizabeth (Constantine) Vacarescu”"
+   }
+  ]
+ },
+ "person:MARIAYPSI:death": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Skinas & Maria Ypsilanti",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_006.html",
+    "locator": "«Spouse Princess Maria (Constantine) Ypsilanti , 6C7R Birth 1802 Death 1862» «Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Elizabeth (Constantine) Vacarescu»",
+    "locatorEn": "“Spouse Princess Maria (Constantine) Ypsilanti , 6C7R Birth 1802 Death 1862” “Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Elizabeth (Constantine) Vacarescu”"
+   }
+  ]
+ },
+ "person:MARIAYPSI:father": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Skinas & Maria Ypsilanti",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_006.html",
+    "locator": "«Spouse Princess Maria (Constantine) Ypsilanti , 6C7R Birth 1802 Death 1862» «Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Elizabeth (Constantine) Vacarescu»",
+    "locatorEn": "“Spouse Princess Maria (Constantine) Ypsilanti , 6C7R Birth 1802 Death 1862” “Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Elizabeth (Constantine) Vacarescu”"
+   }
+  ]
+ },
+ "person:MARIAYPSI:mother": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Skinas & Maria Ypsilanti",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_006.html",
+    "locator": "«Spouse Princess Maria (Constantine) Ypsilanti , 6C7R Birth 1802 Death 1862» «Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Elizabeth (Constantine) Vacarescu»",
+    "locatorEn": "“Spouse Princess Maria (Constantine) Ypsilanti , 6C7R Birth 1802 Death 1862” “Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Elizabeth (Constantine) Vacarescu”"
+   }
+  ]
+ },
+ "person:MARIAYPSI:spouse:ALEJSKINAS": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Skinas & Maria Ypsilanti",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_006.html",
+    "locator": "«Name Aga Alexander (Dimitrios) Skinas Birth 1 Feb 1799, Constantinople, Turkey» «Marriage 22 Jun 1823, Kishinev, Bessarabia»",
+    "locatorEn": "“Name Aga Alexander (Dimitrios) Skinas Birth 1 Feb 1799, Constantinople, Turkey” “Marriage 22 Jun 1823, Kishinev, Bessarabia”"
+   },
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Skinas & Maria Ypsilanti",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_006.html",
+    "locator": "«Spouse Princess Maria (Constantine) Ypsilanti , 6C7R Birth 1802 Death 1862» «Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Elizabeth (Constantine) Vacarescu»",
+    "locatorEn": "“Spouse Princess Maria (Constantine) Ypsilanti , 6C7R Birth 1802 Death 1862” “Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Elizabeth (Constantine) Vacarescu”"
+   }
+  ]
+ },
+ "person:ALEJSKINAS:birth": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Skinas & Maria Ypsilanti",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_006.html",
+    "locator": "«Name Aga Alexander (Dimitrios) Skinas Birth 1 Feb 1799, Constantinople, Turkey» «Marriage 22 Jun 1823, Kishinev, Bessarabia»",
+    "locatorEn": "“Name Aga Alexander (Dimitrios) Skinas Birth 1 Feb 1799, Constantinople, Turkey” “Marriage 22 Jun 1823, Kishinev, Bessarabia”"
+   }
+  ]
+ },
+ "person:ALEJSKINAS:spouse:MARIAYPSI": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Skinas & Maria Ypsilanti",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_006.html",
+    "locator": "«Name Aga Alexander (Dimitrios) Skinas Birth 1 Feb 1799, Constantinople, Turkey» «Marriage 22 Jun 1823, Kishinev, Bessarabia»",
+    "locatorEn": "“Name Aga Alexander (Dimitrios) Skinas Birth 1 Feb 1799, Constantinople, Turkey” “Marriage 22 Jun 1823, Kishinev, Bessarabia”"
+   },
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Skinas & Maria Ypsilanti",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_006.html",
+    "locator": "«Spouse Princess Maria (Constantine) Ypsilanti , 6C7R Birth 1802 Death 1862» «Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Elizabeth (Constantine) Vacarescu»",
+    "locatorEn": "“Spouse Princess Maria (Constantine) Ypsilanti , 6C7R Birth 1802 Death 1862” “Father Prince Constantine (Alexander) Ypsilanti of Moldavia & Wallachia (1760-1816) Mother Elizabeth (Constantine) Vacarescu”"
+   }
+  ]
+ },
+ "person:GREGYPSIHIJO:birth": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Gregory Ypsilanti & Chariclea Scanavi",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_167.html",
+    "locator": "«Prince Gregory (Gregory) Ypsilanti , 6C6R Birth 17 Sep 1835 Death 19 Feb 1886, Paris, France»",
+    "locatorEn": "“Prince Gregory (Gregory) Ypsilanti , 6C6R Birth 17 Sep 1835 Death 19 Feb 1886, Paris, France”"
+   }
+  ]
+ },
+ "person:GREGYPSIHIJO:death": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Gregory Ypsilanti & Chariclea Scanavi",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_167.html",
+    "locator": "«Prince Gregory (Gregory) Ypsilanti , 6C6R Birth 17 Sep 1835 Death 19 Feb 1886, Paris, France»",
+    "locatorEn": "“Prince Gregory (Gregory) Ypsilanti , 6C6R Birth 17 Sep 1835 Death 19 Feb 1886, Paris, France”"
+   }
+  ]
+ },
+ "person:GREGYPSIHIJO:father": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Gregory Ypsilanti & Chariclea Scanavi",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_167.html",
+    "locator": "«Prince Gregory (Gregory) Ypsilanti , 6C6R Birth 17 Sep 1835 Death 19 Feb 1886, Paris, France»",
+    "locatorEn": "“Prince Gregory (Gregory) Ypsilanti , 6C6R Birth 17 Sep 1835 Death 19 Feb 1886, Paris, France”"
+   }
+  ]
+ },
+ "person:GREGYPSIHIJO:mother": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Gregory Ypsilanti & Chariclea Scanavi",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_167.html",
+    "locator": "«Prince Gregory (Gregory) Ypsilanti , 6C6R Birth 17 Sep 1835 Death 19 Feb 1886, Paris, France»",
+    "locatorEn": "“Prince Gregory (Gregory) Ypsilanti , 6C6R Birth 17 Sep 1835 Death 19 Feb 1886, Paris, France”"
+   }
+  ]
+ },
+ "person:GREGYPSIHIJO:spouse:ELENASINA": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Gregory Ypsilanti & Chariclea Scanavi",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_167.html",
+    "locator": "«Spouse Baroness Eleni (Simon) von Sina , 8C5R (1845-1893)»",
+    "locatorEn": "“Spouse Baroness Eleni (Simon) von Sina , 8C5R (1845-1893)”"
+   }
+  ]
+ },
+ "person:ELENASINA:birth": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Gregory Ypsilanti & Chariclea Scanavi",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_167.html",
+    "locator": "«Spouse Baroness Eleni (Simon) von Sina , 8C5R (1845-1893)»",
+    "locatorEn": "“Spouse Baroness Eleni (Simon) von Sina , 8C5R (1845-1893)”"
+   }
+  ]
+ },
+ "person:ELENASINA:death": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Gregory Ypsilanti & Chariclea Scanavi",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_167.html",
+    "locator": "«Spouse Baroness Eleni (Simon) von Sina , 8C5R (1845-1893)»",
+    "locatorEn": "“Spouse Baroness Eleni (Simon) von Sina , 8C5R (1845-1893)”"
+   }
+  ]
+ },
+ "person:ELENASINA:spouse:GREGYPSIHIJO": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Gregory Ypsilanti & Chariclea Scanavi",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_167.html",
+    "locator": "«Spouse Baroness Eleni (Simon) von Sina , 8C5R (1845-1893)»",
+    "locatorEn": "“Spouse Baroness Eleni (Simon) von Sina , 8C5R (1845-1893)”"
+   }
+  ]
+ },
+ "person:DEMMOUROUZIS:spouse:SULTANAMAVRO": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "F. Marinescu · Étude généalogique sur la famille Mourouzi (1987)",
+    "url": "https://archive.org/details/etude-genealogique-sur-la-famille-mourouzi",
+    "locator": "«De son mariage avec Soultane, fille du prince Nico- las Mavrocordato, naquirent quatre enfants: deux fils, Alexandre (I) et Constantin»",
+    "locatorEn": "“De son mariage avec Soultane, fille du prince Nico- las Mavrocordato, naquirent quatre enfants: deux fils, Alexandre (I) et Constantin”"
+   },
+   {
+    "title": "Christopher Long · Family Group Sheet, Dimitrios Mourouzis & Sultane Mavrocordato",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg17/fg17_208.html",
+    "locator": "«Spouse Princess Sultane (Nicolaos) Mavrocordato , 3C10R Birth 17 Dec 1721, Bucharest, Romania» «Father Prince Nicolaos (Alexander) Mavrocordato of Moldavia & Wallachia 'Voda' (1670-1730) Mother Smaragda (Panayotakis) Stavropoleos»",
+    "locatorEn": "“Spouse Princess Sultane (Nicolaos) Mavrocordato , 3C10R Birth 17 Dec 1721, Bucharest, Romania” “Father Prince Nicolaos (Alexander) Mavrocordato of Moldavia & Wallachia 'Voda' (1670-1730) Mother Smaragda (Panayotakis) Stavropoleos”"
+   }
+  ]
+ },
+ "person:SULTANAMAVRO:birth": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Dimitrios Mourouzis & Sultane Mavrocordato",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg17/fg17_208.html",
+    "locator": "«Spouse Princess Sultane (Nicolaos) Mavrocordato , 3C10R Birth 17 Dec 1721, Bucharest, Romania» «Father Prince Nicolaos (Alexander) Mavrocordato of Moldavia & Wallachia 'Voda' (1670-1730) Mother Smaragda (Panayotakis) Stavropoleos»",
+    "locatorEn": "“Spouse Princess Sultane (Nicolaos) Mavrocordato , 3C10R Birth 17 Dec 1721, Bucharest, Romania” “Father Prince Nicolaos (Alexander) Mavrocordato of Moldavia & Wallachia 'Voda' (1670-1730) Mother Smaragda (Panayotakis) Stavropoleos”"
+   }
+  ]
+ },
+ "person:SULTANAMAVRO:father": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Dimitrios Mourouzis & Sultane Mavrocordato",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg17/fg17_208.html",
+    "locator": "«Spouse Princess Sultane (Nicolaos) Mavrocordato , 3C10R Birth 17 Dec 1721, Bucharest, Romania» «Father Prince Nicolaos (Alexander) Mavrocordato of Moldavia & Wallachia 'Voda' (1670-1730) Mother Smaragda (Panayotakis) Stavropoleos»",
+    "locatorEn": "“Spouse Princess Sultane (Nicolaos) Mavrocordato , 3C10R Birth 17 Dec 1721, Bucharest, Romania” “Father Prince Nicolaos (Alexander) Mavrocordato of Moldavia & Wallachia 'Voda' (1670-1730) Mother Smaragda (Panayotakis) Stavropoleos”"
+   }
+  ]
+ },
+ "person:SULTANAMAVRO:mother": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Dimitrios Mourouzis & Sultane Mavrocordato",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg17/fg17_208.html",
+    "locator": "«Spouse Princess Sultane (Nicolaos) Mavrocordato , 3C10R Birth 17 Dec 1721, Bucharest, Romania» «Father Prince Nicolaos (Alexander) Mavrocordato of Moldavia & Wallachia 'Voda' (1670-1730) Mother Smaragda (Panayotakis) Stavropoleos»",
+    "locatorEn": "“Spouse Princess Sultane (Nicolaos) Mavrocordato , 3C10R Birth 17 Dec 1721, Bucharest, Romania” “Father Prince Nicolaos (Alexander) Mavrocordato of Moldavia & Wallachia 'Voda' (1670-1730) Mother Smaragda (Panayotakis) Stavropoleos”"
+   }
+  ]
+ },
+ "person:SULTANAMAVRO:spouse:DEMMOUROUZIS": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "F. Marinescu · Étude généalogique sur la famille Mourouzi (1987)",
+    "url": "https://archive.org/details/etude-genealogique-sur-la-famille-mourouzi",
+    "locator": "«De son mariage avec Soultane, fille du prince Nico- las Mavrocordato, naquirent quatre enfants: deux fils, Alexandre (I) et Constantin»",
+    "locatorEn": "“De son mariage avec Soultane, fille du prince Nico- las Mavrocordato, naquirent quatre enfants: deux fils, Alexandre (I) et Constantin”"
+   },
+   {
+    "title": "Christopher Long · Family Group Sheet, Dimitrios Mourouzis & Sultane Mavrocordato",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg17/fg17_208.html",
+    "locator": "«Spouse Princess Sultane (Nicolaos) Mavrocordato , 3C10R Birth 17 Dec 1721, Bucharest, Romania» «Father Prince Nicolaos (Alexander) Mavrocordato of Moldavia & Wallachia 'Voda' (1670-1730) Mother Smaragda (Panayotakis) Stavropoleos»",
+    "locatorEn": "“Spouse Princess Sultane (Nicolaos) Mavrocordato , 3C10R Birth 17 Dec 1721, Bucharest, Romania” “Father Prince Nicolaos (Alexander) Mavrocordato of Moldavia & Wallachia 'Voda' (1670-1730) Mother Smaragda (Panayotakis) Stavropoleos”"
+   }
+  ]
+ },
+ "person:CONSTMOUROUZIS:death": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "F. Marinescu · Étude généalogique sur la famille Mourouzi (1987)",
+    "url": "https://archive.org/details/etude-genealogique-sur-la-famille-mourouzi",
+    "locator": "«Fils de Démètre (1) et de Soultane Mavrocordato» «il ne revint que le 30 avril 1788 pour mourir à la suite d’une attaque d’apoplexie, moins de deux mois après son retour»",
+    "locatorEn": "“Fils de Démètre (1) et de Soultane Mavrocordato” “il ne revint que le 30 avril 1788 pour mourir à la suite d’une attaque d’apoplexie, moins de deux mois après son retour”"
+   }
+  ]
+ },
+ "person:CONSTMOUROUZIS:father": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "F. Marinescu · Étude généalogique sur la famille Mourouzi (1987)",
+    "url": "https://archive.org/details/etude-genealogique-sur-la-famille-mourouzi",
+    "locator": "«Fils de Démètre (1) et de Soultane Mavrocordato» «il ne revint que le 30 avril 1788 pour mourir à la suite d’une attaque d’apoplexie, moins de deux mois après son retour»",
+    "locatorEn": "“Fils de Démètre (1) et de Soultane Mavrocordato” “il ne revint que le 30 avril 1788 pour mourir à la suite d’une attaque d’apoplexie, moins de deux mois après son retour”"
+   }
+  ]
+ },
+ "person:CONSTMOUROUZIS:mother": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "F. Marinescu · Étude généalogique sur la famille Mourouzi (1987)",
+    "url": "https://archive.org/details/etude-genealogique-sur-la-famille-mourouzi",
+    "locator": "«Fils de Démètre (1) et de Soultane Mavrocordato» «il ne revint que le 30 avril 1788 pour mourir à la suite d’une attaque d’apoplexie, moins de deux mois après son retour»",
+    "locatorEn": "“Fils de Démètre (1) et de Soultane Mavrocordato” “il ne revint que le 30 avril 1788 pour mourir à la suite d’une attaque d’apoplexie, moins de deux mois après son retour”"
+   }
+  ]
+ },
+ "person:CONSTMOUROUZIS:government:Moldavia:1777:1782:Voivoda": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "F. Marinescu · Étude généalogique sur la famille Mourouzi (1987)",
+    "url": "https://archive.org/details/etude-genealogique-sur-la-famille-mourouzi",
+    "locator": "«La date exacte du commencement de l’hégémonie de Constantin est le 17 septembre» «En 1782 (28 mai/7 juin), il fut déposé et remplacé par Alexandre Mavrocordato»",
+    "locatorEn": "“La date exacte du commencement de l’hégémonie de Constantin est le 17 septembre” “En 1782 (28 mai/7 juin), il fut déposé et remplacé par Alexandre Mavrocordato”"
+   }
+  ]
+ },
+ "person:ALEJMOUROUZIS:death": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "F. Marinescu · Étude généalogique sur la famille Mourouzi (1987)",
+    "url": "https://archive.org/details/etude-genealogique-sur-la-famille-mourouzi",
+    "locator": "«Fils de Constantin (I) et de Smaragda Souldjaroglou» «il put revenir à Constantinople où il mourut le 10 juillet 1816»",
+    "locatorEn": "“Fils de Constantin (I) et de Smaragda Souldjaroglou” “il put revenir à Constantinople où il mourut le 10 juillet 1816”"
+   }
+  ]
+ },
+ "person:ALEJMOUROUZIS:father": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "F. Marinescu · Étude généalogique sur la famille Mourouzi (1987)",
+    "url": "https://archive.org/details/etude-genealogique-sur-la-famille-mourouzi",
+    "locator": "«Fils de Constantin (I) et de Smaragda Souldjaroglou» «il put revenir à Constantinople où il mourut le 10 juillet 1816»",
+    "locatorEn": "“Fils de Constantin (I) et de Smaragda Souldjaroglou” “il put revenir à Constantinople où il mourut le 10 juillet 1816”"
+   }
+  ]
+ },
+ "person:ALEJMOUROUZIS:government:Moldavia:1792:1793:Voivoda": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "F. Marinescu · Étude généalogique sur la famille Mourouzi (1987)",
+    "url": "https://archive.org/details/etude-genealogique-sur-la-famille-mourouzi",
+    "locator": "«charge qu’il occupa jusqu’au début du mois de mars 1792» «il était transféré sur le trône de Valachie (janvier 1793)»",
+    "locatorEn": "“charge qu’il occupa jusqu’au début du mois de mars 1792” “il était transféré sur le trône de Valachie (janvier 1793)”"
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "F. Marinescu · Étude généalogique sur la famille Mourouzi (1987)",
+     "url": "https://archive.org/details/etude-genealogique-sur-la-famille-mourouzi",
+     "locator": "«charge qu’il occupa jusqu’au début du mois de mars 1792» «il était transféré sur le trône de Valachie (janvier 1793)»",
+     "locatorEn": "“charge qu’il occupa jusqu’au début du mois de mars 1792” “il était transféré sur le trône de Valachie (janvier 1793)”"
+    }
+   ],
+   "hastaFecha": [
+    {
+     "title": "F. Marinescu · Étude généalogique sur la famille Mourouzi (1987)",
+     "url": "https://archive.org/details/etude-genealogique-sur-la-famille-mourouzi",
+     "locator": "«charge qu’il occupa jusqu’au début du mois de mars 1792» «il était transféré sur le trône de Valachie (janvier 1793)»",
+     "locatorEn": "“charge qu’il occupa jusqu’au début du mois de mars 1792” “il était transféré sur le trône de Valachie (janvier 1793)”"
+    }
+   ]
+  }
+ },
+ "person:ALEJMOUROUZIS:government:Valaquia:1793:1796:Voivoda": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "F. Marinescu · Étude généalogique sur la famille Mourouzi (1987)",
+    "url": "https://archive.org/details/etude-genealogique-sur-la-famille-mourouzi",
+    "locator": "«charge qu’il occupa jusqu’au début du mois de mars 1792» «il était transféré sur le trône de Valachie (janvier 1793)»",
+    "locatorEn": "“charge qu’il occupa jusqu’au début du mois de mars 1792” “il était transféré sur le trône de Valachie (janvier 1793)”"
+   },
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Ypsilanti & Catherine Mourouzis",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_161.html",
+    "locator": "«Wallachia (09-1774 - 10-1782 and 08-1796 - 11-1797)»",
+    "locatorEn": "“Wallachia (09-1774 - 10-1782 and 08-1796 - 11-1797)”"
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "F. Marinescu · Étude généalogique sur la famille Mourouzi (1987)",
+     "url": "https://archive.org/details/etude-genealogique-sur-la-famille-mourouzi",
+     "locator": "«charge qu’il occupa jusqu’au début du mois de mars 1792» «il était transféré sur le trône de Valachie (janvier 1793)»",
+     "locatorEn": "“charge qu’il occupa jusqu’au début du mois de mars 1792” “il était transféré sur le trône de Valachie (janvier 1793)”"
+    },
+    {
+     "title": "Christopher Long · Family Group Sheet, Alexander Ypsilanti & Catherine Mourouzis",
+     "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_161.html",
+     "locator": "«Wallachia (09-1774 - 10-1782 and 08-1796 - 11-1797)»",
+     "locatorEn": "“Wallachia (09-1774 - 10-1782 and 08-1796 - 11-1797)”"
+    }
+   ],
+   "hastaFecha": [
+    {
+     "title": "F. Marinescu · Étude généalogique sur la famille Mourouzi (1987)",
+     "url": "https://archive.org/details/etude-genealogique-sur-la-famille-mourouzi",
+     "locator": "«charge qu’il occupa jusqu’au début du mois de mars 1792» «il était transféré sur le trône de Valachie (janvier 1793)»",
+     "locatorEn": "“charge qu’il occupa jusqu’au début du mois de mars 1792” “il était transféré sur le trône de Valachie (janvier 1793)”"
+    },
+    {
+     "title": "Christopher Long · Family Group Sheet, Alexander Ypsilanti & Catherine Mourouzis",
+     "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg18/fg18_161.html",
+     "locator": "«Wallachia (09-1774 - 10-1782 and 08-1796 - 11-1797)»",
+     "locatorEn": "“Wallachia (09-1774 - 10-1782 and 08-1796 - 11-1797)”"
+    }
+   ]
+  }
+ },
+ "person:ALEJMOUROUZIS:government:Valaquia:1799:1801:Voivoda": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "F. Marinescu · Étude généalogique sur la famille Mourouzi (1987)",
+    "url": "https://archive.org/details/etude-genealogique-sur-la-famille-mourouzi",
+    "locator": "«Trois années plus tard Alexandre Mourouzi revient sur le trône» «Ce n’est qu’en octobre 1801 que sa requête fut acceptée»",
+    "locatorEn": "“Trois années plus tard Alexandre Mourouzi revient sur le trône” “Ce n’est qu’en octobre 1801 que sa requête fut acceptée”"
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "F. Marinescu · Étude généalogique sur la famille Mourouzi (1987)",
+     "url": "https://archive.org/details/etude-genealogique-sur-la-famille-mourouzi",
+     "locator": "«Trois années plus tard Alexandre Mourouzi revient sur le trône» «Ce n’est qu’en octobre 1801 que sa requête fut acceptée»",
+     "locatorEn": "“Trois années plus tard Alexandre Mourouzi revient sur le trône” “Ce n’est qu’en octobre 1801 que sa requête fut acceptée”"
+    }
+   ]
+  }
+ },
+ "person:ALEJMOUROUZIS:government:Moldavia:1802:1806:Voivoda": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "F. Marinescu · Étude généalogique sur la famille Mourouzi (1987)",
+    "url": "https://archive.org/details/etude-genealogique-sur-la-famille-mourouzi",
+    "locator": "«bre 1802 - août 1806) et il dut sa destitution aux insistances du général Sebastiani»",
+    "locatorEn": "“bre 1802 - août 1806) et il dut sa destitution aux insistances du général Sebastiani”"
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "F. Marinescu · Étude généalogique sur la famille Mourouzi (1987)",
+     "url": "https://archive.org/details/etude-genealogique-sur-la-famille-mourouzi",
+     "locator": "«bre 1802 - août 1806) et il dut sa destitution aux insistances du général Sebastiani»",
+     "locatorEn": "“bre 1802 - août 1806) et il dut sa destitution aux insistances du général Sebastiani”"
+    }
+   ],
+   "hastaFecha": [
+    {
+     "title": "F. Marinescu · Étude généalogique sur la famille Mourouzi (1987)",
+     "url": "https://archive.org/details/etude-genealogique-sur-la-famille-mourouzi",
+     "locator": "«bre 1802 - août 1806) et il dut sa destitution aux insistances du général Sebastiani»",
+     "locatorEn": "“bre 1802 - août 1806) et il dut sa destitution aux insistances du général Sebastiani”"
+    }
+   ]
+  }
+ },
+ "person:ALEJMOUROUZIS:government:Moldavia:1806:1807:Voivoda": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "F. Marinescu · Étude généalogique sur la famille Mourouzi (1987)",
+    "url": "https://archive.org/details/etude-genealogique-sur-la-famille-mourouzi",
+    "locator": "«On ne connaît que peu de détails sur sa vie après sa déposition définitive du 19 mars 1807.»",
+    "locatorEn": "“On ne connaît que peu de détails sur sa vie après sa déposition définitive du 19 mars 1807.”"
+   }
+  ],
+  "dateSources": {
+   "hastaFecha": [
+    {
+     "title": "F. Marinescu · Étude généalogique sur la famille Mourouzi (1987)",
+     "url": "https://archive.org/details/etude-genealogique-sur-la-famille-mourouzi",
+     "locator": "«On ne connaît que peu de détails sur sa vie après sa déposition définitive du 19 mars 1807.»",
+     "locatorEn": "“On ne connaît que peu de détails sur sa vie après sa déposition définitive du 19 mars 1807.”"
+    }
+   ]
+  }
+ },
+ "person:CONSTMOUROUZISBEY:birth": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Constantine Mourouzis & Rallou Mavrocordato",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg17/fg17_233.html",
+    "locator": "«Birth 1786, Phanar, Constantinople, Turkey»",
+    "locatorEn": "“Birth 1786, Phanar, Constantinople, Turkey”"
+   },
+   {
+    "title": "F. Marinescu · Étude généalogique sur la famille Mourouzi (1987)",
+    "url": "https://archive.org/details/etude-genealogique-sur-la-famille-mourouzi",
+    "locator": "«Fils d'Alexandre (ID) et de Zoé Rosetti. Il est né avant 1787 à Constantinople»",
+    "locatorEn": "“Fils d'Alexandre (ID) et de Zoé Rosetti. Il est né avant 1787 à Constantinople”"
+   }
+  ]
+ },
+ "person:CONSTMOUROUZISBEY:death": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "F. Marinescu · Étude généalogique sur la famille Mourouzi (1987)",
+    "url": "https://archive.org/details/etude-genealogique-sur-la-famille-mourouzi",
+    "locator": "«écrit que Mourouzi fut exécuté le 4 avril, 40 jours après sa nomination»",
+    "locatorEn": "“écrit que Mourouzi fut exécuté le 4 avril, 40 jours après sa nomination”"
+   }
+  ]
+ },
+ "person:CONSTMOUROUZISBEY:father": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "F. Marinescu · Étude généalogique sur la famille Mourouzi (1987)",
+    "url": "https://archive.org/details/etude-genealogique-sur-la-famille-mourouzi",
+    "locator": "«Fils d'Alexandre (ID) et de Zoé Rosetti. Il est né avant 1787 à Constantinople»",
+    "locatorEn": "“Fils d'Alexandre (ID) et de Zoé Rosetti. Il est né avant 1787 à Constantinople”"
+   }
+  ]
+ },
+ "person:CONSTMOUROUZISBEY:spouse:RALOUMAVRO": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Constantine Mourouzis & Rallou Mavrocordato",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg17/fg17_233.html",
+    "locator": "«Spouse Princess Rallou (Alexander) Mavrocordato , 5C8R Birth 29 Oct 1782 Death 29 Mar 1860, Athens, Greece/Hellenes»",
+    "locatorEn": "“Spouse Princess Rallou (Alexander) Mavrocordato , 5C8R Birth 29 Oct 1782 Death 29 Mar 1860, Athens, Greece/Hellenes”"
+   },
+   {
+    "title": "F. Marinescu · Étude généalogique sur la famille Mourouzi (1987)",
+    "url": "https://archive.org/details/etude-genealogique-sur-la-famille-mourouzi",
+    "locator": "«Ce Constantin avait épousé en 1802 Ralou Mavrocordato, fille de l’ancien prince de Moldavie, Alexandre Mavrocordato, surnommé Dely Bey»",
+    "locatorEn": "“Ce Constantin avait épousé en 1802 Ralou Mavrocordato, fille de l’ancien prince de Moldavie, Alexandre Mavrocordato, surnommé Dely Bey”"
+   }
+  ]
+ },
+ "person:RALOUMAVRO:birth": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Constantine Mourouzis & Rallou Mavrocordato",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg17/fg17_233.html",
+    "locator": "«Spouse Princess Rallou (Alexander) Mavrocordato , 5C8R Birth 29 Oct 1782 Death 29 Mar 1860, Athens, Greece/Hellenes»",
+    "locatorEn": "“Spouse Princess Rallou (Alexander) Mavrocordato , 5C8R Birth 29 Oct 1782 Death 29 Mar 1860, Athens, Greece/Hellenes”"
+   }
+  ]
+ },
+ "person:RALOUMAVRO:death": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Constantine Mourouzis & Rallou Mavrocordato",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg17/fg17_233.html",
+    "locator": "«Spouse Princess Rallou (Alexander) Mavrocordato , 5C8R Birth 29 Oct 1782 Death 29 Mar 1860, Athens, Greece/Hellenes»",
+    "locatorEn": "“Spouse Princess Rallou (Alexander) Mavrocordato , 5C8R Birth 29 Oct 1782 Death 29 Mar 1860, Athens, Greece/Hellenes”"
+   }
+  ]
+ },
+ "person:RALOUMAVRO:spouse:CONSTMOUROUZISBEY": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Constantine Mourouzis & Rallou Mavrocordato",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg17/fg17_233.html",
+    "locator": "«Spouse Princess Rallou (Alexander) Mavrocordato , 5C8R Birth 29 Oct 1782 Death 29 Mar 1860, Athens, Greece/Hellenes»",
+    "locatorEn": "“Spouse Princess Rallou (Alexander) Mavrocordato , 5C8R Birth 29 Oct 1782 Death 29 Mar 1860, Athens, Greece/Hellenes”"
+   },
+   {
+    "title": "F. Marinescu · Étude généalogique sur la famille Mourouzi (1987)",
+    "url": "https://archive.org/details/etude-genealogique-sur-la-famille-mourouzi",
+    "locator": "«Ce Constantin avait épousé en 1802 Ralou Mavrocordato, fille de l’ancien prince de Moldavie, Alexandre Mavrocordato, surnommé Dely Bey»",
+    "locatorEn": "“Ce Constantin avait épousé en 1802 Ralou Mavrocordato, fille de l’ancien prince de Moldavie, Alexandre Mavrocordato, surnommé Dely Bey”"
+   }
+  ]
+ },
+ "person:NICMAVROCHIOS:birth": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Nicolaos Mavrogordato & Ruxandra Beglitzi",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg02/fg02_362.html",
+    "locator": "«Birth 1599, Chios, Greece/Hellenes Death 1652, Phanar, Constantinople, Turkey»",
+    "locatorEn": "“Birth 1599, Chios, Greece/Hellenes Death 1652, Phanar, Constantinople, Turkey”"
+   }
+  ]
+ },
+ "person:NICMAVROCHIOS:death": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Nicolaos Mavrogordato & Ruxandra Beglitzi",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg02/fg02_362.html",
+    "locator": "«Birth 1599, Chios, Greece/Hellenes Death 1652, Phanar, Constantinople, Turkey»",
+    "locatorEn": "“Birth 1599, Chios, Greece/Hellenes Death 1652, Phanar, Constantinople, Turkey”"
+   }
+  ]
+ },
+ "person:NICMAVROCHIOS:spouse:RUXBEGLITZI": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Nicolaos Mavrogordato & Ruxandra Beglitzi",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg02/fg02_362.html",
+    "locator": "«Marriage Jan 1633, Phanar, Constantinople, Turkey»",
+    "locatorEn": "“Marriage Jan 1633, Phanar, Constantinople, Turkey”"
+   },
+   {
+    "title": "Christopher Long · Family Group Sheet, Nicolaos Mavrogordato & Ruxandra Beglitzi",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg02/fg02_362.html",
+    "locator": "«Spouse Princess Ruxandra (Scarlatos) Beglitzi de Scarlati Birth Dec 1610, Constantinople, Turkey» «Death 29 Aug 1684, Phanar, Constantinople, Turkey»",
+    "locatorEn": "“Spouse Princess Ruxandra (Scarlatos) Beglitzi de Scarlati Birth Dec 1610, Constantinople, Turkey” “Death 29 Aug 1684, Phanar, Constantinople, Turkey”"
+   }
+  ]
+ },
+ "person:RUXBEGLITZI:birth": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Nicolaos Mavrogordato & Ruxandra Beglitzi",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg02/fg02_362.html",
+    "locator": "«Spouse Princess Ruxandra (Scarlatos) Beglitzi de Scarlati Birth Dec 1610, Constantinople, Turkey» «Death 29 Aug 1684, Phanar, Constantinople, Turkey»",
+    "locatorEn": "“Spouse Princess Ruxandra (Scarlatos) Beglitzi de Scarlati Birth Dec 1610, Constantinople, Turkey” “Death 29 Aug 1684, Phanar, Constantinople, Turkey”"
+   }
+  ]
+ },
+ "person:RUXBEGLITZI:death": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Nicolaos Mavrogordato & Ruxandra Beglitzi",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg02/fg02_362.html",
+    "locator": "«Spouse Princess Ruxandra (Scarlatos) Beglitzi de Scarlati Birth Dec 1610, Constantinople, Turkey» «Death 29 Aug 1684, Phanar, Constantinople, Turkey»",
+    "locatorEn": "“Spouse Princess Ruxandra (Scarlatos) Beglitzi de Scarlati Birth Dec 1610, Constantinople, Turkey” “Death 29 Aug 1684, Phanar, Constantinople, Turkey”"
+   }
+  ]
+ },
+ "person:RUXBEGLITZI:spouse:NICMAVROCHIOS": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Nicolaos Mavrogordato & Ruxandra Beglitzi",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg02/fg02_362.html",
+    "locator": "«Marriage Jan 1633, Phanar, Constantinople, Turkey»",
+    "locatorEn": "“Marriage Jan 1633, Phanar, Constantinople, Turkey”"
+   },
+   {
+    "title": "Christopher Long · Family Group Sheet, Nicolaos Mavrogordato & Ruxandra Beglitzi",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg02/fg02_362.html",
+    "locator": "«Spouse Princess Ruxandra (Scarlatos) Beglitzi de Scarlati Birth Dec 1610, Constantinople, Turkey» «Death 29 Aug 1684, Phanar, Constantinople, Turkey»",
+    "locatorEn": "“Spouse Princess Ruxandra (Scarlatos) Beglitzi de Scarlati Birth Dec 1610, Constantinople, Turkey” “Death 29 Aug 1684, Phanar, Constantinople, Turkey”"
+   }
+  ]
+ },
+ "person:RUXBEGLITZI:spouse:ALEXANDRUCOCONUL": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Nicolaos Mavrogordato & Ruxandra Beglitzi",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg02/fg02_362.html",
+    "locator": "«Other spouses Prince Alexandru Coconul lll» «the brilliant and knowledgable widow of Alexandru lll Coconul»",
+    "locatorEn": "“Other spouses Prince Alexandru Coconul lll” “the brilliant and knowledgable widow of Alexandru lll Coconul”"
+   }
+  ]
+ },
+ "person:ALEJMAVRO:birth": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Mavrocordato & Sultana Crisoscoleo",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_216.html",
+    "locator": "«Birth 1636, Phanar, Constantinople, Turkey Memo Argenti says 7 Nov 1641» «Death 23 Dec 1709, Phanar, Constantinople, Turkey»",
+    "locatorEn": "“Birth 1636, Phanar, Constantinople, Turkey Memo Argenti says 7 Nov 1641” “Death 23 Dec 1709, Phanar, Constantinople, Turkey”"
+   }
+  ]
+ },
+ "person:ALEJMAVRO:death": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Mavrocordato & Sultana Crisoscoleo",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_216.html",
+    "locator": "«Birth 1636, Phanar, Constantinople, Turkey Memo Argenti says 7 Nov 1641» «Death 23 Dec 1709, Phanar, Constantinople, Turkey»",
+    "locatorEn": "“Birth 1636, Phanar, Constantinople, Turkey Memo Argenti says 7 Nov 1641” “Death 23 Dec 1709, Phanar, Constantinople, Turkey”"
+   }
+  ]
+ },
+ "person:ALEJMAVRO:father": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Mavrocordato & Sultana Crisoscoleo",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_216.html",
+    "locator": "«Father Nicolaos (Laurentios) Mavrogordato (1599-1652) Mother Princess Ruxandra (Scarlatos) Beglitzi de Scarlati (1610-1684)»",
+    "locatorEn": "“Father Nicolaos (Laurentios) Mavrogordato (1599-1652) Mother Princess Ruxandra (Scarlatos) Beglitzi de Scarlati (1610-1684)”"
+   }
+  ]
+ },
+ "person:ALEJMAVRO:mother": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Mavrocordato & Sultana Crisoscoleo",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_216.html",
+    "locator": "«Father Nicolaos (Laurentios) Mavrogordato (1599-1652) Mother Princess Ruxandra (Scarlatos) Beglitzi de Scarlati (1610-1684)»",
+    "locatorEn": "“Father Nicolaos (Laurentios) Mavrogordato (1599-1652) Mother Princess Ruxandra (Scarlatos) Beglitzi de Scarlati (1610-1684)”"
+   }
+  ]
+ },
+ "person:ALEJMAVRO:spouse:SULTANACHRYSO": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Mavrocordato & Sultana Crisoscoleo",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_216.html",
+    "locator": "«Spouse Princess Sultana (Ioannis) Crisoscoleo Birth 1640 Death 11 Sep 1694, Phanar, Constantinople, Turkey»",
+    "locatorEn": "“Spouse Princess Sultana (Ioannis) Crisoscoleo Birth 1640 Death 11 Sep 1694, Phanar, Constantinople, Turkey”"
+   },
+   {
+    "title": "Treccani · Enciclopedia Italiana, «Maurocordato»",
+    "titleEn": "Treccani · Enciclopedia Italiana, “Maurocordato”",
+    "url": "https://www.treccani.it/enciclopedia/maurocordato_%28Enciclopedia-Italiana%29/",
+    "locator": "«Nel 1670 sposò una discendente, in linea materna, da Alessandro il Buono, principe romeno di Moldavia.»",
+    "locatorEn": "“Nel 1670 sposò una discendente, in linea materna, da Alessandro il Buono, principe romeno di Moldavia.”"
+   }
+  ]
+ },
+ "person:SULTANACHRYSO:birth": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Mavrocordato & Sultana Crisoscoleo",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_216.html",
+    "locator": "«Spouse Princess Sultana (Ioannis) Crisoscoleo Birth 1640 Death 11 Sep 1694, Phanar, Constantinople, Turkey»",
+    "locatorEn": "“Spouse Princess Sultana (Ioannis) Crisoscoleo Birth 1640 Death 11 Sep 1694, Phanar, Constantinople, Turkey”"
+   }
+  ]
+ },
+ "person:SULTANACHRYSO:death": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Mavrocordato & Sultana Crisoscoleo",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_216.html",
+    "locator": "«Spouse Princess Sultana (Ioannis) Crisoscoleo Birth 1640 Death 11 Sep 1694, Phanar, Constantinople, Turkey»",
+    "locatorEn": "“Spouse Princess Sultana (Ioannis) Crisoscoleo Birth 1640 Death 11 Sep 1694, Phanar, Constantinople, Turkey”"
+   }
+  ]
+ },
+ "person:SULTANACHRYSO:father": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Mavrocordato & Sultana Crisoscoleo",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_216.html",
+    "locator": "«Father Ioannis Crisoscoleo (?-?) Mother Princess Cassandra (Alexander) Ilias»",
+    "locatorEn": "“Father Ioannis Crisoscoleo (?-?) Mother Princess Cassandra (Alexander) Ilias”"
+   }
+  ]
+ },
+ "person:SULTANACHRYSO:mother": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Mavrocordato & Sultana Crisoscoleo",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_216.html",
+    "locator": "«Father Ioannis Crisoscoleo (?-?) Mother Princess Cassandra (Alexander) Ilias»",
+    "locatorEn": "“Father Ioannis Crisoscoleo (?-?) Mother Princess Cassandra (Alexander) Ilias”"
+   }
+  ]
+ },
+ "person:SULTANACHRYSO:spouse:ALEJMAVRO": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Mavrocordato & Sultana Crisoscoleo",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_216.html",
+    "locator": "«Spouse Princess Sultana (Ioannis) Crisoscoleo Birth 1640 Death 11 Sep 1694, Phanar, Constantinople, Turkey»",
+    "locatorEn": "“Spouse Princess Sultana (Ioannis) Crisoscoleo Birth 1640 Death 11 Sep 1694, Phanar, Constantinople, Turkey”"
+   },
+   {
+    "title": "Treccani · Enciclopedia Italiana, «Maurocordato»",
+    "titleEn": "Treccani · Enciclopedia Italiana, “Maurocordato”",
+    "url": "https://www.treccani.it/enciclopedia/maurocordato_%28Enciclopedia-Italiana%29/",
+    "locator": "«Nel 1670 sposò una discendente, in linea materna, da Alessandro il Buono, principe romeno di Moldavia.»",
+    "locatorEn": "“Nel 1670 sposò una discendente, in linea materna, da Alessandro il Buono, principe romeno di Moldavia.”"
+   }
+  ]
+ },
+ "person:CASANDRAILIAS:father": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Mavrocordato & Sultana Crisoscoleo",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_216.html",
+    "locator": "«Father Ioannis Crisoscoleo (?-?) Mother Princess Cassandra (Alexander) Ilias»",
+    "locatorEn": "“Father Ioannis Crisoscoleo (?-?) Mother Princess Cassandra (Alexander) Ilias”"
+   }
+  ]
+ },
+ "person:CASANDRAILIAS:spouse:IOANCHRYSO": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Mavrocordato & Sultana Crisoscoleo",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_216.html",
+    "locator": "«Father Ioannis Crisoscoleo (?-?) Mother Princess Cassandra (Alexander) Ilias»",
+    "locatorEn": "“Father Ioannis Crisoscoleo (?-?) Mother Princess Cassandra (Alexander) Ilias”"
+   }
+  ]
+ },
+ "person:IOANCHRYSO:spouse:CASANDRAILIAS": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Mavrocordato & Sultana Crisoscoleo",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_216.html",
+    "locator": "«Father Ioannis Crisoscoleo (?-?) Mother Princess Cassandra (Alexander) Ilias»",
+    "locatorEn": "“Father Ioannis Crisoscoleo (?-?) Mother Princess Cassandra (Alexander) Ilias”"
+   }
+  ]
+ },
+ "person:RUXMAVRO:birth": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Mavrocordato & Sultana Crisoscoleo",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_216.html",
+    "locator": "«Princess Roxandra (Alexander) Mavrocordato , 2C11R Birth 11 Jul 1673, Constantinople, Turkey»",
+    "locatorEn": "“Princess Roxandra (Alexander) Mavrocordato , 2C11R Birth 11 Jul 1673, Constantinople, Turkey”"
+   }
+  ]
+ },
+ "person:RUXMAVRO:father": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Mavrocordato & Sultana Crisoscoleo",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_216.html",
+    "locator": "«Princess Roxandra (Alexander) Mavrocordato , 2C11R Birth 11 Jul 1673, Constantinople, Turkey»",
+    "locatorEn": "“Princess Roxandra (Alexander) Mavrocordato , 2C11R Birth 11 Jul 1673, Constantinople, Turkey”"
+   },
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Mavrocordato & Sultana Crisoscoleo",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_216.html",
+    "locator": "«Father Nicolaos (Laurentios) Mavrogordato (1599-1652) Mother Princess Ruxandra (Scarlatos) Beglitzi de Scarlati (1610-1684)»",
+    "locatorEn": "“Father Nicolaos (Laurentios) Mavrogordato (1599-1652) Mother Princess Ruxandra (Scarlatos) Beglitzi de Scarlati (1610-1684)”"
+   }
+  ]
+ },
+ "person:RUXMAVRO:mother": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Mavrocordato & Sultana Crisoscoleo",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_216.html",
+    "locator": "«Princess Roxandra (Alexander) Mavrocordato , 2C11R Birth 11 Jul 1673, Constantinople, Turkey»",
+    "locatorEn": "“Princess Roxandra (Alexander) Mavrocordato , 2C11R Birth 11 Jul 1673, Constantinople, Turkey”"
+   },
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Mavrocordato & Sultana Crisoscoleo",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_216.html",
+    "locator": "«Father Nicolaos (Laurentios) Mavrogordato (1599-1652) Mother Princess Ruxandra (Scarlatos) Beglitzi de Scarlati (1610-1684)»",
+    "locatorEn": "“Father Nicolaos (Laurentios) Mavrogordato (1599-1652) Mother Princess Ruxandra (Scarlatos) Beglitzi de Scarlati (1610-1684)”"
+   }
+  ]
+ },
+ "person:RUXMAVRO:spouse:MATEIGHICA": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Mattheos Ghika & Roxandra Mavrocordato",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_218.html",
+    "locator": "«Marriage 1693 Spouse Princess Roxandra (Alexander) Mavrocordato»",
+    "locatorEn": "“Marriage 1693 Spouse Princess Roxandra (Alexander) Mavrocordato”"
+   }
+  ]
+ },
+ "person:NICMAVRO:birth": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Nicolaos Mavrocordato & Smaragda Stavropoleos",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_225.html",
+    "locator": "«Birth 1670, Constantinople, Turkey Memo Sturdza says 3 May 1680.» «Death 3 Sep 1730, Bucharest, Romania»",
+    "locatorEn": "“Birth 1670, Constantinople, Turkey Memo Sturdza says 3 May 1680.” “Death 3 Sep 1730, Bucharest, Romania”"
+   }
+  ]
+ },
+ "person:NICMAVRO:death": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Nicolaos Mavrocordato & Smaragda Stavropoleos",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_225.html",
+    "locator": "«Birth 1670, Constantinople, Turkey Memo Sturdza says 3 May 1680.» «Death 3 Sep 1730, Bucharest, Romania»",
+    "locatorEn": "“Birth 1670, Constantinople, Turkey Memo Sturdza says 3 May 1680.” “Death 3 Sep 1730, Bucharest, Romania”"
+   }
+  ]
+ },
+ "person:NICMAVRO:father": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Nicolaos Mavrocordato & Smaragda Stavropoleos",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_225.html",
+    "locator": "«Father Dr & Count Prince Alexander (Nicolaos) MAVROCORDATO Phanar Branch (1636-1709) Mother Princess Sultana (Ioannis) Crisoscoleo (1640-1694)»",
+    "locatorEn": "“Father Dr & Count Prince Alexander (Nicolaos) MAVROCORDATO Phanar Branch (1636-1709) Mother Princess Sultana (Ioannis) Crisoscoleo (1640-1694)”"
+   }
+  ]
+ },
+ "person:NICMAVRO:mother": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Nicolaos Mavrocordato & Smaragda Stavropoleos",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_225.html",
+    "locator": "«Father Dr & Count Prince Alexander (Nicolaos) MAVROCORDATO Phanar Branch (1636-1709) Mother Princess Sultana (Ioannis) Crisoscoleo (1640-1694)»",
+    "locatorEn": "“Father Dr & Count Prince Alexander (Nicolaos) MAVROCORDATO Phanar Branch (1636-1709) Mother Princess Sultana (Ioannis) Crisoscoleo (1640-1694)”"
+   }
+  ]
+ },
+ "person:NICMAVRO:government:Moldavia:1709:1710:Voivoda": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Nicolaos Mavrocordato & Smaragda Stavropoleos",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_225.html",
+    "locator": "«Governor of Wallachia (Dec 1715 - Nov 1716 and Nov 1719 - Sep 1730). Governor of Moldavia (1708 or Nov 1709 - Oct 1710 and Nov 1711 - Dec 1715).»",
+    "locatorEn": "“Governor of Wallachia (Dec 1715 - Nov 1716 and Nov 1719 - Sep 1730). Governor of Moldavia (1708 or Nov 1709 - Oct 1710 and Nov 1711 - Dec 1715).”"
+   }
+  ]
+ },
+ "person:NICMAVRO:government:Moldavia:1711:1715:Voivoda": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Nicolaos Mavrocordato & Smaragda Stavropoleos",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_225.html",
+    "locator": "«Governor of Wallachia (Dec 1715 - Nov 1716 and Nov 1719 - Sep 1730). Governor of Moldavia (1708 or Nov 1709 - Oct 1710 and Nov 1711 - Dec 1715).»",
+    "locatorEn": "“Governor of Wallachia (Dec 1715 - Nov 1716 and Nov 1719 - Sep 1730). Governor of Moldavia (1708 or Nov 1709 - Oct 1710 and Nov 1711 - Dec 1715).”"
+   }
+  ]
+ },
+ "person:NICMAVRO:government:Valaquia:1715:1716:Voivoda": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Nicolaos Mavrocordato & Smaragda Stavropoleos",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_225.html",
+    "locator": "«Governor of Wallachia (Dec 1715 - Nov 1716 and Nov 1719 - Sep 1730). Governor of Moldavia (1708 or Nov 1709 - Oct 1710 and Nov 1711 - Dec 1715).»",
+    "locatorEn": "“Governor of Wallachia (Dec 1715 - Nov 1716 and Nov 1719 - Sep 1730). Governor of Moldavia (1708 or Nov 1709 - Oct 1710 and Nov 1711 - Dec 1715).”"
+   }
+  ]
+ },
+ "person:NICMAVRO:government:Valaquia:1719:1730:Voivoda": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Nicolaos Mavrocordato & Smaragda Stavropoleos",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_225.html",
+    "locator": "«Governor of Wallachia (Dec 1715 - Nov 1716 and Nov 1719 - Sep 1730). Governor of Moldavia (1708 or Nov 1709 - Oct 1710 and Nov 1711 - Dec 1715).»",
+    "locatorEn": "“Governor of Wallachia (Dec 1715 - Nov 1716 and Nov 1719 - Sep 1730). Governor of Moldavia (1708 or Nov 1709 - Oct 1710 and Nov 1711 - Dec 1715).”"
+   }
+  ]
+ },
+ "person:NICMAVRO:spouse:SMARAGDASTAV": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Nicolaos Mavrocordato & Smaragda Stavropoleos",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_225.html",
+    "locator": "«Marriage 5 Nov 1719, Phanar, Constantinople, Turkey» «Spouse Smaragda (Panayotakis) Stavropoleos»",
+    "locatorEn": "“Marriage 5 Nov 1719, Phanar, Constantinople, Turkey” “Spouse Smaragda (Panayotakis) Stavropoleos”"
+   }
+  ]
+ },
+ "person:SMARAGDASTAV:spouse:NICMAVRO": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Nicolaos Mavrocordato & Smaragda Stavropoleos",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_225.html",
+    "locator": "«Marriage 5 Nov 1719, Phanar, Constantinople, Turkey» «Spouse Smaragda (Panayotakis) Stavropoleos»",
+    "locatorEn": "“Marriage 5 Nov 1719, Phanar, Constantinople, Turkey” “Spouse Smaragda (Panayotakis) Stavropoleos”"
+   }
+  ]
+ },
+ "person:MATEIGHICA:birth": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Mattheos Ghika & Roxandra Mavrocordato",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_218.html",
+    "locator": "«Name Prince Mattheos (Gregorios) Ghika Birth 1664 Death 1708»",
+    "locatorEn": "“Name Prince Mattheos (Gregorios) Ghika Birth 1664 Death 1708”"
+   }
+  ]
+ },
+ "person:MATEIGHICA:death": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Mattheos Ghika & Roxandra Mavrocordato",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_218.html",
+    "locator": "«Name Prince Mattheos (Gregorios) Ghika Birth 1664 Death 1708»",
+    "locatorEn": "“Name Prince Mattheos (Gregorios) Ghika Birth 1664 Death 1708”"
+   }
+  ]
+ },
+ "person:MATEIGHICA:spouse:RUXMAVRO": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Mattheos Ghika & Roxandra Mavrocordato",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg12/fg12_218.html",
+    "locator": "«Marriage 1693 Spouse Princess Roxandra (Alexander) Mavrocordato»",
+    "locatorEn": "“Marriage 1693 Spouse Princess Roxandra (Alexander) Mavrocordato”"
+   }
+  ]
+ },
+ "person:GRIGORE2GHICA:birth": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Gregorios Ghika II & Zoë Manos",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg14/fg14_324.html",
+    "locator": "«Birth 1690 Memo Or 1695. Death 1752»",
+    "locatorEn": "“Birth 1690 Memo Or 1695. Death 1752”"
+   }
+  ]
+ },
+ "person:GRIGORE2GHICA:death": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Gregorios Ghika II & Zoë Manos",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg14/fg14_324.html",
+    "locator": "«Birth 1690 Memo Or 1695. Death 1752»",
+    "locatorEn": "“Birth 1690 Memo Or 1695. Death 1752”"
+   },
+   {
+    "title": "Treccani · Enciclopedia Italiana, «Ghica»",
+    "titleEn": "Treccani · Enciclopedia Italiana, “Ghica”",
+    "url": "https://www.treccani.it/enciclopedia/ghica_%28Enciclopedia-Italiana%29/",
+    "locator": "«nel 1747 riusci a tornare signore di Moldavia e nel 1748 di Valacchia; morì nel 1752 ancora in carica»",
+    "locatorEn": "“nel 1747 riusci a tornare signore di Moldavia e nel 1748 di Valacchia; morì nel 1752 ancora in carica”"
+   }
+  ]
+ },
+ "person:GRIGORE2GHICA:father": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Gregorios Ghika II & Zoë Manos",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg14/fg14_324.html",
+    "locator": "«Father Prince Mattheos (Gregorios) Ghika (1664-1708) Mother Princess Roxandra (Alexander) Mavrocordato»",
+    "locatorEn": "“Father Prince Mattheos (Gregorios) Ghika (1664-1708) Mother Princess Roxandra (Alexander) Mavrocordato”"
+   }
+  ]
+ },
+ "person:GRIGORE2GHICA:mother": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Gregorios Ghika II & Zoë Manos",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg14/fg14_324.html",
+    "locator": "«Father Prince Mattheos (Gregorios) Ghika (1664-1708) Mother Princess Roxandra (Alexander) Mavrocordato»",
+    "locatorEn": "“Father Prince Mattheos (Gregorios) Ghika (1664-1708) Mother Princess Roxandra (Alexander) Mavrocordato”"
+   }
+  ]
+ },
+ "person:GRIGORE2GHICA:government:Moldavia:1726:1733:Voivoda": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Gregorios Ghika II & Zoë Manos",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg14/fg14_324.html",
+    "locator": "«Governor of Wallachia (4-1733/11-1735 and 4-1748/8-1752) and Moldavia (9-1726/4-1733, 11-1735/9-1739, 10-1739/9-1741, 5-1747/4-1748)»",
+    "locatorEn": "“Governor of Wallachia (4-1733/11-1735 and 4-1748/8-1752) and Moldavia (9-1726/4-1733, 11-1735/9-1739, 10-1739/9-1741, 5-1747/4-1748)”"
+   }
+  ]
+ },
+ "person:GRIGORE2GHICA:government:Valaquia:1733:1735:Voivoda": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Gregorios Ghika II & Zoë Manos",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg14/fg14_324.html",
+    "locator": "«Governor of Wallachia (4-1733/11-1735 and 4-1748/8-1752) and Moldavia (9-1726/4-1733, 11-1735/9-1739, 10-1739/9-1741, 5-1747/4-1748)»",
+    "locatorEn": "“Governor of Wallachia (4-1733/11-1735 and 4-1748/8-1752) and Moldavia (9-1726/4-1733, 11-1735/9-1739, 10-1739/9-1741, 5-1747/4-1748)”"
+   }
+  ]
+ },
+ "person:GRIGORE2GHICA:government:Moldavia:1735:1741:Voivoda": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Gregorios Ghika II & Zoë Manos",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg14/fg14_324.html",
+    "locator": "«Governor of Wallachia (4-1733/11-1735 and 4-1748/8-1752) and Moldavia (9-1726/4-1733, 11-1735/9-1739, 10-1739/9-1741, 5-1747/4-1748)»",
+    "locatorEn": "“Governor of Wallachia (4-1733/11-1735 and 4-1748/8-1752) and Moldavia (9-1726/4-1733, 11-1735/9-1739, 10-1739/9-1741, 5-1747/4-1748)”"
+   }
+  ]
+ },
+ "person:GRIGORE2GHICA:government:Moldavia:1747:1748:Voivoda": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Gregorios Ghika II & Zoë Manos",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg14/fg14_324.html",
+    "locator": "«Governor of Wallachia (4-1733/11-1735 and 4-1748/8-1752) and Moldavia (9-1726/4-1733, 11-1735/9-1739, 10-1739/9-1741, 5-1747/4-1748)»",
+    "locatorEn": "“Governor of Wallachia (4-1733/11-1735 and 4-1748/8-1752) and Moldavia (9-1726/4-1733, 11-1735/9-1739, 10-1739/9-1741, 5-1747/4-1748)”"
+   }
+  ]
+ },
+ "person:GRIGORE2GHICA:government:Valaquia:1748:1752:Voivoda": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Gregorios Ghika II & Zoë Manos",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg14/fg14_324.html",
+    "locator": "«Governor of Wallachia (4-1733/11-1735 and 4-1748/8-1752) and Moldavia (9-1726/4-1733, 11-1735/9-1739, 10-1739/9-1741, 5-1747/4-1748)»",
+    "locatorEn": "“Governor of Wallachia (4-1733/11-1735 and 4-1748/8-1752) and Moldavia (9-1726/4-1733, 11-1735/9-1739, 10-1739/9-1741, 5-1747/4-1748)”"
+   }
+  ]
+ },
+ "person:GRIGORE2GHICA:spouse:ZOEMANOS": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Gregorios Ghika II & Zoë Manos",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg14/fg14_324.html",
+    "locator": "«Spouse Zoë (Mihail) Manos Birth ? Death 1759»",
+    "locatorEn": "“Spouse Zoë (Mihail) Manos Birth ? Death 1759”"
+   }
+  ]
+ },
+ "person:ZOEMANOS:death": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Gregorios Ghika II & Zoë Manos",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg14/fg14_324.html",
+    "locator": "«Spouse Zoë (Mihail) Manos Birth ? Death 1759»",
+    "locatorEn": "“Spouse Zoë (Mihail) Manos Birth ? Death 1759”"
+   }
+  ]
+ },
+ "person:ZOEMANOS:spouse:GRIGORE2GHICA": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Gregorios Ghika II & Zoë Manos",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg14/fg14_324.html",
+    "locator": "«Spouse Zoë (Mihail) Manos Birth ? Death 1759»",
+    "locatorEn": "“Spouse Zoë (Mihail) Manos Birth ? Death 1759”"
+   }
+  ]
+ },
+ "person:SCARLATGHICA:birth": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Scarlatos Ghika & Euphrosyne Oichi",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg23/fg23_340.html",
+    "locator": "«Birth 1715 Memo Lappas says 1723. Death 1766»",
+    "locatorEn": "“Birth 1715 Memo Lappas says 1723. Death 1766”"
+   }
+  ]
+ },
+ "person:SCARLATGHICA:death": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Scarlatos Ghika & Euphrosyne Oichi",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg23/fg23_340.html",
+    "locator": "«Birth 1715 Memo Lappas says 1723. Death 1766»",
+    "locatorEn": "“Birth 1715 Memo Lappas says 1723. Death 1766”"
+   }
+  ]
+ },
+ "person:SCARLATGHICA:father": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Scarlatos Ghika & Euphrosyne Oichi",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg23/fg23_340.html",
+    "locator": "«Father Prince Gregorios (Mattheos) Ghika ll Voda of Moldavia & Wallachia (1690-1752) Mother Zoë (Mihail) Manos (?-1759)»",
+    "locatorEn": "“Father Prince Gregorios (Mattheos) Ghika ll Voda of Moldavia & Wallachia (1690-1752) Mother Zoë (Mihail) Manos (?-1759)”"
+   }
+  ]
+ },
+ "person:SCARLATGHICA:mother": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Scarlatos Ghika & Euphrosyne Oichi",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg23/fg23_340.html",
+    "locator": "«Father Prince Gregorios (Mattheos) Ghika ll Voda of Moldavia & Wallachia (1690-1752) Mother Zoë (Mihail) Manos (?-1759)»",
+    "locatorEn": "“Father Prince Gregorios (Mattheos) Ghika ll Voda of Moldavia & Wallachia (1690-1752) Mother Zoë (Mihail) Manos (?-1759)”"
+   }
+  ]
+ },
+ "person:SCARLATGHICA:government:Moldavia:1757:1758:Voivoda": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Scarlatos Ghika & Euphrosyne Oichi",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg23/fg23_340.html",
+    "locator": "«Hospodar (governor) of Wallachia (Aug 1758 - Jun 1761 and Aug 1765 - Dec 1766) and Moldavia (Mar 1757 - Aug 1758).»",
+    "locatorEn": "“Hospodar (governor) of Wallachia (Aug 1758 - Jun 1761 and Aug 1765 - Dec 1766) and Moldavia (Mar 1757 - Aug 1758).”"
+   }
+  ]
+ },
+ "person:SCARLATGHICA:government:Valaquia:1758:1761:Voivoda": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Scarlatos Ghika & Euphrosyne Oichi",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg23/fg23_340.html",
+    "locator": "«Hospodar (governor) of Wallachia (Aug 1758 - Jun 1761 and Aug 1765 - Dec 1766) and Moldavia (Mar 1757 - Aug 1758).»",
+    "locatorEn": "“Hospodar (governor) of Wallachia (Aug 1758 - Jun 1761 and Aug 1765 - Dec 1766) and Moldavia (Mar 1757 - Aug 1758).”"
+   }
+  ]
+ },
+ "person:SCARLATGHICA:government:Valaquia:1765:1766:Voivoda": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Scarlatos Ghika & Euphrosyne Oichi",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg23/fg23_340.html",
+    "locator": "«Hospodar (governor) of Wallachia (Aug 1758 - Jun 1761 and Aug 1765 - Dec 1766) and Moldavia (Mar 1757 - Aug 1758).»",
+    "locatorEn": "“Hospodar (governor) of Wallachia (Aug 1758 - Jun 1761 and Aug 1765 - Dec 1766) and Moldavia (Mar 1757 - Aug 1758).”"
+   }
+  ]
+ },
+ "person:RUXGHICA:father": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Callimachi & Roxandra Ghika",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg24/fg24_068.html",
+    "locator": "«Spouse Roxandra (Scarlatos) Ghika» «Father Prince Scarlatos (Gregorios) Ghika Voda of Moldavia & Wallachia (1715-1766)»",
+    "locatorEn": "“Spouse Roxandra (Scarlatos) Ghika” “Father Prince Scarlatos (Gregorios) Ghika Voda of Moldavia & Wallachia (1715-1766)”"
+   },
+   {
+    "title": "N. Iorga · Viața lui Alexandru Vodă Callimachi",
+    "url": "https://archive.org/details/iorga-nicolae-viata-lui-alexandru-voda-callimachi",
+    "locator": "«Cu soţia sa cea de a doua, Eufrosina» «ea avù pe această fată Ruxandra»",
+    "locatorEn": "“Cu soţia sa cea de a doua, Eufrosina” “ea avù pe această fată Ruxandra”"
+   }
+  ]
+ },
+ "person:RUXGHICA:spouse:ALEJCALLIMACHI": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Callimachi & Roxandra Ghika",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg24/fg24_068.html",
+    "locator": "«Spouse Roxandra (Scarlatos) Ghika» «Father Prince Scarlatos (Gregorios) Ghika Voda of Moldavia & Wallachia (1715-1766)»",
+    "locatorEn": "“Spouse Roxandra (Scarlatos) Ghika” “Father Prince Scarlatos (Gregorios) Ghika Voda of Moldavia & Wallachia (1715-1766)”"
+   },
+   {
+    "title": "N. Iorga · Viața lui Alexandru Vodă Callimachi",
+    "url": "https://archive.org/details/iorga-nicolae-viata-lui-alexandru-voda-callimachi",
+    "locator": "«Cu soţia sa cea de a doua, Eufrosina» «ea avù pe această fată Ruxandra»",
+    "locatorEn": "“Cu soţia sa cea de a doua, Eufrosina” “ea avù pe această fată Ruxandra”"
+   }
+  ]
+ },
+ "person:IOANCALLIMACHI:birth": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Callimachi & Roxandra Ghika",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg24/fg24_068.html",
+    "locator": "«Father Prince Ioan Teodor (Teodor) Callimachi of Moldavia (1690-1780)»",
+    "locatorEn": "“Father Prince Ioan Teodor (Teodor) Callimachi of Moldavia (1690-1780)”"
+   }
+  ]
+ },
+ "person:IOANCALLIMACHI:death": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Callimachi & Roxandra Ghika",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg24/fg24_068.html",
+    "locator": "«Father Prince Ioan Teodor (Teodor) Callimachi of Moldavia (1690-1780)»",
+    "locatorEn": "“Father Prince Ioan Teodor (Teodor) Callimachi of Moldavia (1690-1780)”"
+   }
+  ]
+ },
+ "person:IOANCALLIMACHI:government:Moldavia:1758:1761:Voivoda": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Treccani · Enciclopedia Italiana, «Callimachi»",
+    "titleEn": "Treccani · Enciclopedia Italiana, “Callimachi”",
+    "url": "https://www.treccani.it/enciclopedia/callimachi_%28Enciclopedia-Italiana%29/",
+    "locator": "«ottenne nell'agosto 1758 il titolo di principe di Moldavia» «Nel giugno 1761»",
+    "locatorEn": "“ottenne nell'agosto 1758 il titolo di principe di Moldavia” “Nel giugno 1761”"
+   }
+  ]
+ },
+ "person:ALEJCALLIMACHI:birth": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Callimachi & Roxandra Ghika",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg24/fg24_068.html",
+    "locator": "«Birth 1737, Constantinople, Turkey Death 12 Dec 1821»",
+    "locatorEn": "“Birth 1737, Constantinople, Turkey Death 12 Dec 1821”"
+   }
+  ]
+ },
+ "person:ALEJCALLIMACHI:death": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Callimachi & Roxandra Ghika",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg24/fg24_068.html",
+    "locator": "«Birth 1737, Constantinople, Turkey Death 12 Dec 1821»",
+    "locatorEn": "“Birth 1737, Constantinople, Turkey Death 12 Dec 1821”"
+   }
+  ]
+ },
+ "person:ALEJCALLIMACHI:father": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Callimachi & Roxandra Ghika",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg24/fg24_068.html",
+    "locator": "«Father Prince Ioan Teodor (Teodor) Callimachi of Moldavia (1690-1780)»",
+    "locatorEn": "“Father Prince Ioan Teodor (Teodor) Callimachi of Moldavia (1690-1780)”"
+   }
+  ]
+ },
+ "person:ALEJCALLIMACHI:government:Moldavia:1795:1799:Voivoda": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Treccani · Enciclopedia Italiana, «Callimachi»",
+    "titleEn": "Treccani · Enciclopedia Italiana, “Callimachi”",
+    "url": "https://www.treccani.it/enciclopedia/callimachi_%28Enciclopedia-Italiana%29/",
+    "locator": "«nel maggio 1795, alla dignità del padre e del fratello» «Deposto nel marzo 1799»",
+    "locatorEn": "“nel maggio 1795, alla dignità del padre e del fratello” “Deposto nel marzo 1799”"
+   }
+  ],
+  "dateSources": {
+   "desdeFecha": [
+    {
+     "title": "Treccani · Enciclopedia Italiana, «Callimachi»",
+     "titleEn": "Treccani · Enciclopedia Italiana, “Callimachi”",
+     "url": "https://www.treccani.it/enciclopedia/callimachi_%28Enciclopedia-Italiana%29/",
+     "locator": "«nel maggio 1795, alla dignità del padre e del fratello» «Deposto nel marzo 1799»",
+     "locatorEn": "“nel maggio 1795, alla dignità del padre e del fratello” “Deposto nel marzo 1799”"
+    }
+   ],
+   "hastaFecha": [
+    {
+     "title": "Treccani · Enciclopedia Italiana, «Callimachi»",
+     "titleEn": "Treccani · Enciclopedia Italiana, “Callimachi”",
+     "url": "https://www.treccani.it/enciclopedia/callimachi_%28Enciclopedia-Italiana%29/",
+     "locator": "«nel maggio 1795, alla dignità del padre e del fratello» «Deposto nel marzo 1799»",
+     "locatorEn": "“nel maggio 1795, alla dignità del padre e del fratello” “Deposto nel marzo 1799”"
+    }
+   ]
+  }
+ },
+ "person:ALEJCALLIMACHI:spouse:RUXGHICA": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Callimachi & Roxandra Ghika",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg24/fg24_068.html",
+    "locator": "«Spouse Roxandra (Scarlatos) Ghika» «Father Prince Scarlatos (Gregorios) Ghika Voda of Moldavia & Wallachia (1715-1766)»",
+    "locatorEn": "“Spouse Roxandra (Scarlatos) Ghika” “Father Prince Scarlatos (Gregorios) Ghika Voda of Moldavia & Wallachia (1715-1766)”"
+   },
+   {
+    "title": "N. Iorga · Viața lui Alexandru Vodă Callimachi",
+    "url": "https://archive.org/details/iorga-nicolae-viata-lui-alexandru-voda-callimachi",
+    "locator": "«Cu soţia sa cea de a doua, Eufrosina» «ea avù pe această fată Ruxandra»",
+    "locatorEn": "“Cu soţia sa cea de a doua, Eufrosina” “ea avù pe această fată Ruxandra”"
+   }
+  ]
+ },
+ "person:SCARLATCALLIMACHI:birth": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Callimachi & Roxandra Ghika",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg24/fg24_068.html",
+    "locator": "«Prince Scarlatos 'Charles' (Alexander) Callimachi of Moldavia + , 6C7R Birth 1773» «Death 12 Dec 1821, Bolu/Claudiopolis/Paphlagonia, Turkey Memo Or 16 Oct 1821 or 26 Oct 1821.»",
+    "locatorEn": "“Prince Scarlatos 'Charles' (Alexander) Callimachi of Moldavia + , 6C7R Birth 1773” “Death 12 Dec 1821, Bolu/Claudiopolis/Paphlagonia, Turkey Memo Or 16 Oct 1821 or 26 Oct 1821.”"
+   }
+  ]
+ },
+ "person:SCARLATCALLIMACHI:death": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Callimachi & Roxandra Ghika",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg24/fg24_068.html",
+    "locator": "«Prince Scarlatos 'Charles' (Alexander) Callimachi of Moldavia + , 6C7R Birth 1773» «Death 12 Dec 1821, Bolu/Claudiopolis/Paphlagonia, Turkey Memo Or 16 Oct 1821 or 26 Oct 1821.»",
+    "locatorEn": "“Prince Scarlatos 'Charles' (Alexander) Callimachi of Moldavia + , 6C7R Birth 1773” “Death 12 Dec 1821, Bolu/Claudiopolis/Paphlagonia, Turkey Memo Or 16 Oct 1821 or 26 Oct 1821.”"
+   }
+  ]
+ },
+ "person:SCARLATCALLIMACHI:father": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Callimachi & Roxandra Ghika",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg24/fg24_068.html",
+    "locator": "«Prince Scarlatos 'Charles' (Alexander) Callimachi of Moldavia + , 6C7R Birth 1773» «Death 12 Dec 1821, Bolu/Claudiopolis/Paphlagonia, Turkey Memo Or 16 Oct 1821 or 26 Oct 1821.»",
+    "locatorEn": "“Prince Scarlatos 'Charles' (Alexander) Callimachi of Moldavia + , 6C7R Birth 1773” “Death 12 Dec 1821, Bolu/Claudiopolis/Paphlagonia, Turkey Memo Or 16 Oct 1821 or 26 Oct 1821.”"
+   }
+  ]
+ },
+ "person:SCARLATCALLIMACHI:mother": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Alexander Callimachi & Roxandra Ghika",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg24/fg24_068.html",
+    "locator": "«Prince Scarlatos 'Charles' (Alexander) Callimachi of Moldavia + , 6C7R Birth 1773» «Death 12 Dec 1821, Bolu/Claudiopolis/Paphlagonia, Turkey Memo Or 16 Oct 1821 or 26 Oct 1821.»",
+    "locatorEn": "“Prince Scarlatos 'Charles' (Alexander) Callimachi of Moldavia + , 6C7R Birth 1773” “Death 12 Dec 1821, Bolu/Claudiopolis/Paphlagonia, Turkey Memo Or 16 Oct 1821 or 26 Oct 1821.”"
+   }
+  ]
+ },
+ "person:SCARLATCALLIMACHI:government:Moldavia:1812:1819:Voivoda": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Treccani · Enciclopedia Italiana, «Callimachi»",
+    "titleEn": "Treccani · Enciclopedia Italiana, “Callimachi”",
+    "url": "https://www.treccani.it/enciclopedia/callimachi_%28Enciclopedia-Italiana%29/",
+    "locator": "«Nel 1812 ottenne per sei anni la Moldavia»",
+    "locatorEn": "“Nel 1812 ottenne per sei anni la Moldavia”"
+   },
+   {
+    "title": "N. Iorga · Viața lui Alexandru Vodă Callimachi",
+    "url": "https://archive.org/details/iorga-nicolae-viata-lui-alexandru-voda-callimachi",
+    "locator": "«Scarlat Vodă, mazilit din Moldova la 1819»",
+    "locatorEn": "“Scarlat Vodă, mazilit din Moldova la 1819”"
+   }
+  ]
+ },
+ "person:ALEXANDRUCOCONUL:spouse:RUXBEGLITZI": {
+  "reviewedAt": "2027-01-02",
+  "editor": "El Árbol de Europa",
+  "certainty": "documented",
+  "sources": [
+   {
+    "title": "Christopher Long · Family Group Sheet, Nicolaos Mavrogordato & Ruxandra Beglitzi",
+    "url": "https://www.christopherlong.co.uk/gen/relationsgen/fg02/fg02_362.html",
+    "locator": "«Other spouses Prince Alexandru Coconul lll» «the brilliant and knowledgable widow of Alexandru lll Coconul»",
+    "locatorEn": "“Other spouses Prince Alexandru Coconul lll” “the brilliant and knowledgable widow of Alexandru lll Coconul”"
+   }
+  ]
+ }
+}
