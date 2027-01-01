@@ -545,5 +545,244 @@ export const PORTRAITS_CAPETIANS_EN={
     "fecha": "First half of the 17th century",
     "alt": "Henry II of Orléans with a moustache, brown hair and a gold-embroidered doublet",
     "derechos": "Public domain"
+  },
+  "ALMIRANTEBORBON": {
+    "tipo": "Later portrait",
+    "obra": "Louis of Bourbon, count of Roussillon",
+    "autor": "Unknown painter",
+    "fecha": "18th century",
+    "alt": "The Admiral of Bourbon with fair hair, wearing the arms of Bourbon",
+    "nota": "An idealised image painted some three centuries after his death.",
+    "derechos": "Public domain"
+  },
+  "JUANOBISPOPUY": {
+    "tipo": "Early drawing",
+    "obra": "John of Bourbon, abbot of Cluny",
+    "autor": "Unknown draughtsman",
+    "fecha": "Date uncertain",
+    "alt": "Pen drawing of a standing abbot with mitre, cope and crozier",
+    "nota": "It bears his name, but it is not known when it was drawn.",
+    "derechos": "Public domain"
+  },
+  "FRANSAINTPOL": {
+    "tipo": "Contemporary portrait",
+    "obra": "Francis of Bourbon, count of Saint-Pol",
+    "autor": "Workshop of François Clouet",
+    "fecha": "About 1540",
+    "alt": "Drawing of the count of Saint-Pol with a dark beard and a tilted cap",
+    "derechos": "Public domain"
+  },
+  "CARDENALVENDOME1493": {
+    "tipo": "Contemporary portrait",
+    "obra": "Louis of Bourbon, cardinal of Vendôme",
+    "autor": "Jean Clouet",
+    "fecha": "About 1530",
+    "alt": "Drawing of the broad-faced cardinal wearing a cap",
+    "derechos": "Public domain"
+  },
+  "LUISDUQUEMONTP": {
+    "tipo": "Contemporary portrait",
+    "obra": "Louis of Bourbon, duke of Montpensier",
+    "autor": "School of François Clouet",
+    "fecha": "About 1558",
+    "alt": "Drawing of the duke of Montpensier with a short beard, a cap and a small ruff",
+    "derechos": "Public domain"
+  },
+  "JACQUELINELONGWY": {
+    "tipo": "Contemporary portrait",
+    "obra": "Jacqueline de Longwy",
+    "autor": "François Clouet",
+    "fecha": "About 1556",
+    "alt": "Drawing of Jacqueline de Longwy in a coif and a high collar",
+    "derechos": "Public domain"
+  },
+  "FRANDUQUEMONTP": {
+    "tipo": "Later portrait",
+    "obra": "Francis of Bourbon, duke of Montpensier",
+    "autor": "Attributed to Thierry Bellangé",
+    "fecha": "About 1628",
+    "alt": "Drawing of Francis of Bourbon with short hair and a large ruff",
+    "nota": "Drawn more than thirty years after his death.",
+    "derechos": "Public domain"
+  },
+  "ENRMONTPENSIER": {
+    "tipo": "Later engraving",
+    "obra": "Henry of Bourbon, duke of Montpensier",
+    "autor": "Unknown engraver",
+    "fecha": "Date uncertain",
+    "alt": "Engraving of Henry of Bourbon with a moustache, a goatee and the collar of the Holy Spirit",
+    "nota": "The inscription already records his death.",
+    "derechos": "Public domain"
+  },
+  "ENRCATJOYEUSE": {
+    "tipo": "Contemporary portrait",
+    "obra": "Henriette Catherine de Joyeuse",
+    "autor": "Unknown painter",
+    "fecha": "17th century",
+    "alt": "Henriette Catherine de Joyeuse with dark curls, a pearl necklace and a red bow",
+    "derechos": "Public domain"
+  },
+  "CARLOSGUISA1571": {
+    "tipo": "Contemporary portrait",
+    "obra": "Charles of Lorraine, duke of Guise",
+    "autor": "Justus Sustermans",
+    "fecha": "1632–1638",
+    "alt": "The duke of Guise with curly hair, in armour with a lace collar and a white sash",
+    "derechos": "Public domain"
+  },
+  "ENRROBERTOMARCK": {
+    "tipo": "Contemporary portrait",
+    "obra": "Henri Robert de la Marck",
+    "autor": "Workshop of François Clouet",
+    "fecha": "About 1560",
+    "alt": "Drawing of the young Henri Robert de la Marck in a feathered cap",
+    "derechos": "Public domain"
+  },
+  "PHILIPPAMONTESPEDON": {
+    "tipo": "Contemporary portrait",
+    "obra": "Philippa de Montespedon (Paris, Bibliothèque nationale de France)",
+    "autor": "Anonyme Lécurieux",
+    "fecha": "1574",
+    "alt": "Drawing of Philippa de Montespedon with a veil, a ruff and a chain",
+    "derechos": "Public domain"
+  },
+  "FRAN1NEVERS": {
+    "tipo": "Contemporary portrait",
+    "obra": "Francis I, duke of Nevers",
+    "autor": "Workshop of François Clouet",
+    "fecha": "Mid-16th century",
+    "alt": "Drawing of the duke of Nevers with a greying beard, a cap and a fur-lined gown",
+    "derechos": "Public domain"
+  },
+  "ENRIQUETACLEVES": {
+    "tipo": "Contemporary portrait",
+    "obra": "Henriette of Cleves, duchess of Nevers",
+    "autor": "Attributed to François Clouet",
+    "fecha": "Second half of the 16th century",
+    "alt": "Henriette of Cleves with fair curls, a plumed hat and a ruff",
+    "derechos": "Public domain"
+  },
+  "CATALINACLEVESGUISA": {
+    "tipo": "Contemporary portrait",
+    "obra": "Catherine of Cleves, duchess of Guise",
+    "autor": "Unknown painter",
+    "fecha": "16th–17th century",
+    "alt": "Catherine of Cleves with a large open lace collar and a jewelled black gown",
+    "derechos": "Public domain"
+  },
+  "MARIABORBVEND": {
+    "tipo": "Contemporary portrait",
+    "obra": "Marie of Bourbon-Vendôme",
+    "autor": "Jean Clouet",
+    "fecha": "Before 1538",
+    "alt": "Drawing of Marie of Bourbon-Vendôme with a long hood and a necklace",
+    "derechos": "Public domain"
+  },
+  "CATALINAENRELBEUF": {
+    "tipo": "Contemporary engraving",
+    "obra": "Catherine Henriette of Bourbon, duchess of Elbeuf",
+    "autor": "Jean Frosne, after Vary",
+    "fecha": "1659",
+    "alt": "Engraving of the elderly duchess of Elbeuf in a widow’s veil and a wide collar",
+    "derechos": "Public domain"
+  },
+  "JACQUELINEBUEIL": {
+    "tipo": "Early portrait",
+    "obra": "Jacqueline de Bueil, countess of Moret (château de Bussy-Rabutin)",
+    "autor": "Unknown painter",
+    "fecha": "17th century",
+    "alt": "Jacqueline de Bueil with her hair up, a pearl necklace and an open lace collar",
+    "derechos": "Public domain"
+  },
+  "ANTONIOMORET": {
+    "tipo": "Contemporary portrait",
+    "obra": "Antoine of Bourbon, count of Moret",
+    "autor": "Daniel Dumonstier",
+    "fecha": "1630",
+    "alt": "Drawing of the count of Moret with curly hair, a moustache and a goatee",
+    "derechos": "Public domain"
+  },
+  "MARIATERESAFRA1667": {
+    "tipo": "Contemporary portrait",
+    "obra": "Marie Thérèse of France (Madrid, Museo del Prado)",
+    "autor": "Jean Nocret",
+    "fecha": "1670",
+    "alt": "Marie Thérèse of France, aged three, in a red and grey dress with a lemon in her hand",
+    "derechos": "Public domain"
+  },
+  "MADEMOISELLETOURS": {
+    "tipo": "Portrait of disputed identity",
+    "obra": "Girl blowing soap bubbles (Versailles)",
+    "autor": "Pierre Mignard",
+    "fecha": "1681–1682",
+    "alt": "Seated girl in a golden dress blowing soap bubbles beside a dog",
+    "nota": "She is usually identified as the sitter, though other names have been proposed.",
+    "derechos": "Public domain"
+  },
+  "MADEMOISELLEMAINE": {
+    "tipo": "Contemporary portrait",
+    "obra": "Mademoiselle du Maine",
+    "autor": "Circle of Jean-Marc Nattier",
+    "fecha": "First half of the 18th century",
+    "alt": "Mademoiselle du Maine with powdered hair, flowers and an ermine cloak",
+    "derechos": "Public domain"
+  },
+  "ABATEBORBON": {
+    "tipo": "Engraving, probable identity",
+    "obra": "The abbé de Bourbon",
+    "autor": "Unknown engraver",
+    "fecha": "18th century",
+    "alt": "Engraving of a young cleric with a short wig and bands",
+    "nota": "The caption only reads “Abbé Bourbon”; the identification is probable.",
+    "derechos": "Public domain"
+  },
+  "ABADESACHELLES": {
+    "tipo": "Contemporary portrait",
+    "obra": "Louise Adélaïde of Orléans, abbess of Chelles",
+    "autor": "Pierre Gobert",
+    "fecha": "About 1730",
+    "alt": "Louise Adélaïde of Orléans in a black habit, a white wimple and a pectoral cross",
+    "derechos": "Public domain"
+  },
+  "FELIPAANGELICASEGUR": {
+    "tipo": "Contemporary portrait",
+    "obra": "The countess of Ségur and her grandson (detail)",
+    "autor": "Carmontelle",
+    "fecha": "About 1760–1770",
+    "alt": "The elderly countess of Ségur seated in profile with a cat on her lap",
+    "derechos": "Public domain"
+  },
+  "MADEMOISELLECLERMONT": {
+    "tipo": "Later copy",
+    "obra": "Mademoiselle de Clermont (Versailles)",
+    "autor": "Aimée Brune-Pagès, after Jean-Marc Nattier",
+    "fecha": "1837, after a painting of 1729",
+    "alt": "Mademoiselle de Clermont with dark hair pinned up, a white gown and a blue mantle",
+    "nota": "A copy of a painting made in the princess’s lifetime.",
+    "derechos": "Public domain"
+  },
+  "MADEMOISELLESENS": {
+    "tipo": "Contemporary portrait",
+    "obra": "Élisabeth Alexandrine of Bourbon-Condé, Mademoiselle de Sens",
+    "autor": "After Jean-Marc Nattier",
+    "fecha": "About 1740–1775",
+    "alt": "Mademoiselle de Sens with pearls, a closed fan and an ermine-lined blue mantle with fleurs-de-lis",
+    "derechos": "Public domain"
+  },
+  "LUISAADELAIDACONTI": {
+    "tipo": "Contemporary portrait",
+    "obra": "Louise Adélaïde of Bourbon-Conti",
+    "autor": "Pierre Gobert",
+    "fecha": "1710",
+    "alt": "Louise Adélaïde of Bourbon-Conti with powdered hair, a silver gown with gold tassels and a mask in her hand",
+    "derechos": "Public domain"
+  },
+  "ANAMONTAFIE": {
+    "tipo": "Contemporary portrait",
+    "obra": "Anne de Montafié, countess of Soissons",
+    "autor": "Daniel Dumonstier",
+    "fecha": "17th century",
+    "alt": "Drawing of the countess of Soissons with curls, a dark headdress and a large open collar",
+    "derechos": "Public domain"
   }
 };

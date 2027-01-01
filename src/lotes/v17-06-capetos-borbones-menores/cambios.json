@@ -1,0 +1,262 @@
+{
+ "GUY7FOREZ": {
+  "conyuges": [
+   "JUANABORBFOREZ"
+  ]
+ },
+ "PEDRO1CAST": {
+  "conyuges": [
+   "BLANCABORBCAST"
+  ]
+ },
+ "MARIAESTOUTEVILLE": {
+  "documentacion": {
+   "fechas": {
+    "nac": {
+     "tipo": "precisa",
+     "valor": "1539-05-30",
+     "calendario": "juliano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Foundation for Medieval Genealogy · MedLands, Vendôme",
+       "url": "https://fmg.ac/Projects/MedLands/vendome.htm",
+       "locator": "«MARIE de Bourbon (La Fère en Picardie 30 May 1539-Pontoise 7 Apr 1601, bur Vallemont).» «François & his wife had two children:»",
+       "locatorEn": "“MARIE de Bourbon (La Fère en Picardie 30 May 1539-Pontoise 7 Apr 1601, bur Vallemont).” “François & his wife had two children:”"
+      }
+     ]
+    },
+    "muer": {
+     "tipo": "precisa",
+     "valor": "1601-04-07",
+     "calendario": "gregoriano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Foundation for Medieval Genealogy · MedLands, Vendôme",
+       "url": "https://fmg.ac/Projects/MedLands/vendome.htm",
+       "locator": "«MARIE de Bourbon (La Fère en Picardie 30 May 1539-Pontoise 7 Apr 1601, bur Vallemont).» «François & his wife had two children:»",
+       "locatorEn": "“MARIE de Bourbon (La Fère en Picardie 30 May 1539-Pontoise 7 Apr 1601, bur Vallemont).” “François & his wife had two children:”"
+      }
+     ]
+    }
+   }
+  },
+  "padre": "FRANSAINTPOL",
+  "madre": "ADRIANAESTOUTEVILLE",
+  "muer": 1601,
+  "conyuges": [
+   "JUANENGHIEN",
+   "LEONORLONGUEV",
+   "FRAN1NEVERS"
+  ]
+ },
+ "CHARLOTTEBOURBONORANGE": {
+  "documentacion": {
+   "fechas": {
+    "muer": {
+     "tipo": "precisa",
+     "valor": "1582-05-06",
+     "calendario": "juliano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Foundation for Medieval Genealogy · MedLands, Vendôme",
+       "url": "https://fmg.ac/Projects/MedLands/vendome.htm",
+       "locator": "«CHARLOTTE de Bourbon (-Antwerp 6 May 1582, bur Antwerp, church of Notre-Dame). Abbess of Jouarre 1571.»",
+       "locatorEn": "“CHARLOTTE de Bourbon (-Antwerp 6 May 1582, bur Antwerp, church of Notre-Dame). Abbess of Jouarre 1571.”"
+      }
+     ]
+    }
+   }
+  },
+  "padre": "LUISDUQUEMONTP",
+  "madre": "JACQUELINELONGWY"
+ },
+ "MARIAMONTPENSIER": {
+  "documentacion": {
+   "fechas": {
+    "nac": {
+     "tipo": "precisa",
+     "valor": "1605-10-15",
+     "calendario": "gregoriano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Foundation for Medieval Genealogy · MedLands, Vendôme",
+       "url": "https://fmg.ac/Projects/MedLands/vendome.htm",
+       "locator": "«MARIE de Bourbon (Château de Gaillon en Normandie 15 Oct 1605-Paris, Château du Louvre 4 Jun 1627, bur église de l'Abbaye royale de Saint-Denis).»",
+       "locatorEn": "“MARIE de Bourbon (Château de Gaillon en Normandie 15 Oct 1605-Paris, Château du Louvre 4 Jun 1627, bur église de l'Abbaye royale de Saint-Denis).”"
+      }
+     ]
+    },
+    "muer": {
+     "tipo": "precisa",
+     "valor": "1627-06-04",
+     "calendario": "gregoriano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Foundation for Medieval Genealogy · MedLands, Vendôme",
+       "url": "https://fmg.ac/Projects/MedLands/vendome.htm",
+       "locator": "«MARIE de Bourbon (Château de Gaillon en Normandie 15 Oct 1605-Paris, Château du Louvre 4 Jun 1627, bur église de l'Abbaye royale de Saint-Denis).»",
+       "locatorEn": "“MARIE de Bourbon (Château de Gaillon en Normandie 15 Oct 1605-Paris, Château du Louvre 4 Jun 1627, bur église de l'Abbaye royale de Saint-Denis).”"
+      }
+     ]
+    }
+   }
+  },
+  "padre": "ENRMONTPENSIER",
+  "madre": "ENRCATJOYEUSE",
+  "nac": 1605,
+  "muer": 1627
+ },
+ "MARGBORBNEVERS": {
+  "conyuges": [
+   "FRAN1NEVERS"
+  ]
+ },
+ "MARIACLEVESCONDE": {
+  "documentacion": {
+   "fechas": {
+    "muer": {
+     "tipo": "precisa",
+     "valor": "1574-10-30",
+     "calendario": "juliano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Foundation for Medieval Genealogy · MedLands, Nevers",
+       "url": "https://fmg.ac/Projects/MedLands/burgdnevers.htm",
+       "locator": "«MARIE (1553-Paris 30 Oct 1574, Nevers, église dees Récollets).»",
+       "locatorEn": "“MARIE (1553-Paris 30 Oct 1574, Nevers, église dees Récollets).”"
+      }
+     ]
+    }
+   }
+  },
+  "padre": "FRAN1NEVERS",
+  "dinastia": "La Marck"
+ },
+ "LUDOVICOGONZAGANEVERS": {
+  "conyuges": [
+   "ENRIQUETACLEVES"
+  ]
+ },
+ "CATALINAGONZLONG": {
+  "madre": "ENRIQUETACLEVES"
+ },
+ "CARLOS1GONZAGANEVERS": {
+  "documentacion": {
+   "fechas": {
+    "nac": {
+     "tipo": "precisa",
+     "valor": "1580-05-06",
+     "calendario": "juliano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Foundation for Medieval Genealogy · MedLands, Nevers",
+       "url": "https://fmg.ac/Projects/MedLands/burgdnevers.htm",
+       "locator": "«CHARLES de Nevers (6 May 1580-21 Sep 1637). He succeeded his father in 1595 as Duc de Nevers»",
+       "locatorEn": "“CHARLES de Nevers (6 May 1580-21 Sep 1637). He succeeded his father in 1595 as Duc de Nevers”"
+      }
+     ]
+    }
+   }
+  },
+  "madre": "ENRIQUETACLEVES",
+  "nac": 1580
+ },
+ "HENRI1GUISE": {
+  "conyuges": [
+   "CATALINACLEVESGUISA"
+  ]
+ },
+ "LUISAMARGGUISA": {
+  "madre": "CATALINACLEVESGUISA"
+ },
+ "CARLOSSOISSONS": {
+  "conyuges": [
+   "ANAMONTAFIE"
+  ]
+ },
+ "LUISABORBSOISSONS": {
+  "madre": "ANAMONTAFIE"
+ },
+ "MARIABORBONSOISSONS": {
+  "documentacion": {
+   "fechas": {
+    "nac": {
+     "tipo": "precisa",
+     "valor": "1606-05-03",
+     "calendario": "gregoriano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+       "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+       "locator": "«MARIE de Bourbon, daughter of CHARLES de Bourbon Comte de Soissons et de Dreux & his wife Anne Comtesse de Montafié Dame de Bonnétable et de Lucé (Paris 3 May 1606-Paris 3 Jun 1692, bur Paris Saint-Sulpice).»",
+       "locatorEn": "“MARIE de Bourbon, daughter of CHARLES de Bourbon Comte de Soissons et de Dreux & his wife Anne Comtesse de Montafié Dame de Bonnétable et de Lucé (Paris 3 May 1606-Paris 3 Jun 1692, bur Paris Saint-Sulpice).”"
+      }
+     ]
+    },
+    "muer": {
+     "tipo": "precisa",
+     "valor": "1692-06-03",
+     "calendario": "gregoriano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Foundation for Medieval Genealogy · MedLands, Savoy",
+       "url": "https://fmg.ac/Projects/MedLands/SAVOY.htm",
+       "locator": "«MARIE de Bourbon, daughter of CHARLES de Bourbon Comte de Soissons et de Dreux & his wife Anne Comtesse de Montafié Dame de Bonnétable et de Lucé (Paris 3 May 1606-Paris 3 Jun 1692, bur Paris Saint-Sulpice).»",
+       "locatorEn": "“MARIE de Bourbon, daughter of CHARLES de Bourbon Comte de Soissons et de Dreux & his wife Anne Comtesse de Montafié Dame de Bonnétable et de Lucé (Paris 3 May 1606-Paris 3 Jun 1692, bur Paris Saint-Sulpice).”"
+      }
+     ]
+    }
+   }
+  },
+  "madre": "ANAMONTAFIE",
+  "nac": 1606,
+  "muer": 1692,
+  "padre": "CARLOSSOISSONS"
+ },
+ "MARIABORBON": {
+  "padre": "LUIS1BOR",
+  "madre": "MARIAAVES"
+ },
+ "BONABORBONSAB": {
+  "padre": "PEDRO1BOR",
+  "madre": "ISABVAL2"
+ },
+ "ANABORBMARCH": {
+  "padre": "JUAN1MARCH",
+  "madre": "CATALINAVENDOME",
+  "muer": 1408
+ },
+ "BLANCHECLERMONT": {
+  "aliases": [
+   "Blanche de Clermont",
+   "Blanche of Clermont"
+  ]
+ }
+}
