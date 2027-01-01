@@ -33,7 +33,7 @@ test('todos los reyes portugueses registrados tienen retrato y crédito inglés'
 test('las colecciones son opcionales y admiten historias compartidas', () => {
   const groups = collectionGroups(HISTORIAS);
   assert.deepEqual(groups.map(c=>c.id),['cruzadas','cultura-popular','herencias-conflictivas','dinastias','companias-libres','corte-y-poder','fronteras-en-guerra','imperio-y-fe']);
-  assert.equal(groups[0].stories.length,7);assert.equal(groups[1].stories.length,5);
+  assert.equal(groups[0].stories.length,8);assert.equal(groups[1].stories.length,5);
   assert.deepEqual(storyCollections('balduino-saladino'),['cruzadas','cultura-popular']);
   assert.deepEqual(storyCollections('borgona'),['herencias-conflictivas']);
   assert.deepEqual(groups[2].stories.map(s=>s.id).sort(),['europa-sin-herederos','mohacs-caida-buda','habsburgo-capetos','iberia','ultimo-austria','estuardo-hannover','leonor-aquitania','visconti-sforza','borgona','corona-demasiado-grande','dos-coronas-dos-hijas','dos-rosas','federico-emperador-excomulgado','mindaugas-jogaila','napoles-corona-disputada','reino-partido-dos'].sort());

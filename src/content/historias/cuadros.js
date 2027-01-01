@@ -579,5 +579,25 @@ export const CUADROS = {
       "date": "1917",
       "license": "Public domain"
     }
+  },
+  "atleta-de-cristo": {
+    "src": "/historias-img/atleta-de-cristo.webp",
+    "srcSet": "/historias-img/atleta-de-cristo-800.webp 800w, /historias-img/atleta-de-cristo.webp 960w",
+    "width": 960,
+    "height": 1397,
+    "source": "https://commons.wikimedia.org/wiki/File:Constantin_Lecca_-_Stefan_cel_Mare.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "es": {
+      "title": "Esteban el Grande",
+      "artist": "Constantin Lecca",
+      "date": "Siglo XIX",
+      "license": "Dominio público"
+    },
+    "en": {
+      "title": "Stephen the Great",
+      "artist": "Constantin Lecca",
+      "date": "19th century",
+      "license": "Public domain"
+    }
   }
 };

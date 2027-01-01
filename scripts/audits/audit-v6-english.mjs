@@ -1,5 +1,6 @@
 import {HISTORIAS} from '../../src/data/historias.js';
 import {STORIES_V10_ES} from '../../src/data/historiasV10.js';
+import {STORIES_V17_ES} from '../../src/data/historiasV17.js';
 import fs from 'node:fs/promises';
 import {V6_DYNASTIES,V6_PEOPLE,V6_READY,V6_STATUSES,V6_STORIES,V6_TERRITORIES} from '../../src/features/english/v6/index.js';
 import {COMPLETE_ENGLISH_PROFILES} from '../../src/features/english/fullProfiles.js';
@@ -68,10 +69,10 @@ if(V6_DYNASTIES.length!==493)errors.push(`pending dynasties total: ${V6_DYNASTIE
 if(V6_TERRITORIES.length!==1036)errors.push(`pending territories total: ${V6_TERRITORIES.length}/1036`);
 // 6.1.2: ten dynasty stories.
 // 6.1.3: six more stories.
-const v10Ids=new Set(STORIES_V10_ES.map(s=>s.id));
+const v10Ids=new Set([...STORIES_V10_ES,...STORIES_V17_ES].map(s=>s.id));
 const legacy=Object.keys(V6_STORIES).filter(id=>!v10Ids.has(id));
 if(legacy.length!==57)errors.push(`legacy story entries total: ${legacy.length}/57`);
-for(const s of STORIES_V10_ES){
+for(const s of [...STORIES_V10_ES,...STORIES_V17_ES]){
   if(V6_STORIES[s.id]?.content?.pasos?.length!==s.pasos.length)errors.push(`Missing V10 chapters for ${s.id}`);
 }
 if(Object.keys(COMPLETE_ENGLISH_PROFILES).length!==PERSONAS.length)errors.push(`complete people total: ${Object.keys(COMPLETE_ENGLISH_PROFILES).length}/${PERSONAS.length}`);

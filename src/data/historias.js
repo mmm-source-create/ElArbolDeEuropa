@@ -3,6 +3,7 @@ import {STORIES_607_ES} from './historias607.js';
 import {STORIES_612_ES} from './historias612.js';
 import {STORIES_613_ES} from './historias613.js';
 import {STORIES_V10_ES} from './historiasV10.js';
+import {STORIES_V17_ES} from './historiasV17.js';
 import {STORIES_751_ES} from './historias751.js';
 import {applyStoryFocus607} from './storyFocus607.js';
 import {STORIES_605_ES} from './historias605.js';
@@ -4768,6 +4769,7 @@ const HISTORIAS_EXISTENTES = [
   }
 ];
 const HISTORIAS_BASE = [
+  ...STORIES_V17_ES,
   ...STORIES_V10_ES,
   ...STORIES_751_ES,
   ...STORIES_613_ES,
