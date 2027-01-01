@@ -12,6 +12,7 @@ Están los diecinueve duques y duquesas de Alba, del primero, de 1472, al actual
 - **De los Toledo a los Fitz-James Stuart:** la línea del duque de Berwick, hijo de Jacobo II de Inglaterra y vencedor en Almansa, explica por qué el ducado cambió de apellido en 1802.
 - **Nápoles y Florencia:** Leonor de Toledo, duquesa de Florencia, tiene ya padres: el virrey Pedro Álvarez de Toledo y María Osorio Pimentel.
 - **Alba de Tormes:** página propia con la lista de condes y duques, y páginas para las casas de Silva y de Fitz-James Stuart.
+- **Retratos:** la duquesa de blanco de Goya, María Teresa de Silva y Palafox y el decimoséptimo duque, Jacobo Fitz-James Stuart y Falcó.
 
 ## English
 
@@ -22,3 +23,4 @@ All nineteen dukes and duchesses of Alba are here, from the first, in 1472, to t
 - **From the Toledos to the Fitz-James Stuarts:** the line of the duke of Berwick, son of James II of England and victor at Almansa, explains why the duchy changed surname in 1802.
 - **Naples and Florence:** Eleanor of Toledo, duchess of Florence, now has parents: the viceroy Pedro Álvarez de Toledo and María Osorio Pimentel.
 - **Alba de Tormes:** its own page with the list of counts and dukes, and pages for the houses of Silva and Fitz-James Stuart.
+- **Portraits:** Goya’s White Duchess, María Teresa de Silva y Palafox and the seventeenth duke, Jacobo Fitz-James Stuart y Falcó.
