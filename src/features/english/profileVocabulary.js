@@ -1,7 +1,7 @@
 import {PRE_V10_NOTES} from './preV10Notes.js';
 import DATE_NOTES_830 from '../../content/v830/dateNotes.json' with {type:'json'};
 import DATE_NOTES_860 from '../../content/v860/dateNotes.json' with {type:'json'};
-import {LOTE_NOTAS_FECHAS} from '../../lotes/index.js';
+import {LOTE_NOTAS_FECHAS} from '../../lotes/notasFechas.js';
 import {LABELS_651,NOTES_651} from './vocabulary651.js';
 import {LABELS_652,NOTES_652} from './vocabulary652.js';
 import {LABELS_653,NOTES_653} from './vocabulary653.js';
