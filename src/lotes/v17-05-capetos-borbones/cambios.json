@@ -1,0 +1,147 @@
+{
+ "FRANCISCAALENCON": {
+  "conyuges": [
+   "CARLOSVENDOME",
+   "FRAN2LONGUEV"
+  ]
+ },
+ "MARIAGUISA": {
+  "conyuges": [
+   "JACOBO5ESCOCIA",
+   "LUIS2LONGUEV"
+  ]
+ },
+ "LUIS1CONDE": {
+  "conyuges": [
+   "FRANCISCALONGUEV",
+   "LEONORROYE"
+  ]
+ },
+ "ENRIQUE2LORENA": {
+  "conyuges": [
+   "MARGGONZAGALOR",
+   "CATALINABORBBAR"
+  ]
+ },
+ "PHILIPWILLIAMORANGE": {
+  "conyuges": [
+   "LEONORCONDEORANGE"
+  ]
+ },
+ "GASTONORLEANS": {
+  "conyuges": [
+   "MARGLORENA",
+   "MARIAMONTPENSIER"
+  ]
+ },
+ "CARLOSEMANUEL2SAB": {
+  "conyuges": [
+   "MARIAJUANANEMOURS",
+   "FRANCISCAMAGDORL"
+  ]
+ },
+ "CARLOS2ESP": {
+  "conyuges": [
+   "MARIANANEOBURG",
+   "MARIALUISAORLESP"
+  ]
+ },
+ "FELIPE2ORLEANS": {
+  "conyuges": [
+   "FRANCISCAMARIABORB"
+  ]
+ },
+ "LUISAISABELORL": {
+  "madre": "FRANCISCAMARIABORB",
+  "padre": "FELIPE2ORLEANS"
+ },
+ "FRANCESCO3ESTE": {
+  "conyuges": [
+   "CARLOTAAGLAE"
+  ]
+ },
+ "LUIS14FRA": {
+  "conyuges": [
+   "MARIATERESAESP",
+   "MAINTENON"
+  ]
+ },
+ "ISABELVENDOMENEM": {
+  "documentacion": {
+   "fechas": {
+    "muer": {
+     "tipo": "precisa",
+     "valor": "1664-05-19",
+     "calendario": "gregoriano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Foundation for Medieval Genealogy · MedLands, Kings of France (Capet)",
+       "url": "https://fmg.ac/Projects/MedLands/CAPET.htm",
+       "locator": "«ELISABETH de Vendôme (Paris Aug 1614-Paris 19 May 1664, bur convent of the Filles de Sainte-Marie de la rue Saint-Antoine Paris).»",
+       "locatorEn": "“ELISABETH de Vendôme (Paris Aug 1614-Paris 19 May 1664, bur convent of the Filles de Sainte-Marie de la rue Saint-Antoine Paris).”"
+      }
+     ]
+    }
+   }
+  },
+  "nac": 1614,
+  "muer": 1664
+ },
+ "CARLOSAMADEONEMOURS": {
+  "documentacion": {
+   "fechas": {
+    "muer": {
+     "tipo": "precisa",
+     "valor": "1652-07-30",
+     "calendario": "juliano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Dizionario Biografico degli Italiani — «Maria Giovanna Battista di Savoia Nemours»",
+       "url": "https://www.treccani.it/enciclopedia/maria-giovanna-battista-di-savoia-nemours-duchessa-di-savoia_(Dizionario-Biografico)/",
+       "locator": "«Il 30 luglio 1652 il padre e lo zio, Francesco di Vendôme duca di Beaufort, si sfidarono a duello.» «Il duca di Nemours restò ucciso»",
+       "locatorEn": "“Il 30 luglio 1652 il padre e lo zio, Francesco di Vendôme duca di Beaufort, si sfidarono a duello.” “Il duca di Nemours restò ucciso”"
+      }
+     ]
+    },
+    "nac": {
+     "tipo": "precisa",
+     "valor": "1624-04-12",
+     "calendario": "gregoriano",
+     "precision": "dia",
+     "certeza": "documentada",
+     "nota": "Fecha conservada en el calendario de la fuente citada.",
+     "fuentes": [
+      {
+       "title": "Foundation for Medieval Genealogy · MedLands, Kings of France (Capet)",
+       "url": "https://fmg.ac/Projects/MedLands/CAPET.htm",
+       "locator": "«m (contract Le Louvre, Paris 7 Jul 1643, Le Louvre 11 Jul 1643) CHARLES AMEDEE de Savoie Duc de Nemours, Duc d’Aumâle, son of HENRI de Savoie Duc de Nemours & his wife Anne d’Aumâle Duchesse d’Aumâle (Paris 12 Apr 1624-killed Paris 30 Jul 1652, bur Notre-Dame d’Annecy).»",
+       "locatorEn": "“m (contract Le Louvre, Paris 7 Jul 1643, Le Louvre 11 Jul 1643) CHARLES AMEDEE de Savoie Duc de Nemours, Duc d’Aumâle, son of HENRI de Savoie Duc de Nemours & his wife Anne d’Aumâle Duchesse d’Aumâle (Paris 12 Apr 1624-killed Paris 30 Jul 1652, bur Notre-Dame d’Annecy).”"
+      }
+     ]
+    }
+   }
+  },
+  "nac": 1624
+ },
+ "LUISDELFIN1661": {
+  "aliases": [
+   "Luis el Gran Delfín",
+   "Louis de France, le Grand Dauphin"
+  ]
+ },
+ "LUISDELFIN1729": {
+  "aliases": [
+   "Luis Fernando de Francia",
+   "Louis-Ferdinand de France"
+  ]
+ },
+ "HERCULES3ESTE": {
+  "madre": "CARLOTAAGLAE"
+ }
+}

@@ -72,6 +72,8 @@ import {CLAIM_TEXTS_621} from './claimTexts621.js';
 // Display translations only: canonical dynasty and territory keys stay intact.
 export const PROFILE_LABELS = {
   "Delfín": "Dauphin",
+  "Cardenal": "Cardinal",
+  "Gran prior": "Grand prior",
   "Delfín / Duque": "Dauphin / Duke",
   "Conde / Arzobispo": "Count / Archbishop",
   "Volinia": "Volhynia",
