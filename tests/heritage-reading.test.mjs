@@ -20,7 +20,7 @@ test('el orden dinástico incluye descendientes, excluye ascendientes y alianzas
 });
 test('Capeto cuenta sus ramas para ordenar sin alterar las personas asignadas a Borbón',()=>{
  const counts=dynastyOrderCounts(PERSONAS),direct=name=>PERSONAS.filter(p=>p.dinastia===name).length;
- assert.ok(counts.get('Capeto')>counts.get('Borbón'));assert.ok(counts.get('Borbón')>direct('Borbón'));assert.ok(counts.get('Anjou')>direct('Anjou'));assert.equal(direct('Capeto'),34); // Lote v17-08: se suma Juan Tristán, hijo de Luis IX.
+ assert.ok(counts.get('Capeto')>counts.get('Borbón'));assert.ok(counts.get('Borbón')>direct('Borbón'));assert.ok(counts.get('Anjou')>direct('Anjou'));assert.equal(direct('Capeto'),84); // Lote v17-09: se suman cincuenta hijos y nietos de los reyes de la línea directa.
 });
 test('Borgoña centra siete capítulos en Carlos (6.0.7: Federico III encabeza el de Tréveris) y termina en su biznieto; ambos relatos aprobados tienen seis capítulos',()=>{
  const story=HISTORIAS.find(s=>s.id==='borgona');assert.equal(story.pasos.length,17);assert.equal(story.pasos.filter(p=>p.persona==='CAR1BORG').length,7);assert.equal(story.pasos.at(-1).persona,'CARLOS5');assert.equal(story.pasos.some(p=>p.figura),false);assert.match(story.pasos.find(p=>p.anio===1477).texto,/cuerpo/);

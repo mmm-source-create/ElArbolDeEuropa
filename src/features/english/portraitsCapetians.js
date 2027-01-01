@@ -1266,5 +1266,178 @@ export const PORTRAITS_CAPETIANS_EN={
     "alt": "Queen Constance in a gold crown, a white veil and a grey mantle",
     "nota": "An idealised image made more than three centuries after her lifetime.",
     "derechos": "Public domain"
+  },
+  "DIANAPOITIERS": {
+    "tipo": "Contemporary portrait",
+    "obra": "Diane de Poitiers (Chantilly, Musée Condé, MN 202)",
+    "autor": "François Clouet",
+    "fecha": "About 1555",
+    "alt": "Chalk drawing of Diane de Poitiers in middle age, in a hood, a veil and a square-necked gown",
+    "derechos": "Public domain"
+  },
+  "DIANAFRANCIA": {
+    "tipo": "Contemporary portrait",
+    "obra": "Diane of France (Paris, Musée du Louvre, INV 3271)",
+    "autor": "Workshop of François Clouet",
+    "fecha": "1568",
+    "alt": "Diane of France in a black hood and a lace collar, with a black chain over a black and white gown",
+    "derechos": "Public domain"
+  },
+  "AGNESSOREL": {
+    "tipo": "Later portrait",
+    "obra": "Agnès Sorel (Florence, Uffizi, 3925 F)",
+    "autor": "Unknown draughtsman, after Jean Fouquet",
+    "fecha": "About 1526–1550",
+    "alt": "Drawing of the head of Agnès Sorel, with a high bare forehead, lowered eyes and her hair gathered up",
+    "nota": "A copy of a lost portrait by Fouquet.",
+    "derechos": "Public domain"
+  },
+  "CARLOSANGULEMA1573": {
+    "tipo": "Contemporary portrait",
+    "obra": "Charles of Valois, bastard of France (Amsterdam, Rijksmuseum, RP-P-1920-1337)",
+    "autor": "Remigius Hogenberg",
+    "fecha": "1580–1588",
+    "alt": "Engraving of Charles as a boy, with brushed-up hair, a large ruff and an embroidered doublet",
+    "derechos": "Public domain"
+  },
+  "FRANCISCOMONTMORENCY": {
+    "tipo": "Contemporary portrait",
+    "obra": "François de Montmorency (Boston, Museum of Fine Arts, 46.348)",
+    "autor": "School of François Clouet",
+    "fecha": "About 1557",
+    "alt": "Drawing of François de Montmorency with a short beard and a plumed cap",
+    "derechos": "Public domain"
+  },
+  "MARIETOUCHET": {
+    "tipo": "Contemporary portrait",
+    "obra": "Marie Touchet (Paris, Bibliothèque nationale de France)",
+    "autor": "François Quesnel",
+    "fecha": "About 1574",
+    "alt": "Drawing of the head of the young Marie Touchet, with her hair puffed up at the sides",
+    "derechos": "Public domain"
+  },
+  "CARLOTAFRA1516": {
+    "tipo": "Contemporary portrait",
+    "obra": "Charlotte of France (Minneapolis Institute of Art, 35.7.98)",
+    "autor": "Jean Clouet",
+    "fecha": "About 1522",
+    "alt": "Charlotte as a child in a red coif sewn with pearls and a black gown with yellow sleeves, holding a rosary",
+    "derechos": "Public domain"
+  },
+  "HORACIOFARNESIO": {
+    "tipo": "Contemporary portrait",
+    "obra": "Orazio Farnese, duke of Castro (Upton House, National Trust, 446821)",
+    "autor": "Parmesan School",
+    "fecha": "About 1550–1553",
+    "alt": "Orazio Farnese, young and clean-shaven, in a white frilled collar and a grey fur cloak",
+    "derechos": "Public domain"
+  },
+  "FERNANDOCERDA": {
+    "tipo": "Manuscript miniature",
+    "obra": "Ferdinand de la Cerda beside his parents (detail), cartulary of Toxos Outos (Madrid, Archivo Histórico Nacional)",
+    "autor": "Unknown illuminator",
+    "fecha": "About 1289",
+    "alt": "Miniature of the infante Ferdinand as a child, seated on a bench in a red tunic and a green mantle",
+    "nota": "Painted some years after his death.",
+    "derechos": "Public domain"
+  },
+  "BOHEMUNDO1ANT": {
+    "tipo": "Manuscript miniature",
+    "obra": "Liberation of Bohemond I (detail), Roman de Godefroi de Bouillon (BnF, Français 22495)",
+    "autor": "Master of Fauvel",
+    "fecha": "1337",
+    "alt": "Bohemond, dressed in blue, is led out of prison between two men in mail",
+    "nota": "An idealised image made more than two centuries after his death.",
+    "derechos": "Public domain"
+  },
+  "ANAFRABIZANCIO": {
+    "tipo": "Manuscript miniature",
+    "obra": "The arrival of Agnes of France in Constantinople (detail) (Vatican Library, Vat. gr. 1851, f. 3v)",
+    "autor": "Unknown illuminator",
+    "fecha": "About 1179",
+    "alt": "Agnes as a child, haloed and crowned, in the jewelled dress of the Byzantine court",
+    "nota": "The manuscript has been linked to her wedding; its date is debated.",
+    "derechos": "Public domain"
+  },
+  "FELIPEHUREPEL": {
+    "tipo": "Later portrait",
+    "obra": "Philip Hurepel, stained glass of Chartres cathedral (BnF, Gaignières collection)",
+    "autor": "Drawing for the collection of Roger de Gaignières",
+    "fecha": "About 1700",
+    "alt": "Philip kneeling in prayer, in a blue tunic strewn with gold fleurs-de-lis",
+    "nota": "A copy of the thirteenth-century window.",
+    "derechos": "Public domain"
+  },
+  "TANCREDOGALILEA": {
+    "tipo": "Later portrait",
+    "obra": "Tancred, prince of Tiberias (Versailles, Halls of the Crusades)",
+    "autor": "Merry-Joseph Blondel",
+    "fecha": "1840",
+    "alt": "Tancred in a helmet, mail and a blue cloak, his hands resting on his sword",
+    "nota": "An idealised image made seven centuries after his lifetime.",
+    "derechos": "Public domain"
+  },
+  "FELIPEREYJOVEN": {
+    "tipo": "Manuscript miniature",
+    "obra": "Death of the young King Philip, Chroniques de France (London, British Library, Royal MS 16 G VI, f. 309)",
+    "autor": "Unknown illuminator",
+    "fecha": "1332–1350",
+    "alt": "Philip, dressed in orange, falls head first from his horse, which has stumbled over a pig",
+    "nota": "An idealised image made two centuries after his death.",
+    "derechos": "Public domain"
+  },
+  "LUISFRA1244": {
+    "tipo": "Later portrait",
+    "obra": "Louis of France, son of Saint Louis, stained glass (BnF, Gaignières collection)",
+    "autor": "Drawing for the collection of Roger de Gaignières",
+    "fecha": "About 1700",
+    "alt": "Louis kneeling before a candle, beside a shield strewn with fleurs-de-lis",
+    "nota": "A copy of a medieval window.",
+    "derechos": "Public domain"
+  },
+  "MARGARITAFRAHUN": {
+    "tipo": "Manuscript miniature",
+    "obra": "Margaret of France and Philip II (detail), Chroniques de France (London, British Library, Royal MS 16 G VI)",
+    "autor": "Unknown illuminator",
+    "fecha": "1332–1350",
+    "alt": "Margaret in a crown and a grey mantle, raising a hand as she speaks",
+    "nota": "An idealised image made a century and a half after her death.",
+    "derechos": "Public domain"
+  },
+  "ISABELLONGCHAMP": {
+    "tipo": "Later portrait",
+    "obra": "Isabelle of France, Tombs of the Kings and Queens of France (Oxford, Bodleian Library)",
+    "autor": "Drawing for the collection of Roger de Gaignières",
+    "fecha": "About 1700",
+    "alt": "Drawing of Isabelle in a nun’s black veil and white wimple",
+    "nota": "Although she lived at Longchamp, she never took vows.",
+    "derechos": "Public domain"
+  },
+  "RADEGUNDAFRA": {
+    "tipo": "Later portrait",
+    "obra": "Radegund, daughter of Charles VII",
+    "autor": "Anton Boys",
+    "fecha": "16th century",
+    "alt": "Radegund in a large crown, with loose fair hair and two pearl-netted buns",
+    "nota": "A posthumous portrait, painted more than a century after her death.",
+    "derechos": "Public domain"
+  },
+  "CONSTANZACASTFRA": {
+    "tipo": "Later portrait",
+    "obra": "Constance of Castile, second wife of Louis VII (BnF, Gaignières collection)",
+    "autor": "Drawing for the collection of Roger de Gaignières",
+    "fecha": "About 1700",
+    "alt": "Drawing of Queen Constance in a crown, a veil and a long mantle",
+    "nota": "An idealised image made more than five centuries after her death.",
+    "derechos": "Public domain"
+  },
+  "ENRIQUEANGULEMA": {
+    "tipo": "Portrait of uncertain date",
+    "obra": "Henry of Angoulême, grand prior of France (Paris, Bibliothèque nationale de France)",
+    "autor": "Unknown artist",
+    "fecha": "16th or 17th century",
+    "alt": "Henry of Angoulême in a black cap with gold ornaments, a white ruff and a black doublet",
+    "nota": "The date of the drawing is not recorded.",
+    "derechos": "Public domain"
   }
 };
