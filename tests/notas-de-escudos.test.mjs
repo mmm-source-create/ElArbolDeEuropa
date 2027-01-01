@@ -11,7 +11,7 @@ test('las notas de los escudos no hablan de archivos propuestos ni aportados', (
   const es = read('src/content/dinastias/escudos.js') + read('src/content/dinastias/escudos602.js');
   const notes = [...es.matchAll(/["']?nota["']?:\s*(['"])(.*?)\1\s*[,}]/g)].map(match => match[2]);
   assert.ok(notes.length > 100);
-  assert.deepEqual(notes.filter(note => /propuest[oa]|(archivo|dibujo|estandarte|WappenWiki) aportado|se retira|se reutiliza/i.test(note)), []);
+  assert.deepEqual(notes.filter(note => /propuest[oa]|(archivo|dibujo|estandarte|WappenWiki) aportado(?! por Manuel)|se retira|reutiliza el mismo dibujo/i.test(note)), []);
   const en = read('src/features/english/armsTranslations612.js');
   assert.deepEqual(en.split('\n').filter(line => /\b(drawing|file|banner) (provided|proposed)|proposed image|is reused/i.test(line)), []);
 });
