@@ -3,13 +3,13 @@ import {DEFAULT_SITE_URL} from '../../app/siteConfig.js';
 export const ATLAS_SESSION_KEY = 'eade.atlasSession.v29';
 const arrayFields = ['territorios', 'dinastias', 'titulos', 'siglos', 'relaciones', 'collapsedIds', 'dinastiasExpandidas', 'territoriosExpandidos'];
 const stringFields = ['query', 'selectedId', 'focoId', 'eventoSeleccionadoId', 'historiaActivaId'];
-const strings = values => Array.isArray(values) ? [...new Set(values.filter(v => typeof v === 'string' && v.length < 500))].slice(0, 3000) : [];
+const strings = (values, limit = 3000) => Array.isArray(values) ? [...new Set(values.filter(v => typeof v === 'string' && v.length < 500))].slice(0, limit) : [];
 const finite = (v, fallback, min, max) => typeof v === 'number' && Number.isFinite(v) ? Math.max(min, Math.min(max, v)) : fallback;
 
 export function sanitizeSession(value, nested = false) {
   if (!value || value.version !== 1 || typeof value !== 'object') return null;
   const out = { version: 1 };
-  out.atlasIds = Array.isArray(value.atlasIds) ? strings(value.atlasIds) : null;
+  out.atlasIds = Array.isArray(value.atlasIds) ? strings(value.atlasIds, 20000) : null;
   for (const field of arrayFields) out[field] = field === 'siglos'
     ? [...new Set((Array.isArray(value[field]) ? value[field] : []).filter(v => Number.isInteger(v) && v >= 0 && v <= 30 || typeof v === 'string' && v.length < 500))].slice(0,100)
     : strings(value[field]);

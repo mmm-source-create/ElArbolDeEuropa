@@ -49,8 +49,7 @@ export function useAtlasSharing({scope, filters, connection, date, surface, sele
 
   const guardarVistaActual = name => {
     const filterCount = [territorios, dinastias, titulos, siglos, relaciones].reduce((sum, list) => sum + list.length, 0) + Number(soloDocumentados) + Number(Boolean(query.trim()));
-    savedViews.save({name, href: linkOfView(), summary: describeView({locale, year: anioGlobal, people: connecting ? connectionIds.length : visibleIds.length, filters: filterCount, person: seleccion?.nombre})});
-    return true;
+    return savedViews.save({name, href: linkOfView(), summary: describeView({locale, year: anioGlobal, people: connecting ? connectionIds.length : visibleIds.length, filters: filterCount, person: seleccion?.nombre})});
   };
   const nombreSugeridoVista = useCallback(() => {
     const en = locale === 'en';

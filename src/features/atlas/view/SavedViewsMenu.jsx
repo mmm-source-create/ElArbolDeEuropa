@@ -3,6 +3,7 @@ import {useEffect, useId, useRef, useState} from 'react';
 import {Bookmark, Pencil, Check, Link2} from 'lucide-react';
 import HoldButton from '../../../ui/HoldButton.jsx';
 import {BY_ID} from '../../../domain/genealogy/relations.js';
+import {openAtlasAddress} from '../atlasNavigation.js';
 import {SAVED_VIEW_NAME_LIMIT, SAVED_VIEWS_LIMIT} from '../savedViews.js';
 
 // 6.5.1 · «Guardados»: the favourite people and the named views share one menu, in two tabs.
@@ -46,6 +47,7 @@ export default function SavedViewsMenu({vm, onOpen}) {
     if (!clean) { inputRef.current?.focus(); return; }
     const replaced = views.some(view => view.name.toLocaleLowerCase() === clean.toLocaleLowerCase());
     if (guardarVistaActual(clean)) setStatus(replaced ? (en ? `“${clean}” updated` : `«${clean}» actualizada`) : (en ? `“${clean}” saved` : `«${clean}» guardada`));
+    else setStatus(en ? 'The view could not be saved: this browser has no room or does not allow it.' : 'No se ha podido guardar la vista: este navegador no tiene espacio o no lo permite.');
   };
   const startEdit = view => { setEditing(view.id); setDraft(view.name); };
   const commitEdit = (event) => {
@@ -53,7 +55,7 @@ export default function SavedViewsMenu({vm, onOpen}) {
     if (editing && draft.trim()) savedViews.rename(editing, draft);
     setEditing(null);
   };
-  const openView = view => { setOpen(false); window.location.assign(view.href); };
+  const openView = view => { setOpen(false); openAtlasAddress(window, view.href); };
   const tabs = [
     {value: 'personas', label: en ? 'People' : 'Personas', count: favoritos.length},
     {value: 'vistas', label: en ? 'Views' : 'Vistas', count: views.length},
