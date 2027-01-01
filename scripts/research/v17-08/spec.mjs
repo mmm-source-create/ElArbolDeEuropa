@@ -168,7 +168,7 @@ const cal = (k, v) => typeof v === 'string' && v >= '1582-10-15' ? {...fecha(k, 
 const english = JSON.parse(readFileSync(new URL('../../../src/generated/englishNamesRuntime.json', import.meta.url))).people;
 const names = new Map(PERSONAS.map(p => [p.id, [p.nombre, english[p.id]?.[0]]]));
 const MES = 'enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split(' '), MON = 'January February March April May June July August September October November December'.split(' ');
-const day = (v, en) => { const [y, m, d] = v.split('-').map(Number); return en ? `${d} ${MON[m - 1]} ${y}` : `${d} de ${MES[m - 1]} de ${y}`; };
+export const day = (v, en) => { const [y, m, d] = String([v].flat()[0]).split('-').map(Number); return !d ? `${y}` : en ? `${d} ${MON[m - 1]} ${y}` : `${d} de ${MES[m - 1]} de ${y}`; };
 const text = (t, n, m, i) => t.replace(/@([A-Z0-9]+)/g, (all, id) => id === 'B' ? day(n, i) : id === 'D' ? day(m, i) : names.get(id)?.[i] ?? (() => { throw new Error(`Sin nombre: ${id}`); })());
 const two = s => s.split('|');
 const queue = [];

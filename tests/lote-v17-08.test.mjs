@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {PERSONAS} from '../src/data/personas.js';
 import {LOTES} from '../src/lotes/index.js';
-import {Q, PEOPLE, LINKS} from '../scripts/research/v17-08/spec.mjs';
+import {day, Q, PEOPLE, LINKS} from '../scripts/research/v17-08/spec.mjs';
 import {missingPassages} from '../scripts/research/casas/lib.mjs';
 
 // V17 · lote v17-08: daughters, younger sons and bastards of the two ducal houses of Burgundy.
@@ -40,3 +40,9 @@ test('lote v17-08: every review cites a bilingual passage', () => {
 });
 
 test('lote v17-08: the quoted passages appear in the cached pages', () => assert.deepEqual(missingPassages(Q), []));
+
+test('lote v17-08: a date kept as a year reads as a year inside a biography', () => {
+  assert.equal(day([1034], 0), '1034');
+  assert.equal(day('1432', 1), '1432');
+  assert.equal(day('1432-02-05', 0), '5 de febrero de 1432');
+});
